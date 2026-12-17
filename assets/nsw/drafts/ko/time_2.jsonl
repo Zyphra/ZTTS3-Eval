@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "time", "carrier": "진료 예약은 {} 으로 잡혀 있습니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "내일 {} 에 내원하실 수 있으신가요?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "검진은 {} 부터 시작되니 미리 와 주세요.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "담당 선생님 진료는 {} 에 가능합니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 까지 접수를 마쳐 주시기 바랍니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "혈액 검사 예약을 {} 으로 변경해 드릴까요?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "오늘 오후 진료는 {} 에 끝납니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "물리치료는 {} 에 예정되어 있습니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "초음파 검사 때문에 {} 이후로는 금식해 주세요.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "재진 예약을 {} 으로 확정했습니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 오시면 바로 진료실로 안내해 드리겠습니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "소아과 접수 마감은 {} 입니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "치과 예약이 {} 으로 되어 있는데 맞으신가요?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "내시경 검사 전날 {} 까지만 식사하실 수 있습니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "예방접종은 {} 에 받으실 수 있도록 준비하겠습니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "상담 예약을 {} 으로 다시 잡아 드릴게요.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 쯤 병원에 도착하시면 됩니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "원장님 회진은 {} 에 있을 예정입니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "검사 결과 상담은 {} 으로 안내드렸습니다.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "혹시 {} 에도 내원이 가능하실까요?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "항공편 출발은 {} 입니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "체크인은 {} 부터 가능합니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "공항 셔틀버스는 {} 에 호텔 앞에서 출발합니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "탑승 수속은 {} 에 마감되니 서둘러 주세요.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "기차는 {} 에 목적지에 도착할 예정입니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 까지 객실을 비워 주시면 됩니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "투어 집결은 {} 으로 정해졌습니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "렌터카 인수 시각을 {} 으로 예약해 드릴까요?", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "고객님의 귀국편은 {} 에 이륙합니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "조식은 {} 까지 제공됩니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "페리 승선은 {} 부터 시작됩니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 로비에서 가이드를 만나실 수 있습니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "버스 예약을 {} 출발로 변경했습니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "현지 도착은 {} 으로 예상됩니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "늦은 체크인은 {} 까지 가능하니 참고해 주세요.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "공항 픽업 차량이 {} 에 대기하고 있겠습니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "연결 항공편 탑승구는 {} 에 닫힙니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "박물관 입장 예약은 {} 으로 되어 있습니다.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "혹시 {} 출발 기차로 바꾸실 수 있을까요?", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "레스토랑 예약을 {} 으로 함께 잡아 드릴게요.", "domain": "travel booking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "지점 상담은 {} 으로 예약되었습니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "영업점은 {} 에 문을 닫습니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "오늘 송금은 {} 까지 처리됩니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 이후 이체는 다음 영업일에 반영됩니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "대출 상담을 {} 으로 잡아 드릴까요?", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "창구 업무는 {} 부터 시작합니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "자동이체는 매일 {} 에 실행됩니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 시스템 점검이 예정되어 있습니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "고객님의 마지막 로그인은 {} 으로 확인됩니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "해외 송금 접수 마감은 {} 입니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "카드 승인 내역이 {} 에 기록되었습니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 까지 서류를 제출해 주시기 바랍니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "모바일 뱅킹 점검은 {} 에 끝날 예정입니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "외화 환전은 {} 전에 신청해 주셔야 합니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "상담원 연결은 {} 까지 가능합니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "출금 알림이 {} 에 발송되었습니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "혹시 {} 에 지점 방문이 가능하신가요?", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "적금 만기 상담은 {} 으로 확정되었습니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "보안카드 재발급 신청은 {} 에 접수되었습니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "자동화기기 이용은 {} 부터 다시 가능합니다.", "domain": "banking", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "설치 기사가 {} 에 방문할 예정입니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "요금 문의 상담은 {} 까지 운영됩니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 부터 통신망 점검이 진행됩니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "개통 처리는 {} 에 완료되었습니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "인터넷 장애가 {} 에 복구되었습니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "고객센터 운영은 {} 에 종료됩니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "방문 수리를 {} 으로 예약해 드릴까요?", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 이후에는 데이터 속도가 제한될 수 있습니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "통신사 변경 신청은 {} 까지 접수됩니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "매장 픽업은 {} 부터 가능합니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "요금제 변경이 {} 에 적용되었습니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "혹시 {} 에 통화 가능하신가요?", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "고객님의 마지막 통화 기록은 {} 입니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "유심 배송 기사님이 {} 쯤 도착합니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 문자로 인증번호를 보내 드렸습니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "상담 예약이 {} 으로 등록되었습니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "공유기 교체 방문은 {} 으로 잡혔습니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "서비스 중단은 {} 까지 이어질 예정입니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "해지 상담은 {} 이전에 신청해 주세요.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "재부팅 후 {} 에 다시 연결해 보시기 바랍니다.", "domain": "telecom", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "약국은 {} 에 문을 엽니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "처방약은 {} 이후에 찾아가실 수 있습니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "오늘은 {} 까지 영업합니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "주문하신 약이 {} 에 도착할 예정입니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 약사 상담이 가능합니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "처방받은 약은 매일 {} 에 복용해 주세요.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "야간 약국은 {} 부터 운영됩니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "조제가 {} 쯤 완료될 것 같습니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 전에 오시면 바로 받으실 수 있어요.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "복약 알림을 {} 으로 설정해 드렸습니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "혹시 {} 에 방문하셔도 괜찮으신가요?", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "주말에는 {} 에 일찍 문을 닫습니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "택배 약품 수령은 {} 까지 가능합니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "마지막 복용 시각이 {} 으로 기록되어 있습니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "처방전 접수는 {} 에 마감됩니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "점심 휴무가 끝나는 때는 {} 입니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "주무시기 전 {} 쯤 해당 약을 드시면 됩니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "건강기능식품 상담은 {} 으로 예약되었습니다.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "{} 이후에는 당번 약국을 이용해 주세요.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ko", "class": "time", "carrier": "예약하신 약은 {} 부터 준비되어 있습니다.", "domain": "pharmacy", "author": "time_2"}

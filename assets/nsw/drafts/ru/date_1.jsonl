@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "date", "carrier": "Ваш страховой полис действует до {} включительно.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Договор страхования вступает в силу с {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Страховой случай был зарегистрирован {}, верно?", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Пожалуйста, укажите в заявлении дату происшествия: {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Скажите, оплачен ли взнос, который нужно было внести до {}?", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Срок действия вашей страховки истёк {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Мы получили ваше заявление о выплате {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Продлите, пожалуйста, полис до {}, иначе покрытие прекратится.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Согласно договору, следующий платёж ожидается не позднее {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Дата начала страхования в вашем полисе указана как {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Можно ли изменить дату окончания договора на {}?", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Эксперт осмотрит ваш автомобиль {} утром.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Компенсация будет перечислена на ваш счёт до {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Обратите внимание, что старый полис был расторгнут {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "По нашим данным, вы застраховали квартиру {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Скидка за безубыточность действует с {} по условиям программы.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Документы по вашему делу нужно предоставить до {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Подтвердите, пожалуйста, дату рождения застрахованного: {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Решение по вашему обращению было принято {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваша медицинская страховка оформлена с {} и действует весь срок договора.", "domain": "insurance", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваш заказ был оформлен {}, верно?", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Акция в нашем магазине продлится до {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Вернуть товар можно до {} включительно.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Скажите, вы покупали эту куртку {}?", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Гарантия на ваш телевизор действует до {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Подарочная карта действительна до {}, не забудьте её использовать.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Согласно чеку, покупка была совершена {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Новая коллекция поступит в продажу {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Бонусные баллы сгорят после {}, если их не потратить.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Мы оформили для вас предзаказ, выдача начнётся с {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Распродажа стартует {} во всех наших магазинах.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Пожалуйста, сохраните чек от {} до окончания гарантии.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваша карта постоянного покупателя была выпущена {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Магазин будет закрыт на ремонт с {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Можно ли забрать мебель со склада после {}?", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Дата производства на упаковке: {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваш обмен товара зарегистрирован {} под вашим именем.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Мы напомним вам о поступлении товара не позднее {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Эта цена действует только до {}, успейте оформить покупку.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Срок годности этого продукта истекает {}.", "domain": "retail", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Вы записаны на приём к терапевту {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Скажите, вам удобно прийти к врачу {}?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваш предыдущий визит в клинику состоялся {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Результаты анализов будут готовы не позднее {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Пожалуйста, подтвердите запись к стоматологу на {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Доктор будет в отпуске до {}, запишитесь к другому специалисту.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваше направление на обследование действительно до {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Плановая операция назначена на {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Справка была выдана {} и действует ограниченный срок.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Можно перенести мой приём на {}?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Мы ждём вас на повторный осмотр {} в нашей поликлинике.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "По карте видно, что прививку вам сделали {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Запись к кардиологу открывается с {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Укажите, пожалуйста, дату вашего рождения: {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Больничный лист открыт с {}, верно?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Медосмотр для сотрудников пройдёт {} в главном корпусе.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваш договор на обслуживание в клинике заканчивается {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Снимок, сделанный {}, уже загружен в вашу карту.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Пожалуйста, не ешьте острое до {}, как советовал врач.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Последнее обследование у окулиста вы проходили {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваша посылка будет доставлена {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Скажите, вы ожидали отправление к {}?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Посылка хранится в пункте выдачи до {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Отправление было передано курьеру {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Пожалуйста, заберите заказ не позднее {}, иначе он вернётся отправителю.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Мы перенесли доставку на {} по вашей просьбе.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Согласно трекингу, груз прибыл на склад {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Курьер попытался доставить посылку {}, но никого не было дома.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Можно ли изменить дату доставки на {}?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваше отправление прошло таможню {} и уже в пути.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Возврат посылки отправителю оформлен {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ожидаемая дата вручения вашего отправления: {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Бесплатное хранение заканчивается {}, после этого начнётся оплата.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Посылку из-за рубежа следует ожидать не раньше {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Заявка на забор груза принята, курьер приедет {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Почтовый ящик в отделении закреплён за вами до {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Подтвердите, что вы получили бандероль {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Вследствие праздников доставка возобновится с {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваш заказ отправлен со склада {}, ожидайте уведомления.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Претензию по повреждённой посылке нужно подать до {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваш рецепт действителен до {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Срок годности этого препарата истекает {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Скажите, рецепт был выписан {}?", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Заказанное лекарство поступит в аптеку {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Пожалуйста, заберите отложенный препарат до {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Эта партия витаминов изготовлена {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Скидка на товары для детей действует до {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "По вашей карте последняя покупка была совершена {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Новые поставки инсулина ожидаются после {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Можно ли оформить бронь лекарства на {}?", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Аптека работает в сокращённом режиме до {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Льготный рецепт, выданный {}, уже недействителен.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Курс приёма антибиотика нужно закончить до {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Ваш заказ из интернет-аптеки собран {} и ждёт вас.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Дата выпуска препарата на коробке: {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Мы уведомим вас, когда лекарство появится, но не позднее {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Препарат был снят с продажи {} по решению производителя.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Укажите, пожалуйста, когда вы начали принимать таблетки: {}.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Сертификат на эту мазь выдан {} и находится у фармацевта.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ru", "class": "date", "carrier": "Акция на средства от простуды стартует {} во всех аптеках сети.", "domain": "pharmacy", "author": "date_1"}

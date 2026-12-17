@@ -1,0 +1,100 @@
+{"lang": "it", "class": "measure", "carrier": "Il tecnico ha rilevato {} durante il sopralluogo di ieri.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Nella sua bolletta compare un valore di {} per il periodo indicato.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La lettura del contatore riporta {} da inizio anno.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Può confermarci se il valore misurato era {}?", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Dal nostro archivio risulta che la tubatura interessata misura {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo registrato {} come scostamento dalla lettura stimata.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il limite previsto dal contratto è {}, la preghiamo di verificarlo.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Ci comunichi la lettura attuale; l'ultima registrata era {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il guasto si trova a {} dalla cabina di quartiere.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Per il nuovo allaccio servono {} di cavo aggiuntivo.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "È corretto che il serbatoio indichi {} questa mattina?", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La squadra di manutenzione ha annotato {} nel rapporto.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il valore di riferimento per la sua utenza è {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Le chiediamo di controllare se il display mostra {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Durante la verifica abbiamo misurato {} sul tratto principale.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Per il tecnico, la perdita stimata dall'impianto ammonta a {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Nel modulo di autolettura, inserisca {} nel campo apposito.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il nostro operatore ha indicato {} come distanza dal punto di consegna.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Ci risulta una differenza di {} tra le letture di questo mese.", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Potrebbe dirci perché il sistema segnala {} per la sua abitazione?", "domain": "utilities", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il farmacista consiglia di non superare {} al giorno.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La confezione che ha ordinato contiene {} di prodotto.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Prenda {} dopo i pasti, come indicato dal medico.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Se la febbre supera {}, contatti subito il suo medico.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La dose consigliata per il bambino è {}, come da ricetta.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo disponibile il flacone da {} in magazzino.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Può confermare che la prescrizione indica {}?", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Conservi il medicinale sotto {} e lontano dalla luce.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Lo sciroppo va diluito in {} d'acqua tiepida.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Come da scheda tecnica, la crema va applicata in quantità di {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il peso indicato per il dosaggio pediatrico è {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Le abbiamo preparato una soluzione da {}, pronta per il ritiro.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il medico ha annotato {} nella sua scheda personale.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La nostra farmacia si trova a {} dalla stazione.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Ricordi di assumere {} poco dopo cena, ogni sera.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "È disponibile anche il formato da {}, se preferisce.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Ci risulta che la sua ultima misurazione fosse {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Per questo integratore la quantità giornaliera è {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Ha notato effetti collaterali dopo aver assunto {}?", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il termometro digitale ha segnato {} durante la prova.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il bagaglio a mano non deve superare {} per passeggero.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "L'albergo dista {} dal centro storico.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La sua valigia registrata pesa {}, oltre la franchigia prevista.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il percorso dell'escursione è lungo {}, con alcune salite.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Le confermo che la piscina dell'hotel è profonda {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Quanto dista l'aeroporto dall'albergo? Circa {}, signora.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La temperatura prevista all'arrivo è di {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il trasferimento copre {} fino al porto turistico.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Per il volo di ritorno, la franchigia del bagaglio è {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Può confermarmi che la camera si trova a {} dalla spiaggia?", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il pullman percorre {} senza soste intermedie.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Nel preventivo abbiamo indicato {} come distanza totale del tour.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il noleggio include un limite giornaliero di {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La guida consiglia di portare almeno {} d'acqua per l'escursione.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il sentiero panoramico sale fino a {} di altitudine.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il suo bagaglio speciale misura {}, quindi serve un supplemento.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo prenotato il campeggio a {} dal lago.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La compagnia accetta attrezzature sportive fino a {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Ci risulta che il tragitto in traghetto copra {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Vuole davvero aggiungere {} di bagaglio extra alla prenotazione?", "domain": "travel booking", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "All'ultima visita il suo peso risultava {}.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "L'infermiera ha registrato {} durante il controllo.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Per il prelievo, beva almeno {} d'acqua la sera precedente.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il pediatra ha annotato {} nella cartella del bambino.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La sua altezza registrata è {}, ce la conferma?", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il referto indica {} per la lesione esaminata.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Se la temperatura arriva a {}, chiami l'ambulatorio.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il parcheggio della clinica si trova a {} dall'ingresso.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Durante la visita misureremo di nuovo la circonferenza, l'ultima era {}.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il dottore desidera sapere se il valore è sceso sotto {}.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Nella scheda di triage compare {} come misurazione iniziale.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Per l'esame delle urine servono almeno {} di campione.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il fisioterapista consiglia di camminare per {} ogni giorno.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il nostro centro dista {} dalla fermata dell'autobus.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "L'ecografia ha evidenziato una formazione di {}.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La bilancia dell'ambulatorio ha segnato {} questa mattina.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il medico ha prescritto {} di soluzione fisiologica.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Le confermiamo che la misurazione di controllo era {}.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Ci segnali subito se supera {} nei prossimi giorni.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "{} è il valore che dobbiamo verificare alla sua visita.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La nuova antenna è stata installata a {} dalla sua abitazione.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il cavo in fibra posato misura {} in totale.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il router deve stare a meno di {} dalla presa principale.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il tecnico ha rilevato un guasto a {} dalla centralina.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il pacco con il modem pesa {}, arriverà con il corriere.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Può dirci se il cavo fornito, lungo {}, è sufficiente?", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La copertura del segnale arriva fino a {} dal ripetitore.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Per l'installazione serviranno circa {} di canalina.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La temperatura di esercizio del dispositivo non deve superare {}.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "L'armadio stradale si trova a {} dal suo palazzo.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Nel modulo di intervento è stato annotato {} come lunghezza del collegamento.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Le confermiamo l'invio di una prolunga da {}.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il nostro sistema riporta {} per il tratto di linea interessato.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Ci risulta che lo smartphone restituito pesi {}.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La parabola va montata almeno a {} da terra.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Durante il collaudo abbiamo misurato {} di cavo danneggiato.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "È possibile spostare la presa di {} verso la finestra?", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "La centrale più vicina si trova a {}, quindi la velocità è ridotta.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Il tecnico chiede se il locale supera {} in estate.", "domain": "telecom", "author": "measure_1"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo previsto {} di scavo per portare la fibra fino al citofono.", "domain": "telecom", "author": "measure_1"}

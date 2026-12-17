@@ -1,0 +1,100 @@
+{"lang": "en", "class": "cardinal", "carrier": "Our records show {} text messages sent from this line during the billing period.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "How many customers reported the outage? We logged {} complaints so far.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Your plan now includes {} free messages each cycle.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The network handled {} calls across the region yesterday.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We counted {} subscribers who switched to the new plan.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you confirm whether {} is the number of data sessions you expected?", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "There were {} dropped connections reported in your area last week.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Please allow up to {} pending activations to clear before calling again.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our support team answered {} chats this morning.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The router logged {} connection attempts overnight.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Did you know that {} households in your town use our fiber service?", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We have recorded {} roaming events on your account this year.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Right now, {} people are waiting for a technician visit.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The family bundle covers up to {} devices at no extra charge.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Your loyalty balance stands at {} reward points.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Customers across the country sent {} votes in the survey.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our store sold {} handsets during the spring promotion.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Please note that {} is the total of blocked spam calls on your line.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The upgrade will reach {} homes before the end of summer.", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "How did you end up with {} unread voicemails?", "domain": "telecom", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our office processed {} claims after the storm.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The policy currently insures {} vehicles across your fleet.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Please note that {} is the number of policyholders in your region.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We received {} renewal requests this quarter.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Your account shows {} loyalty points earned from safe driving.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you explain why {} claims are still open on this file?", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our adjusters inspected {} homes after the flooding.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The group plan now protects {} employees and their families.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} applications waiting for underwriting review.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We have recorded {} kilometres on the vehicle at the last inspection.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Last year, {} customers chose to bundle home and auto coverage.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Did the report really list {} damaged properties?", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The hail event led to {} separate claims in the city.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our helpline took {} calls during the open enrollment period.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Please confirm that {} members should be added to the plan.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We approved {} requests for roadside assistance this season.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The fraud team flagged {} suspicious filings for review.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Around {} drivers qualified for the safe driver discount.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our brokers signed {} new contracts this spring.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Your file lists {} prior inquiries from our agents.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Your account shows {} transactions since you opened it.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The branch served {} customers during the holiday week.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We issued {} new debit cards this month.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Please note that {} is the reference count we have on file today.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "How many payments failed? Our system reports {} declined attempts.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our mobile app was downloaded {} times last quarter.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The bank approved {} small business loans this year.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Your rewards balance now holds {} points.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We blocked {} suspicious login attempts on your behalf.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you check whether {} cheques were deposited at this branch?", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} customers enrolled in paperless statements.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our cash machines handled {} withdrawals over the weekend.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The audit reviewed {} accounts in total.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We have recorded {} standing orders linked to your profile.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Did our records really show {} card payments on the same day?", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our advisors met {} clients for retirement planning.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The savings challenge attracted {} participants.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Your statement lists {} purchases at grocery stores.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Right now, {} transfers are queued for processing.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Members redeemed {} vouchers during the promotion.", "domain": "banking", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our kitchen served {} meals during the festival.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The chain sold {} burgers last month.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "How many guests came to the opening? We welcomed {} visitors.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our loyalty club now counts {} members.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We received {} online orders through the app this week.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Please note that {} portions were prepared for the banquet.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The bakery shipped {} loaves to our partner shops.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our reviews page has collected {} ratings from diners.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you confirm that {} dinner rolls are needed for the event?", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The catering team packed {} boxed lunches for the conference.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Last season we poured {} cups of coffee at the stadium.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} reservations on the waiting list right now.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our delivery riders completed {} trips in the city.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We have recorded {} visits to the salad bar this year.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Did the supplier really send {} eggs for the brunch service?", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The franchise has fed {} guests since it opened.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our chefs plated {} desserts at the wedding fair.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Customers left {} comments about the new menu.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The food truck sold {} tacos over the weekend.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We donated {} meals to the local shelter.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our pharmacy filled {} prescriptions this month.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The warehouse holds {} boxes of allergy tablets.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "How many flu shots did you give? We administered {} doses.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Please note that {} patients are enrolled in the refill reminder service.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We dispensed {} inhalers during the pollen season.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our records show {} refill requests waiting for approval.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The recall affected {} packages of cough syrup.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you tell me whether {} is the current stock of test kits?", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our pharmacists answered {} questions on the advice line.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The clinic network ordered {} vials of vaccine.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} tablets left in the bulk container.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We have recorded {} deliveries to care homes this year.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Did the distributor really ship {} bandage rolls?", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our app sent {} reminders to patients last week.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The chain counted {} customers at the health screening event.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Members earned {} wellness points through the program.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Our team checked {} expiry labels during the inventory.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "The supplier confirmed {} cartons of vitamins in transit.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "Right now, {} orders are ready for pickup at the counter.", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "en", "class": "cardinal", "carrier": "We collected {} unused medicines for safe disposal.", "domain": "pharmacy", "author": "cardinal_1"}

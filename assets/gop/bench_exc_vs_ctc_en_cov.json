@@ -1,0 +1,296 @@
+{
+ "truth": "the labeller's reading of the text",
+ "neither_gate": false,
+ "words_the_forced_choice_can_score": {
+  "n": 7708,
+  "words": 47,
+  "acc_exc": 0.8563,
+  "acc_exc_ci": {
+   "clips": [
+    0.8483,
+    0.8643
+   ],
+   "words": [
+    0.8241,
+    0.886
+   ]
+  },
+  "acc_ctc": 0.7213,
+  "acc_ctc_ci": [
+   0.7109,
+   0.7312
+  ],
+  "delta": 0.1349,
+  "delta_ci": {
+   "clips": [
+    0.1235,
+    0.147
+   ],
+   "words": [
+    0.0698,
+    0.201
+   ]
+  },
+  "both_right": 4921,
+  "exc_only": 1679,
+  "ctc_only": 639,
+  "both_wrong": 469
+ },
+ "stress_only_words": {
+  "n": 279,
+  "words": 2,
+  "acc_exc": 0.7384,
+  "acc_exc_ci": {
+   "clips": [
+    0.6882,
+    0.7921
+   ],
+   "words": [
+    0.6908,
+    0.7953
+   ]
+  },
+  "list": [
+   "mobile",
+   "recount"
+  ]
+ },
+ "per_word": {
+  "abstract": {
+   "n": 189,
+   "exc": 0.7778,
+   "ctc": 0.8201
+  },
+  "affect": {
+   "n": 205,
+   "exc": 0.9366,
+   "ctc": 0.8585
+  },
+  "analyses": {
+   "n": 85,
+   "exc": 0.8706,
+   "ctc": 0.9294
+  },
+  "approximate": {
+   "n": 131,
+   "exc": 0.8473,
+   "ctc": 0.5802
+  },
+  "attribute": {
+   "n": 205,
+   "exc": 0.8878,
+   "ctc": 0.8195
+  },
+  "bologna": {
+   "n": 123,
+   "exc": 0.8374,
+   "ctc": 0.9106
+  },
+  "buffet": {
+   "n": 144,
+   "exc": 0.6736,
+   "ctc": 0.8264
+  },
+  "combine": {
+   "n": 191,
+   "exc": 0.9581,
+   "ctc": 0.6754
+  },
+  "compound": {
+   "n": 185,
+   "exc": 0.8919,
+   "ctc": 0.3027
+  },
+  "compress": {
+   "n": 104,
+   "exc": 0.6635,
+   "ctc": 0.7692
+  },
+  "conflict": {
+   "n": 182,
+   "exc": 0.8791,
+   "ctc": 0.1758
+  },
+  "conscript": {
+   "n": 74,
+   "exc": 0.8919,
+   "ctc": 0.3108
+  },
+  "console": {
+   "n": 168,
+   "exc": 0.9167,
+   "ctc": 0.4167
+  },
+  "contrast": {
+   "n": 257,
+   "exc": 0.7082,
+   "ctc": 0.4163
+  },
+  "correlate": {
+   "n": 114,
+   "exc": 0.807,
+   "ctc": 0.8947
+  },
+  "defect": {
+   "n": 147,
+   "exc": 0.8571,
+   "ctc": 0.8231
+  },
+  "delegate": {
+   "n": 156,
+   "exc": 0.9038,
+   "ctc": 0.9423
+  },
+  "diagnoses": {
+   "n": 131,
+   "exc": 0.8092,
+   "ctc": 0.8626
+  },
+  "diffuse": {
+   "n": 145,
+   "exc": 0.8207,
+   "ctc": 0.7586
+  },
+  "discount": {
+   "n": 169,
+   "exc": 0.7929,
+   "ctc": 0.6391
+  },
+  "exploit": {
+   "n": 187,
+   "exc": 0.8449,
+   "ctc": 0.4439
+  },
+  "fragment": {
+   "n": 148,
+   "exc": 0.5068,
+   "ctc": 0.7973
+  },
+  "house": {
+   "n": 209,
+   "exc": 0.9139,
+   "ctc": 0.8325
+  },
+  "implant": {
+   "n": 152,
+   "exc": 0.8684,
+   "ctc": 0.4605
+  },
+  "increment": {
+   "n": 115,
+   "exc": 0.8,
+   "ctc": 0.5565
+  },
+  "initiate": {
+   "n": 126,
+   "exc": 0.7698,
+   "ctc": 0.8571
+  },
+  "jesus": {
+   "n": 203,
+   "exc": 0.8867,
+   "ctc": 0.9754
+  },
+  "laminate": {
+   "n": 121,
+   "exc": 0.8926,
+   "ctc": 0.8843
+  },
+  "mate": {
+   "n": 206,
+   "exc": 0.9466,
+   "ctc": 0.932
+  },
+  "minute": {
+   "n": 194,
+   "exc": 0.7165,
+   "ctc": 0.7835
+  },
+  "misuse": {
+   "n": 131,
+   "exc": 0.9466,
+   "ctc": 0.6641
+  },
+  "nestle": {
+   "n": 113,
+   "exc": 0.9292,
+   "ctc": 0.8407
+  },
+  "ornament": {
+   "n": 173,
+   "exc": 0.9133,
+   "ctc": 0.8671
+  },
+  "perfect": {
+   "n": 176,
+   "exc": 0.7727,
+   "ctc": 0.875
+  },
+  "permit": {
+   "n": 225,
+   "exc": 0.9156,
+   "ctc": 0.6
+  },
+  "postulate": {
+   "n": 103,
+   "exc": 0.8252,
+   "ctc": 0.8155
+  },
+  "predicate": {
+   "n": 90,
+   "exc": 0.8,
+   "ctc": 0.8556
+  },
+  "reading": {
+   "n": 213,
+   "exc": 0.8263,
+   "ctc": 0.3944
+  },
+  "rebel": {
+   "n": 206,
+   "exc": 0.9612,
+   "ctc": 0.9709
+  },
+  "reject": {
+   "n": 173,
+   "exc": 0.6243,
+   "ctc": 0.2948
+  },
+  "resume": {
+   "n": 248,
+   "exc": 0.9839,
+   "ctc": 0.9476
+  },
+  "rodeo": {
+   "n": 145,
+   "exc": 0.7931,
+   "ctc": 0.7655
+  },
+  "subordinate": {
+   "n": 116,
+   "exc": 0.8707,
+   "ctc": 0.8793
+  },
+  "suspect": {
+   "n": 236,
+   "exc": 0.9873,
+   "ctc": 0.9407
+  },
+  "syndicate": {
+   "n": 120,
+   "exc": 0.925,
+   "ctc": 0.9333
+  },
+  "wind": {
+   "n": 246,
+   "exc": 0.9715,
+   "ctc": 0.5081
+  },
+  "winds": {
+   "n": 228,
+   "exc": 0.9605,
+   "ctc": 0.8202
+  }
+ },
+ "exc_leads_by_the_english_rule": true
+}

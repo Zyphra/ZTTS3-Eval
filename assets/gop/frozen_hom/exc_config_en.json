@@ -1,0 +1,38 @@
+{
+  "encoder": "hubert_large",
+  "layer": 18,
+  "K": 4,
+  "dev_grid": {
+    "hubert_large:12": {
+      "acc": 0.8314,
+      "n": 854,
+      "undefined": 382
+    },
+    "hubert_large:18": {
+      "acc": 0.8934,
+      "n": 854,
+      "undefined": 382
+    },
+    "hubert_large:24": {
+      "acc": 0.8525,
+      "n": 854,
+      "undefined": 382
+    },
+    "whisper_large_v3:16": {
+      "acc": 0.7541,
+      "n": 854,
+      "undefined": 382
+    },
+    "whisper_large_v3:24": {
+      "acc": 0.8103,
+      "n": 854,
+      "undefined": 382
+    },
+    "whisper_large_v3:32": {
+      "acc": 0.8571,
+      "n": 854,
+      "undefined": 382
+    }
+  },
+  "selected_on": "WHD probe dev homographs, EXC sense accuracy"
+}

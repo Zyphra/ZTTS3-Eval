@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "cardinal", "carrier": "Количество операций по вашему счёту за отчётный период составило {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "На вашем бонусном счёте сейчас накоплено {} баллов.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сколько транзакций обработал сегодня банк? Ответ: {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Общее число клиентов нашего отделения достигло {} человек.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, укажите в заявке лимит {} и подпишите её.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Система показывает, что количество переводов за год равно {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Итоговое число в отчёте по вкладам: {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Банк уже выпустил {} новых карт в этом квартале.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Скажите, правильно ли я понял, что накоплено {} баллов?", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Число держателей кредитных карт в регионе составляет {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Введите, пожалуйста, {} в поле контрольной суммы.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "По данным нашего аналитического отдела, мобильным приложением пользуются {} клиентов.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество отклонённых платежей за месяц: {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Подтвердите, пожалуйста, что в выписке указано число {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Наш колл-центр получил {} обращений по вопросам ипотеки.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "За прошлый год через банкоматы прошло {} операций.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Лимит бонусных баллов для вашей категории составляет {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Запишите, пожалуйста: общее количество платежей равно {}.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Почему в моей выписке указано {} операций?", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Всего в программе лояльности участвуют {} клиентов банка.", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "На вашем тарифе осталось {} бесплатных сообщений.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество абонентов нашей сети в городе превысило {}.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Скажите, пожалуйста, откуда взялось {} лишних сообщений в детализации?", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Оператор зафиксировал {} обращений в службу поддержки.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Итоговое число подключённых устройств: {}.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш пакет включает {} бонусных баллов за продление договора.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Проверьте, пожалуйста, детализацию: там указано {} звонков.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сейчас к нашей сети подключено {} домашних роутеров.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "По итогам акции новым тарифом воспользовались {} абонентов.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Укажите в форме количество сим-карт, например {}, и отправьте заявку.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество жалоб на качество связи за квартал составило {}.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Система насчитала {} входящих вызовов на ваш номер.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Почему у меня списано {} баллов программы лояльности?", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Наша компания обслуживает {} корпоративных клиентов.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Всего в вашем районе установлено {} базовых станций.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество отправленных сообщений в этом месяце равно {}.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, назовите оператору число {} для подтверждения.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Мы получили {} заявок на подключение домашнего интернета.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Общее количество активных подписок составляет {}.", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Скажите, верно ли, что у вас осталось {} бонусов?", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "На складе сейчас осталось {} упаковок этого товара.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество покупателей за выходные составило {}.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Наша система показывает {} заказов для этого магазина.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Скажите, пожалуйста, действительно ли продано {} экземпляров?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваша бонусная карта содержит {} баллов.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Укажите в накладной количество коробок: {}.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "За время распродажи магазин обслужил {} клиентов.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Итоговое число позиций в каталоге: {}.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Всего на этой неделе оформлено {} возвратов.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, проверьте, что в заказе указано {} штук.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Интернет-магазин отправил покупателям {} посылок.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество отзывов о товаре превысило {}.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Почему в чеке указано {} позиций, хотя я покупал меньше?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Поставщик привёз нам {} коробок новой коллекции.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Общее число участников программы скидок достигло {}.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Запишите, пожалуйста, артикул товара: {}.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сеть магазинов насчитывает {} торговых точек по стране.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "На витрине выставлено {} моделей обуви.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество товаров в корзине сейчас равно {}.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Вы накопили {} баллов, их можно потратить при следующей покупке.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "В аптечной сети за месяц выдано {} рецептов.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество упаковок этого препарата на складе: {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Скажите, пожалуйста, сколько таблеток в упаковке? Ответ: {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Наша аптека обслужила {} посетителей на прошлой неделе.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, укажите в заказе количество флаконов: {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Итоговое число позиций в рецептурном журнале составляет {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "По программе лояльности у вас накоплено {} баллов.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Фармацевт проверил {} рецептов за смену.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сколько капсул осталось в банке? Провизор говорит, что {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Всего в ассортименте аптеки представлено {} наименований.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Система учёта показывает {} упаковок с истекающим сроком годности.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Запишите, пожалуйста, номер партии: {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество заказов на доставку лекарств выросло до {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Почему в накладной указано {} коробок бинтов?", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Дистрибьютор отгрузил нам {} упаковок витаминов.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Общее число зарегистрированных покупателей аптеки равно {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Наш склад принял {} единиц медицинских изделий.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Проверьте, пожалуйста, что в заявке стоит число {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "За сезон простуды продано {} упаковок сиропа от кашля.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Число онлайн-заказов в нашей аптеке сегодня составило {}.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество застрахованных клиентов нашей компании превысило {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер вашего страхового полиса заканчивается числом {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Скажите, пожалуйста, сколько заявлений на выплату вы получили? Ответ: {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Страховая компания рассмотрела {} обращений за квартал.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, укажите в анкете число {} в поле количества сотрудников.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Итоговое число заключённых договоров составило {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "По программе добровольного страхования оформлено {} полисов.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Почему в отчёте указано {} страховых случаев?", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Агент сообщил, что в базе зарегистрировано {} автомобилей.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Всего в этом году урегулировано {} убытков.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество продлённых договоров в регионе достигло {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Запишите, пожалуйста, регистрационный код заявки: {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Наша система показывает {} активных полисов для вашей организации.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Проверьте, верно ли указано количество застрахованных лиц: {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Компания выплатила компенсации по {} заявлениям.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Общее число отклонённых заявок за год составляет {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Мы застраховали {} квартир в новом жилом комплексе.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сколько клиентов воспользовалось онлайн-оформлением? По нашим данным, {}.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш накопительный счёт содержит {} бонусных баллов.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "ru", "class": "cardinal", "carrier": "В реестре страховщика числится {} корпоративных договоров.", "domain": "insurance", "author": "cardinal_2"}

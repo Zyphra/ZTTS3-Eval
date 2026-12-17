@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "characters", "carrier": "고객님의 유심 인증 코드는 {} 입니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "요금제 변경 확인 코드 {} 를 상담원에게 불러 주세요.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "휴대폰 개통 접수 코드는 {} 로 발급되었습니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "인증 문자에 적힌 코드 {} 를 화면에 입력해 주시겠어요?", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "분실 신고 접수 코드가 {} 맞으신가요?", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "인터넷 설치 예약 코드는 {} 로 조회하실 수 있습니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "공유기 뒷면에 적힌 비밀번호는 {} 입니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "로밍 신청이 완료되었고 확인 코드는 {} 입니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "고객센터에 문의하실 때 접수 코드 {} 를 말씀해 주세요.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "새 기기의 등록 코드는 {} 으로 표시됩니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "통신사 변경 신청서의 처리 코드가 {} 인지 확인해 주세요.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "요금 할인 쿠폰 코드 {} 는 이번 달 안에 사용하셔야 합니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "선택하신 와이파이 네트워크 이름은 {} 입니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "고객님의 가입 계정 아이디는 {} 로 되어 있습니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "기기 교체 접수가 끝났으니 코드 {} 를 꼭 보관해 주세요.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "해지 요청 확인 코드는 {} 이며 문자로도 보내 드렸습니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "모바일 앱에서 쿠폰 코드 {} 를 입력하면 혜택이 적용됩니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "고객님 단말기의 식별 코드는 {} 로 조회됩니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "상담 기록에 남은 문의 코드가 {} 입니까?", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "부가 서비스 해지 승인 코드는 {} 입니다.", "domain": "telecom", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "진료 예약 확인 코드는 {} 입니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "접수처에서 예약 코드 {} 를 말씀해 주시면 됩니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "다음 검진 예약은 코드 {} 로 조회하실 수 있습니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "환자 등록 코드가 {} 맞으신지 확인 부탁드립니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "온라인 문진표 접속 코드는 {} 입니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "예약 변경을 원하시면 코드 {} 를 준비해 주세요.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "검사 결과 조회 코드는 {} 로 발급되었습니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "보호자 확인용 코드 {} 를 안내 데스크에 보여 주세요.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "오늘 진료 대기 코드는 {} 입니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "재진 예약이 완료되었고 확인 코드는 {} 입니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "진료 기록 열람 코드가 {} 인지 다시 확인해 주시겠어요?", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "건강검진 예약 코드 {} 로 문자 안내가 발송되었습니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "화상 진료방 입장 코드는 {} 입니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "예약 취소를 위해 코드 {} 를 입력해 주세요.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "영상 검사 접수 코드는 {} 로 등록되어 있습니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "병원 앱에 로그인할 때 아이디 {} 를 사용하세요.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "고객님의 진료 예약은 코드 {} 로 확인됩니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "소견서 발급 신청 코드는 {} 입니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "예방 접종 예약 코드가 {} 로 바뀌었습니다.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "수납 창구에서 코드 {} 를 불러 드릴 테니 기다려 주세요.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "전기 요금 고객 코드는 {} 입니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "가스 점검 예약 확인 코드는 {} 로 발급되었습니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "수도 요금 납부 코드 {} 를 입력해 주세요.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "새 주소 전입 신청의 접수 코드는 {} 입니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "자동 이체 등록 코드가 {} 맞습니까?", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "계량기 교체 요청은 코드 {} 로 처리되고 있습니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "고지서 아래쪽에 적힌 고객 코드 {} 를 확인해 주세요.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "전자 고지서 신청 확인 코드는 {} 입니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "정전 신고 접수 코드는 {} 로 조회하실 수 있습니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "가스 사용 중지 요청 코드는 {} 입니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "요금 감면 신청서의 처리 코드가 {} 인지 알려 주시겠어요?", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "누수 점검 방문 예약은 코드 {} 로 잡혀 있습니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "고객님의 납부자 아이디는 {} 입니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "보일러 점검 신청이 끝났으며 확인 코드는 {} 입니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "명의 변경을 하시려면 코드 {} 를 준비해 주세요.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "스마트 계량기 연결 코드 {} 를 앱에 입력하세요.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "체납 안내 문의는 코드 {} 로 접수되었습니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "전기차 충전 회원 코드는 {} 로 등록되어 있습니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "고객센터 상담 기록 코드가 {} 입니까?", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "수도관 보수 민원 접수 코드는 {} 입니다.", "domain": "utilities", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "처방전 조회 코드는 {} 입니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "약국 앱에서 주문 코드 {} 를 입력해 주세요.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "조제 접수 코드가 {} 맞으신가요?", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "온라인 약 주문은 코드 {} 로 확인됩니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "픽업 대기 코드는 {} 이니 창구에서 말씀해 주세요.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "처방된 약품의 제품 코드는 {} 입니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "처방 변경 요청 코드 {} 를 의사 선생님께 전달해 주세요.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "복약 상담 예약 코드는 {} 로 발급되었습니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "택배 배송용 약 주문 코드는 {} 입니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "회원 할인 쿠폰 코드 {} 를 계산할 때 보여 주세요.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "전자 처방전 확인 코드가 {} 인지 다시 봐 주시겠어요?", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "약 봉투에 적힌 조제 코드는 {} 입니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "재고 문의 접수 코드는 {} 로 등록되었습니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "반품 요청 처리 코드는 {} 입니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "영양제 정기 배송 코드 {} 로 다음 주문이 준비됩니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "약국 회원 아이디는 {} 로 되어 있습니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "처방전을 받으실 때 코드 {} 를 불러 주세요.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "의약품 회수 안내 코드는 {} 입니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "복약 알림 서비스 등록 코드가 {} 입니까?", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "주문하신 약은 코드 {} 로 포장되어 있습니다.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "테이블 예약 확인 코드는 {} 입니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "포장 주문 코드 {} 를 카운터에서 말씀해 주세요.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "배달 주문이 접수되었고 주문 코드는 {} 입니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "매장 와이파이 비밀번호는 {} 입니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "단체 예약은 코드 {} 로 조회하실 수 있습니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "할인 쿠폰 코드 {} 를 결제 화면에 입력해 주세요.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "예약 변경을 원하시면 코드 {} 를 알려 주시겠어요?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "픽업 대기 코드가 {} 맞으신가요?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "오늘 저녁 예약은 코드 {} 로 확정되었습니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "모바일 주문 앱의 회원 아이디는 {} 입니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "선물하신 식사권 코드는 {} 로 발급되었습니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "영수증 하단에 적힌 주문 코드 {} 를 확인해 주세요.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "생일 축하 쿠폰 코드는 {} 입니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "대기 등록이 완료되었고 확인 코드는 {} 입니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "케이터링 견적 요청 코드가 {} 인지 확인 부탁드립니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "테이블 주문 화면의 접속 코드는 {} 입니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "배달 문의는 주문 코드 {} 로 해 주세요.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "적립 회원 코드 {} 로 포인트가 쌓였습니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "예약 취소 요청은 코드 {} 로 접수되었습니다.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ko", "class": "characters", "carrier": "주방에 전달된 특별 주문 코드는 {} 입니다.", "domain": "restaurant", "author": "characters_1"}

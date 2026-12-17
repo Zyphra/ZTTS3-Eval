@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "telephone", "carrier": "진료 예약 변경은 {} 번호로 전화해 주세요.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "병원 접수처 연락처는 {} 입니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "검사 결과 문의는 {} 쪽으로 해 주시면 됩니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "예약 확인 문자는 {} 에서 발송됩니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "진료 당일 연락이 필요하면 {} 번호로 걸어 주세요.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "환자분 보호자 연락처가 {} 맞으신가요?", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "내과 외래 직통 번호는 {} 입니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "재진 예약을 원하시면 {} 번호로 연락 주시기 바랍니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "선생님께 전달할 회신 번호를 {} 로 남겨 두었습니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "건강검진 센터 상담은 {} 번호에서 받고 있습니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "예약 취소는 진료 전날까지 {} 번호로 알려 주세요.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "치과 예약 담당자 번호는 {} 입니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "응급 상황이 아니라면 {} 번호로 먼저 문의해 주세요.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "등록하신 휴대전화 번호가 {} 맞습니까?", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "검진 안내 전화는 {} 번호로 드릴 예정입니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "소아과 예약은 {} 번호로 하시면 빠릅니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "혹시 연락이 안 되면 {} 번호로 다시 걸어 주세요.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "물리치료실 문의는 {} 번호를 이용해 주세요.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "진료비 수납 관련 문의는 {} 쪽으로 부탁드립니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "새로 바뀐 접수 창구 번호는 {} 입니다.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "단체 예약은 {} 번호로 문의해 주세요.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "저희 식당 전화번호는 {} 입니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "배달 주문은 {} 번호로 받고 있습니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "예약하신 분 연락처가 {} 맞으세요?", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "자리가 나면 {} 번호로 알려 드리겠습니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "포장 주문을 원하시면 {} 번호로 전화 주세요.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "매장 위치가 헷갈리시면 {} 번호로 연락 주시면 됩니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "대기 순서 알림은 {} 번호로 보내 드릴게요.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "돌잔치 같은 행사 예약 문의는 {} 입니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "주방장님께 직접 문의하시려면 {} 번호로 걸어 주세요.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "오늘 저녁 예약 확인 전화는 {} 에서 드렸습니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "케이터링 상담 전화는 {} 번호로 받습니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "분실물이 있으시면 {} 번호로 연락 바랍니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "새로 문을 연 지점 번호는 {} 입니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "메뉴 관련 문의는 언제든지 {} 번호로 주세요.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "예약 변경은 {} 번호로 하루 전까지 부탁드립니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "손님 번호를 {} 로 저장해 두었습니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "코스 요리 예약은 {} 번호에서만 가능합니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "주차 안내가 필요하시면 {} 번호로 연락하세요.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "배달 기사님 연락처는 {} 입니다.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "처방전 관련 문의는 {} 번호로 해 주세요.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "저희 약국 전화번호는 {} 입니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "약이 준비되면 {} 번호로 문자 드리겠습니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "복약 상담은 {} 번호로 언제든 가능합니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "야간 당번 약국 연락처는 {} 입니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "재고 확인을 원하시면 {} 번호로 전화 주세요.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "등록된 연락처가 {} 맞으신가요?", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "약사님과 통화하시려면 {} 번호로 걸어 주세요.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "부작용이 의심되면 바로 {} 번호로 연락하세요.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "조제 완료 알림은 {} 에서 발송됩니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "건강보험 관련 문의는 {} 번호를 이용하세요.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "택배로 약을 받으시려면 {} 번호로 신청해 주세요.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "약국 본점 연락처는 {} 입니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "처방전 사진은 {} 번호로 보내 주시면 됩니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "영업시간 문의는 {} 번호로 해 주시기 바랍니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "찾으시는 약이 들어오면 {} 번호로 알려 드릴게요.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "보호자분 연락처를 {} 로 적어 두었습니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "의약품 회수 안내는 {} 번호에서 받으실 수 있습니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "혹시 약을 잘못 받으셨다면 {} 번호로 알려 주세요.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "새 약국 대표 번호는 {} 입니다.", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "항공권 변경은 {} 번호로 문의하세요.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "여행사 상담 전화번호는 {} 입니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "호텔 프런트 연락처는 {} 입니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "예약자 휴대전화 번호가 {} 맞으신가요?", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "현지 가이드 연락처는 {} 로 안내해 드립니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "출발 당일 문제가 생기면 {} 번호로 연락하세요.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "렌터카 예약 확인은 {} 번호에서 하실 수 있습니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "숙소 체크인 관련 문의는 {} 번호로 해 주세요.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "패키지 여행 담당자 번호는 {} 입니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "결항 안내 문자는 {} 에서 보내 드립니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "여행자 보험 상담은 {} 번호로 받고 있습니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "공항 픽업 기사님 연락처는 {} 입니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "예약 취소를 원하시면 {} 번호로 전화해 주세요.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "해외 긴급 연락처는 {} 로 저장해 두세요.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "좌석 업그레이드 문의는 {} 번호로 부탁드립니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "캠핑장 예약 문의는 {} 번호로 하시면 됩니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "투어 집결 장소가 궁금하면 {} 번호로 물어보세요.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "리조트 예약 센터 번호는 {} 입니다.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "수하물 분실 신고는 {} 번호로 접수하세요.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "여행 일정 변경이 생기면 {} 번호로 알려 드릴게요.", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "택배 기사님 연락처는 {} 입니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "배송 문의는 {} 번호로 해 주세요.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "받는 분 전화번호가 {} 맞으신가요?", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "부재 시에는 {} 번호로 연락 주시기 바랍니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "반품 접수는 {} 번호에서 받고 있습니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "배송 완료 문자는 {} 에서 발송됩니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "보내는 분 연락처를 {} 로 적어 주세요.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "택배 영업소 전화번호는 {} 입니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "파손된 물건이 있으면 {} 번호로 알려 주세요.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "배송 일정 변경은 {} 번호로 요청하시면 됩니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "편의점 택배 문의는 {} 번호로 해 주세요.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "물건을 경비실에 맡겼으니 {} 번호로 확인해 보세요.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "퀵서비스 기사님 번호는 {} 입니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "수거 예약은 {} 번호로 하시면 빠릅니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "주소가 바뀌셨다면 {} 번호로 꼭 알려 주세요.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "해외 배송 상담은 {} 번호에서 도와드립니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "도착 전에 {} 번호로 미리 전화 드리겠습니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "택배 분실 신고는 {} 번호로 접수해 주세요.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "고객센터 대표 번호는 {} 입니다.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ko", "class": "telephone", "carrier": "배송 기사님께 {} 번호로 연락해 보시겠어요?", "domain": "parcel delivery", "author": "telephone_2"}

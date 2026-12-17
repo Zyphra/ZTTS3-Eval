@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "date", "carrier": "예약하신 저녁 식사는 {} 로 잡혀 있습니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 창가 자리를 예약할 수 있을까요?", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "단체 모임 예약을 {} 로 변경해 주세요.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "저희 식당은 {} 에 내부 수리로 쉽니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "코스 요리 예약 날짜를 {} 로 확정해 드렸습니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "새 메뉴는 {} 부터 주문하실 수 있어요.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 저녁에 생일 파티 자리가 남아 있나요?", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "케이크 픽업은 {} 오후로 준비해 두겠습니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "고객님의 방문 기록은 {} 로 남아 있습니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "할인 쿠폰은 {} 까지 사용하실 수 있습니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 점심 예약을 취소하고 싶습니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "송년회 장소를 {} 에 미리 둘러봐도 될까요?", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "출장 뷔페 행사는 {} 에 진행될 예정입니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "주방 위생 점검이 {} 에 실시되었습니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 들어온 배달 주문을 다시 확인해 주시겠어요?", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "포장 주문하신 음식은 {} 오전에 받으실 수 있습니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "멤버십 적립금은 {} 에 소멸됩니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "테라스 좌석은 {} 이후에 다시 개방합니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "혹시 {} 저녁에도 영업하시나요?", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "시식회 초대장에 적힌 날짜는 {} 입니다.", "domain": "restaurant", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "이번 전기 요금 납부 기한은 {} 입니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 수도 계량기 검침이 예정되어 있습니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "가스 점검원이 {} 오후에 방문할 예정입니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "자동이체 출금일을 {} 로 바꿔 주세요.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 까지 요금을 내지 않으면 연체료가 붙습니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "단수 작업은 {} 에 진행되니 미리 물을 받아 두세요.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "인터넷 설치 기사님이 {} 에 오시나요?", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "전입 신고에 따른 명의 변경은 {} 부터 적용됩니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "고객님의 마지막 납부 기록은 {} 로 확인됩니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "정전 안내 문자에 적힌 날짜는 {} 입니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 보일러 정기 점검을 받을 수 있을까요?", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "새 요금제는 {} 부터 청구서에 반영됩니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "새 집으로 옮기시는 날이 {} 맞으신가요?", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "해지 신청은 {} 자로 처리되었습니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 검침한 사용량이 평소보다 많습니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "도시가스 공급 중단 예정일은 {} 입니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "미납 요금은 {} 까지 꼭 정리해 주시기 바랍니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 이후 발행된 고지서를 모두 보내 주세요.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "태양광 설비 연결은 {} 에 마무리될 예정입니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "요금 감면 신청서는 {} 에 접수되었습니다.", "domain": "utilities", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "처방전 발급일은 {} 로 되어 있습니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 까지 약국에 오셔서 약을 받아 가세요.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "구매하신 연고의 유통기한은 {} 입니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "주문하신 약은 {} 오후에 입고될 예정입니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 조제한 약을 아직 드시고 계신가요?", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "독감 예방 접종은 {} 부터 시작합니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "고객님의 조제 내역은 {} 로 조회됩니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "영양제 정기 배송을 {} 로 미뤄 주세요.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 이후에는 처방전을 다시 받으셔야 합니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "약국 휴무일은 {} 이니 참고해 주세요.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "시럽은 개봉하신 날인 {} 부터 냉장 보관하세요.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 받으신 약과 함께 드셔도 괜찮습니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "해당 안약은 {} 이전에 사용하셔야 합니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "복약 상담 예약을 {} 오전으로 잡아 드릴까요?", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "반품 가능한 기한은 {} 까지입니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "마지막으로 약을 타 가신 날이 {} 맞나요?", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 품절된 제품이 다시 들어왔습니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "건강기능식품 할인 행사는 {} 에 끝납니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "보건소 연계 처방은 {} 부터 가능합니다.", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "혹시 {} 에도 문을 여시나요?", "domain": "pharmacy", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "적금 만기일은 {} 입니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 입금된 금액을 확인해 주시겠어요?", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "대출 상환 예정일은 {} 로 안내드립니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "새 카드는 {} 까지 등록하신 주소로 배송됩니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "고객님의 계좌 개설일은 {} 로 확인됩니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 이후 거래 내역서를 발급해 주세요.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "이체 예약을 {} 로 설정하시겠습니까?", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "금리 변경은 {} 부터 적용됩니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 해외 결제가 승인되었습니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "통장 재발급 신청은 {} 에 접수되었습니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "인증서 유효기간은 {} 에 끝납니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "지점 상담 예약을 {} 오후로 잡아 주세요.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 까지 서류를 제출하시면 심사가 시작됩니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "정기예금 해지 처리일은 {} 입니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "마지막 로그인 기록이 {} 로 남아 있습니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 출금된 내역이 기억나지 않습니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "신용카드 결제일을 {} 로 옮길 수 있을까요?", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "환전 신청하신 외화는 {} 에 찾으실 수 있습니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "자동이체 등록은 {} 자로 완료되었습니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 이전 내역은 영업점에서 조회하셔야 합니다.", "domain": "banking", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "보험 계약 시작일은 {} 입니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 발생한 사고로 보험금을 청구하고 싶습니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "자동차 보험 만기일은 {} 로 확인됩니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "보험료 납입 유예는 {} 까지 가능합니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 접수된 청구 건은 심사 중입니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "갱신된 약관은 {} 부터 적용됩니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "사고 현장 조사는 {} 오전에 진행할 예정입니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 이후 진료비 영수증을 함께 보내 주세요.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "해약 환급금은 {} 에 입금될 예정입니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "고객님의 가입 기록은 {} 로 남아 있습니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "건강검진 결과지를 {} 까지 제출해 주시기 바랍니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 입원하신 내용이 맞으신가요?", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "여행자 보험 보장 기간은 {} 에 끝납니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "보장 내용 변경은 {} 자로 처리되었습니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 이전에 받으신 치료도 보상이 되나요?", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "상담사가 {} 오후에 전화를 드릴 예정입니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "실손 보험 청구 기한은 {} 까지입니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "{} 에 납부하신 보험료가 확인되지 않습니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "화재 보험 점검 방문일은 {} 입니다.", "domain": "insurance", "author": "date_1"}
+{"lang": "ko", "class": "date", "carrier": "계약자 변경 신청은 {} 에 접수되었습니다.", "domain": "insurance", "author": "date_1"}

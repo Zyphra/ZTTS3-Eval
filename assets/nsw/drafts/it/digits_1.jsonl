@@ -1,0 +1,100 @@
+{"lang": "it", "class": "digits", "carrier": "Il numero della sua polizza è {} e lo trova sul contratto.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per aprire il sinistro le serve il codice {} indicato nella lettera.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Può confermarmi che la pratica corrisponde a {} prima di procedere?", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La preghiamo di riportare {} nella causale del bonifico.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il perito ha registrato la sua denuncia con il riferimento {} stamattina.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Quando richiama il servizio clienti, indichi subito il codice {} all'operatore.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La sua copertura auto risulta attiva con la posizione {} nel nostro archivio.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Mi conferma che il codice cliente è {}?", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il rimborso è stato associato alla pratica {} e arriverà presto.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Inserisca {} nel modulo online per completare la richiesta di indennizzo.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Abbiamo ricevuto i documenti relativi alla polizza {} senza problemi.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di verifica {} le permette di accedere all'area riservata.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per la disdetta, scriva {} nell'oggetto della raccomandata.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il suo agente ha aperto la pratica {} per la polizza casa.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Le ricordo che il riferimento del sinistro è {} e va sempre citato.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Ha già ricevuto il codice {} per firmare il contratto digitale?", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La quietanza riporta il numero {} in alto a destra.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Comunichi {} al carrozziere convenzionato per evitare ritardi.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il numero di adesione {} compare anche sulla tessera assicurativa.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Gentile cliente, la sua richiesta è registrata con il codice {} nel sistema.", "domain": "insurance", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice della sua carta fedeltà è {} e vale in tutti i negozi.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per il reso ci serve il numero dello scontrino, cioè {}.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Mi può dire se l'ordine è {} oppure ne ha fatto un altro?", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Alla cassa basta dettare {} per ricevere i punti sul conto.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice sconto {} è valido fino a fine stagione.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Abbiamo riservato l'articolo con il riferimento {} a suo nome.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il buono regalo riporta {} sul retro, sotto la banda argentata.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il suo ordine {} è pronto per il ritiro in negozio.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per cambiare taglia, presenti in cassa il codice {} insieme alla ricevuta.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il numero di matricola del prodotto è {} e serve per la garanzia.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Ci conferma che la prenotazione è {}?", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Digiti {} sul terminale per sbloccare l'offerta riservata ai soci.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La fattura elettronica è stata emessa con il numero {} questa mattina.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice articolo {} indica il modello in colore blu.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Conservi il riferimento {} nel caso volesse chiedere un rimborso.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il commesso ha registrato la sua richiesta con il codice {} in magazzino.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per verificare la disponibilità, mi detti il codice {} stampato sull'etichetta.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La sua tessera socio corrisponde al numero {} nel nostro archivio.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Riceverà un messaggio con il codice {} quando il pacco arriverà in negozio.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Grazie, il pagamento risulta associato all'ordine {} correttamente.", "domain": "retail", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice della ricetta elettronica è {} e lo trova nel promemoria.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Mi detta {} così recupero la sua prescrizione dal sistema?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il farmaco ordinato sarà disponibile con il riferimento {} domani pomeriggio.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per ritirare il medicinale, mostri il codice {} al banco.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La sua tessera sanitaria è collegata al codice {} in farmacia.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il lotto del prodotto è {} ed è indicato sulla confezione.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Abbiamo prenotato il vaccino con il codice {} per lei.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Ci conferma che la ricetta riporta {} in alto?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il dottore ha inviato la prescrizione con il numero {} stamattina.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Conservi lo scontrino con il codice {} per la detrazione fiscale.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di autorizzazione {} va mostrato quando ritira il preparato.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Ha ricevuto il messaggio con {} per il ritiro del farmaco?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il prodotto galenico è stato registrato con il riferimento {} nel laboratorio.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per il rinnovo della terapia indichi {} al farmacista.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice prodotto {} identifica la versione senza lattosio.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La prenotazione per il test è stata salvata come {} nel registro.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Mi scusi, il numero della ricetta è {} oppure è cambiato?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il medicinale con il codice {} è temporaneamente esaurito.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Le abbiamo assegnato il codice cliente {} per gli ordini futuri.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il ritiro avverrà con il codice {} presso lo sportello esterno.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il numero di tracciamento della spedizione è {} e lo trova nell'email.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per seguire il pacco, inserisca {} sul nostro sito.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il corriere ha registrato la consegna con il riferimento {} ieri sera.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Mi conferma che la spedizione è {}?", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per ritirare il collo al punto di raccolta, mostri il codice {} all'addetto.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La giacenza è stata aperta con il numero {} presso il deposito.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di sblocco dell'armadietto è {} e scade domani.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Ha ancora il codice {} che le abbiamo inviato per il ritiro?", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La lettera di vettura riporta {} sotto il codice a barre.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il suo reclamo per il pacco danneggiato ha il riferimento {} nel sistema.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Comunichi {} all'autista quando arriva alla porta.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il pacco con il codice {} è in transito verso il centro di smistamento.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per riprogrammare la consegna, digiti {} nel modulo online.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La spedizione di ritorno è stata creata con il numero {} oggi.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di conferma {} serve per autorizzare la consegna al vicino.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Ci detti {} così controlliamo dove si trova il pacco.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "L'etichetta di reso stampata riporta il riferimento {} in basso.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La busta prioritaria è stata accettata con il codice {} allo sportello.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Le consigliamo di annotare {} per eventuali richieste future.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il ritiro a domicilio è stato prenotato con la pratica {} per lei.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice cliente del suo contratto è {} e compare in fattura.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per attivare la nuova sim, inserisca il codice {} nel telefono.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Mi conferma che il codice di migrazione è {}?", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La segnalazione del guasto è stata aperta con il numero {} poco fa.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di sblocco della sim è {} e va usato con attenzione.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La sua fattura di questo periodo riporta il riferimento {} in alto.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per la portabilità del numero ci serve il codice {} del vecchio operatore.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il tecnico arriverà con la pratica {} per installare la fibra.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Digiti {} sulla tastiera per confermare la sua identità.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Ha ricevuto via messaggio il codice {} per completare l'accesso?", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il modem è registrato con il numero di serie {} nel nostro sistema.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La richiesta di disattivazione ha il riferimento {} e sarà evasa presto.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Comunichi {} all'operatore quando richiama per il guasto.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il codice promozionale {} le dà diritto a giga illimitati.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "La sua nuova offerta è stata attivata con il codice {} stamattina.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Per ricaricare con il buono, inserisca {} nell'app.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il contratto per la linea fissa riporta il codice {} sul frontespizio.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Ci può leggere il codice {} stampato sotto il router?", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Il reclamo sul traffico addebitato è registrato come {} nel nostro archivio.", "domain": "telecom", "author": "digits_1"}
+{"lang": "it", "class": "digits", "carrier": "Conservi il codice {} per eventuali verifiche future sulla linea.", "domain": "telecom", "author": "digits_1"}

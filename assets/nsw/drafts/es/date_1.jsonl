@@ -1,0 +1,100 @@
+{"lang": "es", "class": "date", "carrier": "Su vuelo de regreso está confirmado para el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Desea cambiar la fecha de salida al {}?", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La reserva del hotel comienza el {} y ya está pagada.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El {} sale su tren desde la estación central.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Le recordamos que el check-in en línea abre el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Puede confirmarme si viaja el {} o prefiere otra fecha?", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su pasaporte debe ser válido al menos hasta el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La tarifa promocional solo se aplica a vuelos anteriores al {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Hemos reprogramado su vuelo, que ahora despega el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Por favor, indique en el formulario que llega el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El crucero zarpa del puerto el {} por la mañana.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Puede cancelar sin costo hasta el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Según nuestros registros, usted regresa a casa el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Le parece bien recoger el coche de alquiler el {}?", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El paquete turístico incluye alojamiento desde el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La aerolínea nos informó que el vuelo del {} fue cancelado.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Anote que su visado expira el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Tenemos habitaciones disponibles a partir del {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su reserva quedó registrada con fecha de entrada el {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Si viaja después del {}, el precio del billete cambia.", "domain": "travel booking", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su próxima factura de electricidad vence el {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El técnico visitará su domicilio el {} para revisar el contador.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Sabía que el corte de agua programado será el {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Le cobraremos el recibo del gas el {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La lectura del contador se realizó el {} según el sistema.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El nuevo contrato de suministro entra en vigor el {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Por favor, pague el saldo pendiente antes del {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El servicio se suspenderá el {} si no recibimos el pago.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Nuestro sistema muestra que su alta se tramitó el {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Podemos programar la instalación para el {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Las nuevas tarifas de luz se aplican desde el {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su último pago fue recibido el {} y está al corriente.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El {} habrá trabajos de mantenimiento en su zona.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Le enviaremos la factura rectificada antes del {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Tiene hasta el {} para presentar la reclamación.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El cambio de titular quedará efectivo el {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Confirma que desea dar de baja el servicio el {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Registramos el aviso de avería el {} a nombre de usted.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La bonificación social caduca el {} y debe renovarla.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su domiciliación bancaria se activará el {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su pedido llegará a la tienda el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La garantía de este producto cubre reparaciones hasta el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Podría pasar a recoger su compra el {}?", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Las rebajas de temporada empiezan el {} en todas nuestras tiendas.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El cupón de descuento es válido hasta el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Según el ticket, usted compró este artículo el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El plazo de devolución termina el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Nuestro almacén volverá a tener existencias el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Le avisaremos por correo cuando llegue, previsiblemente el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Desea que programemos la entrega a domicilio para el {}?", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Los puntos de su tarjeta de cliente caducan el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La tienda permanecerá cerrada por inventario el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su reserva del producto se mantiene hasta el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El {} inauguramos la nueva sucursal del centro.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Indíquenos si prefiere recibir el mueble el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El pedido se envió desde nuestro almacén el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La oferta de bienvenida solo aplica a compras hechas antes del {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Hemos registrado su solicitud de cambio el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Recuerda si recibió el paquete el {}?", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El lanzamiento del nuevo modelo está previsto para el {}.", "domain": "retail", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su contrato de permanencia finaliza el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La portabilidad de su línea se completará el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Le viene bien que el instalador de fibra acuda el {}?", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su tarifa móvil cambiará automáticamente el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El nuevo router le llegará a casa el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Según nuestro sistema, la línea se activó el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La promoción de datos ilimitados termina el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Por favor, devuelva el equipo antiguo antes del {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El {} se renueva su bono de llamadas internacionales.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Detectamos la incidencia en su conexión el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Quiere que la baja de la línea sea efectiva el {}?", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Le aplicaremos el descuento en la factura del {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La tarjeta SIM de sustitución se envió el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su consumo se reinicia el {} con el nuevo ciclo.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Hemos programado la migración de su servicio para el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El pago de su factura móvil está domiciliado para el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Recibimos su solicitud de cambio de tarifa el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La cobertura en su zona mejorará a partir del {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Puede confirmarnos que contrató el paquete el {}?", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El soporte técnico para este teléfono finaliza el {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su mesa queda reservada para el {} por la noche.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Desea reservar el salón privado para el {}?", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El nuevo menú de temporada se estrena el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El restaurante cerrará por vacaciones a partir del {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Tenemos su reserva anotada para el {} en la terraza.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Le esperamos el {} para la cena de aniversario.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La cata de vinos se celebrará el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Podría confirmar su asistencia al banquete del {}?", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El vale regalo que tiene caduca el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Volvemos a abrir los domingos desde el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Según el libro de reservas, usted vino a cenar el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El catering para su evento está confirmado para el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Por favor, avísenos antes del {} si cambia el número de comensales.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El {} ofrecemos menú especial para toda la familia.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Hemos guardado su pedido para recoger el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "La factura de su comida de empresa lleva fecha del {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "¿Le gustaría que le llamáramos el {} para confirmar?", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Las reservas para la cena de gala se cierran el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "El chef estará de visita en nuestro local el {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "es", "class": "date", "carrier": "Su depósito será reembolsado si cancela antes del {}.", "domain": "restaurant", "author": "date_1"}

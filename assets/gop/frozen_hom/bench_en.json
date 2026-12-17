@@ -1,0 +1,3694 @@
+{
+  "bench_inject_en.json": {
+    "bench": "kokoro_inject_en",
+    "config": {
+      "lambda": 0.0,
+      "norm": 1
+    },
+    "n_phone_pos": 358,
+    "n_phone_neg": 12284,
+    "n_utt": 478,
+    "phone": {
+      "gop_sa": {
+        "auc": 0.8135,
+        "ci": [
+          0.7991,
+          0.8284
+        ],
+        "by_kind": {
+          "v": 0.7667,
+          "k": 0.8181,
+          "d": 0.8559
+        }
+      },
+      "gop_nn": {
+        "auc": 0.709,
+        "ci": [
+          0.6853,
+          0.7335
+        ],
+        "by_kind": {
+          "v": 0.7219,
+          "k": 0.7494,
+          "d": 0.6555
+        }
+      },
+      "maxlogit": {
+        "auc": 0.8668,
+        "ci": [
+          0.8495,
+          0.8828
+        ],
+        "by_kind": {
+          "v": 0.8187,
+          "k": 0.8793,
+          "d": 0.9026
+        }
+      },
+      "pn_maxlogit": {
+        "auc": 0.8733,
+        "ci": [
+          0.8562,
+          0.8893
+        ],
+        "by_kind": {
+          "v": 0.8201,
+          "k": 0.8893,
+          "d": 0.9111
+        }
+      },
+      "gop_sf_sd": {
+        "auc": 0.8002,
+        "ci": [
+          0.7834,
+          0.817
+        ],
+        "by_kind": {
+          "v": 0.7679,
+          "k": 0.8048,
+          "d": 0.828
+        }
+      },
+      "gop_sf_sd_norm": {
+        "auc": 0.8015,
+        "ci": [
+          0.7845,
+          0.8188
+        ],
+        "by_kind": {
+          "v": 0.7721,
+          "k": 0.7979,
+          "d": 0.8349
+        }
+      },
+      "pp_af": {
+        "auc": 0.7971,
+        "ci": [
+          0.7794,
+          0.8144
+        ],
+        "by_kind": {
+          "v": 0.763,
+          "k": 0.8004,
+          "d": 0.8281
+        }
+      },
+      "per_align": {
+        "auc": 0.7802,
+        "ci": [
+          0.757,
+          0.8021
+        ],
+        "by_kind": {
+          "v": 0.7419,
+          "k": 0.7659,
+          "d": 0.8331
+        }
+      },
+      "gop_sf_pc": {
+        "auc": 0.8043,
+        "ci": [
+          0.7864,
+          0.8217
+        ],
+        "by_kind": {
+          "v": 0.7189,
+          "k": 0.8348,
+          "d": 0.8598
+        }
+      },
+      "gop_sf_pc_nocal": {
+        "auc": 0.8013,
+        "ci": [
+          0.7843,
+          0.8183
+        ],
+        "by_kind": {
+          "v": 0.7707,
+          "k": 0.7984,
+          "d": 0.835
+        }
+      },
+      "gop_sf_pc_noprior": {
+        "auc": 0.8043,
+        "ci": [
+          0.7864,
+          0.8217
+        ],
+        "by_kind": {
+          "v": 0.7189,
+          "k": 0.8348,
+          "d": 0.8598
+        }
+      },
+      "gop_sf_pc_fullv": {
+        "auc": 0.8048,
+        "ci": [
+          0.7869,
+          0.8222
+        ],
+        "by_kind": {
+          "v": 0.7208,
+          "k": 0.8346,
+          "d": 0.8598
+        }
+      }
+    },
+    "phone_vs_best_baseline": {
+      "vs": "pn_maxlogit",
+      "delta": -0.069,
+      "ci": [
+        -0.0814,
+        -0.0567
+      ],
+      "beats": false
+    },
+    "utterance": {
+      "gop_sa": {
+        "auc": 0.4965,
+        "ci": [
+          0.4813,
+          0.5111
+        ]
+      },
+      "gop_nn": {
+        "auc": 0.5065,
+        "ci": [
+          0.4937,
+          0.5193
+        ]
+      },
+      "maxlogit": {
+        "auc": 0.5199,
+        "ci": [
+          0.5074,
+          0.5333
+        ]
+      },
+      "pn_maxlogit": {
+        "auc": 0.4958,
+        "ci": [
+          0.4711,
+          0.5204
+        ]
+      },
+      "gop_sf_sd": {
+        "auc": 0.4778,
+        "ci": [
+          0.4599,
+          0.4934
+        ]
+      },
+      "gop_sf_sd_norm": {
+        "auc": 0.4956,
+        "ci": [
+          0.4834,
+          0.5078
+        ]
+      },
+      "pp_af": {
+        "auc": 0.4788,
+        "ci": [
+          0.4602,
+          0.4955
+        ]
+      },
+      "per_align": {
+        "auc": 0.545,
+        "ci": [
+          0.537,
+          0.5588
+        ]
+      },
+      "gop_sf_pc": {
+        "auc": 0.4918,
+        "ci": [
+          0.4745,
+          0.5083
+        ]
+      },
+      "gop_sf_pc_nocal": {
+        "auc": 0.4956,
+        "ci": [
+          0.4834,
+          0.5078
+        ]
+      },
+      "gop_sf_pc_noprior": {
+        "auc": 0.4918,
+        "ci": [
+          0.4745,
+          0.5083
+        ]
+      },
+      "gop_sf_pc_fullv": {
+        "auc": 0.4918,
+        "ci": [
+          0.4745,
+          0.5083
+        ]
+      },
+      "wer": {
+        "auc": 0.5583,
+        "ci": [
+          0.5345,
+          0.5825
+        ]
+      }
+    },
+    "utterance_vs_best_baseline": {
+      "vs": "wer",
+      "delta": -0.0665,
+      "ci": [
+        -0.0974,
+        -0.0362
+      ],
+      "beats": false
+    },
+    "dev_grid": {
+      "lam0.00_norm0": 0.8293,
+      "lam0.00_norm1": 0.8293,
+      "lam0.25_norm0": 0.8239,
+      "lam0.25_norm1": 0.8235,
+      "lam0.50_norm0": 0.8176,
+      "lam0.50_norm1": 0.8154,
+      "lam0.75_norm0": 0.8103,
+      "lam0.75_norm1": 0.8066,
+      "lam1.00_norm0": 0.8043,
+      "lam1.00_norm1": 0.797
+    },
+    "selected": "lam0.00_norm1",
+    "recognizer": "changelinglab/PhoneticXeus@8d83dee",
+    "note": "synthetic (Kokoro) audio; positives are single-phone edits inside one word"
+  },
+  "bench_so762_en.json": {
+    "bench": "speechocean762_phone",
+    "recognizer": "changelinglab/PhoneticXeus@8d83dee",
+    "config": {
+      "lambda": 0.0,
+      "norm": 1
+    },
+    "n_train_phones": 47076,
+    "n_test_phones": 47369,
+    "n_test_mispronounced": 1412,
+    "methods": {
+      "gop_sa": {
+        "auc": 0.7925,
+        "auc_ci": [
+          0.7812,
+          0.8044
+        ],
+        "kaldi_pcc": 0.193,
+        "kaldi_ci": [
+          0.1815,
+          0.2047
+        ],
+        "global_pcc": 0.2409,
+        "global_ci": [
+          0.2292,
+          0.2524
+        ]
+      },
+      "gop_nn": {
+        "auc": 0.7395,
+        "auc_ci": [
+          0.7248,
+          0.7545
+        ],
+        "kaldi_pcc": 0.1322,
+        "kaldi_ci": [
+          0.1199,
+          0.1449
+        ],
+        "global_pcc": 0.1939,
+        "global_ci": [
+          0.182,
+          0.205
+        ]
+      },
+      "maxlogit": {
+        "auc": 0.8305,
+        "auc_ci": [
+          0.8192,
+          0.842
+        ],
+        "kaldi_pcc": 0.2312,
+        "kaldi_ci": [
+          0.2169,
+          0.2458
+        ],
+        "global_pcc": 0.3012,
+        "global_ci": [
+          0.2853,
+          0.3178
+        ]
+      },
+      "pn_maxlogit": {
+        "auc": 0.8471,
+        "auc_ci": [
+          0.8353,
+          0.8586
+        ],
+        "kaldi_pcc": 0.2302,
+        "kaldi_ci": [
+          0.216,
+          0.2445
+        ],
+        "global_pcc": 0.3362,
+        "global_ci": [
+          0.318,
+          0.3551
+        ]
+      },
+      "gop_sf_sd": {
+        "auc": 0.8069,
+        "auc_ci": [
+          0.7956,
+          0.8185
+        ],
+        "kaldi_pcc": 0.243,
+        "kaldi_ci": [
+          0.2301,
+          0.2554
+        ],
+        "global_pcc": 0.2527,
+        "global_ci": [
+          0.2411,
+          0.2638
+        ]
+      },
+      "gop_sf_sd_norm": {
+        "auc": 0.8108,
+        "auc_ci": [
+          0.7996,
+          0.8223
+        ],
+        "kaldi_pcc": 0.2365,
+        "kaldi_ci": [
+          0.2236,
+          0.2488
+        ],
+        "global_pcc": 0.2553,
+        "global_ci": [
+          0.2434,
+          0.2667
+        ]
+      },
+      "pp_af": {
+        "auc": 0.8003,
+        "auc_ci": [
+          0.7879,
+          0.8126
+        ],
+        "kaldi_pcc": 0.2109,
+        "kaldi_ci": [
+          0.1987,
+          0.2228
+        ],
+        "global_pcc": 0.2424,
+        "global_ci": [
+          0.23,
+          0.2548
+        ]
+      },
+      "per_align": {
+        "auc": 0.7155,
+        "auc_ci": [
+          0.7067,
+          0.7245
+        ],
+        "kaldi_pcc": 0.0331,
+        "kaldi_ci": [
+          0.0155,
+          0.0504
+        ],
+        "global_pcc": 0.2137,
+        "global_ci": [
+          0.2046,
+          0.2226
+        ]
+      },
+      "gop_sf_pc": {
+        "auc": 0.7372,
+        "auc_ci": [
+          0.7217,
+          0.7528
+        ],
+        "kaldi_pcc": 0.1912,
+        "kaldi_ci": [
+          0.1791,
+          0.203
+        ],
+        "global_pcc": 0.205,
+        "global_ci": [
+          0.1922,
+          0.2173
+        ]
+      },
+      "gop_sf_pc_nocal": {
+        "auc": 0.8131,
+        "auc_ci": [
+          0.8021,
+          0.8241
+        ],
+        "kaldi_pcc": 0.2451,
+        "kaldi_ci": [
+          0.2321,
+          0.2578
+        ],
+        "global_pcc": 0.2586,
+        "global_ci": [
+          0.2468,
+          0.27
+        ]
+      },
+      "gop_sf_pc_noprior": {
+        "auc": 0.7372,
+        "auc_ci": [
+          0.7217,
+          0.7528
+        ],
+        "kaldi_pcc": 0.192,
+        "kaldi_ci": [
+          0.1801,
+          0.2036
+        ],
+        "global_pcc": 0.205,
+        "global_ci": [
+          0.1922,
+          0.2173
+        ]
+      },
+      "gop_sf_pc_fullv": {
+        "auc": 0.7367,
+        "auc_ci": [
+          0.7216,
+          0.752
+        ],
+        "kaldi_pcc": 0.1867,
+        "kaldi_ci": [
+          0.1753,
+          0.1981
+        ],
+        "global_pcc": 0.2022,
+        "global_ci": [
+          0.1896,
+          0.2144
+        ]
+      }
+    },
+    "vs_best_baseline": {
+      "auc": {
+        "vs": "pn_maxlogit",
+        "delta": -0.1099,
+        "ci": [
+          -0.1257,
+          -0.0941
+        ],
+        "beats": false
+      },
+      "kaldi_pcc": {
+        "vs": "gop_sf_sd",
+        "delta": -0.0518,
+        "ci": [
+          -0.059,
+          -0.0446
+        ],
+        "beats": false
+      },
+      "global_pcc": {
+        "vs": "pn_maxlogit",
+        "delta": -0.1312,
+        "ci": [
+          -0.1452,
+          -0.117
+        ],
+        "beats": false
+      }
+    },
+    "note": "L2 English (Mandarin speakers), human audio; GOP scores are training-free, only the 1-D calibration map is fit on train."
+  },
+  "bench_exc_so762_en.json": {
+    "bench": "speechocean762_word_exc",
+    "covered": {
+      "n_train": 14854,
+      "n_test": 14968,
+      "n_test_pos": 1196
+    },
+    "methods": {
+      "gop_sa": {
+        "pcc": 0.2327,
+        "pcc_ci": [
+          0.2154,
+          0.2499
+        ],
+        "auc": 0.7245,
+        "auc_ci": [
+          0.7103,
+          0.7395
+        ]
+      },
+      "gop_nn": {
+        "pcc": 0.1827,
+        "pcc_ci": [
+          0.1651,
+          0.1996
+        ],
+        "auc": 0.6815,
+        "auc_ci": [
+          0.6661,
+          0.6971
+        ]
+      },
+      "maxlogit": {
+        "pcc": 0.2806,
+        "pcc_ci": [
+          0.26,
+          0.3024
+        ],
+        "auc": 0.7638,
+        "auc_ci": [
+          0.7498,
+          0.7782
+        ]
+      },
+      "pn_maxlogit": {
+        "pcc": 0.3114,
+        "pcc_ci": [
+          0.2861,
+          0.3364
+        ],
+        "auc": 0.7747,
+        "auc_ci": [
+          0.761,
+          0.7889
+        ]
+      },
+      "gop_sf_sd": {
+        "pcc": 0.2512,
+        "pcc_ci": [
+          0.2313,
+          0.2705
+        ],
+        "auc": 0.7385,
+        "auc_ci": [
+          0.7238,
+          0.7535
+        ]
+      },
+      "gop_sf_sd_norm": {
+        "pcc": 0.2545,
+        "pcc_ci": [
+          0.2349,
+          0.2739
+        ],
+        "auc": 0.7418,
+        "auc_ci": [
+          0.7272,
+          0.7568
+        ]
+      },
+      "pp_af": {
+        "pcc": 0.2702,
+        "pcc_ci": [
+          0.2493,
+          0.2902
+        ],
+        "auc": 0.7614,
+        "auc_ci": [
+          0.7474,
+          0.7757
+        ]
+      },
+      "per_align": {
+        "pcc": 0.2279,
+        "pcc_ci": [
+          0.2118,
+          0.2436
+        ],
+        "auc": 0.7252,
+        "auc_ci": [
+          0.7107,
+          0.7394
+        ]
+      },
+      "gop_sf_pc": {
+        "pcc": 0.2228,
+        "pcc_ci": [
+          0.2066,
+          0.2392
+        ],
+        "auc": 0.7211,
+        "auc_ci": [
+          0.7076,
+          0.7356
+        ]
+      },
+      "exc": {
+        "pcc": 0.2788,
+        "pcc_ci": [
+          0.2657,
+          0.292
+        ],
+        "auc": 0.7861,
+        "auc_ci": [
+          0.775,
+          0.7972
+        ]
+      }
+    },
+    "exc_vs_best_ctc_baseline_pcc": {
+      "vs": "pn_maxlogit",
+      "delta": -0.0326,
+      "ci": [
+        -0.0556,
+        -0.0116
+      ],
+      "beats": false
+    },
+    "exc_vs_gop_sf_pc_pcc": {
+      "delta": 0.056,
+      "ci": [
+        0.04,
+        0.0706
+      ],
+      "beats": true
+    },
+    "exc_vs_best_ctc_baseline_auc": {
+      "vs": "pn_maxlogit",
+      "delta": 0.0114,
+      "ci": [
+        -0.0039,
+        0.0262
+      ],
+      "beats": false
+    },
+    "exc_vs_gop_sf_pc_auc": {
+      "delta": 0.065,
+      "ci": [
+        0.0489,
+        0.0808
+      ],
+      "beats": true
+    },
+    "n_covered_words": 29822,
+    "labels": "human word accuracy 0-10; positive = accuracy <= 5",
+    "note": "L2 English human audio; covered = words with a usable in-the-wild exemplar class; all methods scored on the same covered words"
+  },
+  "bench_exc_inject_en.json": {
+    "bench": "kokoro_inject_word_exc",
+    "n_pos": 352,
+    "n_neg": 118,
+    "methods": {
+      "gop_sa": {
+        "auc": 0.5629,
+        "ci": [
+          0.5451,
+          0.5821
+        ]
+      },
+      "gop_nn": {
+        "auc": 0.513,
+        "ci": [
+          0.4955,
+          0.53
+        ]
+      },
+      "maxlogit": {
+        "auc": 0.6239,
+        "ci": [
+          0.6089,
+          0.6422
+        ]
+      },
+      "pn_maxlogit": {
+        "auc": 0.6267,
+        "ci": [
+          0.6113,
+          0.6456
+        ]
+      },
+      "gop_sf_sd": {
+        "auc": 0.5585,
+        "ci": [
+          0.5399,
+          0.5775
+        ]
+      },
+      "gop_sf_sd_norm": {
+        "auc": 0.5592,
+        "ci": [
+          0.5413,
+          0.5776
+        ]
+      },
+      "pp_af": {
+        "auc": 0.5947,
+        "ci": [
+          0.5774,
+          0.6149
+        ]
+      },
+      "per_align": {
+        "auc": 0.5986,
+        "ci": [
+          0.5824,
+          0.6169
+        ]
+      },
+      "gop_sf_pc": {
+        "auc": 0.536,
+        "ci": [
+          0.5143,
+          0.5578
+        ]
+      },
+      "exc": {
+        "auc": 0.6016,
+        "ci": [
+          0.5834,
+          0.6212
+        ]
+      }
+    },
+    "exc_vs_best_ctc_baseline": {
+      "vs": "pn_maxlogit",
+      "delta": -0.0251,
+      "ci": [
+        -0.0486,
+        -0.0038
+      ],
+      "beats": false
+    },
+    "exc_vs_gop_sf_pc": {
+      "delta": 0.0656,
+      "ci": [
+        0.0365,
+        0.0968
+      ],
+      "beats": true
+    },
+    "note": "synthetic (Kokoro) audio; test sentences; words with a usable human exemplar class only"
+  },
+  "bench_exc_whd_en.json": {
+    "bench": "whd_probe_exc_vs_ctc",
+    "encoder": "hubert_large",
+    "layer": 18,
+    "n_test_utts": 1193,
+    "n_covered": 898,
+    "coverage": 0.7527,
+    "acc_exc": 0.8352,
+    "acc_exc_ci": [
+      0.8107,
+      0.8597
+    ],
+    "acc_ctc": 0.8196,
+    "acc_ctc_ci": [
+      0.7918,
+      0.8452
+    ],
+    "delta": 0.0156,
+    "delta_ci": [
+      -0.02,
+      0.0512
+    ],
+    "exc_beats_ctc": false,
+    "stress_only": {
+      "n": 174,
+      "acc": 0.8678,
+      "ci": [
+        0.8161,
+        0.9195
+      ],
+      "n_total": 174,
+      "homographs": [
+        "insult",
+        "overthrow",
+        "transport",
+        "upset"
+      ]
+    },
+    "labels": "llm-authored (WHD probe, frozen 2026-09)"
+  },
+  "bench_kokoro_homograph_en.json": {
+    "bench": "kokoro_homograph_known_answer",
+    "n_items": 120,
+    "runs": {
+      "lambda0": {
+        "lambda": 0.0,
+        "agreement_misaki": 0.7745,
+        "agreement_ci": [
+          0.6961,
+          0.8529
+        ],
+        "n_agreement": 102,
+        "acc_gold": 0.6981,
+        "acc_gold_ci": [
+          0.6132,
+          0.783
+        ],
+        "n_acc_gold": 106,
+        "neither": 0,
+        "n_defined": 120
+      },
+      "config": {
+        "lambda": 0.0,
+        "agreement_misaki": 0.7745,
+        "agreement_ci": [
+          0.6961,
+          0.8529
+        ],
+        "n_agreement": 102,
+        "acc_gold": 0.6981,
+        "acc_gold_ci": [
+          0.6132,
+          0.783
+        ],
+        "n_acc_gold": 106,
+        "neither": 0,
+        "n_defined": 120
+      },
+      "exc": {
+        "lambda": null,
+        "agreement_misaki": 0.7857,
+        "agreement_ci": [
+          0.6429,
+          0.9286
+        ],
+        "n_agreement": 28,
+        "acc_gold": 0.8667,
+        "acc_gold_ci": [
+          0.7333,
+          0.9667
+        ],
+        "n_acc_gold": 30,
+        "neither": 0,
+        "n_defined": 34
+      }
+    },
+    "per_item": {
+      "lambda0": {
+        "homograph_en_0001": {
+          "pred": "abuse_nou",
+          "pmr": 0.0,
+          "margin": 0.2566482109919548
+        },
+        "homograph_en_0002": {
+          "pred": "abuse_vrb",
+          "pmr": 0.0,
+          "margin": 7.492174440301369
+        },
+        "homograph_en_0003": {
+          "pred": "advocate_nou",
+          "pmr": 0.0,
+          "margin": 6.687727387605378
+        },
+        "homograph_en_0004": {
+          "pred": "advocate_vrb",
+          "pmr": 0.0,
+          "margin": 8.212745082132244
+        },
+        "homograph_en_0005": {
+          "pred": "aggregate_adj-nou",
+          "pmr": 0.0,
+          "margin": 3.628316916840788
+        },
+        "homograph_en_0006": {
+          "pred": "aggregate_vrb",
+          "pmr": 0.0,
+          "margin": 10.080755731290878
+        },
+        "homograph_en_0007": {
+          "pred": "associate_adj-nou",
+          "pmr": 0.0,
+          "margin": 4.032269843713095
+        },
+        "homograph_en_0008": {
+          "pred": "associate_vrb",
+          "pmr": 0.0,
+          "margin": 11.339124238458794
+        },
+        "homograph_en_0009": {
+          "pred": "axes_nou",
+          "pmr": 0.0,
+          "margin": 4.21823661976498
+        },
+        "homograph_en_0010": {
+          "pred": "axes_nou",
+          "pmr": 0.0,
+          "margin": -5.331525564731123
+        },
+        "homograph_en_0011": {
+          "pred": "celtic",
+          "pmr": 0.0,
+          "margin": 5.253743610335846
+        },
+        "homograph_en_0012": {
+          "pred": "celtic",
+          "pmr": 0.0,
+          "margin": -3.346255364439571
+        },
+        "homograph_en_0013": {
+          "pred": "close_vrb",
+          "pmr": 0.2,
+          "margin": -1.353083002090841
+        },
+        "homograph_en_0014": {
+          "pred": "close_vrb",
+          "pmr": 0.0,
+          "margin": 6.1733127103296965
+        },
+        "homograph_en_0015": {
+          "pred": "conduct_vrb",
+          "pmr": 0.0,
+          "margin": -0.6871554082412104
+        },
+        "homograph_en_0016": {
+          "pred": "conduct_vrb",
+          "pmr": 0.0,
+          "margin": 10.569243696219417
+        },
+        "homograph_en_0017": {
+          "pred": "confines_vrb",
+          "pmr": 0.0,
+          "margin": -2.974205331250573
+        },
+        "homograph_en_0018": {
+          "pred": "confines_vrb",
+          "pmr": 0.0,
+          "margin": 5.500983176392737
+        },
+        "homograph_en_0019": {
+          "pred": "conglomerate_adj-nou",
+          "pmr": 0.0,
+          "margin": 4.842838701573214
+        },
+        "homograph_en_0020": {
+          "pred": "conglomerate_vrb",
+          "pmr": 0.0,
+          "margin": 5.906571538103833
+        },
+        "homograph_en_0021": {
+          "pred": "conjugate_adj-nou",
+          "pmr": 0.0,
+          "margin": 0.599178108868216
+        },
+        "homograph_en_0022": {
+          "pred": "conjugate_vrb",
+          "pmr": 0.1111111111111111,
+          "margin": 11.688735390403963
+        },
+        "homograph_en_0023": {
+          "pred": "construct_vrb",
+          "pmr": 0.0,
+          "margin": -5.743919555367086
+        },
+        "homograph_en_0024": {
+          "pred": "construct_vrb",
+          "pmr": 0.1111111111111111,
+          "margin": 11.301014289879504
+        },
+        "homograph_en_0025": {
+          "pred": "consummate_adj",
+          "pmr": 0.0,
+          "margin": 7.9794031867513695
+        },
+        "homograph_en_0026": {
+          "pred": "consummate_vrb",
+          "pmr": 0.1111111111111111,
+          "margin": 12.325098074538744
+        },
+        "homograph_en_0027": {
+          "pred": "converse_vrb",
+          "pmr": 0.16666666666666666,
+          "margin": -3.6674268549514295
+        },
+        "homograph_en_0028": {
+          "pred": "converse_vrb",
+          "pmr": 0.16666666666666666,
+          "margin": 9.747152501639306
+        },
+        "homograph_en_0029": {
+          "pred": "convert_vrb",
+          "pmr": 0.16666666666666666,
+          "margin": -2.1044559900098534
+        },
+        "homograph_en_0030": {
+          "pred": "convert_vrb",
+          "pmr": 0.0,
+          "margin": 11.41865435747468
+        },
+        "homograph_en_0031": {
+          "pred": "coordinate_adj-nou",
+          "pmr": 0.0,
+          "margin": 10.218284072909796
+        },
+        "homograph_en_0032": {
+          "pred": "coordinate_vrb",
+          "pmr": 0.09090909090909091,
+          "margin": 7.857666339543215
+        },
+        "homograph_en_0033": {
+          "pred": "decrease_nou",
+          "pmr": 0.0,
+          "margin": 7.243088737476285
+        },
+        "homograph_en_0034": {
+          "pred": "decrease_nou",
+          "pmr": 0.0,
+          "margin": -7.464307659239495
+        },
+        "homograph_en_0035": {
+          "pred": "degenerate_adj-nou",
+          "pmr": 0.125,
+          "margin": 6.943078199451236
+        },
+        "homograph_en_0036": {
+          "pred": "degenerate_adj-nou",
+          "pmr": 0.0,
+          "margin": -3.7948544651364386
+        },
+        "homograph_en_0037": {
+          "pred": "deliberate_adj",
+          "pmr": 0.0,
+          "margin": 6.68826383530876
+        },
+        "homograph_en_0038": {
+          "pred": "deliberate_vrb",
+          "pmr": 0.1111111111111111,
+          "margin": 9.436002226286462
+        },
+        "homograph_en_0039": {
+          "pred": "discard_nou",
+          "pmr": 0.0,
+          "margin": 6.23159446238293
+        },
+        "homograph_en_0040": {
+          "pred": "discard_nou",
+          "pmr": 0.0,
+          "margin": -9.248750540575259
+        },
+        "homograph_en_0041": {
+          "pred": "discharge_nou",
+          "pmr": 0.0,
+          "margin": 11.520575656468282
+        },
+        "homograph_en_0042": {
+          "pred": "discharge_nou",
+          "pmr": 0.0,
+          "margin": -11.046788778969471
+        },
+        "homograph_en_0043": {
+          "pred": "document_vrb",
+          "pmr": 0.0,
+          "margin": -2.7779430903306093
+        },
+        "homograph_en_0044": {
+          "pred": "document_vrb",
+          "pmr": 0.0,
+          "margin": 3.268734231285862
+        },
+        "homograph_en_0045": {
+          "pred": "dove",
+          "pmr": 0.0,
+          "margin": 18.87606943571072
+        },
+        "homograph_en_0046": {
+          "pred": "dove_vrb",
+          "pmr": 0.0,
+          "margin": 19.352989683656517
+        },
+        "homograph_en_0047": {
+          "pred": "duplicate_adj-nou",
+          "pmr": 0.0,
+          "margin": 7.423500166517499
+        },
+        "homograph_en_0048": {
+          "pred": "duplicate_vrb",
+          "pmr": 0.0,
+          "margin": 4.926916829956639
+        },
+        "homograph_en_0049": {
+          "pred": "escort_nou",
+          "pmr": 0.0,
+          "margin": 5.760449202823054
+        },
+        "homograph_en_0050": {
+          "pred": "escort_nou",
+          "pmr": 0.0,
+          "margin": -2.835235138090411
+        },
+        "homograph_en_0051": {
+          "pred": "excuse_nou",
+          "pmr": 0.0,
+          "margin": 2.8646065249687354
+        },
+        "homograph_en_0052": {
+          "pred": "excuse_vrb",
+          "pmr": 0.0,
+          "margin": 3.5487605590858493
+        },
+        "homograph_en_0053": {
+          "pred": "export_nou",
+          "pmr": 0.0,
+          "margin": 9.27871463574229
+        },
+        "homograph_en_0054": {
+          "pred": "export_nou",
+          "pmr": 0.0,
+          "margin": -7.712805879940561
+        },
+        "homograph_en_0055": {
+          "pred": "expose_vrb",
+          "pmr": 0.0,
+          "margin": -18.85186353508226
+        },
+        "homograph_en_0056": {
+          "pred": "expose_vrb",
+          "pmr": 0.0,
+          "margin": 16.66164455919511
+        },
+        "homograph_en_0057": {
+          "pred": "extract_nou",
+          "pmr": 0.0,
+          "margin": 8.166985078494946
+        },
+        "homograph_en_0058": {
+          "pred": "extract_nou",
+          "pmr": 0.0,
+          "margin": -7.336952068811058
+        },
+        "homograph_en_0059": {
+          "pred": "frequent_adj",
+          "pmr": 0.0,
+          "margin": 7.630146229970023
+        },
+        "homograph_en_0060": {
+          "pred": "frequent_adj",
+          "pmr": 0.0,
+          "margin": -8.787797879467377
+        },
+        "homograph_en_0061": {
+          "pred": "graduate_adj-nou",
+          "pmr": 0.0,
+          "margin": 1.5028638564023424
+        },
+        "homograph_en_0062": {
+          "pred": "graduate_vrb",
+          "pmr": 0.0,
+          "margin": 6.350954462113663
+        },
+        "homograph_en_0063": {
+          "pred": "impact_nou",
+          "pmr": 0.0,
+          "margin": 3.159699381555612
+        },
+        "homograph_en_0064": {
+          "pred": "impact_nou",
+          "pmr": 0.0,
+          "margin": -2.4516578700428937
+        },
+        "homograph_en_0065": {
+          "pred": "implement_nou",
+          "pmr": 0.0,
+          "margin": 7.132289446900273
+        },
+        "homograph_en_0066": {
+          "pred": "implement_nou",
+          "pmr": 0.0,
+          "margin": -4.990198414470456
+        },
+        "homograph_en_0067": {
+          "pred": "import_nou",
+          "pmr": 0.0,
+          "margin": 4.262442680298079
+        },
+        "homograph_en_0068": {
+          "pred": "import_nou",
+          "pmr": 0.0,
+          "margin": -0.9749900084548813
+        },
+        "homograph_en_0069": {
+          "pred": "incline_vrb",
+          "pmr": 0.0,
+          "margin": -0.5579106064050734
+        },
+        "homograph_en_0070": {
+          "pred": "incline_vrb",
+          "pmr": 0.0,
+          "margin": 0.807121741602657
+        },
+        "homograph_en_0071": {
+          "pred": "insert_nou",
+          "pmr": 0.0,
+          "margin": 0.6950131530190902
+        },
+        "homograph_en_0072": {
+          "pred": "insert_vrb",
+          "pmr": 0.0,
+          "margin": 3.024872662473342
+        },
+        "homograph_en_0073": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0074": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0075": {
+          "pred": "intrigue_nou",
+          "pmr": 0.0,
+          "margin": 1.7978475479984581
+        },
+        "homograph_en_0076": {
+          "pred": "intrigue_nou-vrb",
+          "pmr": 0.0,
+          "margin": 1.1001904528996818
+        },
+        "homograph_en_0077": {
+          "pred": "invert_vrb",
+          "pmr": 0.0,
+          "margin": -0.02023644043197237
+        },
+        "homograph_en_0078": {
+          "pred": "invert_vrb",
+          "pmr": 0.0,
+          "margin": 0.6359211878792621
+        },
+        "homograph_en_0079": {
+          "pred": "invite_nou",
+          "pmr": 0.0,
+          "margin": 2.0487851500629404
+        },
+        "homograph_en_0080": {
+          "pred": "invite_vrb",
+          "pmr": 0.0,
+          "margin": 0.15153115068221723
+        },
+        "homograph_en_0081": {
+          "pred": "isolate",
+          "pmr": 0.0,
+          "margin": 13.702018084967818
+        },
+        "homograph_en_0082": {
+          "pred": "isolate",
+          "pmr": 0.0,
+          "margin": -2.2270858740956214
+        },
+        "homograph_en_0083": {
+          "pred": "lead_nou",
+          "pmr": 0.0,
+          "margin": 1.2646053705151274
+        },
+        "homograph_en_0084": {
+          "pred": "lead_nou",
+          "pmr": 0.0,
+          "margin": -5.529216732418604
+        },
+        "homograph_en_0085": {
+          "pred": "live_adj",
+          "pmr": 0.0,
+          "margin": 4.33279985333786
+        },
+        "homograph_en_0086": {
+          "pred": "live_adj",
+          "pmr": 0.0,
+          "margin": -8.496291277274793
+        },
+        "homograph_en_0087": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0088": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0089": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0090": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0091": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0092": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0093": {
+          "pred": "precipitate_adj-nou",
+          "pmr": 0.0,
+          "margin": 3.7586552442592733
+        },
+        "homograph_en_0094": {
+          "pred": "precipitate_vrb",
+          "pmr": 0.0,
+          "margin": 6.771831827218932
+        },
+        "homograph_en_0095": {
+          "pred": "produce_vrb",
+          "pmr": 0.0,
+          "margin": -2.8649360329191325
+        },
+        "homograph_en_0096": {
+          "pred": "produce_vrb",
+          "pmr": 0.0,
+          "margin": 17.687801022877352
+        },
+        "homograph_en_0097": {
+          "pred": "progress_nou",
+          "pmr": 0.0,
+          "margin": 8.656516692988532
+        },
+        "homograph_en_0098": {
+          "pred": "progress_vrb",
+          "pmr": 0.0,
+          "margin": 3.777639804836838
+        },
+        "homograph_en_0099": {
+          "pred": "read_past",
+          "pmr": 0.0,
+          "margin": 1.3639254388725135
+        },
+        "homograph_en_0100": {
+          "pred": "read_past",
+          "pmr": 0.0,
+          "margin": -4.533421246182314
+        },
+        "homograph_en_0101": {
+          "pred": "refund_nou",
+          "pmr": 0.0,
+          "margin": 0.4775046889975556
+        },
+        "homograph_en_0102": {
+          "pred": "refund_nou",
+          "pmr": 0.0,
+          "margin": -0.15494266561529457
+        },
+        "homograph_en_0103": {
+          "pred": "refuse_nou",
+          "pmr": 0.0,
+          "margin": 1.324187740237221
+        },
+        "homograph_en_0104": {
+          "pred": "refuse_vrb",
+          "pmr": 0.0,
+          "margin": 12.821375414002205
+        },
+        "homograph_en_0105": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0106": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0107": {
+          "pred": "retard_nou",
+          "pmr": 0.0,
+          "margin": 5.59747106355988
+        },
+        "homograph_en_0108": {
+          "pred": "retard_nou",
+          "pmr": 0.0,
+          "margin": -3.2560669577367207
+        },
+        "homograph_en_0109": {
+          "pred": "sake",
+          "pmr": 0.0,
+          "margin": 39.56234503212164
+        },
+        "homograph_en_0110": {
+          "pred": "sake",
+          "pmr": 0.0,
+          "margin": -33.75740822146392
+        },
+        "homograph_en_0111": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0112": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0113": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0114": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0115": {
+          "pred": "use_nou",
+          "pmr": 0.0,
+          "margin": 7.7498421129947985
+        },
+        "homograph_en_0116": {
+          "pred": "use_nou",
+          "pmr": 0.0,
+          "margin": -1.006233972772236
+        },
+        "homograph_en_0117": {
+          "pred": "uses_nou",
+          "pmr": 0.0,
+          "margin": 0.22578372658728085
+        },
+        "homograph_en_0118": {
+          "pred": "uses_vrb",
+          "pmr": 0.0,
+          "margin": 5.988775566784199
+        },
+        "homograph_en_0119": {
+          "pred": "wound_nou-vrb",
+          "pmr": 0.0,
+          "margin": 2.2405400410203526
+        },
+        "homograph_en_0120": {
+          "pred": "wound_vrb",
+          "pmr": 0.0,
+          "margin": 11.399636443287392
+        }
+      },
+      "config": {
+        "homograph_en_0001": {
+          "pred": "abuse_nou",
+          "pmr": 0.0,
+          "margin": 0.2566482109919548
+        },
+        "homograph_en_0002": {
+          "pred": "abuse_vrb",
+          "pmr": 0.0,
+          "margin": 7.492174440301369
+        },
+        "homograph_en_0003": {
+          "pred": "advocate_nou",
+          "pmr": 0.0,
+          "margin": 6.687727387605378
+        },
+        "homograph_en_0004": {
+          "pred": "advocate_vrb",
+          "pmr": 0.0,
+          "margin": 8.212745082132244
+        },
+        "homograph_en_0005": {
+          "pred": "aggregate_adj-nou",
+          "pmr": 0.0,
+          "margin": 3.628316916840788
+        },
+        "homograph_en_0006": {
+          "pred": "aggregate_vrb",
+          "pmr": 0.0,
+          "margin": 10.080755731290878
+        },
+        "homograph_en_0007": {
+          "pred": "associate_adj-nou",
+          "pmr": 0.0,
+          "margin": 4.032269843713095
+        },
+        "homograph_en_0008": {
+          "pred": "associate_vrb",
+          "pmr": 0.0,
+          "margin": 11.339124238458794
+        },
+        "homograph_en_0009": {
+          "pred": "axes_nou",
+          "pmr": 0.0,
+          "margin": 4.21823661976498
+        },
+        "homograph_en_0010": {
+          "pred": "axes_nou",
+          "pmr": 0.0,
+          "margin": -5.331525564731123
+        },
+        "homograph_en_0011": {
+          "pred": "celtic",
+          "pmr": 0.0,
+          "margin": 5.253743610335846
+        },
+        "homograph_en_0012": {
+          "pred": "celtic",
+          "pmr": 0.0,
+          "margin": -3.346255364439571
+        },
+        "homograph_en_0013": {
+          "pred": "close_vrb",
+          "pmr": 0.2,
+          "margin": -1.353083002090841
+        },
+        "homograph_en_0014": {
+          "pred": "close_vrb",
+          "pmr": 0.0,
+          "margin": 6.1733127103296965
+        },
+        "homograph_en_0015": {
+          "pred": "conduct_vrb",
+          "pmr": 0.0,
+          "margin": -0.6871554082412104
+        },
+        "homograph_en_0016": {
+          "pred": "conduct_vrb",
+          "pmr": 0.0,
+          "margin": 10.569243696219417
+        },
+        "homograph_en_0017": {
+          "pred": "confines_vrb",
+          "pmr": 0.0,
+          "margin": -2.974205331250573
+        },
+        "homograph_en_0018": {
+          "pred": "confines_vrb",
+          "pmr": 0.0,
+          "margin": 5.500983176392737
+        },
+        "homograph_en_0019": {
+          "pred": "conglomerate_adj-nou",
+          "pmr": 0.0,
+          "margin": 4.842838701573214
+        },
+        "homograph_en_0020": {
+          "pred": "conglomerate_vrb",
+          "pmr": 0.0,
+          "margin": 5.906571538103833
+        },
+        "homograph_en_0021": {
+          "pred": "conjugate_adj-nou",
+          "pmr": 0.0,
+          "margin": 0.599178108868216
+        },
+        "homograph_en_0022": {
+          "pred": "conjugate_vrb",
+          "pmr": 0.1111111111111111,
+          "margin": 11.688735390403963
+        },
+        "homograph_en_0023": {
+          "pred": "construct_vrb",
+          "pmr": 0.0,
+          "margin": -5.743919555367086
+        },
+        "homograph_en_0024": {
+          "pred": "construct_vrb",
+          "pmr": 0.1111111111111111,
+          "margin": 11.301014289879504
+        },
+        "homograph_en_0025": {
+          "pred": "consummate_adj",
+          "pmr": 0.0,
+          "margin": 7.9794031867513695
+        },
+        "homograph_en_0026": {
+          "pred": "consummate_vrb",
+          "pmr": 0.1111111111111111,
+          "margin": 12.325098074538744
+        },
+        "homograph_en_0027": {
+          "pred": "converse_vrb",
+          "pmr": 0.16666666666666666,
+          "margin": -3.6674268549514295
+        },
+        "homograph_en_0028": {
+          "pred": "converse_vrb",
+          "pmr": 0.16666666666666666,
+          "margin": 9.747152501639306
+        },
+        "homograph_en_0029": {
+          "pred": "convert_vrb",
+          "pmr": 0.16666666666666666,
+          "margin": -2.1044559900098534
+        },
+        "homograph_en_0030": {
+          "pred": "convert_vrb",
+          "pmr": 0.0,
+          "margin": 11.41865435747468
+        },
+        "homograph_en_0031": {
+          "pred": "coordinate_adj-nou",
+          "pmr": 0.0,
+          "margin": 10.218284072909796
+        },
+        "homograph_en_0032": {
+          "pred": "coordinate_vrb",
+          "pmr": 0.09090909090909091,
+          "margin": 7.857666339543215
+        },
+        "homograph_en_0033": {
+          "pred": "decrease_nou",
+          "pmr": 0.0,
+          "margin": 7.243088737476285
+        },
+        "homograph_en_0034": {
+          "pred": "decrease_nou",
+          "pmr": 0.0,
+          "margin": -7.464307659239495
+        },
+        "homograph_en_0035": {
+          "pred": "degenerate_adj-nou",
+          "pmr": 0.125,
+          "margin": 6.943078199451236
+        },
+        "homograph_en_0036": {
+          "pred": "degenerate_adj-nou",
+          "pmr": 0.0,
+          "margin": -3.7948544651364386
+        },
+        "homograph_en_0037": {
+          "pred": "deliberate_adj",
+          "pmr": 0.0,
+          "margin": 6.68826383530876
+        },
+        "homograph_en_0038": {
+          "pred": "deliberate_vrb",
+          "pmr": 0.1111111111111111,
+          "margin": 9.436002226286462
+        },
+        "homograph_en_0039": {
+          "pred": "discard_nou",
+          "pmr": 0.0,
+          "margin": 6.23159446238293
+        },
+        "homograph_en_0040": {
+          "pred": "discard_nou",
+          "pmr": 0.0,
+          "margin": -9.248750540575259
+        },
+        "homograph_en_0041": {
+          "pred": "discharge_nou",
+          "pmr": 0.0,
+          "margin": 11.520575656468282
+        },
+        "homograph_en_0042": {
+          "pred": "discharge_nou",
+          "pmr": 0.0,
+          "margin": -11.046788778969471
+        },
+        "homograph_en_0043": {
+          "pred": "document_vrb",
+          "pmr": 0.0,
+          "margin": -2.7779430903306093
+        },
+        "homograph_en_0044": {
+          "pred": "document_vrb",
+          "pmr": 0.0,
+          "margin": 3.268734231285862
+        },
+        "homograph_en_0045": {
+          "pred": "dove",
+          "pmr": 0.0,
+          "margin": 18.87606943571072
+        },
+        "homograph_en_0046": {
+          "pred": "dove_vrb",
+          "pmr": 0.0,
+          "margin": 19.352989683656517
+        },
+        "homograph_en_0047": {
+          "pred": "duplicate_adj-nou",
+          "pmr": 0.0,
+          "margin": 7.423500166517499
+        },
+        "homograph_en_0048": {
+          "pred": "duplicate_vrb",
+          "pmr": 0.0,
+          "margin": 4.926916829956639
+        },
+        "homograph_en_0049": {
+          "pred": "escort_nou",
+          "pmr": 0.0,
+          "margin": 5.760449202823054
+        },
+        "homograph_en_0050": {
+          "pred": "escort_nou",
+          "pmr": 0.0,
+          "margin": -2.835235138090411
+        },
+        "homograph_en_0051": {
+          "pred": "excuse_nou",
+          "pmr": 0.0,
+          "margin": 2.8646065249687354
+        },
+        "homograph_en_0052": {
+          "pred": "excuse_vrb",
+          "pmr": 0.0,
+          "margin": 3.5487605590858493
+        },
+        "homograph_en_0053": {
+          "pred": "export_nou",
+          "pmr": 0.0,
+          "margin": 9.27871463574229
+        },
+        "homograph_en_0054": {
+          "pred": "export_nou",
+          "pmr": 0.0,
+          "margin": -7.712805879940561
+        },
+        "homograph_en_0055": {
+          "pred": "expose_vrb",
+          "pmr": 0.0,
+          "margin": -18.85186353508226
+        },
+        "homograph_en_0056": {
+          "pred": "expose_vrb",
+          "pmr": 0.0,
+          "margin": 16.66164455919511
+        },
+        "homograph_en_0057": {
+          "pred": "extract_nou",
+          "pmr": 0.0,
+          "margin": 8.166985078494946
+        },
+        "homograph_en_0058": {
+          "pred": "extract_nou",
+          "pmr": 0.0,
+          "margin": -7.336952068811058
+        },
+        "homograph_en_0059": {
+          "pred": "frequent_adj",
+          "pmr": 0.0,
+          "margin": 7.630146229970023
+        },
+        "homograph_en_0060": {
+          "pred": "frequent_adj",
+          "pmr": 0.0,
+          "margin": -8.787797879467377
+        },
+        "homograph_en_0061": {
+          "pred": "graduate_adj-nou",
+          "pmr": 0.0,
+          "margin": 1.5028638564023424
+        },
+        "homograph_en_0062": {
+          "pred": "graduate_vrb",
+          "pmr": 0.0,
+          "margin": 6.350954462113663
+        },
+        "homograph_en_0063": {
+          "pred": "impact_nou",
+          "pmr": 0.0,
+          "margin": 3.159699381555612
+        },
+        "homograph_en_0064": {
+          "pred": "impact_nou",
+          "pmr": 0.0,
+          "margin": -2.4516578700428937
+        },
+        "homograph_en_0065": {
+          "pred": "implement_nou",
+          "pmr": 0.0,
+          "margin": 7.132289446900273
+        },
+        "homograph_en_0066": {
+          "pred": "implement_nou",
+          "pmr": 0.0,
+          "margin": -4.990198414470456
+        },
+        "homograph_en_0067": {
+          "pred": "import_nou",
+          "pmr": 0.0,
+          "margin": 4.262442680298079
+        },
+        "homograph_en_0068": {
+          "pred": "import_nou",
+          "pmr": 0.0,
+          "margin": -0.9749900084548813
+        },
+        "homograph_en_0069": {
+          "pred": "incline_vrb",
+          "pmr": 0.0,
+          "margin": -0.5579106064050734
+        },
+        "homograph_en_0070": {
+          "pred": "incline_vrb",
+          "pmr": 0.0,
+          "margin": 0.807121741602657
+        },
+        "homograph_en_0071": {
+          "pred": "insert_nou",
+          "pmr": 0.0,
+          "margin": 0.6950131530190902
+        },
+        "homograph_en_0072": {
+          "pred": "insert_vrb",
+          "pmr": 0.0,
+          "margin": 3.024872662473342
+        },
+        "homograph_en_0073": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0074": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0075": {
+          "pred": "intrigue_nou",
+          "pmr": 0.0,
+          "margin": 1.7978475479984581
+        },
+        "homograph_en_0076": {
+          "pred": "intrigue_nou-vrb",
+          "pmr": 0.0,
+          "margin": 1.1001904528996818
+        },
+        "homograph_en_0077": {
+          "pred": "invert_vrb",
+          "pmr": 0.0,
+          "margin": -0.02023644043197237
+        },
+        "homograph_en_0078": {
+          "pred": "invert_vrb",
+          "pmr": 0.0,
+          "margin": 0.6359211878792621
+        },
+        "homograph_en_0079": {
+          "pred": "invite_nou",
+          "pmr": 0.0,
+          "margin": 2.0487851500629404
+        },
+        "homograph_en_0080": {
+          "pred": "invite_vrb",
+          "pmr": 0.0,
+          "margin": 0.15153115068221723
+        },
+        "homograph_en_0081": {
+          "pred": "isolate",
+          "pmr": 0.0,
+          "margin": 13.702018084967818
+        },
+        "homograph_en_0082": {
+          "pred": "isolate",
+          "pmr": 0.0,
+          "margin": -2.2270858740956214
+        },
+        "homograph_en_0083": {
+          "pred": "lead_nou",
+          "pmr": 0.0,
+          "margin": 1.2646053705151274
+        },
+        "homograph_en_0084": {
+          "pred": "lead_nou",
+          "pmr": 0.0,
+          "margin": -5.529216732418604
+        },
+        "homograph_en_0085": {
+          "pred": "live_adj",
+          "pmr": 0.0,
+          "margin": 4.33279985333786
+        },
+        "homograph_en_0086": {
+          "pred": "live_adj",
+          "pmr": 0.0,
+          "margin": -8.496291277274793
+        },
+        "homograph_en_0087": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0088": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0089": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0090": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0091": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0092": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0093": {
+          "pred": "precipitate_adj-nou",
+          "pmr": 0.0,
+          "margin": 3.7586552442592733
+        },
+        "homograph_en_0094": {
+          "pred": "precipitate_vrb",
+          "pmr": 0.0,
+          "margin": 6.771831827218932
+        },
+        "homograph_en_0095": {
+          "pred": "produce_vrb",
+          "pmr": 0.0,
+          "margin": -2.8649360329191325
+        },
+        "homograph_en_0096": {
+          "pred": "produce_vrb",
+          "pmr": 0.0,
+          "margin": 17.687801022877352
+        },
+        "homograph_en_0097": {
+          "pred": "progress_nou",
+          "pmr": 0.0,
+          "margin": 8.656516692988532
+        },
+        "homograph_en_0098": {
+          "pred": "progress_vrb",
+          "pmr": 0.0,
+          "margin": 3.777639804836838
+        },
+        "homograph_en_0099": {
+          "pred": "read_past",
+          "pmr": 0.0,
+          "margin": 1.3639254388725135
+        },
+        "homograph_en_0100": {
+          "pred": "read_past",
+          "pmr": 0.0,
+          "margin": -4.533421246182314
+        },
+        "homograph_en_0101": {
+          "pred": "refund_nou",
+          "pmr": 0.0,
+          "margin": 0.4775046889975556
+        },
+        "homograph_en_0102": {
+          "pred": "refund_nou",
+          "pmr": 0.0,
+          "margin": -0.15494266561529457
+        },
+        "homograph_en_0103": {
+          "pred": "refuse_nou",
+          "pmr": 0.0,
+          "margin": 1.324187740237221
+        },
+        "homograph_en_0104": {
+          "pred": "refuse_vrb",
+          "pmr": 0.0,
+          "margin": 12.821375414002205
+        },
+        "homograph_en_0105": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0106": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0107": {
+          "pred": "retard_nou",
+          "pmr": 0.0,
+          "margin": 5.59747106355988
+        },
+        "homograph_en_0108": {
+          "pred": "retard_nou",
+          "pmr": 0.0,
+          "margin": -3.2560669577367207
+        },
+        "homograph_en_0109": {
+          "pred": "sake",
+          "pmr": 0.0,
+          "margin": 39.56234503212164
+        },
+        "homograph_en_0110": {
+          "pred": "sake",
+          "pmr": 0.0,
+          "margin": -33.75740822146392
+        },
+        "homograph_en_0111": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0112": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0113": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0114": {
+          "pred": "tie",
+          "pmr": 0.0,
+          "margin": 0.0
+        },
+        "homograph_en_0115": {
+          "pred": "use_nou",
+          "pmr": 0.0,
+          "margin": 7.7498421129947985
+        },
+        "homograph_en_0116": {
+          "pred": "use_nou",
+          "pmr": 0.0,
+          "margin": -1.006233972772236
+        },
+        "homograph_en_0117": {
+          "pred": "uses_nou",
+          "pmr": 0.0,
+          "margin": 0.22578372658728085
+        },
+        "homograph_en_0118": {
+          "pred": "uses_vrb",
+          "pmr": 0.0,
+          "margin": 5.988775566784199
+        },
+        "homograph_en_0119": {
+          "pred": "wound_nou-vrb",
+          "pmr": 0.0,
+          "margin": 2.2405400410203526
+        },
+        "homograph_en_0120": {
+          "pred": "wound_vrb",
+          "pmr": 0.0,
+          "margin": 11.399636443287392
+        }
+      },
+      "exc": {
+        "homograph_en_0001": {
+          "pred": "abuse_nou",
+          "typ": {
+            "abuse_nou": 0.7096774193548387,
+            "abuse_vrb": 0.19047619047619047
+          }
+        },
+        "homograph_en_0002": {
+          "pred": "abuse_vrb",
+          "typ": {
+            "abuse_nou": 0.3870967741935484,
+            "abuse_vrb": 0.6666666666666666
+          }
+        },
+        "homograph_en_0003": {
+          "pred": "advocate_nou",
+          "typ": {
+            "advocate_nou": 0.8695652173913043,
+            "advocate_vrb": 0.16666666666666666
+          }
+        },
+        "homograph_en_0004": {
+          "pred": "advocate_vrb",
+          "typ": {
+            "advocate_nou": 0.34782608695652173,
+            "advocate_vrb": 0.8333333333333334
+          }
+        },
+        "homograph_en_0005": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0006": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0007": {
+          "pred": "associate_adj-nou",
+          "typ": {
+            "associate_adj-nou": 0.75,
+            "associate_vrb": 0.13793103448275862
+          }
+        },
+        "homograph_en_0008": {
+          "pred": "associate_vrb",
+          "typ": {
+            "associate_adj-nou": 0.6,
+            "associate_vrb": 0.6896551724137931
+          }
+        },
+        "homograph_en_0009": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0010": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0011": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0012": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0013": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0014": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0015": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0016": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0017": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0018": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0019": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0020": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0021": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0022": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0023": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0024": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0025": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0026": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0027": {
+          "pred": "converse_adj-nou",
+          "typ": {
+            "converse_adj-nou": 0.05263157894736842,
+            "converse_vrb": 0.030303030303030304
+          }
+        },
+        "homograph_en_0028": {
+          "pred": "converse_vrb",
+          "typ": {
+            "converse_adj-nou": 0.05263157894736842,
+            "converse_vrb": 0.3333333333333333
+          }
+        },
+        "homograph_en_0029": {
+          "pred": "convert_nou",
+          "typ": {
+            "convert_nou": 0.15384615384615385,
+            "convert_vrb": 0.07142857142857142
+          }
+        },
+        "homograph_en_0030": {
+          "pred": "convert_vrb",
+          "typ": {
+            "convert_nou": 0.15384615384615385,
+            "convert_vrb": 0.5357142857142857
+          }
+        },
+        "homograph_en_0031": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0032": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0033": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0034": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0035": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0036": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0037": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0038": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0039": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0040": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0041": {
+          "pred": "discharge_nou",
+          "typ": {
+            "discharge_nou": 0.18181818181818182,
+            "discharge_vrb": 0.05555555555555555
+          }
+        },
+        "homograph_en_0042": {
+          "pred": "discharge_vrb",
+          "typ": {
+            "discharge_nou": 0.15151515151515152,
+            "discharge_vrb": 0.3888888888888889
+          }
+        },
+        "homograph_en_0043": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0044": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0045": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0046": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0047": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0048": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0049": {
+          "pred": "escort_vrb",
+          "typ": {
+            "escort_nou": 0.030303030303030304,
+            "escort_vrb": 0.05263157894736842
+          }
+        },
+        "homograph_en_0050": {
+          "pred": "escort_vrb",
+          "typ": {
+            "escort_nou": 0.09090909090909091,
+            "escort_vrb": 0.15789473684210525
+          }
+        },
+        "homograph_en_0051": {
+          "pred": "excuse_nou",
+          "typ": {
+            "excuse_nou": 0.9230769230769231,
+            "excuse_vrb": 0.23076923076923078
+          }
+        },
+        "homograph_en_0052": {
+          "pred": "excuse_vrb",
+          "typ": {
+            "excuse_nou": 0.38461538461538464,
+            "excuse_vrb": 0.5384615384615384
+          }
+        },
+        "homograph_en_0053": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0054": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0055": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0056": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0057": {
+          "pred": "extract_nou",
+          "typ": {
+            "extract_nou": 1.0,
+            "extract_vrb": 0.11764705882352941
+          }
+        },
+        "homograph_en_0058": {
+          "pred": "extract_vrb",
+          "typ": {
+            "extract_nou": 0.17391304347826086,
+            "extract_vrb": 1.0
+          }
+        },
+        "homograph_en_0059": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0060": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0061": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0062": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0063": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0064": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0065": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0066": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0067": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0068": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0069": {
+          "pred": "incline_vrb",
+          "typ": {
+            "incline_nou": 0.05263157894736842,
+            "incline_vrb": 0.058823529411764705
+          }
+        },
+        "homograph_en_0070": {
+          "pred": "incline_vrb",
+          "typ": {
+            "incline_nou": 0.21052631578947367,
+            "incline_vrb": 1.0
+          }
+        },
+        "homograph_en_0071": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0072": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0073": {
+          "pred": "insult_nou",
+          "typ": {
+            "insult_nou": 0.8055555555555556,
+            "insult_vrb": 0.125
+          }
+        },
+        "homograph_en_0074": {
+          "pred": "insult_vrb",
+          "typ": {
+            "insult_nou": 0.4166666666666667,
+            "insult_vrb": 0.8125
+          }
+        },
+        "homograph_en_0075": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0076": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0077": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0078": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0079": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0080": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0081": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0082": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0083": {
+          "pred": "lead_nou",
+          "typ": {
+            "lead_nou": 0.09090909090909091,
+            "lead_nou-vrb": 0.04878048780487805
+          }
+        },
+        "homograph_en_0084": {
+          "pred": "lead_nou-vrb",
+          "typ": {
+            "lead_nou": 0.18181818181818182,
+            "lead_nou-vrb": 0.34146341463414637
+          }
+        },
+        "homograph_en_0085": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0086": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0087": {
+          "pred": "overthrow_nou",
+          "typ": {
+            "overthrow_nou": 0.8421052631578947,
+            "overthrow_vrb": 0.21428571428571427
+          }
+        },
+        "homograph_en_0088": {
+          "pred": "overthrow_vrb",
+          "typ": {
+            "overthrow_nou": 0.2631578947368421,
+            "overthrow_vrb": 1.0
+          }
+        },
+        "homograph_en_0089": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0090": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0091": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0092": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0093": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0094": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0095": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0096": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0097": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0098": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0099": {
+          "pred": "read_past",
+          "typ": {
+            "read_past": 0.8695652173913043,
+            "read_present": 0.3448275862068966
+          }
+        },
+        "homograph_en_0100": {
+          "pred": "read_past",
+          "typ": {
+            "read_past": 0.43478260869565216,
+            "read_present": 0.2413793103448276
+          }
+        },
+        "homograph_en_0101": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0102": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0103": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0104": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0105": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0106": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0107": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0108": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0109": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0110": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0111": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0112": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0113": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0114": {
+          "pred": null,
+          "typ": null
+        },
+        "homograph_en_0115": {
+          "pred": "use_nou",
+          "typ": {
+            "use_nou": 0.9629629629629629,
+            "use_vrb": 0.08
+          }
+        },
+        "homograph_en_0116": {
+          "pred": "use_vrb",
+          "typ": {
+            "use_nou": 0.037037037037037035,
+            "use_vrb": 1.0
+          }
+        },
+        "homograph_en_0117": {
+          "pred": "uses_nou",
+          "typ": {
+            "uses_nou": 0.6666666666666666,
+            "uses_vrb": 0.07142857142857142
+          }
+        },
+        "homograph_en_0118": {
+          "pred": "uses_vrb",
+          "typ": {
+            "uses_nou": 0.041666666666666664,
+            "uses_vrb": 0.17857142857142858
+          }
+        },
+        "homograph_en_0119": {
+          "pred": "wound_vrb",
+          "typ": {
+            "wound_nou-vrb": 0.029411764705882353,
+            "wound_vrb": 0.1111111111111111
+          }
+        },
+        "homograph_en_0120": {
+          "pred": "wound_vrb",
+          "typ": {
+            "wound_nou-vrb": 0.058823529411764705,
+            "wound_vrb": 1.0
+          }
+        }
+      }
+    },
+    "labels": "misaki G2P sense (known answer by construction); gold = llm-authored WHD sense"
+  },
+  "whd_legacy_en.json": {
+    "probe": "whd_forced_choice",
+    "instrument": "legacy",
+    "corpus": "libritts",
+    "model": "changelinglab/PhoneticXeus@8d83dee",
+    "lambda": 0.0,
+    "overall_bar": 0.95,
+    "per_homograph_bar": 0.7,
+    "n_scored": 2522,
+    "n_gateable": 2348,
+    "accuracy_gateable": 0.7308,
+    "ci": [
+      0.7121,
+      0.7492
+    ],
+    "accuracy_all": 0.6804,
+    "skipped": 0,
+    "gateable_homographs": [
+      "abuse",
+      "advocate",
+      "aged",
+      "alternate",
+      "animate",
+      "appropriate",
+      "articulate",
+      "associate",
+      "bass",
+      "blessed",
+      "bow",
+      "close",
+      "conduct",
+      "confines",
+      "consummate",
+      "content",
+      "contest",
+      "contract",
+      "converse",
+      "convert",
+      "convict",
+      "decrease",
+      "degenerate",
+      "deliberate",
+      "desert",
+      "discharge",
+      "duplicate",
+      "escort",
+      "estimate",
+      "excuse",
+      "extract",
+      "frequent",
+      "graduate",
+      "incline",
+      "increase",
+      "invalid",
+      "job",
+      "lead",
+      "learned",
+      "lives",
+      "moderate",
+      "pasty",
+      "polish",
+      "present",
+      "project",
+      "protest",
+      "read",
+      "record",
+      "row",
+      "separate",
+      "sow",
+      "supplement",
+      "tear",
+      "use",
+      "uses",
+      "wound"
+    ],
+    "unreadable_stress_only": [
+      "insult",
+      "overthrow",
+      "transport",
+      "upset"
+    ],
+    "neither_rate": 0.0,
+    "per_edit_distance": {
+      "1": {
+        "correct": 921,
+        "n": 1407,
+        "acc": 0.6546
+      },
+      "ge2": {
+        "correct": 795,
+        "n": 941,
+        "acc": 0.8448
+      }
+    },
+    "schwa_pairs": {
+      "contest": {
+        "correct": 5,
+        "n": 50,
+        "acc": 0.1
+      },
+      "convict": {
+        "correct": 6,
+        "n": 48,
+        "acc": 0.125
+      },
+      "conduct": {
+        "correct": 13,
+        "n": 50,
+        "acc": 0.26
+      },
+      "contract": {
+        "correct": 9,
+        "n": 50,
+        "acc": 0.18
+      },
+      "project": {
+        "correct": 50,
+        "n": 50,
+        "acc": 1.0
+      },
+      "record": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      }
+    },
+    "length_bias": {
+      "gold_longer": [
+        1195,
+        1957
+      ],
+      "gold_shorter": [
+        521,
+        565
+      ]
+    },
+    "below_bar": {
+      "conduct": 0.26,
+      "confines": 0.389,
+      "contest": 0.1,
+      "contract": 0.18,
+      "converse": 0.64,
+      "convert": 0.692,
+      "convict": 0.125,
+      "decrease": 0.2,
+      "discharge": 0.66,
+      "escort": 0.68,
+      "extract": 0.59,
+      "increase": 0.44,
+      "lead": 0.22,
+      "lives": 0.34,
+      "pasty": 0.417,
+      "polish": 0.52,
+      "read": 0.36,
+      "supplement": 0.375,
+      "tear": 0.66,
+      "uses": 0.66
+    },
+    "per_homograph": {
+      "abuse": {
+        "correct": 37,
+        "n": 50,
+        "acc": 0.74
+      },
+      "advocate": {
+        "correct": 35,
+        "n": 37,
+        "acc": 0.9459
+      },
+      "aged": {
+        "correct": 40,
+        "n": 50,
+        "acc": 0.8
+      },
+      "alternate": {
+        "correct": 13,
+        "n": 17,
+        "acc": 0.7647
+      },
+      "animate": {
+        "correct": 13,
+        "n": 14,
+        "acc": 0.9286
+      },
+      "appropriate": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "articulate": {
+        "correct": 18,
+        "n": 18,
+        "acc": 1.0
+      },
+      "associate": {
+        "correct": 46,
+        "n": 47,
+        "acc": 0.9787
+      },
+      "bass": {
+        "correct": 26,
+        "n": 29,
+        "acc": 0.8966
+      },
+      "blessed": {
+        "correct": 40,
+        "n": 50,
+        "acc": 0.8
+      },
+      "bow": {
+        "correct": 40,
+        "n": 50,
+        "acc": 0.8
+      },
+      "close": {
+        "correct": 46,
+        "n": 50,
+        "acc": 0.92
+      },
+      "conduct": {
+        "correct": 13,
+        "n": 50,
+        "acc": 0.26
+      },
+      "confines": {
+        "correct": 7,
+        "n": 18,
+        "acc": 0.3889
+      },
+      "consummate": {
+        "correct": 13,
+        "n": 13,
+        "acc": 1.0
+      },
+      "content": {
+        "correct": 41,
+        "n": 50,
+        "acc": 0.82
+      },
+      "contest": {
+        "correct": 5,
+        "n": 50,
+        "acc": 0.1
+      },
+      "contract": {
+        "correct": 9,
+        "n": 50,
+        "acc": 0.18
+      },
+      "converse": {
+        "correct": 32,
+        "n": 50,
+        "acc": 0.64
+      },
+      "convert": {
+        "correct": 27,
+        "n": 39,
+        "acc": 0.6923
+      },
+      "convict": {
+        "correct": 6,
+        "n": 48,
+        "acc": 0.125
+      },
+      "decrease": {
+        "correct": 3,
+        "n": 15,
+        "acc": 0.2
+      },
+      "degenerate": {
+        "correct": 14,
+        "n": 15,
+        "acc": 0.9333
+      },
+      "deliberate": {
+        "correct": 48,
+        "n": 50,
+        "acc": 0.96
+      },
+      "desert": {
+        "correct": 44,
+        "n": 50,
+        "acc": 0.88
+      },
+      "discharge": {
+        "correct": 33,
+        "n": 50,
+        "acc": 0.66
+      },
+      "duplicate": {
+        "correct": 15,
+        "n": 15,
+        "acc": 1.0
+      },
+      "escort": {
+        "correct": 34,
+        "n": 50,
+        "acc": 0.68
+      },
+      "estimate": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "excuse": {
+        "correct": 46,
+        "n": 50,
+        "acc": 0.92
+      },
+      "extract": {
+        "correct": 23,
+        "n": 39,
+        "acc": 0.5897
+      },
+      "frequent": {
+        "correct": 45,
+        "n": 50,
+        "acc": 0.9
+      },
+      "graduate": {
+        "correct": 26,
+        "n": 26,
+        "acc": 1.0
+      },
+      "incline": {
+        "correct": 34,
+        "n": 42,
+        "acc": 0.8095
+      },
+      "increase": {
+        "correct": 22,
+        "n": 50,
+        "acc": 0.44
+      },
+      "insult": {
+        "correct": 0,
+        "n": 50,
+        "acc": 0.0
+      },
+      "invalid": {
+        "correct": 46,
+        "n": 50,
+        "acc": 0.92
+      },
+      "job": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "lead": {
+        "correct": 11,
+        "n": 50,
+        "acc": 0.22
+      },
+      "learned": {
+        "correct": 45,
+        "n": 50,
+        "acc": 0.9
+      },
+      "lives": {
+        "correct": 17,
+        "n": 50,
+        "acc": 0.34
+      },
+      "moderate": {
+        "correct": 48,
+        "n": 50,
+        "acc": 0.96
+      },
+      "overthrow": {
+        "correct": 0,
+        "n": 31,
+        "acc": 0.0
+      },
+      "pasty": {
+        "correct": 5,
+        "n": 12,
+        "acc": 0.4167
+      },
+      "polish": {
+        "correct": 26,
+        "n": 50,
+        "acc": 0.52
+      },
+      "present": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "project": {
+        "correct": 50,
+        "n": 50,
+        "acc": 1.0
+      },
+      "protest": {
+        "correct": 44,
+        "n": 50,
+        "acc": 0.88
+      },
+      "read": {
+        "correct": 18,
+        "n": 50,
+        "acc": 0.36
+      },
+      "record": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "row": {
+        "correct": 43,
+        "n": 50,
+        "acc": 0.86
+      },
+      "separate": {
+        "correct": 42,
+        "n": 50,
+        "acc": 0.84
+      },
+      "sow": {
+        "correct": 37,
+        "n": 38,
+        "acc": 0.9737
+      },
+      "supplement": {
+        "correct": 6,
+        "n": 16,
+        "acc": 0.375
+      },
+      "tear": {
+        "correct": 33,
+        "n": 50,
+        "acc": 0.66
+      },
+      "transport": {
+        "correct": 0,
+        "n": 43,
+        "acc": 0.0
+      },
+      "upset": {
+        "correct": 0,
+        "n": 50,
+        "acc": 0.0
+      },
+      "use": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "uses": {
+        "correct": 33,
+        "n": 50,
+        "acc": 0.66
+      },
+      "wound": {
+        "correct": 36,
+        "n": 50,
+        "acc": 0.72
+      }
+    },
+    "labels": "llm-authored (§D.5)"
+  },
+  "whd_gop_en.json": {
+    "probe": "whd_forced_choice",
+    "instrument": "gop",
+    "corpus": "libritts",
+    "model": "changelinglab/PhoneticXeus@8d83dee",
+    "lambda": 0.0,
+    "overall_bar": 0.95,
+    "per_homograph_bar": 0.7,
+    "n_scored": 2522,
+    "n_gateable": 2348,
+    "accuracy_gateable": 0.7313,
+    "ci": [
+      0.7125,
+      0.7496
+    ],
+    "accuracy_all": 0.6808,
+    "skipped": 0,
+    "gateable_homographs": [
+      "abuse",
+      "advocate",
+      "aged",
+      "alternate",
+      "animate",
+      "appropriate",
+      "articulate",
+      "associate",
+      "bass",
+      "blessed",
+      "bow",
+      "close",
+      "conduct",
+      "confines",
+      "consummate",
+      "content",
+      "contest",
+      "contract",
+      "converse",
+      "convert",
+      "convict",
+      "decrease",
+      "degenerate",
+      "deliberate",
+      "desert",
+      "discharge",
+      "duplicate",
+      "escort",
+      "estimate",
+      "excuse",
+      "extract",
+      "frequent",
+      "graduate",
+      "incline",
+      "increase",
+      "invalid",
+      "job",
+      "lead",
+      "learned",
+      "lives",
+      "moderate",
+      "pasty",
+      "polish",
+      "present",
+      "project",
+      "protest",
+      "read",
+      "record",
+      "row",
+      "separate",
+      "sow",
+      "supplement",
+      "tear",
+      "use",
+      "uses",
+      "wound"
+    ],
+    "unreadable_stress_only": [
+      "insult",
+      "overthrow",
+      "transport",
+      "upset"
+    ],
+    "neither_rate": 0.0004,
+    "per_edit_distance": {
+      "1": {
+        "correct": 922,
+        "n": 1407,
+        "acc": 0.6553
+      },
+      "ge2": {
+        "correct": 795,
+        "n": 941,
+        "acc": 0.8448
+      }
+    },
+    "schwa_pairs": {
+      "contest": {
+        "correct": 5,
+        "n": 50,
+        "acc": 0.1
+      },
+      "convict": {
+        "correct": 6,
+        "n": 48,
+        "acc": 0.125
+      },
+      "conduct": {
+        "correct": 13,
+        "n": 50,
+        "acc": 0.26
+      },
+      "contract": {
+        "correct": 9,
+        "n": 50,
+        "acc": 0.18
+      },
+      "project": {
+        "correct": 50,
+        "n": 50,
+        "acc": 1.0
+      },
+      "record": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      }
+    },
+    "length_bias": {
+      "gold_longer": [
+        1196,
+        1957
+      ],
+      "gold_shorter": [
+        521,
+        565
+      ]
+    },
+    "below_bar": {
+      "conduct": 0.26,
+      "confines": 0.389,
+      "contest": 0.1,
+      "contract": 0.18,
+      "converse": 0.64,
+      "convert": 0.692,
+      "convict": 0.125,
+      "decrease": 0.2,
+      "discharge": 0.66,
+      "escort": 0.68,
+      "extract": 0.59,
+      "increase": 0.44,
+      "lead": 0.22,
+      "lives": 0.34,
+      "pasty": 0.417,
+      "polish": 0.52,
+      "read": 0.36,
+      "supplement": 0.375,
+      "tear": 0.66,
+      "uses": 0.66
+    },
+    "per_homograph": {
+      "abuse": {
+        "correct": 37,
+        "n": 50,
+        "acc": 0.74
+      },
+      "advocate": {
+        "correct": 35,
+        "n": 37,
+        "acc": 0.9459
+      },
+      "aged": {
+        "correct": 40,
+        "n": 50,
+        "acc": 0.8
+      },
+      "alternate": {
+        "correct": 13,
+        "n": 17,
+        "acc": 0.7647
+      },
+      "animate": {
+        "correct": 13,
+        "n": 14,
+        "acc": 0.9286
+      },
+      "appropriate": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "articulate": {
+        "correct": 18,
+        "n": 18,
+        "acc": 1.0
+      },
+      "associate": {
+        "correct": 46,
+        "n": 47,
+        "acc": 0.9787
+      },
+      "bass": {
+        "correct": 26,
+        "n": 29,
+        "acc": 0.8966
+      },
+      "blessed": {
+        "correct": 40,
+        "n": 50,
+        "acc": 0.8
+      },
+      "bow": {
+        "correct": 40,
+        "n": 50,
+        "acc": 0.8
+      },
+      "close": {
+        "correct": 46,
+        "n": 50,
+        "acc": 0.92
+      },
+      "conduct": {
+        "correct": 13,
+        "n": 50,
+        "acc": 0.26
+      },
+      "confines": {
+        "correct": 7,
+        "n": 18,
+        "acc": 0.3889
+      },
+      "consummate": {
+        "correct": 13,
+        "n": 13,
+        "acc": 1.0
+      },
+      "content": {
+        "correct": 41,
+        "n": 50,
+        "acc": 0.82
+      },
+      "contest": {
+        "correct": 5,
+        "n": 50,
+        "acc": 0.1
+      },
+      "contract": {
+        "correct": 9,
+        "n": 50,
+        "acc": 0.18
+      },
+      "converse": {
+        "correct": 32,
+        "n": 50,
+        "acc": 0.64
+      },
+      "convert": {
+        "correct": 27,
+        "n": 39,
+        "acc": 0.6923
+      },
+      "convict": {
+        "correct": 6,
+        "n": 48,
+        "acc": 0.125
+      },
+      "decrease": {
+        "correct": 3,
+        "n": 15,
+        "acc": 0.2
+      },
+      "degenerate": {
+        "correct": 14,
+        "n": 15,
+        "acc": 0.9333
+      },
+      "deliberate": {
+        "correct": 48,
+        "n": 50,
+        "acc": 0.96
+      },
+      "desert": {
+        "correct": 44,
+        "n": 50,
+        "acc": 0.88
+      },
+      "discharge": {
+        "correct": 33,
+        "n": 50,
+        "acc": 0.66
+      },
+      "duplicate": {
+        "correct": 15,
+        "n": 15,
+        "acc": 1.0
+      },
+      "escort": {
+        "correct": 34,
+        "n": 50,
+        "acc": 0.68
+      },
+      "estimate": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "excuse": {
+        "correct": 46,
+        "n": 50,
+        "acc": 0.92
+      },
+      "extract": {
+        "correct": 23,
+        "n": 39,
+        "acc": 0.5897
+      },
+      "frequent": {
+        "correct": 45,
+        "n": 50,
+        "acc": 0.9
+      },
+      "graduate": {
+        "correct": 26,
+        "n": 26,
+        "acc": 1.0
+      },
+      "incline": {
+        "correct": 34,
+        "n": 42,
+        "acc": 0.8095
+      },
+      "increase": {
+        "correct": 22,
+        "n": 50,
+        "acc": 0.44
+      },
+      "insult": {
+        "correct": 0,
+        "n": 50,
+        "acc": 0.0
+      },
+      "invalid": {
+        "correct": 46,
+        "n": 50,
+        "acc": 0.92
+      },
+      "job": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "lead": {
+        "correct": 11,
+        "n": 50,
+        "acc": 0.22
+      },
+      "learned": {
+        "correct": 45,
+        "n": 50,
+        "acc": 0.9
+      },
+      "lives": {
+        "correct": 17,
+        "n": 50,
+        "acc": 0.34
+      },
+      "moderate": {
+        "correct": 48,
+        "n": 50,
+        "acc": 0.96
+      },
+      "overthrow": {
+        "correct": 0,
+        "n": 31,
+        "acc": 0.0
+      },
+      "pasty": {
+        "correct": 5,
+        "n": 12,
+        "acc": 0.4167
+      },
+      "polish": {
+        "correct": 26,
+        "n": 50,
+        "acc": 0.52
+      },
+      "present": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "project": {
+        "correct": 50,
+        "n": 50,
+        "acc": 1.0
+      },
+      "protest": {
+        "correct": 44,
+        "n": 50,
+        "acc": 0.88
+      },
+      "read": {
+        "correct": 18,
+        "n": 50,
+        "acc": 0.36
+      },
+      "record": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "row": {
+        "correct": 43,
+        "n": 50,
+        "acc": 0.86
+      },
+      "separate": {
+        "correct": 42,
+        "n": 50,
+        "acc": 0.84
+      },
+      "sow": {
+        "correct": 38,
+        "n": 38,
+        "acc": 1.0
+      },
+      "supplement": {
+        "correct": 6,
+        "n": 16,
+        "acc": 0.375
+      },
+      "tear": {
+        "correct": 33,
+        "n": 50,
+        "acc": 0.66
+      },
+      "transport": {
+        "correct": 0,
+        "n": 43,
+        "acc": 0.0
+      },
+      "upset": {
+        "correct": 0,
+        "n": 50,
+        "acc": 0.0
+      },
+      "use": {
+        "correct": 47,
+        "n": 50,
+        "acc": 0.94
+      },
+      "uses": {
+        "correct": 33,
+        "n": 50,
+        "acc": 0.66
+      },
+      "wound": {
+        "correct": 36,
+        "n": 50,
+        "acc": 0.72
+      }
+    },
+    "labels": "llm-authored (§D.5)"
+  },
+  "instrument_en.json": {
+    "homograph_winner": "ctc",
+    "stress_only_exc": true,
+    "names_exc": true,
+    "exc_config": "assets/gop/exc_config_en.json",
+    "exc_bank": "assets/gop/exc_bank_en.npz",
+    "exc_bank_sha256": "237cfd230e2e9e80ef662088bd61711c5289b23fc06f39b3f5f156574c3d2038",
+    "evidence": {
+      "exc_minus_ctc_delta": 0.0156,
+      "delta_ci": [
+        -0.02,
+        0.0512
+      ],
+      "stress_only_acc": 0.8678,
+      "stress_only_ci": [
+        0.8161,
+        0.9195
+      ],
+      "stress_only_n": 174,
+      "n_names_with_usable_class": 41,
+      "n_names_nc_class": 44,
+      "encoder": "hubert_large",
+      "layer": 18
+    },
+    "rule": "homograph_winner=exc iff 2.5th pct of (acc_EXC - acc_CTC) on WHD test > 0; stress_only_exc iff the stress-only accuracy CI lower bound > 0.5",
+    "date": "2026-10-26"
+  },
+  "config_en.json": {
+    "lang": "en",
+    "method": "gop_sf_pc",
+    "lambda": 0.0,
+    "norm": 1,
+    "inventory_min_prior": 0.0001,
+    "flag_percentile": 0.01,
+    "calibration": "assets/gop/calibration_en.json",
+    "calibration_sha256": "d088ba1f27496536e87e6e9c823d94dc4d702e8d16e227261926be518cc83a60",
+    "selected_on": "kokoro_inject_en dev phone AUC",
+    "dev_grid": {
+      "lam0.00_norm0": 0.8293,
+      "lam0.00_norm1": 0.8293,
+      "lam0.25_norm0": 0.8239,
+      "lam0.25_norm1": 0.8235,
+      "lam0.50_norm0": 0.8176,
+      "lam0.50_norm1": 0.8154,
+      "lam0.75_norm0": 0.8103,
+      "lam0.75_norm1": 0.8066,
+      "lam1.00_norm0": 0.8043,
+      "lam1.00_norm1": 0.797
+    },
+    "date": "2026-10-26"
+  },
+  "exc_config_en.json": {
+    "encoder": "hubert_large",
+    "layer": 18,
+    "K": 4,
+    "dev_grid": {
+      "hubert_large:12": {
+        "acc": 0.8314,
+        "n": 854,
+        "undefined": 382
+      },
+      "hubert_large:18": {
+        "acc": 0.8934,
+        "n": 854,
+        "undefined": 382
+      },
+      "hubert_large:24": {
+        "acc": 0.8525,
+        "n": 854,
+        "undefined": 382
+      },
+      "whisper_large_v3:16": {
+        "acc": 0.7541,
+        "n": 854,
+        "undefined": 382
+      },
+      "whisper_large_v3:24": {
+        "acc": 0.8103,
+        "n": 854,
+        "undefined": 382
+      },
+      "whisper_large_v3:32": {
+        "acc": 0.8571,
+        "n": 854,
+        "undefined": 382
+      }
+    },
+    "selected_on": "WHD probe dev homographs, EXC sense accuracy"
+  }
+}

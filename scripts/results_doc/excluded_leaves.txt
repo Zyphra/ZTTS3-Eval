@@ -1,0 +1,9 @@
+# Leaves that build_results.py skips quietly (a stale leaf not listed here is left out
+# of the snapshot and reported on stderr).
+# One leaf per line:   <model> <task|-> <lang> <reason...>
+# `<task>` is the results/<model>/<task>/ dir (clean, in-the-wild, a panel
+# task); use `-` for the flat baseline dirs (results/gt_*/<lang>/). The reason is
+# required. A listed leaf also drops that (system, task, lang) row from the MPM,
+# rhythm, pitch-range and paired-ITW CSV/TSV loaders, and from the panel backfill.
+# A system with a leaf listed here has no macro value and lands in the
+# "Partial coverage" table of RESULTS_CURRENT.md.

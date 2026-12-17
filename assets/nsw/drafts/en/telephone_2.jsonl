@@ -1,0 +1,100 @@
+{"lang": "en", "class": "telephone", "carrier": "If the power goes out, call our outage line at {} right away.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our gas leak emergency number is {} and it is staffed around the clock.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} to schedule a meter reading at your home.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Could you confirm that {} is the best number to reach you about your water bill?", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For questions about your electricity statement, dial {} during business hours.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The technician will phone you from {} before arriving.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "To set up a payment plan, please contact our billing team at {}.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} still the correct contact number on your utility account?", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We will send outage updates by text message to {}.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Report a broken streetlight by calling {} and leaving a message.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Your new service request is confirmed, and our crew may call you at {} tomorrow.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please ring {} if you notice a strange smell near your gas meter.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For water quality concerns, residents can reach the city office at {}.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The number listed for your account is {}, so please update it if that has changed.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Call {} to stop service when you move out.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Can we reach you at {} when the repair is finished?", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our recycling pickup hotline is {} for missed collections.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Customers on the budget billing plan can call {} with any questions.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please write down {} in case you need to report a downed power line.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The sewer backup emergency contact for your area is {}.", "domain": "utilities", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Your new mobile number is {} and it will be active within the hour.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} from another phone so we can test your line.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Would you like to port {} to your new plan?", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We have recorded {} as the number to transfer to your account.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "To activate your SIM card, dial {} and follow the prompts.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our technical support line is {} if your internet stops working.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} the number you want listed as your backup contact?", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Missed calls to {} will now forward to your voicemail.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please note that {} is what we have on file today.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Your roaming assistance team can be reached at {} while you travel.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We just sent a verification code to {} for your login.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For billing disputes, please contact our customer care team at {}.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The caller who reported the dropped connection was using {}.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Text the word help to {} to see your remaining data.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Could you read back {} so I can verify the account holder?", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "After the upgrade, call {} to check that your voicemail still works.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our store will phone you at {} when your new handset arrives.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please add {} to your list of blocked callers if the spam continues.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Your landline was moved, and calls to {} now ring at the new address.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Reach our fiber installation desk at {} to change your appointment.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "If your card is lost or stolen, call {} immediately.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our fraud prevention team will only contact you from {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please confirm that {} is the mobile number linked to your checking account.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "To speak with a loan officer, dial {} and ask for lending.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We will text security alerts for your savings account to {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Could you call {} to verify the recent wire transfer?", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The branch manager asked that you return her call at {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For mortgage questions, please reach our home lending team at {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} the right number to call if a payment is declined?", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Your account was updated, and {} is now your primary contact number.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please save {} in your phone as the official bank helpline.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Call {} to activate your new debit card before using it.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our overnight customer service line is {} for urgent issues.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "A representative will call you from {} to finish the account opening.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Never share your password, even if someone calling from {} asks for it.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "To dispute a charge on your credit card, please phone {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Your investment advisor can be reached directly at {} on weekdays.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We noticed a login attempt, so please call {} if it was not you.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please dial {} to request a replacement checkbook.", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Has {} been your contact number since you opened this account?", "domain": "banking", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "To file a claim after an accident, call {} as soon as possible.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Your agent can be reached at {} for any policy changes.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please confirm that {} is the number on your auto policy.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our roadside assistance line is {} and it is available all night.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Would you prefer that the adjuster call you at {} or by email?", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For questions about your premium, please contact our service team at {}.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The claims department will contact you from {} later this week.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Keep {} in your glove box for emergencies on the road.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "If your home is damaged by a storm, report it by calling {}.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We have updated your policyholder contact number to {}.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please dial {} to add a new driver to your coverage.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} the best way to reach you about your pending claim?", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our nurse advice line at {} can help you decide where to seek care.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "To request proof of insurance, simply call {} and ask for a copy.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "An inspector will phone {} to arrange a visit to the property.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For travel insurance help while abroad, contact us at {}.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} before your renewal date to review your options.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The body shop said they would reach you at {} once the repair is done.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Your life insurance beneficiary listed {} as their contact number.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Report any suspected insurance fraud to our hotline at {}.", "domain": "insurance", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "To book a table for this weekend, please call us at {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Can we reach you at {} when your table is ready?", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For delivery orders, simply dial {} and tell us your address.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We have your reservation under the number {} for tonight.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} if you are running late for your booking.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our catering manager can be reached at {} for private events.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} still the best number for your takeout order?", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We will text you at {} when your food is out for delivery.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For large group reservations, please phone {} at least a week ahead.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The pizzeria on the corner takes orders by phone at {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please leave {} with the host so we can call you from the waitlist.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Questions about allergens in our menu can be answered by calling {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Did you place the pickup order from {} earlier today?", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "To cancel your reservation, call {} and we will release the table.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Our bakery accepts cake orders by phone at {} every afternoon.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "The driver tried to call you at {} but could not get through.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Please confirm that {} is the number for your birthday dinner booking.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "For gift card balance inquiries, dial {} anytime.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "Ask for the chef when you call {} about the tasting menu.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "en", "class": "telephone", "carrier": "We saved {} so that your loyalty points are added automatically.", "domain": "restaurant", "author": "telephone_2"}

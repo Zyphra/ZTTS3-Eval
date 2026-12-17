@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "cardinal", "carrier": "Le restaurant a servi {} couverts depuis son ouverture.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Combien de clients avons-nous accueillis cette année, {} ou davantage ?", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre chef a préparé {} assiettes de pâtes pour le festival.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le programme de fidélité compte désormais {} membres inscrits.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Pouvez-vous confirmer que nous avons reçu {} commandes en ligne ce trimestre ?", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La brasserie a vendu {} cafés depuis le lancement de la nouvelle carte.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Selon notre fournisseur, {} bouteilles de vin ont été livrées cette saison.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Merci d'indiquer {} comme nombre total de repas servis dans le rapport.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nos cuisines ont lavé {} assiettes au cours de l'exercice.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le site de réservation affiche {} avis de clients satisfaits.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Est-ce que {} visiteurs sont vraiment passés au salon gastronomique ?", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La chaîne de restaurants a distribué {} repas gratuits aux associations.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Veuillez inscrire {} dans la case du nombre de couverts annuels.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nous avons dépassé {} réservations, merci à toute l'équipe de salle !", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le traiteur estime à {} le nombre de petits fours préparés pour les mariages.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Au total, {} croissants sont sortis de notre fournil cette année.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre application a enregistré {} téléchargements depuis son lancement.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Pour la soirée caritative, nous visons {} dons de repas.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le compteur de la terrasse indique {} passages enregistrés.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Avez-vous bien noté {} pour le stock de serviettes en papier ?", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre centre de tri a traité {} colis la semaine dernière.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le transporteur annonce {} livraisons effectuées depuis janvier.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Combien de paquets reste-t-il en entrepôt, {} selon l'inventaire ?", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nos livreurs ont parcouru {} trajets sans aucun incident.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Veuillez saisir {} comme nombre de colis expédiés ce trimestre.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le réseau de points relais a distribué {} envois pendant les fêtes.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Selon le tableau de bord, {} colis attendent encore une signature.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "L'entrepôt régional stocke actuellement {} cartons prêts à partir.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Merci de vérifier que {} étiquettes ont bien été imprimées.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre service client a répondu à {} demandes de suivi.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La plateforme logistique a scanné {} paquets depuis l'ouverture.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Est-il exact que {} envois ont été retournés à l'expéditeur ?", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nos camions ont acheminé {} palettes vers les magasins partenaires.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le système de suivi recense {} colis livrés à domicile.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Indiquez {} dans le champ des envois traités, s'il vous plaît.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nous avons livré {} commandes avant la date prévue.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le rapport mensuel mentionne {} colis remis en consigne automatique.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Pouvez-vous confirmer {} comme total des enlèvements réalisés ?", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Grâce à vous, {} paquets sont arrivés à destination sans retard !", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La messagerie express a enregistré {} expéditions vers l'étranger.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre clinique a accueilli {} patients depuis son ouverture.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le service de prise de rendez-vous a enregistré {} consultations cette année.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Combien de vaccinations avons-nous réalisées, {} si je lis bien le registre ?", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Merci de noter {} comme nombre total de dossiers médicaux archivés.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le centre de santé a envoyé {} rappels de rendez-vous par message.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Selon nos statistiques, {} patients ont utilisé la téléconsultation.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le cabinet dentaire a reçu {} appels pendant la campagne de prévention.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Veuillez inscrire {} dans la rubrique des consultations annuelles.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre portail patient compte maintenant {} comptes actifs.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Est-ce que {} rendez-vous ont vraiment été annulés cette saison ?", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La maison médicale a traité {} demandes de renouvellement d'ordonnance.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le laboratoire a analysé {} prélèvements au cours de l'exercice.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nous avons dépassé {} examens de dépistage, bravo à toute l'équipe !", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le registre affiche {} visites enregistrées au service des urgences.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Pouvez-vous confirmer {} comme nombre de patients suivis à domicile ?", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre réseau de cliniques a planifié {} séances de kinésithérapie.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Au total, {} formulaires d'admission ont été remplis en ligne.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le secrétariat médical a confirmé {} créneaux réservés ce trimestre.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Indiquez {} comme effectif de patients inscrits, s'il vous plaît.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La campagne de dépistage a touché {} personnes dans la région.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre magasin a vendu {} articles pendant les soldes.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La boutique en ligne compte {} clients enregistrés.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Combien de produits avons-nous en rayon, {} selon le dernier inventaire ?", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Merci de saisir {} comme quantité de références en stock.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le programme de fidélité a distribué {} cartes cadeaux.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Selon la caisse, {} tickets ont été émis depuis ce matin.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nos vendeurs ont servi {} clients lors de la journée portes ouvertes.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "L'entrepôt du magasin contient {} boîtes de chaussures.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Veuillez indiquer {} dans le champ des articles retournés.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Est-il vrai que {} visiteurs sont entrés dans la galerie marchande ?", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre catalogue propose désormais {} produits différents.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le compteur de fréquentation affiche {} entrées depuis l'ouverture.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nous avons expédié {} commandes passées sur l'application.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La chaîne a recyclé {} sacs réutilisables cette année.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Pouvez-vous vérifier que {} étiquettes de prix ont été changées ?", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le rayon jouets a écoulé {} peluches avant les fêtes !", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Au total, {} avis clients ont été publiés sur notre site.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Indiquez {} comme nombre d'unités commandées auprès du fournisseur.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre newsletter est envoyée à {} abonnés chaque semaine.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La franchise a enregistré {} ventes en magasin ce trimestre.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Votre compteur d'eau indique {} au dernier relevé.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le fournisseur d'électricité dessert {} foyers dans la région.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Combien de raccordements ont été réalisés, {} d'après le rapport ?", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Merci de reporter {} comme index de votre compteur de gaz.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le relevé du compteur électrique affiche {} pour cette période.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Selon nos données, {} abonnés ont choisi la facture électronique.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre service technique a remplacé {} compteurs connectés.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Veuillez saisir {} dans le champ de l'index relevé.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Est-ce que l'index de votre compteur est bien {} aujourd'hui ?", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La régie des eaux gère {} branchements sur la commune.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le réseau de chaleur alimente {} logements du quartier.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Nous avons traité {} demandes de mise en service ce trimestre.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "L'opérateur a enregistré {} signalements de coupure.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Pouvez-vous confirmer que votre compteur affiche {} ce matin ?", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Au total, {} clients ont adopté le prélèvement automatique.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le dernier index transmis était {} selon votre espace client.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Indiquez {} comme relevé de consommation, s'il vous plaît.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Notre centre d'appels a répondu à {} questions sur les factures.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "Le programme d'économies d'énergie compte {} participants !", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "fr", "class": "cardinal", "carrier": "La compagnie a installé {} bornes de recharge dans le département.", "domain": "utilities", "author": "cardinal_1"}

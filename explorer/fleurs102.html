@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZTTS3 · Eval — FLEURS-Multilingual-102 against OmniVoice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="app.css" />
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -34 232 232"><style>path{fill:%23f5f3ee}%40media (prefers-color-scheme:light){path{fill:%23111}}</style><path d="M0 84L112 135L224 84L220 96L132 137.5C121 144 115.007 153.012 112 164C109 153 103 143 92 137.5L4 96L0 84Z"/><path d="M28 54L24 42L112 82L200 42L196 54L132 84.5C120.163 91.4503 114.998 99.9976 112 111C108.997 100.003 103.724 91.4982 92 84.5L28 54Z"/><path d="M52 12L48 0L112 29L176 0L172.5 12L132 31.5C119.834 38.4119 115.001 47.0057 112 58C109.023 46.9907 103.919 38.5163 92 31.5L52 12Z"/></svg>' />
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <h1><svg class="zy-mark" viewBox="0 0 224 164" aria-label="Zyphra" role="img"><path d="M0 84L112 135L224 84L220 96L132 137.5C121 144 115.007 153.012 112 164C109 153 103 143 92 137.5L4 96L0 84Z"/><path d="M28 54L24 42L112 82L200 42L196 54L132 84.5C120.163 91.4503 114.998 99.9976 112 111C108.997 100.003 103.724 91.4982 92 84.5L28 54Z"/><path d="M52 12L48 0L112 29L176 0L172.5 12L132 31.5C119.834 38.4119 115.001 47.0057 112 58C109.023 46.9907 103.919 38.5163 92 31.5L52 12Z"/></svg>ZTTS3<span class="dot">·</span>Eval</h1>
+      <p class="sub">FLEURS-Multilingual-102 — our runs beside OmniVoice's published numbers (separate from the <a href="index.html" style="color:inherit;text-decoration:underline;">public benchmark boards</a>)</p>
+    </div>
+  </div>
+</header>
+
+<!-- two rows: the views (grouped) and the system scope; then the board's pickers and the
+     compare set -->
+<nav class="console" id="console">
+  <div class="ctl view-ctl">
+    <div class="seg" id="view-seg">
+      <span class="seg-group" aria-hidden="true">published benchmark</span>
+      <button data-view="fleurs" class="on">fleurs-102</button>
+      <span class="seg-sep" aria-hidden="true"></span><a class="seg-link" href="index.html">← benchmark explorer</a>
+    </div>
+  </div>
+  <div class="ctl scope-ctl" id="scope-ctl" hidden><span>systems</span>
+    <div class="seg" id="scope-seg"><button data-scope="models" class="on">models</button>
+      <button data-scope="checkpoints">checkpoints <span class="n" id="scope-n"></span></button>
+      <button data-scope="all">all</button></div></div>
+  <div class="console-break" aria-hidden="true"></div>
+  <label class="ctl">
+    <span>task</span>
+    <select id="sel-task"></select>
+  </label>
+  <!-- the languages the board and grid show and average (app.js drawLangPicker) -->
+  <div class="ctl lang-ctl">
+    <span>langs</span>
+    <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="dialog" aria-expanded="false">ALL langs</button>
+    <div class="lang-pop" id="lang-pop" role="dialog" aria-label="languages" hidden>
+      <div class="lang-pop-head">
+        <button type="button" data-preset="all">all</button>
+        <button type="button" data-preset="none">none</button>
+        <button type="button" data-preset="common" id="lang-common">every system</button>
+        <button type="button" data-preset="full" id="lang-full">fully scored</button>
+        <span class="lang-pop-count" id="lang-count"></span>
+      </div>
+      <div class="lang-pop-grid" id="lang-grid"></div>
+      <p class="lang-pop-hint">Click toggles a language, double-click keeps only that one. Rows show
+        the mean over the picked languages; every language is the ALL macro.</p>
+    </div>
+  </div>
+  <label class="ctl">
+    <span>metric</span>
+    <select id="sel-metric"></select>
+  </label>
+  <!-- phones: the filter field collapses behind this button (app.css) -->
+  <button type="button" class="ctl-search" id="filter-toggle" aria-label="filter models" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6L17 17"/></svg></button>
+  <label class="ctl grow">
+    <span>filter</span>
+    <input id="inp-filter" type="text" placeholder="model name…" autocomplete="off" />
+  </label>
+  <div class="ctl cmp-ctl" id="cmp-ctl"><span>compare</span><div class="cmp-chips" id="cmp-chips"></div><select id="cmp-add" aria-label="add a system to compare"></select><button type="button" id="cmp-dim" class="cmp-dim" hidden>dim others</button><button type="button" id="cmp-clear" hidden>clear</button></div>
+</nav>
+
+<main>
+  <!-- scope note for coreset panel tasks (clean_mini / _delta, ...) -->
+  <div id="panel-note" class="panel-note hidden"></div>
+
+  <section id="board-view" class="view">
+    <!-- phones: the board is a ranked list (app.css hides the table while the list
+         has rows; loading / empty messages stay in the table) -->
+    <div class="rank-by"><span class="k">rank by</span><div class="rank-pills" id="rank-pills"></div></div>
+    <ol class="board-list" id="board-list"></ol>
+    <div class="board-wrap">
+      <table class="board" id="board">
+        <thead id="board-head"></thead>
+        <tbody id="board-body"></tbody>
+      </table>
+    </div>
+    <!-- the cloning-condition legend (rd_common.COND_LEGEND) when a shown row is marked -->
+    <p class="chart-missing board-cond" id="board-cond" hidden></p>
+    <!-- what the Δ under each value is, while a system is compared (app.js renderBoard) -->
+    <p class="chart-missing board-dlt" id="board-dlt" hidden></p>
+  </section>
+
+  <!-- listen.js: the same sentence from each compared system, with the prompt and real speech -->
+  <section id="listen-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="listen-title">Listen — the same sentence from each compared system</h2>
+      <p class="lede">The same sentence from each compared system, beside the prompt it cloned and a real recording of the speaker.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="listen-note">Rows: the sentences of the chosen set and language that every compared system generated (draw 1). Each column plays one system's clip with its own WER / CER, SOTA-MOS and speaker similarity; the last plays the prompt the systems cloned and, on In-The-Wild, a held-out recording of the same speaker. “Biggest WER spread” puts the sentences the systems disagree on most first.</p></details>
+      <div class="rel-controls"><div class="bins-langs" id="listen-sets"></div></div>
+      <div class="rel-controls"><div class="bins-langs" id="listen-langs"></div></div>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="listen-sort-seg"><button data-ls="spread" class="on">biggest WER spread</button><button data-ls="ref">worst for ①</button><button data-ls="order">item order</button></div>
+        <input type="text" id="listen-search" class="pron-search" placeholder="search text or uid…" autocomplete="off" />
+      </div>
+    </div>
+    <p class="chart-missing" id="listen-msg" hidden></p>
+    <div id="listen-list"></div>
+    <div class="chart-source" id="listen-source"><span><b>Data:</b> the per-utterance rows of each board cell (serve.py /api/utterances; static site: utt/&lt;model&gt;/&lt;task&gt;/&lt;lang&gt;.json on the media bucket).</span><span class="lic">CC BY</span></div>
+  </section>
+
+  <section id="grid-view" class="view hidden">
+    <div class="grid-scroll" id="grid-scroll"></div>
+    <!-- legend + colour-range knob share the row under the heatmap; the knob is static
+         (not rebuilt per render) so a drag is never interrupted -->
+    <div class="grid-foot">
+      <div class="grid-legend" id="grid-legend"></div>
+      <div class="grid-tools" id="grid-tools">
+        <div class="seg" id="grid-mode-seg"><button data-gm="values" class="on">values</button><button data-gm="delta">Δ vs ①</button></div>
+        <div class="seg" id="grid-cols-seg"><button data-gc="alpha" class="on">A→Z</button><button data-gc="hard">hardest first</button></div>
+        <span class="k">colour range</span>
+        <label>clip <input id="grid-clip" type="range" min="0" max="25" step="1" value="0" /></label>
+        <span id="grid-clip-val" class="grid-clip-val">min–max</span>
+        <label>min <input id="grid-lo" type="number" step="any" aria-describedby="grid-range-msg" /></label>
+        <label>max <input id="grid-hi" type="number" step="any" aria-describedby="grid-range-msg" /></label>
+        <button id="grid-auto" type="button">auto</button>
+        <span id="grid-range-msg" class="grid-range-msg" role="status"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="rel-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="rel-title">Reliability — the tail is the whole story</h2>
+      <p class="lede">How bad each system's worst utterances get: the edit distance 99% of its utterances stay within. Lower is more reliable.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="rel-note"></p></details>
+      <div class="rel-controls sub-controls">
+        <div class="bins-langs" id="rel-datasets"></div>
+      </div>
+      <div class="rel-controls sub-controls">
+        <div class="bins-langs" id="rel-langs" hidden></div>
+      </div>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="rel-type-seg">
+          <button data-rel="p99" class="on">p99 · CI</button>
+          <button data-rel="survival">survival</button>
+          <button data-rel="multiples">small multiples</button>
+          <button data-rel="slope">slopegraph</button>
+          <button data-rel="duration">vs duration</button>
+        </div>
+        <div class="seg" id="rel-dur-axis" hidden>
+          <button data-axis="duration" class="on">expected duration (s)</button>
+          <button data-axis="tokens">ref tokens</button>
+        </div>
+        <div class="seg" id="rel-dur-metric" hidden>
+          <button data-dm="fail_pct" class="on">failure %</button>
+          <button data-dm="runaway_pct">runaway %</button>
+          <button data-dm="p_ge5">P(edits ≥ 5)</button>
+          <button data-dm="edits_per_100tok">edits / 100 tok</button>
+        </div>
+      </div>
+    </div>
+    <div class="scope-chart" id="rel-chart">
+      <div class="bins-tip" id="rel-tip" hidden></div>
+    </div>
+    <p class="chart-missing" id="rel-missing" hidden></p>
+    <!-- a pinned system: open its worst generations (reliability.js syncRelAction) -->
+    <p class="rel-action" id="rel-action" hidden></p>
+    <div class="bins-legend" id="rel-legend"></div>
+    <div class="chart-source" id="rel-source"></div>
+  </section>
+
+  <!-- voice.js: prompt vs held-out speaker similarity + speaker-rarity splits (in-the-wild) -->
+  <section id="voice-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="voice-title">Voice — the speaker, or only the prompt recording?</h2>
+      <p class="lede">Does a clone sound like the speaker, or only like its prompt clip? Higher similarity is closer.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="voice-note"></p></details>
+      <div class="rel-controls">
+        <div class="bins-langs" id="voice-langs"></div>
+      </div>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="voice-mode-seg">
+          <button data-vm="overview" class="on">overview</button>
+          <button data-vm="rarity">by speaker rarity</button>
+        </div>
+        <div class="seg" id="voice-sort-seg">
+          <button data-vs="heldout" class="on">held-out similarity</button>
+          <button data-vs="gap">prompt gap</button>
+        </div>
+        <div class="seg" id="voice-rarity-axis" hidden>
+          <button data-ax="train_q" class="on">training rarity</button>
+          <button data-ax="knn_q">within-lang k-NN</button>
+          <button data-ax="ac_q">acoustic extremity</button>
+        </div>
+        <div class="seg" id="voice-rarity-metric" hidden>
+          <button data-vm="spk_xutt" class="on">held-out sim</button>
+          <button data-vm="spk">prompt sim</button>
+          <button data-vm="gap">prompt − held-out</button>
+          <button data-vm="wer">WER %</button>
+        </div>
+      </div>
+    </div>
+    <div class="scope-chart" id="voice-chart">
+      <div class="bins-tip" id="voice-tip" hidden></div>
+    </div>
+    <p class="chart-missing" id="voice-missing" hidden></p>
+    <div class="bins-legend" id="voice-legend"></div>
+    <div class="chart-source" id="voice-source"></div>
+  </section>
+
+  <!-- the prosody view: three modes (STATE.prosodyMode), one section each, shown one at a
+       time under the same head and mode seg — prosody.js (distances), speaking_rate.js
+       (speaking rate), mpm.js (contour, hidden while no system has MPM data) -->
+  <section id="prosody-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="pro-title">Prosody — distances from the real speaker</h2>
+      <p class="lede">Six distances between each system's prosody and the real speaker's. Lower is closer.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="pro-note"></p></details>
+      <div class="rel-controls sub-controls">
+        <div class="seg pro-mode-seg">
+          <button data-pmode="distances" class="on">distances</button>
+          <button data-pmode="speaking">speaking rate</button>
+          <button data-pmode="mpm" hidden>contour (MPM)</button>
+        </div>
+      </div>
+      <div class="rel-controls">
+        <div class="bins-langs" id="pro-langs"></div>
+      </div>
+    </div>
+    <div class="scope-chart" id="pro-chart">
+      <div class="bins-tip" id="pro-tip" hidden></div>
+    </div>
+    <div class="bins-legend" id="pro-legend"></div>
+    <div class="chart-source" id="pro-source"></div>
+  </section>
+
+  <section id="sr-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="sr-title">Prosody — speaking rate against real speech</h2>
+      <p class="lede">Speaking rate against real speech of the same sentences. Closer to 0 is more natural.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="sr-note"></p></details>
+      <div class="rel-controls sub-controls">
+        <div class="seg pro-mode-seg">
+          <button data-pmode="distances">distances</button>
+          <button data-pmode="speaking" class="on">speaking rate</button>
+          <button data-pmode="mpm" hidden>contour (MPM)</button>
+        </div>
+      </div>
+      <div class="rel-controls">
+        <div class="bins-langs" id="sr-sets"></div>
+      </div>
+      <div class="rel-controls" id="sr-panels-row" hidden>
+        <div class="bins-langs" id="sr-panels"></div>
+      </div>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="sr-type-seg">
+          <button data-sr="dref" class="on">d · CI</button>
+          <button data-sr="dist">distribution</button>
+        </div>
+        <div class="seg" id="sr-sort-seg" hidden>
+          <button data-sort="pace" class="on">fastest first</button>
+          <button data-sort="dref">closest first</button>
+        </div>
+      </div>
+    </div>
+    <div class="scope-chart" id="sr-chart">
+      <div class="bins-tip" id="sr-tip" hidden></div>
+    </div>
+    <p class="chart-missing" id="sr-missing" hidden></p>
+    <div class="bins-legend" id="sr-legend"></div>
+    <div class="chart-source" id="sr-source"></div>
+  </section>
+
+  <section id="mpm-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="mpm-title">Prosody — contour realism (MPM)</h2>
+      <p class="lede">How close each system's pitch contours are to real speech, on the Clean set.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="mpm-note"></p></details>
+      <div class="rel-controls sub-controls">
+        <div class="seg pro-mode-seg">
+          <button data-pmode="distances">distances</button>
+          <button data-pmode="speaking">speaking rate</button>
+          <button data-pmode="mpm" class="on" hidden>contour (MPM)</button>
+        </div>
+      </div>
+      <div class="rel-controls">
+        <div class="bins-langs" id="mpm-sets"></div>
+      </div>
+    </div>
+    <div class="scope-chart" id="mpm-chart">
+      <div class="bins-tip" id="mpm-tip" hidden></div>
+    </div>
+    <div class="bins-legend" id="mpm-legend"></div>
+    <div class="chart-source" id="mpm-source"></div>
+  </section>
+
+  <!-- families.js: the reading families (RESULTS_CONDITIONS.md Part 1, Part 3) -->
+  <section id="fam-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="fam-title">Reading families — what ZTTS3 measures beyond intelligibility</h2>
+      <p class="lede">Reading behaviours beyond intelligibility — one family, language and metric at a time.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="fam-note"></p></details>
+      <div class="rel-controls fam-controls">
+        <div class="bins-langs" id="fam-families"></div>
+        <div class="bins-langs" id="fam-langs" hidden></div>
+        <div class="seg" id="fam-metric-seg" hidden></div>
+      </div>
+    </div>
+    <p class="fam-question" id="fam-question"></p>
+    <div class="scope-chart" id="fam-chart">
+      <div class="bins-tip" id="fam-tip" hidden></div>
+    </div>
+    <p class="chart-missing" id="fam-missing" hidden></p>
+    <div class="bins-legend" id="fam-legend"></div>
+    <div id="fam-extra" hidden>
+      <h3 class="fam-sub" id="fam-extra-title"></h3>
+      <p class="bins-note" id="fam-extra-note"></p>
+      <div class="scope-chart" id="fam-chart2">
+        <div class="bins-tip" id="fam-tip2" hidden></div>
+      </div>
+      <p class="chart-missing" id="fam-missing2" hidden></p>
+      <div class="bins-legend" id="fam-legend2"></div>
+    </div>
+    <div class="chart-source" id="fam-source"></div>
+  </section>
+
+  <!-- scaling.js: same-recipe scaling trajectories & codec floors -->
+  <section id="scale-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="scale-title">Scaling — same-recipe trajectories &amp; codec floor</h2>
+      <p class="lede">How each metric moves along one size or training axis of the same recipe.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="scale-note"></p></details>
+      <div class="rel-controls">
+        <div class="bins-langs" id="scale-arms"></div>
+      </div>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="scale-mode-seg">
+          <button data-sm="multiples" class="on">overview</button>
+          <button data-sm="examples">examples</button>
+          <button data-sm="table">table</button>
+          <button data-sm="quanta">quanta</button>
+          <button data-sm="codec">codec floor</button>
+        </div>
+      </div>
+    </div>
+    <div class="scope-chart" id="scale-chart"></div>
+    <div class="bins-legend" id="scale-legend"></div>
+    <div class="chart-source" id="scale-source"></div>
+  </section>
+
+  <!-- fleurs102.js: FLEURS-Multilingual-102 runs beside OmniVoice's paper (this page only) -->
+  <section id="fleurs-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="fl-title">FLEURS-Multilingual-102 — against OmniVoice</h2>
+      <p class="lede" id="fl-lede"></p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="fl-note"></p></details>
+      <div class="rel-controls">
+        <div class="bins-langs" id="fl-systems"></div>
+      </div>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="fl-mode-seg">
+          <button data-fm="chart" class="on">per language</button>
+          <button data-fm="table">table</button>
+          <button data-fm="restored">FLEURS-R prompts</button>
+        </div>
+        <div class="seg" id="fl-sort-seg">
+          <button data-fs="gap" class="on">largest gap first</button>
+          <button data-fs="cer">highest CER first</button>
+          <button data-fs="lang">language</button>
+        </div>
+      </div>
+    </div>
+    <div id="fl-summary"></div>
+    <div class="scope-chart" id="fl-chart">
+      <div class="bins-tip" id="fl-tip" hidden></div>
+    </div>
+    <div class="bins-legend" id="fl-legend"></div>
+    <div class="chart-source" id="fl-source"></div>
+  </section>
+
+  <!-- pronunciation.js: two tabs — the pronunciation families side by side, or every homograph item -->
+  <section id="pron-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="pron-title">Pronunciation — is each word read the intended way?</h2>
+      <p class="lede">Is each word read the intended way? The share of items per system, then every item with its clip.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="pron-note"></p></details>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="pron-mode-seg"><button data-pm="overview" class="on">overview</button><button data-pm="items">homograph items</button></div>
+      </div>
+    </div>
+    <div class="scope-chart" id="pron-chart">
+      <div class="bins-tip" id="pron-tip" hidden></div>
+    </div>
+    <div class="bins-legend" id="pron-legend"></div>
+    <!-- the items tab: the homograph items of one language, what each system said (pronunciation.js) -->
+    <div class="pron-items" id="pron-items">
+      <h3 class="fam-sub">Homograph items — what each system said</h3>
+      <details class="method"><summary>How to read this</summary><p class="bins-note" id="pron-items-note"></p></details>
+      <div id="pron-item-controls">
+        <div class="rel-controls">
+          <div class="bins-langs" id="pron-langs"></div>
+        </div>
+        <div class="rel-controls sub-controls">
+          <div class="seg" id="pron-sort-seg">
+            <button data-sort="fails" class="on">most failures first</button>
+            <button data-sort="human">weakest instrument first</button>
+            <button data-sort="order">item order</button>
+          </div>
+          <div class="seg" id="pron-filter-seg">
+            <button data-filter="all" class="on">all</button>
+            <button data-filter="disagree">systems disagree</button>
+            <button data-filter="allfail">all fail</button>
+          </div>
+          <input type="text" id="pron-search" class="pron-search" placeholder="search word…" autocomplete="off" />
+        </div>
+      </div>
+      <div id="pron-table"></div>
+      <p class="chart-missing" id="pron-items-missing" hidden></p>
+      <div class="bins-legend" id="pron-items-legend"></div>
+    </div>
+    <div class="chart-source" id="pron-source"></div>
+  </section>
+
+  <section id="ci-view" class="view hidden">
+    <div class="bins-head">
+      <h2 id="ci-title">Capability index</h2>
+      <p class="lede">One score per system on a shared scale: real speech = 100, zonos2_accurate = 50. Higher is better.</p>
+      <details class="method"><summary>Methodology</summary><p class="bins-note" id="ci-note"></p></details>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="ci-mode-seg">
+          <button data-mode="rank" class="on">ranking</button>
+          <button data-mode="time">over time</button>
+          <button data-mode="params">parameters</button>
+        </div>
+        <div class="seg" id="ci-index-seg">
+          <button data-index="capability" class="on">capability</button>
+          <button data-index="prosody">prosody</button>
+          <button data-index="reading">reading</button>
+          <button data-index="all_languages">all languages</button>
+        </div>
+      </div>
+    </div>
+    <div class="scope-chart" id="ci-chart">
+      <div class="bins-tip" id="ci-tip" hidden></div>
+    </div>
+    <div class="bins-legend" id="ci-legend"></div>
+    <div class="ci-breakdown" id="ci-breakdown" hidden></div>
+    <!-- capability.js drawInterp: each measurement's fitted curve in its own unit
+         (Epoch's "Interpreting the ECI") -->
+    <div class="ci-interp" id="ci-interp" hidden>
+      <h3 id="ci-interp-title">Interpreting the index</h3>
+      <details class="method"><summary>How to read this</summary><p class="bins-note" id="ci-interp-note"></p></details>
+      <div class="rel-controls">
+        <div class="bins-langs ci-interp-langs" id="ci-interp-langs"></div>
+      </div>
+      <div class="rel-controls sub-controls">
+        <div class="seg" id="ci-interp-dim"></div>
+        <div class="seg" id="ci-interp-sat"></div>
+      </div>
+      <div class="ci-interp-grid" id="ci-interp-grid">
+        <div class="bins-tip" id="ci-interp-tip" hidden></div>
+      </div>
+      <p class="chart-missing" id="ci-interp-missing" hidden></p>
+      <div class="bins-legend" id="ci-interp-legend"></div>
+    </div>
+    <div class="chart-source" id="ci-source"></div>
+  </section>
+</main>
+
+<!-- drill-down drawer -->
+<aside id="drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="dd-title" aria-hidden="true" tabindex="-1">
+  <div class="drawer-head">
+    <div>
+      <!-- an aggregate's language drilled into: back to the breakdown (app.js ddBack) -->
+      <button type="button" id="dd-back" class="dd-back" hidden>←</button>
+      <h2 id="dd-title">—</h2>
+      <p id="dd-meta" class="dd-meta"></p>
+    </div>
+    <div class="dd-tools">
+      <!-- a family set: all / fails / passes, or item order / worst first (app.js ddSeg) -->
+      <div id="dd-seg" class="seg dd-seg" hidden></div>
+      <!-- add the drawer's system to the compare set, or remove it (app.js syncDdCompare) -->
+      <button type="button" id="dd-cmp" class="dd-cmp" hidden></button>
+      <input id="dd-filter" type="text" placeholder="filter uid / text…" autocomplete="off" />
+      <button id="dd-close" aria-label="close"><span class="kbd-hint">esc </span>✕</button>
+    </div>
+  </div>
+  <div class="dd-stats" id="dd-stats"></div>
+  <div class="dd-body" id="dd-body"></div>
+</aside>
+<div id="scrim" class="scrim hidden"></div>
+
+<script>window.ZTTS3_DEFAULT_VIEW = "fleurs";</script>
+<script src="app.js"></script>
+<script src="chart_common.js"></script>
+<script src="reliability.js"></script>
+<script src="speaking_rate.js"></script>
+<script src="voice.js"></script>
+<script src="prosody.js"></script>
+<script src="families.js"></script>
+<script src="scaling.js"></script>
+<script src="fleurs102.js"></script>
+<script src="pronunciation.js"></script>
+<script src="listen.js"></script>
+<script src="mpm.js"></script>
+<script src="capability.js"></script>
+</body>
+</html>

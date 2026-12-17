@@ -1,0 +1,1204 @@
+{
+ "bench": "loso_heldout_speaker_exc",
+ "lang": "en",
+ "set": "homographs mined for coverage (no labelled speech)",
+ "encoder": "hubert_large",
+ "layer": 18,
+ "neither_gate": false,
+ "test_acc": 0.8521,
+ "test_ci": [
+  0.8209,
+  0.8808
+ ],
+ "test_n": 7987,
+ "test_words": 49,
+ "bar": 0.85,
+ "passes": false,
+ "words_mined": 52,
+ "words_without_every_tested_reading_usable": [
+  "deviate",
+  "expatriate",
+  "ravel"
+ ],
+ "with_gate": {
+  "test_acc": 0.8355,
+  "test_ci": [
+   0.8056,
+   0.8627
+  ],
+  "test_n": 7987,
+  "test_words": 49
+ },
+ "mean_over_readings": 0.85,
+ "per_word": {
+  "abstract": {
+   "n": 189,
+   "acc": 0.7778
+  },
+  "affect": {
+   "n": 205,
+   "acc": 0.9366
+  },
+  "analyses": {
+   "n": 85,
+   "acc": 0.8706
+  },
+  "approximate": {
+   "n": 131,
+   "acc": 0.8473
+  },
+  "attribute": {
+   "n": 205,
+   "acc": 0.8878
+  },
+  "bologna": {
+   "n": 123,
+   "acc": 0.8374
+  },
+  "buffet": {
+   "n": 144,
+   "acc": 0.6736
+  },
+  "combine": {
+   "n": 191,
+   "acc": 0.9581
+  },
+  "compound": {
+   "n": 185,
+   "acc": 0.8919
+  },
+  "compress": {
+   "n": 104,
+   "acc": 0.6635
+  },
+  "conflict": {
+   "n": 182,
+   "acc": 0.8791
+  },
+  "conscript": {
+   "n": 74,
+   "acc": 0.8919
+  },
+  "console": {
+   "n": 168,
+   "acc": 0.9167
+  },
+  "contrast": {
+   "n": 257,
+   "acc": 0.7082
+  },
+  "correlate": {
+   "n": 114,
+   "acc": 0.807
+  },
+  "defect": {
+   "n": 147,
+   "acc": 0.8571
+  },
+  "delegate": {
+   "n": 156,
+   "acc": 0.9038
+  },
+  "diagnoses": {
+   "n": 131,
+   "acc": 0.8092
+  },
+  "diffuse": {
+   "n": 145,
+   "acc": 0.8207
+  },
+  "discount": {
+   "n": 169,
+   "acc": 0.7929
+  },
+  "exploit": {
+   "n": 187,
+   "acc": 0.8449
+  },
+  "fragment": {
+   "n": 148,
+   "acc": 0.5068
+  },
+  "house": {
+   "n": 209,
+   "acc": 0.9139
+  },
+  "implant": {
+   "n": 152,
+   "acc": 0.8684
+  },
+  "increment": {
+   "n": 115,
+   "acc": 0.8
+  },
+  "initiate": {
+   "n": 126,
+   "acc": 0.7698
+  },
+  "jesus": {
+   "n": 203,
+   "acc": 0.8867
+  },
+  "laminate": {
+   "n": 121,
+   "acc": 0.8926
+  },
+  "mate": {
+   "n": 206,
+   "acc": 0.9466
+  },
+  "minute": {
+   "n": 194,
+   "acc": 0.7165
+  },
+  "misuse": {
+   "n": 131,
+   "acc": 0.9466
+  },
+  "mobile": {
+   "n": 152,
+   "acc": 0.6908
+  },
+  "nestle": {
+   "n": 113,
+   "acc": 0.9292
+  },
+  "ornament": {
+   "n": 173,
+   "acc": 0.9133
+  },
+  "perfect": {
+   "n": 176,
+   "acc": 0.7727
+  },
+  "permit": {
+   "n": 225,
+   "acc": 0.9156
+  },
+  "postulate": {
+   "n": 103,
+   "acc": 0.8252
+  },
+  "predicate": {
+   "n": 90,
+   "acc": 0.8
+  },
+  "reading": {
+   "n": 213,
+   "acc": 0.8263
+  },
+  "rebel": {
+   "n": 206,
+   "acc": 0.9612
+  },
+  "recount": {
+   "n": 127,
+   "acc": 0.7953
+  },
+  "reject": {
+   "n": 173,
+   "acc": 0.6243
+  },
+  "resume": {
+   "n": 248,
+   "acc": 0.9839
+  },
+  "rodeo": {
+   "n": 145,
+   "acc": 0.7931
+  },
+  "subordinate": {
+   "n": 116,
+   "acc": 0.8707
+  },
+  "suspect": {
+   "n": 236,
+   "acc": 0.9873
+  },
+  "syndicate": {
+   "n": 120,
+   "acc": 0.925
+  },
+  "wind": {
+   "n": 246,
+   "acc": 0.9715
+  },
+  "winds": {
+   "n": 228,
+   "acc": 0.9605
+  }
+ },
+ "per_reading": {
+  "abstract_adj-nou": {
+   "n": 146,
+   "acc": 0.7466
+  },
+  "abstract_vrb": {
+   "n": 43,
+   "acc": 0.8837
+  },
+  "affect": {
+   "n": 150,
+   "acc": 0.9533
+  },
+  "affect_nou-psy": {
+   "n": 55,
+   "acc": 0.8909
+  },
+  "analyses_nou": {
+   "n": 66,
+   "acc": 0.8939
+  },
+  "analyses_vrb": {
+   "n": 19,
+   "acc": 0.7895
+  },
+  "approximate_adj-nou": {
+   "n": 75,
+   "acc": 0.84
+  },
+  "approximate_vrb": {
+   "n": 56,
+   "acc": 0.8571
+  },
+  "attribute_nou": {
+   "n": 87,
+   "acc": 0.9885
+  },
+  "attribute_vrb": {
+   "n": 118,
+   "acc": 0.8136
+  },
+  "bologna": {
+   "n": 57,
+   "acc": 0.7895
+  },
+  "bologna_geo": {
+   "n": 66,
+   "acc": 0.8788
+  },
+  "buffet_nou": {
+   "n": 108,
+   "acc": 0.6481
+  },
+  "buffet_vrb": {
+   "n": 36,
+   "acc": 0.75
+  },
+  "combine_nou": {
+   "n": 62,
+   "acc": 0.9839
+  },
+  "combine_vrb": {
+   "n": 129,
+   "acc": 0.9457
+  },
+  "compound_nou": {
+   "n": 129,
+   "acc": 0.9535
+  },
+  "compound_vrb": {
+   "n": 56,
+   "acc": 0.75
+  },
+  "compress": {
+   "n": 80,
+   "acc": 0.5875
+  },
+  "compress_nou": {
+   "n": 24,
+   "acc": 0.9167
+  },
+  "conflict_nou": {
+   "n": 150,
+   "acc": 0.88
+  },
+  "conflict_vrb": {
+   "n": 32,
+   "acc": 0.875
+  },
+  "conscript_nou": {
+   "n": 51,
+   "acc": 0.9608
+  },
+  "conscript_vrb": {
+   "n": 23,
+   "acc": 0.7391
+  },
+  "console_nou": {
+   "n": 100,
+   "acc": 0.93
+  },
+  "console_vrb": {
+   "n": 68,
+   "acc": 0.8971
+  },
+  "contrast_nou": {
+   "n": 150,
+   "acc": 0.52
+  },
+  "contrast_vrb": {
+   "n": 107,
+   "acc": 0.972
+  },
+  "correlate_nou": {
+   "n": 30,
+   "acc": 0.9
+  },
+  "correlate_nou-vrb": {
+   "n": 84,
+   "acc": 0.7738
+  },
+  "defect_nou": {
+   "n": 96,
+   "acc": 0.8021
+  },
+  "defect_vrb": {
+   "n": 51,
+   "acc": 0.9608
+  },
+  "delegate_nou": {
+   "n": 62,
+   "acc": 0.9677
+  },
+  "delegate_vrb": {
+   "n": 94,
+   "acc": 0.8617
+  },
+  "diagnoses_nou": {
+   "n": 86,
+   "acc": 0.8256
+  },
+  "diagnoses_vrb": {
+   "n": 45,
+   "acc": 0.7778
+  },
+  "diffuse_adj": {
+   "n": 66,
+   "acc": 0.9394
+  },
+  "diffuse_vrb": {
+   "n": 79,
+   "acc": 0.7215
+  },
+  "discount_nou": {
+   "n": 108,
+   "acc": 0.9537
+  },
+  "discount_vrb": {
+   "n": 61,
+   "acc": 0.5082
+  },
+  "exploit_nou": {
+   "n": 84,
+   "acc": 0.9405
+  },
+  "exploit_vrb": {
+   "n": 103,
+   "acc": 0.767
+  },
+  "fragment_nou": {
+   "n": 118,
+   "acc": 0.3814
+  },
+  "fragment_vrb": {
+   "n": 30,
+   "acc": 1.0
+  },
+  "house_nou": {
+   "n": 150,
+   "acc": 0.9267
+  },
+  "house_vrb": {
+   "n": 59,
+   "acc": 0.8814
+  },
+  "implant_nou": {
+   "n": 100,
+   "acc": 0.98
+  },
+  "implant_vrb": {
+   "n": 52,
+   "acc": 0.6538
+  },
+  "increment_nou": {
+   "n": 64,
+   "acc": 0.8906
+  },
+  "increment_vrb": {
+   "n": 51,
+   "acc": 0.6863
+  },
+  "initiate_nou": {
+   "n": 26,
+   "acc": 0.9231
+  },
+  "initiate_vrb": {
+   "n": 100,
+   "acc": 0.73
+  },
+  "jesus": {
+   "n": 150,
+   "acc": 0.88
+  },
+  "jesus_es": {
+   "n": 53,
+   "acc": 0.9057
+  },
+  "laminate_nou": {
+   "n": 66,
+   "acc": 0.9848
+  },
+  "laminate_vrb": {
+   "n": 55,
+   "acc": 0.7818
+  },
+  "mate": {
+   "n": 150,
+   "acc": 0.96
+  },
+  "mate_nou": {
+   "n": 56,
+   "acc": 0.9107
+  },
+  "minute": {
+   "n": 150,
+   "acc": 0.6667
+  },
+  "minute_adj": {
+   "n": 44,
+   "acc": 0.8864
+  },
+  "misuse_nou": {
+   "n": 71,
+   "acc": 0.9437
+  },
+  "misuse_vrb": {
+   "n": 60,
+   "acc": 0.95
+  },
+  "mobile": {
+   "n": 115,
+   "acc": 0.6609
+  },
+  "mobile_geo": {
+   "n": 37,
+   "acc": 0.7838
+  },
+  "nestle_nam": {
+   "n": 59,
+   "acc": 0.9831
+  },
+  "nestle_vrb": {
+   "n": 54,
+   "acc": 0.8704
+  },
+  "ornament_nou": {
+   "n": 150,
+   "acc": 0.96
+  },
+  "ornament_vrb": {
+   "n": 23,
+   "acc": 0.6087
+  },
+  "perfect_adj": {
+   "n": 150,
+   "acc": 0.7867
+  },
+  "perfect_vrb": {
+   "n": 26,
+   "acc": 0.6923
+  },
+  "permit_nou": {
+   "n": 104,
+   "acc": 0.9904
+  },
+  "permit_vrb": {
+   "n": 121,
+   "acc": 0.8512
+  },
+  "postulate_nou": {
+   "n": 52,
+   "acc": 0.7885
+  },
+  "postulate_vrb": {
+   "n": 51,
+   "acc": 0.8627
+  },
+  "predicate_nou": {
+   "n": 61,
+   "acc": 0.7377
+  },
+  "predicate_vrb": {
+   "n": 29,
+   "acc": 0.931
+  },
+  "reading_en": {
+   "n": 150,
+   "acc": 0.8133
+  },
+  "reading_geo": {
+   "n": 63,
+   "acc": 0.8571
+  },
+  "rebel_nou": {
+   "n": 142,
+   "acc": 0.9648
+  },
+  "rebel_vrb": {
+   "n": 64,
+   "acc": 0.9531
+  },
+  "recount_nou": {
+   "n": 56,
+   "acc": 0.9821
+  },
+  "recount_vrb": {
+   "n": 71,
+   "acc": 0.6479
+  },
+  "reject_nou": {
+   "n": 36,
+   "acc": 0.9722
+  },
+  "reject_vrb": {
+   "n": 137,
+   "acc": 0.5328
+  },
+  "resume_nou": {
+   "n": 100,
+   "acc": 0.98
+  },
+  "resume_vrb": {
+   "n": 148,
+   "acc": 0.9865
+  },
+  "rodeo": {
+   "n": 91,
+   "acc": 0.7692
+  },
+  "rodeo_geo": {
+   "n": 54,
+   "acc": 0.8333
+  },
+  "subordinate_adj-nou": {
+   "n": 88,
+   "acc": 0.9432
+  },
+  "subordinate_vrb": {
+   "n": 28,
+   "acc": 0.6429
+  },
+  "suspect_adj-nou": {
+   "n": 86,
+   "acc": 0.9884
+  },
+  "suspect_vrb": {
+   "n": 150,
+   "acc": 0.9867
+  },
+  "syndicate_nou": {
+   "n": 70,
+   "acc": 0.9571
+  },
+  "syndicate_vrb": {
+   "n": 50,
+   "acc": 0.88
+  },
+  "wind_nou": {
+   "n": 150,
+   "acc": 0.98
+  },
+  "wind_vrb": {
+   "n": 96,
+   "acc": 0.9583
+  },
+  "winds_nou": {
+   "n": 150,
+   "acc": 0.9733
+  },
+  "winds_vrb": {
+   "n": 78,
+   "acc": 0.9359
+  }
+ },
+ "reference_shipped_words": {
+  "test_acc": 0.859,
+  "test_ci": [
+   0.8421,
+   0.8744
+  ],
+  "test_n": 27291,
+  "test_words": 137,
+  "with_gate": {
+   "test_acc": 0.8396,
+   "test_ci": [
+    0.8236,
+    0.8541
+   ],
+   "test_n": 27291,
+   "test_words": 137
+  },
+  "words_left_out": [
+   "conglomerate",
+   "deviate",
+   "expatriate",
+   "ravel",
+   "rerelease"
+  ],
+  "mean_over_readings": 0.8595,
+  "per_word": {
+   "abstract": {
+    "n": 189,
+    "acc": 0.7778
+   },
+   "abuse": {
+    "n": 268,
+    "acc": 0.903
+   },
+   "advocate": {
+    "n": 245,
+    "acc": 0.902
+   },
+   "affect": {
+    "n": 205,
+    "acc": 0.9366
+   },
+   "aged": {
+    "n": 318,
+    "acc": 0.7799
+   },
+   "aggregate": {
+    "n": 170,
+    "acc": 0.8647
+   },
+   "alternate": {
+    "n": 219,
+    "acc": 0.9315
+   },
+   "analyses": {
+    "n": 85,
+    "acc": 0.8706
+   },
+   "animate": {
+    "n": 178,
+    "acc": 0.8371
+   },
+   "appropriate": {
+    "n": 185,
+    "acc": 0.7568
+   },
+   "approximate": {
+    "n": 131,
+    "acc": 0.8473
+   },
+   "articulate": {
+    "n": 200,
+    "acc": 0.89
+   },
+   "associate": {
+    "n": 265,
+    "acc": 0.8377
+   },
+   "attribute": {
+    "n": 205,
+    "acc": 0.8878
+   },
+   "axes": {
+    "n": 164,
+    "acc": 0.8171
+   },
+   "bass": {
+    "n": 240,
+    "acc": 0.8792
+   },
+   "blessed": {
+    "n": 311,
+    "acc": 0.7588
+   },
+   "bologna": {
+    "n": 123,
+    "acc": 0.8374
+   },
+   "bow": {
+    "n": 314,
+    "acc": 0.8694
+   },
+   "buffet": {
+    "n": 144,
+    "acc": 0.6736
+   },
+   "celtic": {
+    "n": 144,
+    "acc": 0.6944
+   },
+   "close": {
+    "n": 299,
+    "acc": 0.8595
+   },
+   "combine": {
+    "n": 191,
+    "acc": 0.9581
+   },
+   "compound": {
+    "n": 185,
+    "acc": 0.8919
+   },
+   "compress": {
+    "n": 104,
+    "acc": 0.6635
+   },
+   "conduct": {
+    "n": 310,
+    "acc": 0.9677
+   },
+   "confines": {
+    "n": 109,
+    "acc": 0.8991
+   },
+   "conflict": {
+    "n": 182,
+    "acc": 0.8791
+   },
+   "conjugate": {
+    "n": 125,
+    "acc": 0.864
+   },
+   "conscript": {
+    "n": 74,
+    "acc": 0.8919
+   },
+   "console": {
+    "n": 168,
+    "acc": 0.9167
+   },
+   "construct": {
+    "n": 221,
+    "acc": 0.9457
+   },
+   "consummate": {
+    "n": 122,
+    "acc": 0.8689
+   },
+   "content": {
+    "n": 244,
+    "acc": 0.8443
+   },
+   "contest": {
+    "n": 211,
+    "acc": 0.9621
+   },
+   "contract": {
+    "n": 243,
+    "acc": 0.8724
+   },
+   "contrast": {
+    "n": 257,
+    "acc": 0.7082
+   },
+   "converse": {
+    "n": 217,
+    "acc": 0.8802
+   },
+   "convert": {
+    "n": 176,
+    "acc": 0.9489
+   },
+   "convict": {
+    "n": 171,
+    "acc": 0.9883
+   },
+   "coordinate": {
+    "n": 188,
+    "acc": 0.8511
+   },
+   "correlate": {
+    "n": 114,
+    "acc": 0.807
+   },
+   "decrease": {
+    "n": 234,
+    "acc": 0.8205
+   },
+   "defect": {
+    "n": 147,
+    "acc": 0.8571
+   },
+   "degenerate": {
+    "n": 148,
+    "acc": 0.8986
+   },
+   "delegate": {
+    "n": 156,
+    "acc": 0.9038
+   },
+   "deliberate": {
+    "n": 196,
+    "acc": 0.7551
+   },
+   "diagnoses": {
+    "n": 131,
+    "acc": 0.8092
+   },
+   "diffuse": {
+    "n": 145,
+    "acc": 0.8207
+   },
+   "discard": {
+    "n": 147,
+    "acc": 0.7551
+   },
+   "discharge": {
+    "n": 234,
+    "acc": 0.8376
+   },
+   "discount": {
+    "n": 169,
+    "acc": 0.7929
+   },
+   "document": {
+    "n": 259,
+    "acc": 0.8687
+   },
+   "dove": {
+    "n": 260,
+    "acc": 0.9692
+   },
+   "duplicate": {
+    "n": 200,
+    "acc": 0.915
+   },
+   "escort": {
+    "n": 197,
+    "acc": 0.9086
+   },
+   "estimate": {
+    "n": 269,
+    "acc": 0.9257
+   },
+   "excuse": {
+    "n": 307,
+    "acc": 0.9283
+   },
+   "exploit": {
+    "n": 187,
+    "acc": 0.8449
+   },
+   "export": {
+    "n": 214,
+    "acc": 0.7991
+   },
+   "expose": {
+    "n": 184,
+    "acc": 0.8152
+   },
+   "extract": {
+    "n": 248,
+    "acc": 0.8831
+   },
+   "fragment": {
+    "n": 148,
+    "acc": 0.5068
+   },
+   "frequent": {
+    "n": 206,
+    "acc": 0.7379
+   },
+   "graduate": {
+    "n": 233,
+    "acc": 0.8712
+   },
+   "house": {
+    "n": 209,
+    "acc": 0.9139
+   },
+   "impact": {
+    "n": 218,
+    "acc": 0.8211
+   },
+   "implant": {
+    "n": 152,
+    "acc": 0.8684
+   },
+   "implement": {
+    "n": 120,
+    "acc": 0.8083
+   },
+   "import": {
+    "n": 214,
+    "acc": 0.8411
+   },
+   "incline": {
+    "n": 189,
+    "acc": 0.8571
+   },
+   "increase": {
+    "n": 309,
+    "acc": 0.8706
+   },
+   "increment": {
+    "n": 115,
+    "acc": 0.8
+   },
+   "initiate": {
+    "n": 126,
+    "acc": 0.7698
+   },
+   "insert": {
+    "n": 215,
+    "acc": 0.7953
+   },
+   "insult": {
+    "n": 237,
+    "acc": 0.9451
+   },
+   "intrigue": {
+    "n": 159,
+    "acc": 0.8553
+   },
+   "invalid": {
+    "n": 185,
+    "acc": 0.8757
+   },
+   "invert": {
+    "n": 107,
+    "acc": 0.8037
+   },
+   "invite": {
+    "n": 208,
+    "acc": 0.7788
+   },
+   "isolate": {
+    "n": 144,
+    "acc": 0.6806
+   },
+   "jesus": {
+    "n": 203,
+    "acc": 0.8867
+   },
+   "laminate": {
+    "n": 121,
+    "acc": 0.8926
+   },
+   "lead": {
+    "n": 254,
+    "acc": 0.8386
+   },
+   "learned": {
+    "n": 229,
+    "acc": 0.8821
+   },
+   "live": {
+    "n": 284,
+    "acc": 0.9683
+   },
+   "lives": {
+    "n": 308,
+    "acc": 0.9773
+   },
+   "mate": {
+    "n": 206,
+    "acc": 0.9466
+   },
+   "minute": {
+    "n": 194,
+    "acc": 0.7165
+   },
+   "misuse": {
+    "n": 131,
+    "acc": 0.9466
+   },
+   "mobile": {
+    "n": 152,
+    "acc": 0.6908
+   },
+   "moderate": {
+    "n": 237,
+    "acc": 0.8776
+   },
+   "nestle": {
+    "n": 113,
+    "acc": 0.9292
+   },
+   "ornament": {
+    "n": 173,
+    "acc": 0.9133
+   },
+   "overthrow": {
+    "n": 146,
+    "acc": 0.9384
+   },
+   "pasty": {
+    "n": 124,
+    "acc": 0.7903
+   },
+   "perfect": {
+    "n": 176,
+    "acc": 0.7727
+   },
+   "perfume": {
+    "n": 163,
+    "acc": 0.0982
+   },
+   "permit": {
+    "n": 225,
+    "acc": 0.9156
+   },
+   "pervert": {
+    "n": 118,
+    "acc": 0.9153
+   },
+   "polish": {
+    "n": 272,
+    "acc": 0.9007
+   },
+   "postulate": {
+    "n": 103,
+    "acc": 0.8252
+   },
+   "precipitate": {
+    "n": 126,
+    "acc": 0.881
+   },
+   "predicate": {
+    "n": 90,
+    "acc": 0.8
+   },
+   "present": {
+    "n": 303,
+    "acc": 0.9505
+   },
+   "produce": {
+    "n": 264,
+    "acc": 0.9621
+   },
+   "progress": {
+    "n": 260,
+    "acc": 0.8192
+   },
+   "project": {
+    "n": 193,
+    "acc": 0.9534
+   },
+   "protest": {
+    "n": 273,
+    "acc": 0.7656
+   },
+   "read": {
+    "n": 309,
+    "acc": 0.8706
+   },
+   "reading": {
+    "n": 213,
+    "acc": 0.8263
+   },
+   "rebel": {
+    "n": 206,
+    "acc": 0.9612
+   },
+   "record": {
+    "n": 291,
+    "acc": 0.9485
+   },
+   "recount": {
+    "n": 127,
+    "acc": 0.7953
+   },
+   "refund": {
+    "n": 165,
+    "acc": 0.8485
+   },
+   "refuse": {
+    "n": 186,
+    "acc": 0.828
+   },
+   "reject": {
+    "n": 173,
+    "acc": 0.6243
+   },
+   "resume": {
+    "n": 248,
+    "acc": 0.9839
+   },
+   "retard": {
+    "n": 129,
+    "acc": 0.7829
+   },
+   "rodeo": {
+    "n": 145,
+    "acc": 0.7931
+   },
+   "sake": {
+    "n": 168,
+    "acc": 0.9107
+   },
+   "separate": {
+    "n": 309,
+    "acc": 0.9094
+   },
+   "sow": {
+    "n": 178,
+    "acc": 0.8933
+   },
+   "subordinate": {
+    "n": 116,
+    "acc": 0.8707
+   },
+   "supplement": {
+    "n": 226,
+    "acc": 0.8319
+   },
+   "suspect": {
+    "n": 236,
+    "acc": 0.9873
+   },
+   "syndicate": {
+    "n": 120,
+    "acc": 0.925
+   },
+   "tear": {
+    "n": 305,
+    "acc": 0.8262
+   },
+   "transform": {
+    "n": 197,
+    "acc": 0.7259
+   },
+   "transplant": {
+    "n": 166,
+    "acc": 0.8313
+   },
+   "transport": {
+    "n": 250,
+    "acc": 0.796
+   },
+   "upset": {
+    "n": 284,
+    "acc": 0.8063
+   },
+   "use": {
+    "n": 280,
+    "acc": 0.9357
+   },
+   "uses": {
+    "n": 299,
+    "acc": 0.9398
+   },
+   "wind": {
+    "n": 246,
+    "acc": 0.9715
+   },
+   "winds": {
+    "n": 228,
+    "acc": 0.9605
+   },
+   "wound": {
+    "n": 310,
+    "acc": 0.9226
+   }
+  },
+  "note": "same check on the words that also have labelled human speech (assets/gop/bench_exc_whd_en.json)"
+ },
+ "rule": "mine_pron_exemplars.VALIDATE_RULE without the encoder choice: no dev split, every new word is test",
+ "labels": "Qwen3.8-27B whd-sense-v1 text labels (labeled.jsonl of the mining folder)"
+}

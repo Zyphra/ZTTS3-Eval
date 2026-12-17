@@ -1,0 +1,156 @@
+{
+ "bench": "loso_heldout_speaker_exc",
+ "lang": "zh",
+ "encoder": "whisper_large_v3",
+ "layer": 32,
+ "neither_gate": false,
+ "test_acc": 0.8964,
+ "test_ci": [
+  0.8695,
+  0.9197
+ ],
+ "test_n": 2789,
+ "test_words": 24,
+ "tone_only": {
+  "n": 1973,
+  "n_words": 17,
+  "acc": 0.8875
+ },
+ "segmental": {
+  "n": 816,
+  "n_words": 7,
+  "acc": 0.9179
+ },
+ "bar": 0.85,
+ "words_total": 60,
+ "words_scorable": 51,
+ "with_gate": {
+  "test_acc": 0.8785,
+  "test_ci": [
+   0.8528,
+   0.9003
+  ],
+  "test_n": 2789,
+  "test_words": 24,
+  "tone_only": {
+   "n": 1973,
+   "n_words": 17,
+   "acc": 0.8692
+  },
+  "segmental": {
+   "n": 816,
+   "n_words": 7,
+   "acc": 0.9007
+  },
+  "n_neither": 81,
+  "neither_gold_would_have_won": 50,
+  "reproduces_rule_evidence": true
+ },
+ "minus_gated": {
+  "delta": 0.0179,
+  "ci": [
+   0.0132,
+   0.0225
+  ]
+ },
+ "per_word": {
+  "假": {
+   "n": 146,
+   "acc": 0.8836
+  },
+  "冠": {
+   "n": 106,
+   "acc": 0.783
+  },
+  "切": {
+   "n": 120,
+   "acc": 0.925
+  },
+  "吧": {
+   "n": 104,
+   "acc": 0.8942
+  },
+  "咽": {
+   "n": 72,
+   "acc": 0.9583
+  },
+  "处": {
+   "n": 182,
+   "acc": 0.978
+  },
+  "子": {
+   "n": 122,
+   "acc": 0.9016
+  },
+  "挑": {
+   "n": 155,
+   "acc": 0.8774
+  },
+  "挨": {
+   "n": 98,
+   "acc": 0.7347
+  },
+  "擂": {
+   "n": 88,
+   "acc": 0.875
+  },
+  "散": {
+   "n": 93,
+   "acc": 0.8065
+  },
+  "柏": {
+   "n": 94,
+   "acc": 0.9255
+  },
+  "泊": {
+   "n": 102,
+   "acc": 0.9118
+  },
+  "牟": {
+   "n": 100,
+   "acc": 0.8
+  },
+  "相": {
+   "n": 159,
+   "acc": 0.9497
+  },
+  "肖": {
+   "n": 89,
+   "acc": 0.7753
+  },
+  "藉": {
+   "n": 100,
+   "acc": 0.92
+  },
+  "角": {
+   "n": 167,
+   "acc": 0.9461
+  },
+  "都": {
+   "n": 114,
+   "acc": 0.9474
+  },
+  "钉": {
+   "n": 90,
+   "acc": 0.9
+  },
+  "闷": {
+   "n": 102,
+   "acc": 0.8529
+  },
+  "降": {
+   "n": 139,
+   "acc": 0.9424
+  },
+  "难": {
+   "n": 141,
+   "acc": 0.9007
+  },
+  "鲜": {
+   "n": 106,
+   "acc": 0.9717
+  }
+ },
+ "labels": "Qwen3.8-27B reasoning ∧ g2pM 0.1.2.5 (exc_zh/label_summary.json)",
+ "split": "odd index of the sorted heteronyms (test), word-cluster bootstrap, 10,000 draws, seed 0"
+}

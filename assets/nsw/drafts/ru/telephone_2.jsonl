@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "telephone", "carrier": "Ваш новый номер {} уже активирован в сети.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Перенос номера {} к нашему оператору завершится завтра утром.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Пожалуйста, подтвердите, что номер {} принадлежит именно вам.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Можно ли подключить безлимитный тариф к номеру {}?", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Абонент {} временно недоступен, попробуйте позвонить позже.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "На номер {} отправлен код подтверждения.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Для смены тарифа позвоните по номеру {} в любое время.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Скажите, пожалуйста, на чей паспорт оформлен номер {}?", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Номер {} заблокирован из-за отрицательного баланса.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Мы зафиксировали входящий вызов с номера {} сегодня ночью.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Укажите номер {} как дополнительный в личном кабинете.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Пополнить баланс номера {} можно через мобильное приложение.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Почему на номер {} перестали приходить сообщения?", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Переадресация звонков на номер {} успешно настроена.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Номер {} будет восстановлен после проверки документов.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Оператор поддержки перезвонит вам на номер {} в течение дня.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Проверьте, пожалуйста, подключен ли роуминг на номере {}.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Сим-карта с номером {} готова к выдаче в нашем салоне.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Звонки с номера {} помечены как подозрительные.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Отключите, пожалуйста, платные подписки на номере {}.", "domain": "telecom", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Записаться к терапевту можно по телефону {} в будние дни.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Регистратура клиники принимает звонки по номеру {}.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Мы напомним о приеме сообщением на номер {}.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Если не сможете прийти, позвоните по номеру {} заранее.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Можно указать контактный телефон {} в анкете пациента?", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Дежурный врач доступен по телефону {} круглосуточно.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Результаты анализов можно уточнить по номеру {}.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваш лечащий врач просил перезвонить по телефону {}.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Скажите, номер {} все еще актуален для связи с вами?", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Для вызова врача на дом наберите {} до полудня.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Запишите, пожалуйста, телефон регистратуры {} на всякий случай.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Мы отправили подтверждение записи на номер {}.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "По телефону {} можно перенести прием на другую дату.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Справочная служба поликлиники работает по номеру {}.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Подскажите, это стоматология, номер {}?", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Контактный номер вашего родственника {} мы внесли в карту.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Лаборатория сообщит о готовности анализов по номеру {}.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Позвоните в кабинет физиотерапии по телефону {} для уточнения времени.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Новый номер {} заменит прежний телефон в вашей медицинской карте.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Для отмены записи отправьте сообщение на номер {}.", "domain": "clinic appointments", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Горячая линия банка доступна по номеру {} круглосуточно.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "К вашей карте привязан номер {} для уведомлений.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Если карта утеряна, срочно позвоните по телефону {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Код для входа придет на номер {} через несколько секунд.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Хотите изменить номер {} для получения переводов?", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Перевод по номеру телефона {} выполнен успешно.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваш кредитный менеджер ждет звонка по номеру {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Банк никогда не звонит с номера {}, будьте осторожны.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Подтвердите, пожалуйста, что номер {} указан верно.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Уведомления о списаниях будут приходить на номер {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Отдел ипотечного кредитования принимает звонки по телефону {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Получатель перевода зарегистрирован под номером {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Скажите, вы получали сообщение с номера {}?", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "По номеру {} можно заблокировать карту без визита в отделение.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Мы обновили ваш контактный телефон на {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Служба безопасности банка свяжется с вами по номеру {}.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Проверьте, правильно ли записан номер {} в договоре.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Звонок на номер {} бесплатный из любого региона.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Для подключения мобильного банка введите номер {} в заявке.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Подозрительный вызов поступил с номера {} вчера вечером.", "domain": "banking", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Забронировать столик можно по телефону {} до полуночи.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Доставка из нашего ресторана принимает заказы по номеру {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Администратор перезвонит вам на номер {} для подтверждения брони.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Скажите, пожалуйста, бронь оформлена на номер {}?", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Если опаздываете, сообщите нам по телефону {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Наш новый телефон {} указан на сайте и в меню.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Для банкета позвоните менеджеру по номеру {} заранее.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Отзыв о блюдах можно оставить по номеру {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Курьер свяжется с вами по номеру {} перед приездом.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Мы отправили подтверждение заказа на номер {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Запишите, пожалуйста, телефон кафе {} для следующего визита.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Можно ли заказать торт по телефону {} заранее?", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Скидка по программе лояльности привязана к номеру {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Шеф-повар готов обсудить меню по телефону {} после обеда.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Ресторан на набережной теперь отвечает по номеру {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Пожалуйста, оставьте номер {} для связи с официантом.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Заказ на вынос уже готов, позвоните по номеру {} у входа.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Гость с номером {} отменил бронирование на вечер.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Уточните меню бизнес-ланча по телефону {} в будни.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваш столик забронирован, контактный номер {}.", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Курьер позвонит вам с номера {} перед доставкой.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Отслеживать посылку можно по телефону {} службы поддержки.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Получатель указал контактный номер {} в накладной.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Если курьер опаздывает, звоните по номеру {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Уведомление о прибытии посылки придет на номер {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Скажите, номер {} принадлежит получателю?", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Пункт выдачи заказов работает по телефону {} без выходных.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Изменить адрес доставки можно по номеру {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Водитель не дозвонился до вас по номеру {} утром.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Код получения отправлен сообщением на номер {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Пожалуйста, укажите телефон {} для связи с курьером.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Отправитель оставил номер {} для возврата посылки.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Склад сообщит о задержке груза по телефону {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Можно ли перенести доставку, позвонив по номеру {}?", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Посылка оформлена на имя владельца номера {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Претензии по поврежденным отправлениям принимаются по номеру {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваш заказ передан курьеру, его телефон {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Проверьте, верно ли записан номер {} в заявке на доставку.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Служба доставки заранее предупредит вас по номеру {}.", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "ru", "class": "telephone", "carrier": "Грузчики позвонят по телефону {} за час до приезда.", "domain": "parcel delivery", "author": "telephone_2"}

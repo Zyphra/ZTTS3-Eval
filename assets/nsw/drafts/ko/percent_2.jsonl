@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "percent", "carrier": "이번 주말 행사 상품은 정가에서 {} 할인됩니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "회원 등급에 따라 {} 적립 혜택을 드립니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "지금 결제하시면 {} 추가 할인이 적용돼요.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "그 코트는 {} 할인된 가격으로 판매 중입니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "장바구니 쿠폰으로 {} 할인을 받으실 수 있나요?", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "카드 결제 시 {} 청구 할인이 들어갑니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "신상품은 할인 대상이 아니고, 지난 시즌 상품만 {} 할인돼요.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "고객님, 적립률이 {} 로 올라갔습니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "매장 재고는 현재 {} 정도 남아 있습니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "전 품목 {} 할인 행사는 오늘 마감입니다!", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "멤버십 가입하시면 다음 구매부터 {} 할인해 드려요.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "반품 시 결제 금액의 {} 가 수수료로 차감됩니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "할인율 {} 가 적용된 영수증을 확인해 주세요.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "온라인 단독으로 {} 할인 쿠폰을 발급해 드립니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "혹시 {} 할인 행사는 언제까지 진행되나요?", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "가전제품 코너는 오늘 하루 {} 할인입니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "포인트로 결제 금액의 {} 까지 사용하실 수 있습니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "직원 할인은 {} 로 정해져 있습니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "생일 쿠폰을 쓰시면 {} 더 저렴해집니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "이번 달 매출이 지난달보다 {} 늘었습니다.", "domain": "retail", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "이번 달 예약은 벌써 {} 가 찼습니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "검진 결과 체지방률은 {} 로 나왔습니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "건강보험 적용 시 본인 부담률은 {} 입니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "산소 포화도가 {} 로 측정되었어요.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "노쇼 고객님께는 진료비의 {} 가 위약금으로 부과됩니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "오늘 오전 진료 예약률은 {} 입니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "독감 예방접종은 {} 할인된 금액으로 받으실 수 있어요.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "당화혈색소 수치가 {} 로 지난번보다 낮아졌습니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "재진 환자분들은 {} 할인 혜택이 있습니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "예약 취소 시 선결제 금액의 {} 를 돌려드립니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "선생님 말씀으로는 회복률이 {} 정도라고 합니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "비급여 항목은 실손보험으로 {} 까지 보장됩니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "검사 정확도는 {} 로 알려져 있습니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "혹시 체수분 비율이 {} 면 정상 범위인가요?", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "이번 분기 재방문율은 {} 를 기록했어요.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "가족 동반 예약 시 {} 할인이 적용됩니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "시력 검사 결과 안압 변화율은 {} 입니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "치료 성공률이 {} 라고 들었는데 맞나요?", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "다음 주 예약 가능 시간은 {} 정도만 남았습니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "진료비 중 {} 는 공단에서 부담합니다.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "오늘 배송 물량의 {} 가 오전에 출발했습니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "현재 배송 완료율은 {} 입니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "파손 시 물품 가격의 {} 를 보상해 드립니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "고객님의 택배는 전체 구간 중 {} 이동했습니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "반송 요청 시 운임의 {} 가 부과됩니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "이번 주 정시 도착률은 {} 로 집계되었어요.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "착불 택배는 {} 할증이 붙습니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "대량 발송 고객사는 운임을 {} 할인받으실 수 있습니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "명절 기간에는 배송 지연 가능성이 {} 높아집니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "물류센터 처리율이 {} 를 넘었습니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "제주 지역은 기본 운임에 {} 가 추가됩니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "혹시 보험 가입 시 보상 비율이 {} 인가요?", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "앱으로 접수하시면 택배비가 {} 저렴해요.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "지난달 분실 신고는 전체의 {} 에 불과했습니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "새벽 배송 성공률은 {} 를 유지하고 있습니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "부피가 큰 상품은 요금이 {} 인상됩니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "편의점 접수 시 {} 할인 쿠폰을 드립니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "오늘 집하된 물량의 {} 는 내일 도착 예정입니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "배송 기사님 평가 만족도는 {} 입니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "냉장 상품 배송은 운임에 {} 가산됩니다.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "저녁 시간 좌석은 {} 예약이 완료되었습니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "봉사료는 음식값의 {} 로 따로 청구됩니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "점심 특선 메뉴는 {} 할인된 가격입니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "포장 주문하시면 {} 할인해 드려요.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "단체 손님은 총액에서 {} 를 빼 드립니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "저희 요리의 재료는 {} 국내산을 사용합니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "오늘 예약 고객님의 {} 가 창가 자리를 원하셨어요.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "해피아워에는 음료가 {} 할인됩니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "리뷰를 남기시면 다음 방문 때 {} 할인해 드립니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "혹시 생일 고객 할인은 {} 인가요?", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "이번 달 재방문 손님 비율이 {} 로 늘었습니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "코스 요리는 예약금으로 {} 를 먼저 받습니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "평일 오후에는 전 메뉴 {} 할인이 적용됩니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "배달 앱 수수료가 매출의 {} 를 차지합니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "그 와인은 알코올 도수가 {} 입니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "예약 취소 시 예약금의 {} 를 환불해 드려요.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "주방 위생 점검에서 {} 의 점수를 받았습니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "마감 직전에는 빵을 {} 할인해서 판매합니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "지역 주민 할인은 {} 로 운영하고 있어요.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "손님 만족도 조사에서 {} 가 맛에 만족했습니다.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "고객님의 보험료는 다음 달부터 {} 인상됩니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "무사고 운전자는 보험료를 {} 할인받습니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "실손보험 자기부담금은 진료비의 {} 입니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "해지 환급률은 현재 {} 로 확인됩니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "해당 상품의 보장 비율은 {} 입니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "갱신 시 보험료가 최대 {} 상승할 수 있습니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "자동이체 신청하시면 {} 할인이 적용돼요.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "혹시 보험금 지급률이 {} 인가요?", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "사고 과실 비율은 {} 로 산정되었습니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "다자녀 가정은 {} 할인 특약을 받으실 수 있습니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "납입 기간 중 해지하시면 원금의 {} 정도를 돌려받습니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "공시이율은 {} 로 적용되고 있습니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "블랙박스 장착 차량은 {} 추가 할인됩니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "청구하신 금액의 {} 가 지급 승인되었습니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "올해 손해율은 {} 를 기록했습니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "온라인 가입 고객님께는 {} 저렴하게 안내해 드립니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "보장 범위를 줄이시면 보험료가 {} 내려갑니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "주행거리 특약으로 {} 환급을 받으실 수 있어요.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "계약자 대출 이자율은 {} 입니다.", "domain": "insurance", "author": "percent_2"}
+{"lang": "ko", "class": "percent", "carrier": "치아보험은 가입 초기에 {} 정도만 보장됩니다.", "domain": "insurance", "author": "percent_2"}

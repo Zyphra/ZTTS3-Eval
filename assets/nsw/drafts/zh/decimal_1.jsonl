@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "decimal", "carrier": "这款药膏的酸碱值检测结果为{}，属于正常范围。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问您上次在家测得的血糖读数是{}吗？", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "药师提醒您，本次处方的剂量系数调整为{}。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您的会员积分折算比例目前是{}，可在收银台使用。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "体检报告上的肌酐指标显示为{}，请咨询医生。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请把血压计屏幕上显示的{}告诉药师。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "本药品有效成分的含量标示值为{}，请核对包装。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "系统显示您的用药依从性评分为{}。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "{}是您这次测出的糖化血红蛋白数值，请妥善保存。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "麻烦您确认，儿童用量换算系数是不是{}？", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "药房的顾客满意度评分本月达到了{}。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "电子秤称出的药材读数为{}，请您核对。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问处方上写的浓度数值是{}还是别的？", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "医保报销后的自付比例系数为{}。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "根据化验单，您的尿酸检测值是{}，偏高。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "药师建议将胰岛素剂量系数设为{}。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请在登记表上填写您的体重指数{}。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "这批药品抽检的含水率读数为{}，符合标准。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您能告诉我昨晚测量的血氧数值吗，是不是{}？", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "屏幕上显示的胆固醇读数为{}，请收好单据。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您的包裹称重结果为{}，请核对运费。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问快递单上填写的包裹体积系数是{}吗？", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "系统显示派送员的服务评分为{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "本次运费按{}的折扣系数计算。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您寄件的重量读数是{}，超出部分需补差价。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "快递柜显示的包裹重量为{}，请确认无误。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "我们的客户评价平均分目前是{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "{}是您这件包裹的计费重量，请知悉。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "麻烦您核实，地磅读数是否为{}？", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "配送站今天的准时率指标为{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问您的包裹实际称重是{}还是更轻？", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "物流系统记录的燃油附加系数为{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "本月您的寄件折扣系数已调整为{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "包裹超重后，计费系数将变为{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您收到的包裹在签收时复称结果为{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请留意，此次运单的保价费率系数是{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "客服记录显示您申报的货物重量为{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您对本次配送的打分是{}，感谢您的反馈！", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "能否告诉我秤上显示的读数，是{}吗？", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "仓库复核后，该件货物的体积重量为{}。", "domain": "parcel delivery", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "根据您的驾驶记录，续保系数调整为{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问您的保单无赔款优待系数是{}吗？", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "本次理赔的赔付比例系数为{}，请您确认。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "系统评估您的健康风险评分为{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您的车辆出险系数目前是{}，明年保费会变化。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "{}是这份保单的费率调整系数，请仔细阅读。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "核保员确认，您的体重指数为{}，符合投保条件。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "麻烦您核对，合同中写的浮动系数是不是{}？", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您的信用评分系数已更新为{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "理赔顾问说，您的伤残评定系数为{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请在申请表上如实填写体检报告中的血糖值，例如{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "根据精算结果，该险种的风险系数定为{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "今年您的家财险费率系数将下调至{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问报告里的肝功能指标是{}吗？", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "保险公司收到的服务满意度评分是{}，感谢支持！", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您的驾驶行为评分为{}，可享受相应优惠。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请注意，续保时的地区调整系数为{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "我们核对后发现，您申报的年龄系数应为{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "合同附件里写明的分红系数为{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您好，您的保单现金价值系数目前是{}。", "domain": "insurance", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您家电表本月的读数增长了{}，请核对账单。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问燃气表上的最新读数是{}吗？", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "本季度的阶梯电价系数调整为{}。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "抄表员记录的水表读数为{}，如有疑问请来电。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "{}是您家本月的用电功率因数，请知悉。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "系统显示您的缴费信用评分为{}。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "麻烦您看看暖气表，读数是不是{}？", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您家的燃气用量本期为{}，比上期略多。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "根据检测，自来水的酸碱值为{}，符合标准。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请把智能电表上显示的{}报给客服人员。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "本小区的供暖费分摊系数为{}。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您的峰谷电价折算系数目前是{}。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "水质检测报告中的浊度数值为{}，请放心使用。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问您家里电压表测出的数值是{}吗？", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "系统提示，您本期的用水量为{}，偏高。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "抄表时我们发现读数停在{}，请检查表具。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您好，本月电费的调价系数为{}。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "客服核实后，燃气热值系数确认为{}。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请留意，您家水表的误差测试结果为{}。", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您对本次上门维修的评分是{}，谢谢！", "domain": "utilities", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "这家酒店的住客评分为{}，评价很不错。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问您看中的民宿评分是{}吗？", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "本次机票的退改手续费系数为{}。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "系统显示该航班的准点评分为{}。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "{}是这家餐厅在平台上的综合评分。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您的行李称重结果为{}，未超出限额。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "麻烦您确认，这间客房的评分是不是{}？", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "根据会员等级，您的积分累计系数为{}。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "今天的汇率是{}，请您留意换汇时间。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "该线路的游客满意度评分达到了{}！", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问您托运行李的称重读数是{}吗？", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "这趟旅行团的综合评分目前是{}。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "酒店前台告诉我，房间的评分为{}。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您选择的租车公司服务评分是{}。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "该景区门票的折扣系数为{}，请提前预订。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "旅客反馈的平均分为{}，大家都很满意。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您的里程兑换比例系数调整为{}。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "请问这款旅游保险的费率系数是{}吗？", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "我们查到这家旅馆的卫生评分为{}。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "zh", "class": "decimal", "carrier": "您预订的邮轮舱位评分是{}，值得推荐。", "domain": "travel booking", "author": "decimal_1"}

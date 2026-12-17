@@ -1,0 +1,100 @@
+{"lang": "en", "class": "date", "carrier": "Your next checkup with Doctor Patel is booked for {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Could you come in on {} for your blood test?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The clinic has an opening on {} in the late afternoon.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "On {}, please arrive early to fill out the intake forms.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your vaccination record shows the last dose was given on {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Is {} still a good date for your physical therapy session?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We need to reschedule your dental cleaning from {} to a later date.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Please fast the night before your appointment on {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The specialist confirmed your consultation on {} at the north clinic.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your referral expires on {}, so book soon.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "According to our records, you were last seen here on {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Can we move your follow-up visit to {} instead?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your lab results from {} are now available in the patient portal.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Remember to bring your insurance card on {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The surgeon has reserved {} for your procedure.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We sent a reminder text about your visit on {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your prescription renewal is due on {}, so call ahead.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Did you receive the letter confirming {} for your eye exam?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The pediatrician can see your son on {} if that works.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Please cancel at least a day ahead if {} no longer suits you.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We have a table for your party on {} by the window.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your reservation is confirmed for {} in the garden room.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Could we book the private dining room for {}?", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The new tasting menu launches on {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Our kitchen will be closed on {} for renovations.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Is {} available for a birthday dinner with friends?", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The chef is hosting a wine pairing evening on {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Please confirm your booking for {} by replying to this message.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your catering order is scheduled for delivery on {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "On {}, we will serve brunch until the afternoon.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The gift card you bought on {} is still valid.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We noted a seafood allergy for your visit on {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Would you like to move your reservation to {} instead?", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The holiday buffet will run through {} this season.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your deposit secures the terrace for {} only.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Guests booked for {} will receive a complimentary dessert.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The receipt shows your dinner was paid on {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Sorry, we are fully booked on {}, but the following evening is open.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Our cooking class begins on {} and runs for several weeks.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Tell the host your name and that you reserved for {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your policy renews automatically on {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The accident happened on {}, according to your claim form.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Coverage for your new car begins on {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Please submit the repair estimates before {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your home policy lapsed on {} because of a missed payment.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Can you confirm the loss occurred on {}?", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The adjuster will inspect the damage on {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your travel insurance is valid until {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We received your claim on {} and are reviewing it now.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The premium increase takes effect on {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Is {} the date your previous insurer ended coverage?", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your dental plan resets its annual limit on {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "A grace period ends on {}, after which the policy is cancelled.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The payout was approved on {} and should arrive soon.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Please update your beneficiary details before {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Our records list {} as the start of your disability leave.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Was the theft reported to police on {}?", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Open enrollment closes on {}, so choose your plan now.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your pet insurance waiting period ends on {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We backdated your coverage to {} as requested.", "domain": "insurance", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your electricity bill is due on {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "A technician will install your new meter on {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Water service in your area will be interrupted on {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The last meter reading was taken on {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Could you confirm that you are moving out on {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your gas service will be connected on {} at the new address.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We received your payment on {}, thank you.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Please read your meter yourself before {} and send us the figure.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The new rates for heating apply from {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your internet installation is booked for {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Was your power restored on {} after the storm?", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The late fee will be added if we do not hear from you by {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Planned maintenance on {} could cause brief outages.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your account was opened on {} under your name.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We will disconnect the old line on {} unless you object.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your budget billing plan starts on {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Has the leak been fixed since {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The sewer inspection is scheduled for {}, so please be home.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your autopay will begin with the bill issued on {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The outage report filed on {} has been resolved.", "domain": "utilities", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your savings account was opened on {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The transfer will be processed on {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your card expires on {}, and a replacement is on its way.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Can you confirm the purchase made on {}?", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your loan repayment is due on {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The bank will be closed on {} for the holiday.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We flagged a suspicious withdrawal on {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your mortgage rate is fixed until {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The cheque you deposited on {} has cleared.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Please visit the branch before {} to sign the documents.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your statement covers all activity up to {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Did you authorize the payment that went out on {}?", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The certificate of deposit matures on {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your new account number becomes active on {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "We updated your address on {} as you asked.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The overdraft fee charged on {} has been refunded.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Your standing order will stop after {}.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Is {} the date you lost your debit card?", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "The dispute you filed on {} is still under review.", "domain": "banking", "author": "date_1"}
+{"lang": "en", "class": "date", "carrier": "Our records show your last login was on {}.", "domain": "banking", "author": "date_1"}

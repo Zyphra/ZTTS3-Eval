@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "time", "carrier": "您的复诊已安排在明天{}，请提前到达。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问{}这个号源还可以预约吗？", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "医生下午{}开始接诊，请在候诊区等候。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您预约的牙科检查定在后天上午{}。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "抽血窗口每天早上{}开放，请空腹前来。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "{}以后挂号处不再受理当天的普通号。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "能把我的体检改到下周末早上{}吗？", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请于{}之前到三楼服务台办理报到手续。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "眼科门诊今天{}停诊，请您改约其他日期。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的核酸采样预约成功，采样时段从{}开始。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "护士提醒您，明早{}前不要进食和饮水。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "专家号会在{}放出，请提前登录小程序。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您好，请确认您的就诊安排是后天{}，对吗？", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "儿科急诊夜间从{}起由值班医生接诊。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "如需取消预约，请在{}前致电门诊办公室。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的康复理疗安排在每天傍晚{}，请穿宽松衣物。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "检查报告预计今天{}可以在自助机上打印。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "麻烦帮我查查明天下午{}还有没有空位。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "疫苗接种室中午休息，下午{}重新开放。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的心理咨询会谈已改到下周{}，请留意短信。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您预订的包间已为您保留到今晚{}。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问明天中午{}还有靠窗的位置吗？", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "本店厨房在{}停止接单，请尽早点餐。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "我们想把晚餐预订改到{}，可以吗？", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "外卖骑手预计在{}送达，请保持电话畅通。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "早茶供应到上午{}，之后开始午市菜单。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的取餐码已生成，请在{}后到前台领取。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "周末自助晚餐从{}开始，请凭预订短信入场。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "抱歉，今天{}之前的座位都已经订满了。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "生日蛋糕会在{}送到您的餐桌。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问贵店周日{}营业吗？", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您排队的号码大约在{}叫到，请留意广播。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "欢乐时段到{}结束，饮品享受优惠价格。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "我们为您安排了{}的第二轮入座。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "如果您晚于{}到店，座位将不再保留。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "厨师长的品鉴菜单每晚{}开席，名额有限。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "可以帮我把订单的配送时间设在{}吗？", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "本店午市在{}暂停营业，晚市照常开放。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您好，您的团餐将在{}准备完毕，请安排人员取货。", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问您希望{}到店，还是稍晚一些？", "domain": "restaurant", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "理赔专员会在明天{}给您回电。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的保单将于今晚{}正式生效。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请在{}前把事故照片上传到理赔系统。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "客服热线周末只开放到{}，请合理安排来电。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "查勘员预计{}到达现场，请保持车辆原位。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问续保的截止时刻是不是今晚{}？", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "我们已为您预约了{}的视频面签。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "系统将在{}自动扣除本期保费。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的车险报案记录显示出险时刻为{}。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "线上投保通道每天{}暂停维护。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "可以把理赔面谈安排在下周早上{}吗？", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "根据监控记录，事故发生在当天{}左右。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的健康告知需要在{}之前提交完毕。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问您的航班原定{}起飞，对吗？", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "定损中心周末营业到{}，请尽早前往。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "保险顾问约您明天{}在营业厅见面。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您提交的材料已于{}审核通过。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "如遇紧急情况，可在{}以后拨打夜间救援热线。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "本次延误赔付以实际起飞{}为准，请保留登机牌。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请确认您希望我们在{}联系您。", "domain": "insurance", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的处方药已备好，请在今天{}前取走。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "本药房夜间窗口从{}起开始服务。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问周日{}药房还开门吗？", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "医生建议您每晚{}服用这种药。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "配送员会在{}把药品送到您家门口。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "药师咨询服务今天下午{}暂停。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请您在早上{}测量血压并做好记录。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "可以帮我把取药提醒设在{}吗？", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您线上订购的药品预计{}到达自提柜。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "慢病续方需要在{}之前提交申请。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "这款眼药水请在睡前{}左右使用。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "疫苗冷链药品只在上午{}到货，请准时领取。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "药房午休结束后，{}恢复正常营业。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问我在{}吃了感冒药，现在能喝咖啡吗？", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的胰岛素补货通知将在{}发送。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "会员日的折扣活动截至今晚{}。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "药师会在{}给您打电话说明用药注意事项。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "抗生素要按时服用，下次请在{}服药。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您好，自助售药机{}以后暂停补货。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请记得在{}之前把过期药品送回回收箱。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "系统维护将于今晚{}开始，请提前保存数据。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的宽带安装师傅预计{}上门。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问话费账单是在{}自动扣款吗？", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "营业厅周末的营业时段到{}结束。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的新号码将在{}完成激活。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "夜间流量优惠从{}起计算。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "装维人员已改约到明天{}，请家中留人。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "可以把我的回访电话安排在{}吗？", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "本次网络故障已于{}修复，感谢您的耐心。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "套餐变更将在今晚{}后生效。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "客服热线人工服务每天{}停止受理。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您的手机快递预计{}送达，请注意查收。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请在{}之前完成实名认证，否则号码将被暂停。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "光纤升级施工安排在本周晚上{}进行。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "请问{}以后办理携号转网还来得及吗？", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "国际漫游服务将从当地{}开通。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "直播活动于今晚{}开始，会员可免流量观看。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "系统显示您最近的通话结束于{}。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "抱歉，您预约的{}号段已满，请重新选择。", "domain": "telecom", "author": "time_2"}
+{"lang": "zh", "class": "time", "carrier": "您好，我们的技术顾问会在{}与您联系。", "domain": "telecom", "author": "time_2"}

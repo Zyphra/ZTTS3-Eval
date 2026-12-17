@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "decimal", "carrier": "고객님의 이번 위험 등급 지수는 {} 입니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "보험료 산정에 반영된 할증 계수는 {} 로 확인됩니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "심사 결과 산출된 손해율 지표는 {} 입니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 계약의 보정 계수가 {} 로 적용되었나요?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "갱신 시 적용될 조정 지수는 {} 입니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "상담원이 알려드린 환급 비율 지표는 {} 이었습니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "사고 이력 반영 후 등급 점검 수치가 {} 로 바뀌었습니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "보장 분석 리포트의 종합 지수는 {} 로 나왔습니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "운전 습관 평가 지표는 {} 로 기록되어 있습니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "청구 심사에 사용된 기준 계수를 {} 로 다시 확인해 주세요.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "건강 체크 결과 산출된 위험 지수는 {} 입니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님의 할인 적용 계수는 {} 로 유지됩니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 분기 평균 손해율 지표가 {} 로 집계되었어요.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "약관에 따른 보험금 산정 계수는 {} 입니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "재심사 후 조정된 지수가 {} 로 맞나요?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "가입 설계서에 적힌 예정 이율 지표는 {} 입니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "상품 비교표에서 해당 계약의 효율 지수는 {} 로 표시됩니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "계약자 신용 평가 지표가 {} 로 확인되었습니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "현재 적용 중인 갱신 조정 계수는 {} 입니다.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "담당자에게 보정 지수 {} 가 맞는지 문의해 주세요.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "처방전에 적힌 투약 기준 수치는 {} 입니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 검사에서 측정된 혈중 농도 수치는 {} 로 나왔습니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "약사님이 기록하신 복용 지표는 {} 입니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "조제 기록에 남은 농도 계수가 {} 로 맞나요?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "환자분의 신장 기능 지표는 {} 로 확인됩니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "용량 계산에 사용된 체표면적 값은 {} 입니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "약물 상호작용 위험 지수는 {} 로 평가되었습니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "처방 시스템에 입력된 보정 계수는 {} 입니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "지난번 측정한 간 수치는 {} 로 기록되어 있어요.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "복약 지도서에 표시된 기준 값은 {} 입니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "해당 제품의 성분 함량 지표는 {} 로 표기되어 있습니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "혈당 측정기에 마지막으로 찍힌 수치가 {} 였나요?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "약국 기록상 환자분의 체질량 지수는 {} 입니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "조제 전에 확인한 농도 지표가 {} 로 나왔어요.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "의사 선생님이 정한 목표 수치는 {} 입니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 달 복약 순응도 지수는 {} 로 집계되었습니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "처방 변경 후 혈중 농도가 {} 로 내려갔습니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "약사에게 기준 수치 {} 를 꼭 알려 주세요.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "전산에 등록된 환자 보정 지표는 {} 입니다.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 검사의 염증 수치가 {} 로 확인되었나요?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 달 계량기 검침 값은 {} 로 기록되었습니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님 댁의 전력 사용 지수는 {} 입니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "요금 산정에 적용된 연료비 조정 계수는 {} 입니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "지난달 수도 사용량 지표가 {} 로 나왔나요?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "가스 검침기에 표시된 현재 값은 {} 입니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "에너지 효율 평가 지수는 {} 로 확인됩니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 고지서의 열량 환산 계수는 {} 입니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "현장 점검 때 측정된 수치는 {} 였습니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "검침원이 입력한 계량 값을 {} 로 정정해 주세요.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "평균 대비 사용 비율 지표가 {} 로 집계되었습니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "전기 요금 누진 조정 계수는 {} 로 적용됩니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 기간 난방 사용 지수는 {} 입니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "스마트 계량기에 남은 마지막 수치가 {} 맞습니까?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "수질 검사 결과 탁도 수치는 {} 로 나왔습니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "고객센터에서 안내한 보정 계수는 {} 입니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "자가 검침으로 등록하신 값은 {} 입니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "지역 평균 사용 지표는 {} 로 공지되었습니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 달 역률 측정 값이 {} 로 확인되었어요.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "요금표에 적힌 기준 단가 계수는 {} 입니다.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "계량기 교체 전 마지막 기록이 {} 였나요?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "오늘 고시된 기준 환율은 {} 입니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님의 신용 평가 지표는 {} 로 확인됩니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 대출에 적용된 가산 금리 지표는 {} 입니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "현재 펀드 기준가는 {} 로 고시되었습니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "매매 기준율이 {} 로 바뀌었나요?", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "지난주 종합 주가 지수는 {} 로 마감했습니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "부채 상환 비율 지표가 {} 로 계산되었습니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "문의하신 상품의 위험 조정 수익 지표는 {} 입니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "환전 신청 시 적용된 환율은 {} 였습니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "담보 인정 비율 지표는 {} 로 산정되었습니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님 계좌의 평균 잔고 지수가 {} 로 집계되었어요.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "오늘 오후 기준 채권 수익률 지표는 {} 입니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "대출 심사에 쓰인 소득 대비 부채 지수는 {} 입니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "상담 창구에서 안내한 우대 계수는 {} 로 맞나요?", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "외화 예금의 적용 환율을 {} 로 다시 확인해 주세요.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 분기 예대율 지표는 {} 로 공시되었습니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "투자 성향 분석 결과 위험 지수는 {} 입니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "마감 직전 고시된 환율이 {} 였습니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "신탁 상품의 현재 평가 지수는 {} 입니다.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "자기자본 비율 지표가 {} 로 발표되었나요?", "domain": "banking", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "지난 진료 때 측정된 체질량 지수는 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "오늘 검사에서 나온 체온 기록은 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "선생님이 말씀하신 시력 측정 값은 {} 였어요.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "예약 전에 확인한 혈액 검사 수치는 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 검진의 골밀도 지수가 {} 로 나왔나요?", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "진료 기록에 남은 갑상선 수치는 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "재검 대상이 된 콜레스테롤 지표는 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "접수 시 측정한 체중 기록이 {} 로 맞습니까?", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "다음 예약 전까지 목표 수치를 {} 로 유지해 주세요.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "검진 결과지의 당화혈색소 수치는 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "오늘 측정한 폐 기능 지표는 {} 로 확인됩니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "재활 평가 지수가 {} 로 개선되었습니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "초음파 검사에서 측정된 값은 {} 였습니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "간호사님이 기록한 산소 포화도 지표는 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 내원 시 염증 지수가 {} 로 내려갔어요.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "진료 예약 시스템에 등록된 측정 값은 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "주치의가 확인한 신장 기능 수치는 {} 입니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "지난 검사와 비교한 변화 지수는 {} 로 계산되었습니다.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "예약 확인 문자에 적힌 검사 수치가 {} 맞나요?", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ko", "class": "decimal", "carrier": "다음 진료 때 수치 {} 를 다시 확인하겠습니다.", "domain": "clinic appointments", "author": "decimal_1"}

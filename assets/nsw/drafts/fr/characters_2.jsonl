@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "characters", "carrier": "Votre ordonnance est enregistrée sous la référence {} dans notre officine.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous me confirmer le code {} inscrit sur la boîte du médicament ?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le lot concerné par le rappel porte le code {} sur son emballage.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Indiquez la référence {} au pharmacien lors du retrait de votre commande.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre préparation magistrale sera prête sous le code {} demain matin.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code de retrait {} vous permet de récupérer vos médicaments au comptoir.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Merci de saisir le code {} sur la borne de retrait de la pharmacie.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le produit référencé {} est actuellement en rupture chez notre grossiste.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre dossier patient correspond bien à l'identifiant {} ?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Notez le code {} pour suivre votre commande de lunettes de lecture.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "La notice indique le lot {} pour ce sirop contre la toux.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Présentez le code {} à l'accueil pour obtenir votre traitement réservé.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Avez-vous bien reçu le message contenant le code {} de votre pharmacie ?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le pharmacien a vérifié la référence {} avant de délivrer le traitement.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre demande de remboursement est suivie sous le dossier {} actuellement.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} figure sur votre carte de fidélité de la pharmacie.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Veuillez rappeler la référence {} si le médicament ne convient pas.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Ce dispositif médical porte le code produit {} sur l'étiquette.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Gardez précieusement le code {} jusqu'au retrait de votre commande.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le livreur de la pharmacie demandera le code {} à la porte.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre compteur électrique est identifié par le code {} sur la facture.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Merci de communiquer le point de livraison {} à votre nouveau fournisseur.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le contrat d'eau est enregistré sous la référence {} chez nous.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous lire le code {} inscrit sur votre compteur de gaz ?", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre demande d'intervention porte la référence {} pour le technicien.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le technicien vous donnera le code {} pour valider son passage.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Indiquez la référence client {} pour toute réclamation sur votre facture.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre espace en ligne s'active avec le code {} reçu par courrier.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "La coupure programmée dans votre quartier porte la référence {} actuellement.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Saisissez le code {} pour transmettre votre relevé de compteur.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Notre service enregistre la référence {} pour votre déménagement.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} confirme votre demande de mise en service du gaz.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre échéancier de paiement est suivi sous le dossier {} désormais.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Avez-vous noté la référence {} donnée par le conseiller ?", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le prélèvement automatique est rattaché au mandat {} dans nos fichiers.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Rappelez le code {} si la panne persiste chez vous ce soir.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le badge d'accès au local technique porte le code {} au dos.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Merci de mentionner le dossier {} dans votre courrier de résiliation.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre chaudière est enregistrée sous l'identifiant {} chez le fabricant.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} sert à suivre le raccordement de votre maison.", "domain": "utilities", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre commande est suivie sous la référence {} sur notre site.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Présentez le code {} en caisse pour obtenir votre remise.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code promotionnel {} est valable jusqu'à dimanche soir.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous me donner la référence {} de l'article recherché ?", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le bon d'échange porte le code {} en bas du ticket.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Saisissez le code {} au moment de valider votre panier.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre retour est enregistré sous le dossier {} dans notre système.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Cet article porte la référence {} sur son étiquette.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} vous permet de retirer votre colis au magasin.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Merci de noter la référence {} pour votre carte cadeau.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Avez-vous essayé le code {} sur la page de paiement ?", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "La vendeuse a réservé le modèle sous la référence {} pour vous.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre carte de fidélité est associée à l'identifiant {} chez nous.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le casier de retrait s'ouvre avec le code {} reçu par message.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Indiquez le code {} au service client pour suivre votre échange.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le canapé commandé porte la référence {} chez le fabricant.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Notre entrepôt a expédié le colis {} ce matin.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} donne droit à la livraison offerte ce week-end.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Vérifiez que la référence {} correspond bien à votre taille.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre devis pour la cuisine équipée porte le numéro {} désormais.", "domain": "retail", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre code de déblocage est {} pour cette carte SIM.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Saisissez le code {} pour activer votre nouvelle ligne mobile.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le routeur porte la clé de sécurité {} sous son boîtier.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre identifiant de connexion est {} pour l'espace client.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous lire la référence {} affichée sur votre box ?", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le ticket d'incident {} a été transmis à nos techniciens.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre demande de portabilité porte le code {} chez l'opérateur.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le mot de passe provisoire {} expire dans la journée.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Notez le code {} pour suivre l'installation de la fibre.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le réseau sans fil s'appelle {} sur votre écran.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Merci de rappeler la référence {} lors de votre prochain appel.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre forfait est rattaché au contrat {} dans notre base.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le colis contenant votre téléphone porte le code {} sur l'étiquette.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code d'activation {} vous a été envoyé par courriel.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Avez-vous reçu le code {} pour confirmer le changement d'offre ?", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "La carte SIM de remplacement porte la référence {} au verso.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Notre technicien confirme le rendez-vous sous le dossier {} demain.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Entrez le code {} sur la télécommande pour débloquer la chaîne.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre réclamation sur la facture mobile porte la référence {} désormais.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le décodeur affiche le message {} depuis ce matin.", "domain": "telecom", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre virement est enregistré sous la référence {} dans notre système.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Saisissez le code {} pour valider le paiement en ligne.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre identifiant bancaire pour l'application est {} désormais.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous confirmer le code {} reçu par message ?", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le dossier de prêt immobilier porte la référence {} chez nous.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Notez le code {} pour suivre votre demande de chéquier.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre opposition sur la carte est enregistrée sous le dossier {} aujourd'hui.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code BIC {} figure sur votre relevé d'identité bancaire.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Merci d'indiquer la référence {} dans le libellé du virement.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le conseiller vous a transmis le code {} pour signer le contrat.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre coffre est associé à l'identifiant {} dans notre agence.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Avez-vous bien saisi la référence {} pour ce bénéficiaire ?", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "La demande de crédit est suivie sous le code {} actuellement.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} permet de débloquer votre accès à la banque en ligne.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre réclamation sur ce prélèvement porte la référence {} désormais.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Indiquez le code {} au guichet pour retirer votre nouvelle carte.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le mandat de prélèvement {} a bien été révoqué ce matin.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Votre clé de sécurité provisoire est {} pour cette connexion.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Rappelez la référence {} si la transaction reste bloquée.", "domain": "banking", "author": "characters_2"}
+{"lang": "fr", "class": "characters", "carrier": "Le contrat d'assurance emprunteur porte le code {} chez notre partenaire.", "domain": "banking", "author": "characters_2"}

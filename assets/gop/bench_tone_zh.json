@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-12",
+ "rule": {
+  "written": "2026-12-12, before any validation number",
+  "task": "forced choice between a syllable's true tone and a foil tone, per tone pair, half of the syllables of each tone, at most 2 per speaker; pooled with the pair mix of the set's tone-only pairs",
+  "read_speech": "FLEURS-R zh prompts (data/clean/zh): 2.5th percentile of the pooled accuracy, bootstrap over utterances, >= 0.85",
+  "in_the_wild": "held-out Emilia batches and VoxBlink2: 2.5th percentile, bootstrap over speakers, >= 0.80",
+  "structural_na": "share of labelled FLEURS-R syllables with no pitch window <= 0.03",
+  "per_pair": "a tone pair is graded only if its own FLEURS-R 2.5th percentile is >= 0.80",
+  "control": "reported, nothing tuned on it: on the control's test characters (sorted, odd index) the catch rate of a forced wrong tone minus live EXC's, paired bootstrap over characters, 2.5th percentile > 0",
+  "read_bar": 0.85,
+  "wild_bar": 0.8,
+  "na_bar": 0.03,
+  "pair_bar": 0.8
+ },
+ "model_sha256": "cb3ef958229bbf0038fa215f20995a5baab7c08a4d9c3d29f75584adb454dc2d",
+ "model": {
+  "date": "2026-12-12",
+  "variant": "cnn32",
+  "neighbours": true,
+  "dev_grid": {
+   "cnn32": {
+    "pooled": 0.8929,
+    "acc5": 0.7236
+   },
+   "cnn32_no_neighbours": {
+    "pooled": 0.8778,
+    "acc5": 0.6776
+   },
+   "cnn16": {
+    "pooled": 0.8872,
+    "acc5": 0.7026
+   }
+  },
+  "n_train_windows": 485970,
+  "tones": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "pair_mix": {
+   "1-2": 0.0661,
+   "1-3": 0.1256,
+   "1-4": 0.4207,
+   "1-5": 0.0639,
+   "2-3": 0.0639,
+   "2-4": 0.0991,
+   "3-4": 0.1278,
+   "3-5": 0.033
+  }
+ },
+ "pair_mix": {
+  "1-2": 0.0661,
+  "1-3": 0.1256,
+  "1-4": 0.4207,
+  "1-5": 0.0639,
+  "2-3": 0.0639,
+  "2-4": 0.0991,
+  "3-4": 0.1278,
+  "3-5": 0.033
+ },
+ "read": {
+  "pooled": [
+   0.8709,
+   0.8633,
+   0.8783
+  ],
+  "n_syllables": 31920,
+  "n_clusters": 2089,
+  "acc5": 0.663,
+  "by_pair": {
+   "1-2": {
+    "acc": 0.8705,
+    "n": 2000,
+    "ci": [
+     0.856,
+     0.885
+    ]
+   },
+   "1-3": {
+    "acc": 0.92,
+    "n": 2000,
+    "ci": [
+     0.9078,
+     0.9325
+    ]
+   },
+   "1-4": {
+    "acc": 0.8825,
+    "n": 2000,
+    "ci": [
+     0.8681,
+     0.8962
+    ]
+   },
+   "1-5": {
+    "acc": 0.848,
+    "n": 2000,
+    "ci": [
+     0.8331,
+     0.8631
+    ]
+   },
+   "2-3": {
+    "acc": 0.796,
+    "n": 2000,
+    "ci": [
+     0.7787,
+     0.8135
+    ]
+   },
+   "2-4": {
+    "acc": 0.8895,
+    "n": 2000,
+    "ci": [
+     0.8751,
+     0.9029
+    ]
+   },
+   "3-4": {
+    "acc": 0.851,
+    "n": 2000,
+    "ci": [
+     0.8347,
+     0.8663
+    ]
+   },
+   "3-5": {
+    "acc": 0.748,
+    "n": 2000,
+    "ci": [
+     0.7301,
+     0.7665
+    ]
+   }
+  },
+  "by_position": {
+   "phrase_final": 0.5649,
+   "medial": 0.6662
+  },
+  "by_corpus": {
+   "fleurs": 0.663
+  },
+  "by_recognition": {
+   "phones_peak_at_0.5_or_more": {
+    "n": 19988,
+    "acc5": 0.7035
+   },
+   "a_phone_peaks_lower": {
+    "n": 11932,
+    "acc5": 0.5953
+   }
+  }
+ },
+ "wild": {
+  "pooled": [
+   0.8589,
+   0.8496,
+   0.8672
+  ],
+  "n_syllables": 91106,
+  "n_clusters": 4988,
+  "acc5": 0.644,
+  "by_pair": {
+   "1-2": {
+    "acc": 0.877,
+    "n": 2000,
+    "ci": [
+     0.8614,
+     0.8912
+    ]
+   },
+   "1-3": {
+    "acc": 0.8915,
+    "n": 2000,
+    "ci": [
+     0.8778,
+     0.9055
+    ]
+   },
+   "1-4": {
+    "acc": 0.853,
+    "n": 2000,
+    "ci": [
+     0.8365,
+     0.8692
+    ]
+   },
+   "1-5": {
+    "acc": 0.862,
+    "n": 2000,
+    "ci": [
+     0.8465,
+     0.878
+    ]
+   },
+   "2-3": {
+    "acc": 0.777,
+    "n": 2000,
+    "ci": [
+     0.758,
+     0.7955
+    ]
+   },
+   "2-4": {
+    "acc": 0.8965,
+    "n": 2000,
+    "ci": [
+     0.8823,
+     0.9098
+    ]
+   },
+   "3-4": {
+    "acc": 0.862,
+    "n": 2000,
+    "ci": [
+     0.8471,
+     0.8778
+    ]
+   },
+   "3-5": {
+    "acc": 0.8,
+    "n": 2000,
+    "ci": [
+     0.7813,
+     0.8183
+    ]
+   }
+  },
+  "by_position": {
+   "phrase_final": 0.5597,
+   "medial": 0.6455
+  },
+  "by_corpus": {
+   "emilia": 0.6461,
+   "voxblink2": 0.5628
+  },
+  "by_recognition": {
+   "phones_peak_at_0.5_or_more": {
+    "n": 53592,
+    "acc5": 0.7092
+   },
+   "a_phone_peaks_lower": {
+    "n": 37514,
+    "acc5": 0.5507
+   }
+  }
+ },
+ "structural_na_read": 0.099,
+ "dropped": {
+  "dev:low_posterior": 28389,
+  "dev:span_long": 1342,
+  "dev:span_short": 18,
+  "dev:unvoiced": 2505,
+  "read:span_long": 532,
+  "read:span_short": 94,
+  "read:unvoiced": 2880,
+  "test:span_long": 4764,
+  "test:span_short": 305,
+  "test:unvoiced": 9345,
+  "train:low_posterior": 199553,
+  "train:span_long": 8580,
+  "train:span_short": 70,
+  "train:unvoiced": 18604
+ },
+ "graded_pairs": [
+  "1-2",
+  "1-3",
+  "1-4",
+  "1-5",
+  "2-4",
+  "3-4"
+ ],
+ "passed": false
+}

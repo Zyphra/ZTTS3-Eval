@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "measure", "carrier": "后厨请注意，这道菜的标准用量是{}。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "本店这份套餐的规格标注为{}，请您确认。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问您需要的分量大概是{}吗？", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "服务员，麻烦帮我核对一下，单子上写的是{}吗？", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "根据配方卡，这道工序需要准备{}。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "冷藏柜今天早上的读数是{}，已记录在案。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "外卖订单备注写着{}，请厨房按此出餐。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "今日到货的食材，称重结果为{}。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您预订的蛋糕规格是{}，取货时请再核对。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "酱料桶上贴的标签显示{}，请放回原处。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请帮我把汤底控制在{}左右，谢谢。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "厨师长说，这批牛排每份的标准是{}。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "吧台调饮的基酒用量规定为{}，请勿随意增减。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问这份打包的菜品净含量是{}吗？", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "采购单上的面粉订购量写的是{}，请仓库核实。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "烤箱预热设定为{}，请等提示音响起再放入。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "本周的剩余库存盘点结果为{}，请经理签字。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "宴会厅需要的饮用水总量是{}，请提前备好。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请记录一下，这箱海鲜的到店重量是{}。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "顾客反映饮品分量不足，标示应为{}，请复查。", "domain": "restaurant", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您家本月的用水读数为{}，请核对水表。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "抄表员记录的管道总长是{}，如有异议请致电客服。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问您申报的燃气表读数是{}吗？", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "本次维修需要更换的电缆总长为{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "检修报告显示，锅炉出水的读数达到了{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "根据系统记录，您家的热水器设定值为{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请把室内供暖设定在{}，以免管道冻裂。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "施工队本周铺设的管线总长为{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "工作人员已确认，您申请的接入距离为{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "停水期间，每户可领取的应急饮用水为{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您好，您上报的漏水量是{}，我们会尽快派人上门。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请留意，供暖季期间的室温标准为{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "小区化粪池清理后，测得的淤泥厚薄是{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "安装师傅说，从电表箱到您家需要布线{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问您家的地下管道埋深是{}吗？", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "系统提示，您家今天的用水量已超过{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "我们检测到您家的水压读数异常，当前为{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请在申请表中填写您需要的储水罐容量，例如{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "本次巡检记录的电线杆间距为{}，符合规范。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "维修单显示，更换的阀门重量约为{}。", "domain": "utilities", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "理赔材料中填写的货物重量为{}，请确认无误。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问事故发生时的车辆行驶距离是{}吗？", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "根据体检报告，您的体温记录为{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "投保单上登记的身高是{}，请核对是否正确。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您申报的行李重量为{}，超出部分需另行说明。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "保单附件中注明的房屋渗水量为{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "定损员现场测得的划痕全长是{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请您提供就诊当天的体温，例如{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "根据您的描述，受损管道的全长约为{}，对吗？", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "核保需要您的最新体重，系统里目前记录的是{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "理赔专员确认，事故车辆拖行距离为{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "本次健康险问卷中，您填写的每日饮酒量是{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问您在报案时提供的积水情况是{}吗？", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "资料里的冷链货物温控记录为{}，请补充证明。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您的宠物险申请中，宠物体重登记为{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "货运险条款规定，单件包裹的申报上限为{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请再确认一下，您住所距最近消防站的距离是{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "医院出具的证明上，出血量写的是{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "农业险核查时，测得的田间积水为{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "根据合同约定，免赔的行驶里程为{}。", "domain": "insurance", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您的包裹称重结果为{}，运费已自动计算。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问您要寄的箱子大约有{}吗？", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "快递员反馈，这件货物的实际重量是{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "根据运单信息，包裹的申报重量为{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "寄件前请注意，单件包裹的长度不得超过{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "冷链包裹运输途中记录的箱内读数为{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "配送站离您的收货地址大约{}，预计今天送达。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请在下单页面填写物品重量，比如{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "系统显示，您寄出的液体总容量为{}，需要额外包装。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "抱歉，您的包裹重量为{}，超出了自提柜的限制。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "本次派送路线全长{}，请耐心等待。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "仓库复核后，您的大件货物重量更正为{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请确认一下，退货商品的包装尺寸是{}吗？", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "寄送生鲜时，请保持箱内处于{}以下。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您好，我想查询的是那个重{}的包裹。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "骑手已出发，距离您还有{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "按照规定，空运的液体每瓶不能超过{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "快递柜大格口的限重为{}，请合理安排。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您的跨境包裹在海关复称的结果为{}。", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问能帮我把{}以内的文件寄到外地吗？", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您预订的航班免费托运行李限额为{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问酒店距离机场大约是{}吗？", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "根据天气预报，目的地明天的最高气温为{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "本次徒步路线的全程距离是{}，请做好准备。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "随身携带的液体，每瓶容量不得超过{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "景区索道全长{}，是园区内最受欢迎的项目。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请注意，租车套餐每天包含的行驶里程为{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您的托运行李称重为{}，需要补交超重费用。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "导游提醒大家，今天登山的海拔落差是{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "潜水体验项目要求最大下潜深度不超过{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问您需要的行李箱尺寸是{}吗？", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "从火车站到您入住的民宿，步行约{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "出发前请查看，邮轮停靠港口当天的气温约为{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "您预订的漂流项目全程为{}，请穿着防滑鞋。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "航空公司规定，手提行李的重量上限为{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "酒店泳池的水深标注为{}，儿童请在家长陪同下使用。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "旅行社确认，自驾路线当天需要行驶{}。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "请问雪场这条高级道的全长是{}吗？", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "机场到市中心的直线距离约为{}，打车比较方便。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "zh", "class": "measure", "carrier": "根据攻略，山顶观景台的气温通常只有{}。", "domain": "travel booking", "author": "measure_1"}

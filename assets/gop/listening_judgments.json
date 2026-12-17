@@ -1,0 +1,9 @@
+{
+  "_doc": "Human listening verdicts on the dashboard's listening cards, keyed by card id. Only what a listener actually said is recorded; a card without an entry has not been listened to. verdict is one of: exc_correct, ctc_correct, both_correct, both_wrong, unclear.",
+  "homograph_en_0083": {
+    "by": "benchmark owner",
+    "date": "2026-10-28",
+    "verdict": "exc_correct",
+    "note": "\"exc is correct for lead\" (text intends lead_nou /lɛd/; zonos2 and kokoro EXC heard lead_nou-vrb /liːd/ while the CTC forced choice said lead_nou)"
+  }
+}

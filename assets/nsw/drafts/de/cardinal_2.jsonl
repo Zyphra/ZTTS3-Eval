@@ -1,0 +1,100 @@
+{"lang": "de", "class": "cardinal", "carrier": "Unsere Praxis hat im letzten Jahr {} Termine vergeben.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Wussten Sie, dass bereits {} Patienten unsere Online-Terminbuchung genutzt haben?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihre Patientennummer lautet {}, bitte halten Sie diese beim Anruf bereit.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Laut Statistik wurden in unserem Klinikum {} Behandlungen durchgeführt.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte geben Sie bei der Anmeldung die Versichertennummer {} an.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "{} Menschen stehen derzeit auf der Warteliste für eine Untersuchung.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Können Sie bestätigen, dass Ihre Fallnummer {} ist?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Im Wartezimmer liegt die Zahl der Besuche dieses Quartals bei {} Personen.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unser Labor hat seit der Eröffnung {} Blutproben ausgewertet.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Notieren Sie sich bitte die Vorgangsnummer {} für Ihre Überweisung.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Klinik verzeichnet aktuell {} registrierte Patientenakten.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Haben Sie gewusst, dass hier jährlich {} Impfungen verabreicht werden?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bei Rückfragen nennen Sie bitte die Auftragsnummer {} am Empfang.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Insgesamt wurden {} Erinnerungen per Kurznachricht verschickt.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Terminbestätigung trägt die Kennzahl {} in der Betreffzeile.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unsere Ärztinnen haben bislang {} Videosprechstunden abgehalten.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte tragen Sie die Nummer {} in das Feld für die Patientenkennung ein.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Wie viele Einträge hat der Kalender? Es sind genau {} Stück.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Das Gesundheitszentrum hat {} Rezepte digital ausgestellt.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihre Akte wurde unter der Kennung {} im System gespeichert.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihre Sendungsnummer lautet {}, damit können Sie das Paket verfolgen.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Heute wurden in unserem Verteilzentrum {} Pakete sortiert.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte geben Sie die Abholnummer {} an der Packstation ein.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unsere Zusteller haben diesen Monat {} Sendungen ausgeliefert.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ist die Auftragsnummer {} auf Ihrem Lieferschein vermerkt?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Im Lager warten derzeit {} Pakete auf die Zustellung.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Kundennummer {} ist mit Ihrer Lieferadresse verknüpft.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Laut Bericht gingen im Vorjahr {} Retouren bei uns ein.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte nennen Sie unserem Kundenservice die Referenz {} am Telefon.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Wir haben bereits {} Benachrichtigungen über verspätete Lieferungen versendet.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unsere Fahrzeugflotte hat insgesamt {} Zustellungen erfolgreich abgeschlossen.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Würden Sie bitte die Paketnummer {} zur Sicherheit wiederholen?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Das Netzwerk umfasst inzwischen {} registrierte Empfänger.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Sammelsendung wurde unter der Nummer {} angelegt.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Seit dem Start der App wurden {} Pakete umgeleitet.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Tragen Sie bitte die Kennziffer {} im Formular zur Nachforschung ein.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Im Weihnachtsgeschäft bearbeiten wir täglich über {} Aufträge.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihr Paket hat die Lagerplatznummer {} erhalten.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bisher haben {} Kunden die Wunschzustellung aktiviert.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte bewahren Sie die Belegnummer {} bis zur Zustellung auf.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihr Zählerstand wurde mit {} erfasst.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte geben Sie die Zählernummer {} bei Ihrer Meldung an.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unser Netz versorgt inzwischen {} Haushalte in der Region.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Vertragsnummer {} finden Sie oben rechts auf Ihrer Rechnung.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Laut Ablesung beträgt der Verbrauch dieses Jahres {} Einheiten.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Haben Sie die Kundennummer {} schon in Ihr Kundenkonto eingetragen?", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Im Störungsfall wurden gestern {} Anschlüsse wiederhergestellt.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte notieren Sie den neuen Zählerstand {} auf der Ablesekarte.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Wir haben in diesem Winter {} Anfragen zur Abschlagszahlung bearbeitet.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Anlagennummer {} steht auf dem Typenschild Ihres Zählers.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unsere Stadtwerke betreuen aktuell {} Gewerbekunden.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Stimmt es, dass Ihr Zähler {} anzeigt?", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Messstelle mit der Kennung {} wird nächste Woche geprüft.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Seit Jahresbeginn haben {} Kunden auf Ökostrom umgestellt.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte bestätigen Sie den abgelesenen Wert {} per Rückmeldung.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Das Portal zählt mittlerweile {} aktive Nutzerkonten.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihre Abrechnung läuft unter der Belegnummer {} im Archiv.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bei der letzten Ablesung stand der Gaszähler auf {} Einheiten.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unser Kundencenter hat {} Umzugsmeldungen entgegengenommen.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Geben Sie bitte {} als Zählerstand im Online-Formular ein.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihre Versicherungsscheinnummer lautet {}, bitte geben Sie sie stets an.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Im vergangenen Jahr haben wir {} Schadensfälle reguliert.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte nennen Sie die Schadennummer {} bei jeder Rückfrage.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unsere Gesellschaft betreut derzeit {} Versicherte bundesweit.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ist die Policennummer {} auf Ihrem Schreiben korrekt angegeben?", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Laut Jahresbericht gingen {} Leistungsanträge bei uns ein.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Mitgliedsnummer {} ist Ihrer Krankenversicherung zugeordnet.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Tragen Sie bitte die Nummer {} in das Schadensformular ein.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Wir haben in diesem Quartal {} neue Verträge abgeschlossen.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihr Antrag wurde unter dem Aktenzeichen {} erfasst.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bei Unwettern gehen bei uns manchmal {} Meldungen an einem Tag ein.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Könnten Sie mir die Vertragsnummer {} noch einmal bestätigen?", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Insgesamt sind {} Fahrzeuge über unseren Flottentarif versichert.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte halten Sie die Kundennummer {} für das Gespräch bereit.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unsere Gutachter haben {} Besichtigungen vor Ort durchgeführt.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Leistungsabrechnung trägt die Referenz {} im Betreff.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bisher haben {} Kunden ihre Unterlagen digital eingereicht.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Notieren Sie bitte {} als Ihre persönliche Vorgangsnummer.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unser Bonusprogramm zählt mittlerweile {} Teilnehmer.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Haftpflichtpolice ist unter der Nummer {} hinterlegt.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihre Buchungsnummer lautet {}, bitte bewahren Sie diese gut auf.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Auf unserer Plattform wurden bereits {} Reisen gebucht.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte geben Sie die Reservierungsnummer {} beim Einchecken an.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unser Reisebüro hat diesen Sommer {} Gäste betreut.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ist die Kundennummer {} mit Ihrem Vielfliegerkonto verknüpft?", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Das Hotel verfügt über {} Bewertungen von Gästen.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Laut Statistik nutzten {} Reisende im letzten Jahr unseren Shuttle.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Notieren Sie sich bitte die Vorgangsnummer {} für Umbuchungen.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Fluggesellschaft beförderte im Vorjahr {} Passagiere.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Könnten Sie die Bestätigungsnummer {} bitte noch einmal vorlesen?", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bisher haben {} Kunden unseren Newsletter mit Reiseangeboten abonniert.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Tragen Sie die Nummer {} in das Feld für den Gutscheincode ein.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Unsere Bahnpartner haben {} Sitzplatzreservierungen bestätigt.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Ihr Mietwagen ist unter der Auftragsnummer {} reserviert.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Das Ferienportal listet aktuell {} Unterkünfte an der Küste.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Bitte nennen Sie am Schalter die Referenz {} für Ihre Gruppenreise.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Seit Saisonbeginn wurden {} Stornierungen kostenlos bearbeitet.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Die Kreuzfahrt ist unter der Buchungskennung {} gespeichert.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Im Treueprogramm haben Sie inzwischen {} Punkte gesammelt.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "de", "class": "cardinal", "carrier": "Wussten Sie, dass unser Flughafen jährlich {} Gäste begrüßt?", "domain": "travel booking", "author": "cardinal_2"}

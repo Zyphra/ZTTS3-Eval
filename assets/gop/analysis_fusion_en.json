@@ -1,0 +1,438 @@
+{
+  "note": "exploratory; variants chosen on dev/train, reported on test; nothing here changes a shipped grade",
+  "so762_phone": {
+    "bench": "speechocean762",
+    "dev": "train phones",
+    "variants": {
+      "gop_sa": {
+        "dev_auc": 0.7773,
+        "test_auc": 0.7925
+      },
+      "maxlogit": {
+        "dev_auc": 0.8122,
+        "test_auc": 0.8305
+      },
+      "pn_maxlogit": {
+        "dev_auc": 0.8305,
+        "test_auc": 0.8471
+      },
+      "gop_sf_sd": {
+        "dev_auc": 0.8014,
+        "test_auc": 0.8069
+      },
+      "gop_sf_sd_norm": {
+        "dev_auc": 0.8037,
+        "test_auc": 0.8108
+      },
+      "pp_af": {
+        "dev_auc": 0.7954,
+        "test_auc": 0.8003
+      },
+      "gop_sf_pc": {
+        "dev_auc": 0.7194,
+        "test_auc": 0.7372
+      },
+      "tokz(pn_maxlogit)": {
+        "dev_auc": 0.8233,
+        "test_auc": 0.8445
+      },
+      "tokz(maxlogit)": {
+        "dev_auc": 0.8128,
+        "test_auc": 0.8311
+      },
+      "tokz(gop_sf_sd_norm)": {
+        "dev_auc": 0.815,
+        "test_auc": 0.8261
+      },
+      "rank(pn)+rank(sf_sd_norm)": {
+        "dev_auc": 0.8325,
+        "test_auc": 0.8443
+      },
+      "rank(pn)+rank(pp_af)": {
+        "dev_auc": 0.8293,
+        "test_auc": 0.84
+      },
+      "tokz(pn)+tokz(sf_sd_norm)": {
+        "dev_auc": 0.8317,
+        "test_auc": 0.8481
+      },
+      "tokz(pn)+tokz(pp_af)": {
+        "dev_auc": 0.8252,
+        "test_auc": 0.8423
+      }
+    },
+    "chosen_on_dev": "rank(pn)+rank(sf_sd_norm)",
+    "chosen_vs_pn_maxlogit": {
+      "delta": -0.0028,
+      "ci": [
+        -0.0089,
+        0.0027
+      ],
+      "beats": false
+    },
+    "gop_sf_pc_vs_pn_maxlogit": {
+      "delta": -0.1099,
+      "ci": [
+        -0.1257,
+        -0.0941
+      ]
+    },
+    "n_test_units": 47369,
+    "n_test_pos": 1412
+  },
+  "inject_phone": {
+    "bench": "kokoro_inject",
+    "dev": "dev sentences",
+    "variants": {
+      "gop_sa": {
+        "dev_auc": 0.8229,
+        "test_auc": 0.8135
+      },
+      "maxlogit": {
+        "dev_auc": 0.8689,
+        "test_auc": 0.8668
+      },
+      "pn_maxlogit": {
+        "dev_auc": 0.8811,
+        "test_auc": 0.8733
+      },
+      "gop_sf_sd": {
+        "dev_auc": 0.8162,
+        "test_auc": 0.8002
+      },
+      "gop_sf_sd_norm": {
+        "dev_auc": 0.816,
+        "test_auc": 0.8015
+      },
+      "pp_af": {
+        "dev_auc": 0.8165,
+        "test_auc": 0.7971
+      },
+      "gop_sf_pc": {
+        "dev_auc": 0.8293,
+        "test_auc": 0.8043
+      },
+      "tokz(pn_maxlogit)": {
+        "dev_auc": 0.8867,
+        "test_auc": 0.8784
+      },
+      "tokz(maxlogit)": {
+        "dev_auc": 0.8874,
+        "test_auc": 0.8785
+      },
+      "tokz(gop_sf_sd_norm)": {
+        "dev_auc": 0.8152,
+        "test_auc": 0.7741
+      },
+      "rank(pn)+rank(sf_sd_norm)": {
+        "dev_auc": 0.8541,
+        "test_auc": 0.8431
+      },
+      "rank(pn)+rank(pp_af)": {
+        "dev_auc": 0.8547,
+        "test_auc": 0.8407
+      },
+      "tokz(pn)+tokz(sf_sd_norm)": {
+        "dev_auc": 0.8615,
+        "test_auc": 0.8428
+      },
+      "tokz(pn)+tokz(pp_af)": {
+        "dev_auc": 0.8816,
+        "test_auc": 0.8549
+      }
+    },
+    "chosen_on_dev": "tokz(maxlogit)",
+    "chosen_vs_pn_maxlogit": {
+      "delta": 0.0052,
+      "ci": [
+        -0.0085,
+        0.0189
+      ],
+      "beats": false
+    },
+    "gop_sf_pc_vs_pn_maxlogit": {
+      "delta": -0.069,
+      "ci": [
+        -0.0814,
+        -0.0567
+      ]
+    },
+    "n_test_units": 12642,
+    "n_test_pos": 358
+  },
+  "so762_word": {
+    "n": {
+      "n_train": 14854,
+      "n_test": 14968,
+      "n_test_pos": 1196
+    },
+    "methods": {
+      "exc": {
+        "pcc": 0.2788,
+        "pcc_ci": [
+          0.2657,
+          0.292
+        ],
+        "auc": 0.7861,
+        "auc_ci": [
+          0.775,
+          0.7972
+        ]
+      },
+      "pn_maxlogit": {
+        "pcc": 0.3114,
+        "pcc_ci": [
+          0.2861,
+          0.3364
+        ],
+        "auc": 0.7747,
+        "auc_ci": [
+          0.761,
+          0.7889
+        ]
+      },
+      "maxlogit": {
+        "pcc": 0.2806,
+        "pcc_ci": [
+          0.26,
+          0.3024
+        ],
+        "auc": 0.7638,
+        "auc_ci": [
+          0.7498,
+          0.7782
+        ]
+      },
+      "gop_sf_sd_norm": {
+        "pcc": 0.2545,
+        "pcc_ci": [
+          0.2349,
+          0.2739
+        ],
+        "auc": 0.7418,
+        "auc_ci": [
+          0.7272,
+          0.7568
+        ]
+      },
+      "pp_af": {
+        "pcc": 0.2702,
+        "pcc_ci": [
+          0.2493,
+          0.2902
+        ],
+        "auc": 0.7614,
+        "auc_ci": [
+          0.7474,
+          0.7757
+        ]
+      },
+      "gop_sf_pc": {
+        "pcc": 0.2228,
+        "pcc_ci": [
+          0.2066,
+          0.2392
+        ],
+        "auc": 0.7211,
+        "auc_ci": [
+          0.7076,
+          0.7356
+        ]
+      },
+      "z(exc)+z(pn)": {
+        "pcc": 0.3933,
+        "pcc_ci": [
+          0.3703,
+          0.4171
+        ],
+        "auc": 0.8362,
+        "auc_ci": [
+          0.825,
+          0.8477
+        ]
+      },
+      "z(exc)+z(pn)+z(sf_sd_norm)": {
+        "pcc": 0.3666,
+        "pcc_ci": [
+          0.343,
+          0.3896
+        ],
+        "auc": 0.8208,
+        "auc_ci": [
+          0.8087,
+          0.8329
+        ]
+      },
+      "z(exc)+z(gop_sf_pc)": {
+        "pcc": 0.3391,
+        "pcc_ci": [
+          0.3229,
+          0.3546
+        ],
+        "auc": 0.8209,
+        "auc_ci": [
+          0.8104,
+          0.8316
+        ]
+      }
+    },
+    "z(exc)+z(pn) - exc (pcc)": {
+      "delta": 0.1145,
+      "ci": [
+        0.0972,
+        0.1326
+      ],
+      "beats": true
+    },
+    "z(exc)+z(pn) - pn_maxlogit (pcc)": {
+      "delta": 0.0819,
+      "ci": [
+        0.0752,
+        0.0888
+      ],
+      "beats": true
+    },
+    "z(exc)+z(pn)+z(sf_sd_norm) - exc (pcc)": {
+      "delta": 0.0878,
+      "ci": [
+        0.0691,
+        0.1071
+      ],
+      "beats": true
+    },
+    "z(exc)+z(pn)+z(sf_sd_norm) - pn_maxlogit (pcc)": {
+      "delta": 0.0552,
+      "ci": [
+        0.0432,
+        0.0661
+      ],
+      "beats": true
+    },
+    "z(exc)+z(pn) - exc (auc)": {
+      "delta": 0.0501,
+      "ci": [
+        0.0399,
+        0.0603
+      ],
+      "beats": true
+    },
+    "z(exc)+z(pn) - pn_maxlogit (auc)": {
+      "delta": 0.0615,
+      "ci": [
+        0.0557,
+        0.0669
+      ],
+      "beats": true
+    },
+    "z(exc)+z(pn)+z(sf_sd_norm) - exc (auc)": {
+      "delta": 0.0347,
+      "ci": [
+        0.023,
+        0.0466
+      ],
+      "beats": true
+    },
+    "z(exc)+z(pn)+z(sf_sd_norm) - pn_maxlogit (auc)": {
+      "delta": 0.0461,
+      "ci": [
+        0.0397,
+        0.0523
+      ],
+      "beats": true
+    }
+  },
+  "inject_word": {
+    "n_pos": 352,
+    "n_neg": 118,
+    "methods": {
+      "exc": {
+        "auc": 0.6016,
+        "ci": [
+          0.5834,
+          0.6212
+        ]
+      },
+      "pn_maxlogit": {
+        "auc": 0.6267,
+        "ci": [
+          0.6113,
+          0.6456
+        ]
+      },
+      "maxlogit": {
+        "auc": 0.6239,
+        "ci": [
+          0.6089,
+          0.6422
+        ]
+      },
+      "gop_sf_sd_norm": {
+        "auc": 0.5592,
+        "ci": [
+          0.5413,
+          0.5776
+        ]
+      },
+      "pp_af": {
+        "auc": 0.5947,
+        "ci": [
+          0.5774,
+          0.6149
+        ]
+      },
+      "gop_sf_pc": {
+        "auc": 0.536,
+        "ci": [
+          0.5143,
+          0.5578
+        ]
+      },
+      "rank(exc)+rank(pn)": {
+        "auc": 0.6466,
+        "ci": [
+          0.6305,
+          0.6637
+        ]
+      },
+      "rank(exc)+rank(pn)+rank(sf_sd_norm)": {
+        "auc": 0.6235,
+        "ci": [
+          0.6077,
+          0.6402
+        ]
+      }
+    },
+    "rank(exc)+rank(pn) - exc": {
+      "delta": 0.045,
+      "ci": [
+        0.0305,
+        0.0611
+      ],
+      "beats": true
+    },
+    "rank(exc)+rank(pn) - pn_maxlogit": {
+      "delta": 0.0199,
+      "ci": [
+        0.0061,
+        0.033
+      ],
+      "beats": true
+    },
+    "rank(exc)+rank(pn)+rank(sf_sd_norm) - exc": {
+      "delta": 0.0219,
+      "ci": [
+        0.0034,
+        0.041
+      ],
+      "beats": true
+    },
+    "rank(exc)+rank(pn)+rank(sf_sd_norm) - pn_maxlogit": {
+      "delta": -0.0032,
+      "ci": [
+        -0.0145,
+        0.0065
+      ],
+      "beats": false
+    }
+  }
+}

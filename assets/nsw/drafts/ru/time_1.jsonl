@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "time", "carrier": "Ваш поезд отправляется в {} с главного вокзала.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Регистрация на рейс закрывается в {}, не опаздывайте.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли перенести трансфер из аэропорта на {}?", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Заселение в гостиницу начинается в {} по местному времени.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Посадка на ваш рейс назначена на {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Автобус до курорта уходит ровно в {} от центральной площади.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Подскажите, пожалуйста, успею ли я на пересадку в {}?", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Выезд из номера нужно оформить до {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Экскурсия по старому городу стартует в {} у входа в музей.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваш самолет приземлится в {}, водитель будет ждать у выхода.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, подтвердите бронирование такси на {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "В {} откроется стойка регистрации для вашего рейса.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Паром на остров отходит в {}, билеты уже оплачены.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Мы забронировали для вас столик в ресторане отеля на {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Скажите, есть ли свободные места на поезд в {}?", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Изменение маршрута подтверждено, новый вылет в {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Гид встретит вашу группу в холле в {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Завтрак в отеле подают начиная с {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваша аренда автомобиля начинается в {} в офисе прокатной компании.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, будьте у выхода на посадку не позднее {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Отделение банка открывается в {}, приходите с паспортом.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Перевод будет зачислен на ваш счет сегодня в {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваша встреча с менеджером назначена на {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли записаться на консультацию по ипотеке в {}?", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Операции по карте после {} проводятся следующим рабочим днем.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Банкомат в торговом центре доступен до {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Платеж был отклонен в {}, проверьте баланс карты.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "В {} мы отправили вам код подтверждения.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Кредитный специалист перезвонит вам в {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Касса отделения закрывается в {}, успейте внести наличные.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Подскажите, почему списание прошло в {}?", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Последний вход в онлайн-банк зафиксирован в {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, подойдите в отделение к {} для подписания договора.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Заявка на кредитную карту поступила в {} и уже рассматривается.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Технические работы в мобильном приложении начнутся в {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваш вклад будет открыт сегодня, ждем вас в {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Уведомление о покупке пришло в {}, это были вы?", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Обменный пункт работает по выходным до {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Сейф-ячейку можно посетить завтра в {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Обработка платежей завершается ежедневно в {}.", "domain": "banking", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваш столик забронирован на {} на имя Ивановой.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли перенести бронь на {}?", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Кухня принимает последние заказы до {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Доставка приедет примерно в {}, курьер позвонит заранее.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Бизнес-ланч подают с полудня до {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Мы открываемся завтра в {}, будем рады вас видеть.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Скажите, свободна ли терраса в {}?", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваш заказ на вынос будет готов к {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Банкетный зал освободится только в {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Живая музыка в нашем ресторане начинается в {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, приходите к {}, чтобы успеть к дегустации.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Курьер забрал ваш заказ в {} и уже в пути.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Бронь на террасе сохраняется до {}, потом стол отдадут.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Детское меню доступно в будни до {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Шеф-повар проведет мастер-класс в {} в главном зале.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ресторан закрывается сегодня раньше обычного, в {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Можно заказать торт к празднику на {}?", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Кофейня при ресторане работает с {} по будням.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваш гость уже ждет вас за столиком, он пришел в {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Вечерние скидки на напитки действуют до {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Мастер приедет для подключения интернета в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Плановые работы на сети начнутся сегодня в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваш звонок в службу поддержки зарегистрирован в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли перенести визит монтажника на {}?", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Связь в вашем районе будет восстановлена к {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Новый тариф начнет действовать сегодня в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Оператор перезвонит вам завтра в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Салон связи на проспекте работает до {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Последнее списание абонентской платы прошло в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, будьте дома в {}, чтобы встретить специалиста.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Сбой на линии был зафиксирован в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Подскажите, почему роуминг включился в {}?", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Сообщение с кодом активации отправлено в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ночной безлимит действует с {} до утра.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Замена роутера запланирована на {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваша заявка на перенос номера принята в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Обновление прошивки приставки начнется в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Горячая линия принимает обращения до {} по будням.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Перебои с мобильным интернетом прекратились в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваша сим-карта будет готова к выдаче в {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Горячую воду отключат завтра в {} на плановые работы.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Электрик приедет снять показания счетчика в {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Подача газа будет восстановлена к {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли записать сантехника на {}?", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Аварийная бригада прибыла на место в {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Отопление в доме включат сегодня в {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, обеспечьте доступ в квартиру в {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Свет в подъезде отключится в {} для ремонта проводки.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Абонентский отдел принимает посетителей до {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Показания счетчиков передавайте через приложение до {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Вывоз мусора по вашему адресу назначен на {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Скажите, когда вернут воду, уже в {}?", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Поверка водомера назначена на {}, мастер позвонит заранее.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Отключение электричества продлится до {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Ваша заявка о протечке зарегистрирована в {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Диспетчерская управляющей компании работает с {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Проверка газового оборудования начнется в {} в вашем подъезде.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Контролер придет сверить показания в {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Давление в водопроводе нормализуется примерно к {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "ru", "class": "time", "carrier": "Уборка снега во дворе начнется завтра в {}.", "domain": "utilities", "author": "time_1"}

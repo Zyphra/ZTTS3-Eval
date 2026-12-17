@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "money", "carrier": "С вашей карты списано {} за коммунальные услуги.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "На ваш счёт поступило {} от работодателя.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Остаток на вашем счёте сейчас составляет {}.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Подтвердите, пожалуйста, перевод на сумму {} получателю Иванову.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Вы действительно хотите снять {} в банкомате?", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ежемесячный платёж по кредиту составит {}.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Комиссия за этот перевод равна {}.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "По вкладу вам начислено {} процентного дохода за квартал.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ваш кредитный лимит увеличен, теперь доступно {}.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Можно ли сегодня внести наличными {} на мой счёт?", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Заблокирована подозрительная операция на {} в интернет-магазине.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Минимальный обязательный платёж по карте — {}.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Сколько займёт зачисление, если я переведу {} на другую карту?", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Кешбэк за прошлый период составил {}, он уже на счёте.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Пожалуйста, укажите в заявлении сумму {} и поставьте подпись.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Задолженность по кредитной карте на сегодня — {}.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "За обслуживание счёта ежегодно удерживается {}.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Мы вернули {} на вашу карту после отмены покупки.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Лимит на снятие наличных в сутки — {}.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ваш вклад к концу срока вырастет до {} с учётом капитализации.", "domain": "banking", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ваш счёт за ужин составляет {} без учёта чаевых.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "С вас {}, оплата картой или наличными?", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Бизнес-ланч у нас сегодня стоит {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Мы оставили официанту {} на чай.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Банкет на всю компанию обойдётся в {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Скажите, пожалуйста, сколько стоит этот десерт, неужели {}?", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Депозит за бронирование столика — {}, он идёт в счёт заказа.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Сегодня по акции любая пицца за {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Средний чек в нашем ресторане около {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Доставка из ресторана бесплатна при заказе от {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ваша сдача — {}, приятного вечера!", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Сет из роллов на компанию стоит всего {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Обслуживание включено в счёт и составляет {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Подарочный сертификат на {} можно потратить на любые блюда.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Итого за столик у окна получилось {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Бокал вина из винной карты стоит {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Оплатите, пожалуйста, {} на кассе у выхода.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Скидка по карте гостя сегодня составила {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Я заплатил {} за завтрак, это нормально?", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Детское меню обойдётся вам в {} за порцию.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Стоимость доставки вашей посылки — {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "При получении заказа нужно оплатить {} курьеру.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Наложенный платёж по этому отправлению составляет {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Объявленная ценность посылки — {}, верно?", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "За хранение посылки сверх срока начислено {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Курьерская доставка до двери будет стоить {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Таможенная пошлина по вашему отправлению — {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Мы возместим {} за повреждённую при перевозке посылку.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Срочная доставка обойдётся дополнительно в {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Подскажите, почему с меня списали {} за пересылку?", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Страховка груза при отправке составит {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ваш возврат на {} уже передан в службу доставки.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Оплатите {} в пункте выдачи и заберите заказ.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Упаковка хрупкого отправления стоит {} дополнительно.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Получатель должен оплатить {} при вручении.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "За доставку крупногабаритного груза мы берём {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Отправка письма с уведомлением обойдётся в {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Компенсация за задержку посылки составила {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Итоговая стоимость отправки за границу — {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Можно ли оплатить {} за доставку онлайн заранее?", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Годовая страховая премия по вашему полису — {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "По страховому случаю вам будет выплачено {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Стоимость полиса каско для вашего автомобиля составит {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Франшиза по этому договору равна {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Мы перечислили {} на ваш счёт по заявлению о выплате.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Страховая сумма по договору страхования квартиры — {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Сколько я получу, если ущерб оценён в {}?", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Продление полиса ОСАГО обойдётся вам в {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Очередной взнос по страхованию жизни — {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Оценщик определил размер ущерба в {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Медицинская страховка для поездки стоит {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "При досрочном расторжении вам вернут {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Пожалуйста, оплатите {} до окончания действия полиса.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Лимит покрытия по лечению за рубежом — {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Доплата за расширенное покрытие составит {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Нам отказали в выплате {}, что нам делать?", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Скидка за безаварийную езду уменьшила стоимость на {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ваш полис стоит {}, оформляем?", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Страхование багажа на время поездки обойдётся в {}.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Выплата {} поступит на карту в течение недели.", "domain": "insurance", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Абонентская плата по вашему тарифу — {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "На вашем балансе осталось {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Пополните, пожалуйста, баланс на {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "За роуминг в прошлом периоде списано {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Подключение домашнего интернета стоит {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ваш долг за связь составляет {}, оплатите его вовремя.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Мы зачислили {} бонусом за продление договора.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Новый тариф будет стоить {} вместо прежнего.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Почему с моего номера списали {} за подписку?", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Роутер можно выкупить за {} или взять в аренду.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Стоимость звонка за границу по этому тарифу — {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Счёт за мобильную связь за прошлый период составил {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Обещанный платёж на {} уже подключён.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Смена номера на красивый обойдётся в {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Абонент перевёл вам {} со своего баланса.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Подключение телевидения к интернету обойдётся в {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Мы вернём {} на баланс после проверки начислений.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Ваш ежемесячный платёж за пакет услуг — {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Хотите подключить автоплатёж на {} каждый период?", "domain": "telecom", "author": "money_2"}
+{"lang": "ru", "class": "money", "carrier": "Пакет дополнительного трафика стоит {}.", "domain": "telecom", "author": "money_2"}

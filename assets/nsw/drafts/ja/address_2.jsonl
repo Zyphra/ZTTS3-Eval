@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "address", "carrier": "ご登録のご住所は{}でお間違いないでしょうか？", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "口座開設時のお届け住所は{}となっております。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "キャッシュカードは{}へ簡易書留で発送いたします。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お客様の新しいご住所を{}に変更いたしました。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "支店からのご案内は{}宛てにお送りしております。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "住宅ローンの対象物件の所在地は{}ですね？", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "通帳に記載されたご住所が{}のままになっています。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "{}にお住まいのお客様でいらっしゃいますか？", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "勤務先の所在地として{}をご記入ください。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お手続きの書類は{}にお届けする予定です。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご本人確認のため、ご住所の{}を読み上げていただけますか？", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "最寄りの店舗は{}にございます。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "届出住所を{}へ更新する手続きが完了しました。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "融資のご相談窓口は{}の店舗で承っております。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "暗証番号の通知書は{}へ郵送されます。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご実家の住所は{}でよろしかったでしょうか？", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "クレジットカードの請求書送付先は{}です。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "現在の登録住所は{}になっておりますが、お変わりありませんか？", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お振込明細は{}宛てに発送済みでございます。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "支店の移転先は{}となりますので、ご注意ください。", "domain": "banking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "商品のお届け先は{}でよろしいですか？", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "当店の新しい店舗は{}にオープンいたしました。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご注文の品は{}のご自宅へお送りします。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ポイントカードの登録住所は{}になっています。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "返品の際は{}の倉庫宛てにお送りください。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "会員情報のご住所を{}へ変更してもよろしいですか？", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お取り寄せ商品は{}の店舗でお受け取りいただけます。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "領収書の宛先として{}をご記入いただけますか？", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "アウトレット店は{}の駅前にございます。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "大型家具の配送先は{}で承りました。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お客様のご住所、{}を確認させていただきます。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "修理品は{}のサービスセンターへお持ちください。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "カタログは{}にお届けする手配をいたしました。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ギフトの送り先を{}にご指定いただきました。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "{}にある店舗では、本日セールを開催中です。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お引越し先の{}へ家電を直接お届けします。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "店頭受け取りは{}の店舗をご利用ください。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "保証書に記載のご住所は{}となっております。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご購入者様のご住所は{}でお間違いありませんか？", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お問い合わせの店舗は{}に移転いたしました。", "domain": "retail", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "契約者様のご住所は{}で登録されております。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "保険証券は{}へ郵送いたします。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "事故が起きた場所は{}の交差点付近でしたか？", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "火災保険の対象となる建物の所在地は{}ですね。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご住所を{}に変更する手続きを承りました。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "被保険者様のお住まいは{}でよろしいでしょうか？", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "更新のご案内を{}宛てにお送りしました。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "損害の調査員が{}のご自宅へ伺います。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "車両の保管場所として{}をご申告ください。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "保険金請求の書類は{}へお届けします。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "代理店の事務所は{}にございます。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お客様のご住所、{}は現在もお変わりありませんか？", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "地震保険の対象物件は{}にあると伺っております。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "盗難に遭われた場所は{}でお間違いないですか？", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "契約内容のお知らせは{}へ発送済みです。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お勤め先の住所は{}でご登録されています。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "受取人様のご住所として{}を承りました。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "漏水の被害があったお部屋は{}のマンションですね？", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "控除証明書は{}宛てに郵送させていただきます。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "新しいお住まいの{}で補償を継続いたします。", "domain": "insurance", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お荷物のお届け先は{}でよろしいですか？", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご不在のため、荷物を{}の営業所でお預かりしております。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "再配達先を{}に変更いたしました。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "配達員が{}付近で住所を探しております。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "集荷に伺う場所は{}でお間違いないでしょうか？", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "宛先の{}には該当するお宅が見つかりませんでした。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お荷物は本日{}へお届けする予定です。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "差出人様のご住所は{}と記載されています。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "転送先として{}をご登録いただきました。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "{}宛てのお荷物が営業所に到着しました。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "受け取り場所を{}のコンビニに指定できます。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "伝票には{}と書かれていますが、合っていますか？", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "冷蔵便は{}のご自宅へ夕方にお届けします。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お届け先住所の{}が確認できませんでした。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "返送先は{}になりますので、ご確認ください。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "宅配ロッカーは{}の駅構内にございます。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご依頼主様の{}へお荷物を返送いたしました。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "新しい配送センターは{}に開設されました。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お荷物の現在地は{}の配送拠点です。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "大変恐れ入りますが、{}までの配送料をお伺いしてもよろしいですか？", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご予約のホテルは{}にございます。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "空港送迎のお迎え先は{}でよろしいですか？", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "旅館の所在地は{}となっております。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "レンタカーの受け取り店舗は{}です。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ツアーの集合場所は{}の観光案内所前です。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご宿泊者様のご住所として{}を承りました。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お泊まりの宿は{}の海沿いにございます。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "旅行券は{}のご自宅へ郵送いたします。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "{}にあるホテルへのチェックインは夕方からです。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "観光バスは{}の停留所から出発いたします。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご予約確認書に記載のご住所は{}ですね？", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "貸切別荘の住所は{}になっております。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お忘れ物は{}の旅館でお預かりしております。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "送迎車は{}のロビー前に到着予定です。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご旅行代金の請求書は{}宛てにお送りします。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "現地事務所は{}に移転いたしましたので、ご注意ください。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "お客様のお申込み住所、{}で間違いございませんか？", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "民泊の受付は{}の建物で行っております。", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "乗り捨て先の店舗を{}に変更してよろしいですか？", "domain": "travel booking", "author": "address_2"}
+{"lang": "ja", "class": "address", "carrier": "ご予約の温泉宿の住所は{}でございます。", "domain": "travel booking", "author": "address_2"}

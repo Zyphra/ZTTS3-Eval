@@ -1,0 +1,167 @@
+{
+  "bench": "speechocean762_word_exc",
+  "covered": {
+    "n_train": 14854,
+    "n_test": 14968,
+    "n_test_pos": 1196
+  },
+  "methods": {
+    "gop_sa": {
+      "pcc": 0.2327,
+      "pcc_ci": [
+        0.2154,
+        0.2499
+      ],
+      "auc": 0.7245,
+      "auc_ci": [
+        0.7103,
+        0.7395
+      ]
+    },
+    "gop_nn": {
+      "pcc": 0.1827,
+      "pcc_ci": [
+        0.1651,
+        0.1996
+      ],
+      "auc": 0.6815,
+      "auc_ci": [
+        0.6661,
+        0.6971
+      ]
+    },
+    "maxlogit": {
+      "pcc": 0.2806,
+      "pcc_ci": [
+        0.26,
+        0.3024
+      ],
+      "auc": 0.7638,
+      "auc_ci": [
+        0.7498,
+        0.7782
+      ]
+    },
+    "pn_maxlogit": {
+      "pcc": 0.3114,
+      "pcc_ci": [
+        0.2861,
+        0.3364
+      ],
+      "auc": 0.7747,
+      "auc_ci": [
+        0.761,
+        0.7889
+      ]
+    },
+    "gop_sf_sd": {
+      "pcc": 0.2512,
+      "pcc_ci": [
+        0.2313,
+        0.2705
+      ],
+      "auc": 0.7385,
+      "auc_ci": [
+        0.7238,
+        0.7535
+      ]
+    },
+    "gop_sf_sd_norm": {
+      "pcc": 0.2545,
+      "pcc_ci": [
+        0.2349,
+        0.2739
+      ],
+      "auc": 0.7418,
+      "auc_ci": [
+        0.7272,
+        0.7568
+      ]
+    },
+    "pp_af": {
+      "pcc": 0.2702,
+      "pcc_ci": [
+        0.2493,
+        0.2902
+      ],
+      "auc": 0.7614,
+      "auc_ci": [
+        0.7474,
+        0.7757
+      ]
+    },
+    "per_align": {
+      "pcc": 0.2279,
+      "pcc_ci": [
+        0.2118,
+        0.2436
+      ],
+      "auc": 0.7252,
+      "auc_ci": [
+        0.7107,
+        0.7394
+      ]
+    },
+    "gop_sf_pc": {
+      "pcc": 0.2228,
+      "pcc_ci": [
+        0.2066,
+        0.2392
+      ],
+      "auc": 0.7211,
+      "auc_ci": [
+        0.7076,
+        0.7356
+      ]
+    },
+    "exc": {
+      "pcc": 0.2788,
+      "pcc_ci": [
+        0.2657,
+        0.292
+      ],
+      "auc": 0.7861,
+      "auc_ci": [
+        0.775,
+        0.7972
+      ]
+    }
+  },
+  "exc_vs_best_ctc_baseline_pcc": {
+    "vs": "pn_maxlogit",
+    "delta": -0.0326,
+    "ci": [
+      -0.0556,
+      -0.0116
+    ],
+    "beats": false
+  },
+  "exc_vs_gop_sf_pc_pcc": {
+    "delta": 0.056,
+    "ci": [
+      0.04,
+      0.0706
+    ],
+    "beats": true
+  },
+  "exc_vs_best_ctc_baseline_auc": {
+    "vs": "pn_maxlogit",
+    "delta": 0.0114,
+    "ci": [
+      -0.0039,
+      0.0262
+    ],
+    "beats": false
+  },
+  "exc_vs_gop_sf_pc_auc": {
+    "delta": 0.065,
+    "ci": [
+      0.0489,
+      0.0808
+    ],
+    "beats": true
+  },
+  "n_covered_words": 29822,
+  "labels": "human word accuracy 0-10; positive = accuracy <= 5",
+  "note": "L2 English human audio; covered = words with a usable in-the-wild exemplar class; all methods scored on the same covered words"
+}

@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "characters", "carrier": "Ваш код активации сим-карты: {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Введите {} в поле промокода на сайте оператора.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Подскажите, пожалуйста, это верный пароль от роутера: {}?", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Код подтверждения смены тарифа — {}, никому его не сообщайте.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Назовите оператору идентификатор договора {} для проверки.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш логин в личном кабинете: {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Пароль от гостевой сети теперь {}, запишите его.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Номер заявки на подключение интернета: {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Скажите, пожалуйста, вы получили код {} в сообщении?", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Для переноса номера укажите код {} в заявлении.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Серийный номер вашего модема — {}, он указан на наклейке.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Мастер приедет по заявке {} завтра утром.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Проверьте, совпадает ли код {} с тем, что на экране.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Обращение зарегистрировано под кодом {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Введите ключ {} в настройках приложения.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш новый пин-код для голосовой почты: {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Абонентский идентификатор {} привязан к вашему паспорту.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Чтобы разблокировать телефон, введите {} и нажмите вызов.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ответьте, пожалуйста, на какой адрес отправлен код {}?", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Пакет услуг {} будет активирован в течение дня.", "domain": "telecom", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Трек-номер вашей посылки из магазина: {}.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Отследить отправление можно по коду {} на нашем сайте.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Назовите курьеру код {} при получении.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Подскажите, пожалуйста, посылка {} уже прибыла в пункт выдачи?", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Код для открытия постамата — {}.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваше отправление {} передано в службу доставки.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Посылку с номером {} вернули отправителю.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Укажите в заявлении код накладной {}.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Скажите на кассе код {}, и вам выдадут заказ.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Курьер не смог доставить отправление {} сегодня.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Пожалуйста, проверьте статус посылки {} в приложении.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Номер возвратной накладной — {}, сохраните его.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Почему посылка {} всё ещё на таможне?", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваша ячейка в постамате открывается кодом {}.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Отправление {} ожидает вас в отделении до пятницы.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Для переадресации посылки сообщите оператору номер {}.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Мы нашли вашу коробку по штрихкоду {}.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Претензия по доставке зарегистрирована под номером {}.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Введите {} на терминале, чтобы забрать заказ.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Курьерская служба присвоила вашему заказу код {}.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш номер заказа в интернет-магазине: {}.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Промокод {} даёт скидку на всю обувь.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Артикул этой куртки — {}, уточните размер.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Назовите на кассе код {}, чтобы получить подарок.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Скажите, пожалуйста, товар {} есть в наличии?", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Код вашей подарочной карты: {}.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Для возврата укажите номер чека {} в анкете.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Мы зарезервировали товар {} на ваше имя.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Номер вашей карты лояльности — {}.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Введите купон {} при оформлении покупки.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Заказ {} собран и ждёт вас на складе.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Покупатель спрашивает про модель {} в чёрном цвете.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Пожалуйста, проверьте артикул {} в каталоге.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш заказ отменён, код отмены {}.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Можно ли обменять товар с артикулом {} на другой цвет?", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Код для самовывоза — {}, покажите его продавцу.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Гарантийный талон оформлен на изделие {}.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Запишите код {} на обратной стороне чека.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Скидка по купону {} действует до конца недели.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Сотрудник склада ищет коробку с маркировкой {}.", "domain": "retail", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Код вашего бронирования в системе: {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Назовите на стойке регистрации код брони {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш электронный билет оформлен под номером {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Подскажите, пожалуйста, бронь {} ещё действует?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Номер подтверждения брони в отеле — {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Чтобы изменить рейс, введите код {} на сайте.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш багаж зарегистрирован с биркой {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Страховой полис для поездки выдан под номером {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Проверьте, пожалуйста, код бронирования {} в письме.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Заявка на визу принята, её номер {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Скажите агенту код {}, и он найдёт ваш заказ.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Номер вашей заявки на возврат билета — {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Бронь автомобиля в аэропорту оформлена с кодом {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Почему по коду {} не находится мой рейс?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Используйте промокод {} для скидки на следующий тур.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Пароль от сети в лобби отеля: {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш посадочный талон привязан к брони {}.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Туроператор подтвердил заказ {} сегодня вечером.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Пожалуйста, сохраните код {} до окончания поездки.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Участник программы лояльности с номером {} получает бонусы.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш код записи к врачу: {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Назовите в регистратуре код {}, чтобы подтвердить визит.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Номер вашей медицинской карты — {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Результаты анализов можно получить по коду {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Подскажите, пожалуйста, запись {} ещё действует?", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Направление на обследование выдано под номером {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Введите {} в приложении клиники, чтобы увидеть расписание.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Номер полиса {} указан на обратной стороне карты.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Для переноса приёма сообщите администратору код {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Пробирка с маркировкой {} отправлена в лабораторию.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваш электронный рецепт оформлен под кодом {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Скажите, пожалуйста, это ваш номер пациента: {}?", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Пароль для входа в личный кабинет пациента — {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Запишите код {} и покажите его на входе.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Справка для работы зарегистрирована с номером {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Ваша заявка на вызов врача на дом получила код {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Проверьте, совпадает ли код {} на браслете пациента.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Талон {} вызывают к терапевту прямо сейчас.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Больничный лист оформлен под номером {}.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ru", "class": "characters", "carrier": "Оплатить приём можно по счёту {} на сайте клиники.", "domain": "clinic appointments", "author": "characters_2"}

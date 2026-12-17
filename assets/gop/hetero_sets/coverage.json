@@ -1,0 +1,790 @@
+{
+ "zh": {
+  "emilia_tars": "8/920",
+  "words": 60,
+  "ge40_hits": 54,
+  "per_word": {
+   "丧": {
+    "emilia_projected": 33925,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "sang4": 25070,
+     "sang1": 8855
+    }
+   },
+   "侗": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "倒": {
+    "emilia_projected": 185840,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "dao3": 97865,
+     "dao4": 87975
+    }
+   },
+   "假": {
+    "emilia_projected": 170430,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "jia3": 152030,
+     "jia4": 18400
+    }
+   },
+   "僮": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "冠": {
+    "emilia_projected": 29095,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "guan4": 19550,
+     "guan1": 9545
+    }
+   },
+   "几": {
+    "emilia_projected": 532565,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "ji3": 464370,
+     "ji1": 68195
+    }
+   },
+   "切": {
+    "emilia_projected": 213440,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "qie4": 183655,
+     "qie1": 29785
+    }
+   },
+   "厦": {
+    "emilia_projected": 6785,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "sha4": 5980,
+     "xia4": 805
+    }
+   },
+   "句": {
+    "emilia_projected": 183310,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "ju4": 183195,
+     "gou1": 115
+    }
+   },
+   "吓": {
+    "emilia_projected": 59915,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "xia4": 57730,
+     "he4": 2185
+    }
+   },
+   "吧": {
+    "emilia_projected": 744970,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "ba5": 684250,
+     "ba1": 60720
+    }
+   },
+   "咯": {
+    "emilia_projected": 575,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "ge1": 575
+    }
+   },
+   "咽": {
+    "emilia_projected": 9085,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "yan4": 2300,
+     "yan1": 5175,
+     "ye4": 1610
+    }
+   },
+   "啦": {
+    "emilia_projected": 47955,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "la1": 22195,
+     "la5": 25645,
+     "liao3": 115
+    }
+   },
+   "圜": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "坊": {
+    "emilia_projected": 13570,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "fang1": 11040,
+     "fang2": 2530
+    }
+   },
+   "处": {
+    "emilia_projected": 372715,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "chu4": 293940,
+     "chu3": 78660,
+     "piao2": 115
+    }
+   },
+   "奔": {
+    "emilia_projected": 44045,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "ben1": 36225,
+     "ben4": 7820
+    }
+   },
+   "子": {
+    "emilia_projected": 1450955,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "zi3": 1084105,
+     "zi5": 366735,
+     "jia3": 115
+    }
+   },
+   "干": {
+    "emilia_projected": 270020,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "gan4": 155480,
+     "gan1": 114540
+    }
+   },
+   "弄": {
+    "emilia_projected": 66240,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "nong4": 53360,
+     "long4": 12880
+    }
+   },
+   "弹": {
+    "emilia_projected": 82340,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "dan4": 68655,
+     "tan2": 13685
+    }
+   },
+   "挑": {
+    "emilia_projected": 66355,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "tiao3": 53245,
+     "tiao1": 13110
+    }
+   },
+   "挣": {
+    "emilia_projected": 43700,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "zheng1": 17365,
+     "zheng4": 26335
+    }
+   },
+   "挨": {
+    "emilia_projected": 14490,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "ai2": 9775,
+     "ai1": 4715
+    }
+   },
+   "揣": {
+    "emilia_projected": 4715,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "chuai3": 2300,
+     "chuai1": 2415
+    }
+   },
+   "擂": {
+    "emilia_projected": 1955,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "lei2": 805,
+     "lei4": 1150
+    }
+   },
+   "攒": {
+    "emilia_projected": 6785,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "zan3": 5175,
+     "cuan2": 1610
+    }
+   },
+   "散": {
+    "emilia_projected": 84065,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "san4": 77625,
+     "san3": 6095,
+     "diao4": 230,
+     "guo1": 115
+    }
+   },
+   "朴": {
+    "emilia_projected": 8395,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "pu3": 7245,
+     "piao2": 1150
+    }
+   },
+   "柏": {
+    "emilia_projected": 6555,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "bo2": 4945,
+     "bai3": 1610
+    }
+   },
+   "氓": {
+    "emilia_projected": 3680,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "meng2": 115,
+     "mang2": 3565
+    }
+   },
+   "泊": {
+    "emilia_projected": 8280,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "po1": 1840,
+     "bo2": 6440
+    }
+   },
+   "漂": {
+    "emilia_projected": 46805,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "piao4": 35535,
+     "piao1": 11040,
+     "piao3": 230
+    }
+   },
+   "牟": {
+    "emilia_projected": 2415,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "mu4": 345,
+     "mou2": 2070
+    }
+   },
+   "率": {
+    "emilia_projected": 219420,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "lu:4": 145705,
+     "shuai4": 73715
+    }
+   },
+   "相": {
+    "emilia_projected": 668035,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "xiang1": 640435,
+     "xiang4": 27140,
+     "yi3": 230,
+     "kan3": 115,
+     "yao2": 115
+    }
+   },
+   "缝": {
+    "emilia_projected": 18745,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "feng4": 11845,
+     "feng2": 6900
+    }
+   },
+   "肖": {
+    "emilia_projected": 29095,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "xiao1": 24725,
+     "xiao4": 4370
+    }
+   },
+   "茜": {
+    "emilia_projected": 230,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "xi1": 230
+    }
+   },
+   "莘": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "蒙": {
+    "emilia_projected": 46575,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "meng3": 15985,
+     "meng2": 30590
+    }
+   },
+   "藉": {
+    "emilia_projected": 2645,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "jie4": 1035,
+     "ji2": 1610
+    }
+   },
+   "覃": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "角": {
+    "emilia_projected": 171810,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "jiao3": 126270,
+     "jue2": 45540
+    }
+   },
+   "调": {
+    "emilia_projected": 206195,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "tiao2": 40250,
+     "diao4": 165945
+    }
+   },
+   "转": {
+    "emilia_projected": 293595,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "zhuan3": 290490,
+     "zhuan4": 3105
+    }
+   },
+   "辟": {
+    "emilia_projected": 8510,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "pi4": 7820,
+     "bi4": 690
+    }
+   },
+   "都": {
+    "emilia_projected": 1844370,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "dou1": 1786295,
+     "du1": 57615,
+     "sha1": 345,
+     "ding1": 115
+    }
+   },
+   "重": {
+    "emilia_projected": 633650,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "zhong4": 470810,
+     "chong2": 162840
+    }
+   },
+   "钉": {
+    "emilia_projected": 9200,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "ding4": 1380,
+     "ding1": 7820
+    }
+   },
+   "长": {
+    "emilia_projected": 672290,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "chang2": 355695,
+     "zhang3": 316595
+    }
+   },
+   "闷": {
+    "emilia_projected": 20930,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "men4": 17365,
+     "men1": 3565
+    }
+   },
+   "阙": {
+    "emilia_projected": 230,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "que4": 230
+    }
+   },
+   "降": {
+    "emilia_projected": 112585,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "jiang4": 94530,
+     "xiang2": 18055
+    }
+   },
+   "隽": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "难": {
+    "emilia_projected": 390885,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "nan2": 342125,
+     "nan4": 48645,
+     "wo1": 115
+    }
+   },
+   "靡": {
+    "emilia_projected": 2875,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "mi3": 2415,
+     "mi2": 460
+    }
+   },
+   "鲜": {
+    "emilia_projected": 44965,
+    "granary": 0,
+    "emilia_by_reading_g2pM": {
+     "xian1": 37950,
+     "xian3": 7015
+    }
+   }
+  },
+  "both_top2_readings_ge20": 51
+ },
+ "ja": {
+  "emilia_tars": "8/70",
+  "words": 60,
+  "ge40_hits": 46,
+  "per_word": {
+   "一人": {
+    "emilia_projected": 6615,
+    "granary": 0
+   },
+   "一切": {
+    "emilia_projected": 525,
+    "granary": 0
+   },
+   "一口": {
+    "emilia_projected": 245,
+    "granary": 0
+   },
+   "一日": {
+    "emilia_projected": 1768,
+    "granary": 0
+   },
+   "一行": {
+    "emilia_projected": 228,
+    "granary": 0
+   },
+   "三": {
+    "emilia_projected": 6808,
+    "granary": 0
+   },
+   "上手": {
+    "emilia_projected": 2310,
+    "granary": 0
+   },
+   "上方": {
+    "emilia_projected": 35,
+    "granary": 0
+   },
+   "下手": {
+    "emilia_projected": 542,
+    "granary": 0
+   },
+   "五月雨": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "人気": {
+    "emilia_projected": 2660,
+    "granary": 0
+   },
+   "今日": {
+    "emilia_projected": 21621,
+    "granary": 0
+   },
+   "他": {
+    "emilia_projected": 9730,
+    "granary": 0
+   },
+   "仮名": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "何": {
+    "emilia_projected": 53401,
+    "granary": 0
+   },
+   "例": {
+    "emilia_projected": 15584,
+    "granary": 0
+   },
+   "分": {
+    "emilia_projected": 59010,
+    "granary": 0
+   },
+   "分別": {
+    "emilia_projected": 18,
+    "granary": 0
+   },
+   "十分": {
+    "emilia_projected": 2555,
+    "granary": 0
+   },
+   "堪能": {
+    "emilia_projected": 52,
+    "granary": 0
+   },
+   "変化": {
+    "emilia_projected": 1811,
+    "granary": 0
+   },
+   "大勢": {
+    "emilia_projected": 368,
+    "granary": 0
+   },
+   "大家": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "字": {
+    "emilia_projected": 5924,
+    "granary": 0
+   },
+   "寒気": {
+    "emilia_projected": 96,
+    "granary": 0
+   },
+   "左": {
+    "emilia_projected": 5442,
+    "granary": 0
+   },
+   "市場": {
+    "emilia_projected": 735,
+    "granary": 0
+   },
+   "後": {
+    "emilia_projected": 37021,
+    "granary": 0
+   },
+   "掌を返す": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "方": {
+    "emilia_projected": 61338,
+    "granary": 0
+   },
+   "早急": {
+    "emilia_projected": 79,
+    "granary": 0
+   },
+   "昼飯": {
+    "emilia_projected": 9,
+    "granary": 0
+   },
+   "最中": {
+    "emilia_projected": 245,
+    "granary": 0
+   },
+   "有為": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "未だ": {
+    "emilia_projected": 359,
+    "granary": 0
+   },
+   "末期": {
+    "emilia_projected": 70,
+    "granary": 0
+   },
+   "業": {
+    "emilia_projected": 17894,
+    "granary": 0
+   },
+   "止める": {
+    "emilia_projected": 464,
+    "granary": 0
+   },
+   "牡馬": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "生物": {
+    "emilia_projected": 726,
+    "granary": 0
+   },
+   "目下": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "科": {
+    "emilia_projected": 3264,
+    "granary": 0
+   },
+   "笈": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "素振り": {
+    "emilia_projected": 140,
+    "granary": 0
+   },
+   "自重": {
+    "emilia_projected": 9,
+    "granary": 0
+   },
+   "色紙": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "行った": {
+    "emilia_projected": 6178,
+    "granary": 0
+   },
+   "見物": {
+    "emilia_projected": 149,
+    "granary": 0
+   },
+   "角": {
+    "emilia_projected": 2861,
+    "granary": 0
+   },
+   "誘う": {
+    "emilia_projected": 61,
+    "granary": 0
+   },
+   "輪": {
+    "emilia_projected": 1592,
+    "granary": 0
+   },
+   "辛い": {
+    "emilia_projected": 858,
+    "granary": 0
+   },
+   "造作": {
+    "emilia_projected": 44,
+    "granary": 0
+   },
+   "重宝": {
+    "emilia_projected": 96,
+    "granary": 0
+   },
+   "金星": {
+    "emilia_projected": 52,
+    "granary": 0
+   },
+   "開ける": {
+    "emilia_projected": 350,
+    "granary": 0
+   },
+   "間髪": {
+    "emilia_projected": 9,
+    "granary": 0
+   },
+   "際": {
+    "emilia_projected": 11165,
+    "granary": 0
+   },
+   "頭": {
+    "emilia_projected": 6002,
+    "granary": 0
+   },
+   "風車": {
+    "emilia_projected": 96,
+    "granary": 0
+   }
+  }
+ },
+ "de": {
+  "emilia_tars": "8/90",
+  "words": 15,
+  "ge40_hits": 10,
+  "per_word": {
+   "abteilung": {
+    "emilia_projected": 202,
+    "granary": 31
+   },
+   "allerlei": {
+    "emilia_projected": 146,
+    "granary": 7
+   },
+   "aubergine": {
+    "emilia_projected": 11,
+    "granary": 8
+   },
+   "durchsetzen": {
+    "emilia_projected": 34,
+    "granary": 22
+   },
+   "funk": {
+    "emilia_projected": 22,
+    "granary": 15
+   },
+   "gang": {
+    "emilia_projected": 405,
+    "granary": 274
+   },
+   "handeln": {
+    "emilia_projected": 349,
+    "granary": 112
+   },
+   "hinweg": {
+    "emilia_projected": 248,
+    "granary": 37
+   },
+   "latex": {
+    "emilia_projected": 0,
+    "granary": 2
+   },
+   "maser": {
+    "emilia_projected": 0,
+    "granary": 0
+   },
+   "mithilfe": {
+    "emilia_projected": 79,
+    "granary": 9
+   },
+   "piano": {
+    "emilia_projected": 11,
+    "granary": 3
+   },
+   "tag": {
+    "emilia_projected": 11396,
+    "granary": 1032
+   },
+   "tee": {
+    "emilia_projected": 945,
+    "granary": 43
+   },
+   "umgehen": {
+    "emilia_projected": 484,
+    "granary": 73
+   }
+  }
+ }
+}

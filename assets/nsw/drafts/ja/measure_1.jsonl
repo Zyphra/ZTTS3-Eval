@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "measure", "carrier": "ご指定の設置場所までのケーブル長は{}と算出されました。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "アンテナ工事の測定結果は{}でした。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お届けするルーターの梱包サイズは{}と記載されています。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "基地局からお客様宅までの距離は{}となっております。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "点検時に記録された機器の数値は{}でした。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "配線工事に必要な長さは{}と見積もられています。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "端末の測定値は{}と表示されていますか？", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "光回線の引き込み距離が{}を超える場合は追加工事となります。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "技術担当者の報告では、計測値は{}とのことです。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "交換用端末の重さは{}と記録されています。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "今回の設置作業では{}分の配線を使用しました。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お客様の申告された数値は{}でお間違いないでしょうか？", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "機器の仕様書には{}と書かれております。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "屋外ケーブルは{}までご用意できます。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "サポート窓口の記録によると、測定値は{}です。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "宅内配線は{}以内に収めるようお願いいたします。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "現地調査で確認された値は{}でした。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "返送される機器の重量が{}を超える場合はご連絡ください。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "モデムの許容範囲は{}までとされています。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "システムには配線の長さが{}と登録されています。", "domain": "telecom", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ご申告いただいた身体測定の結果は{}です。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "事故現場からの距離は{}と報告されています。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "診断書に記載された数値は{}でした。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "破損した荷物の重さは{}と記録されております。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "告知書には{}と記入してください。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "査定担当者が確認した測定値は{}です。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "浸水被害の深さは{}と報告されていますか？", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お客様の記録は{}となっております。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "契約時の健康診断で測定された値は{}でした。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "補償の対象となるのは{}までの範囲です。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "損害調査の結果、計測値は{}と判明しました。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "申請書類には{}と記載されていましたが、正しいでしょうか？", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "車両の走行距離が{}を超えると保険料が変わります。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "調査員の報告書によると数値は{}です。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "被保険者の記録上の測定値は{}となっております。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "念のため、{}という数値に誤りがないかご確認ください。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "倒れた樹木の高さは{}と見積もられました。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "盗難にあった品物の重さは{}と申告されています。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "審査では{}という値を基準に判断いたします。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "事故報告書に{}と記載されている点についてお伺いします。", "domain": "insurance", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "貸金庫に預けられる荷物は{}までとなっております。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "現金輸送用ケースの重量は{}と記録されています。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "店舗から最寄り駅までの距離は{}です。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "金庫室の温度は常に{}に保たれています。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "窓口でお預かりした書類の重さは{}でした。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "担保物件の敷地境界までの距離は{}と記載されています。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お預かりした硬貨の総重量は{}となっております。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "システムには{}と登録されています。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "郵送物の重量が{}を超える場合は別途料金がかかります。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ATMコーナーの入口からの距離は{}です。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "融資対象の土地の測量結果は{}でした。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "記念硬貨セットの重さは{}とご案内しております。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "貸金庫の奥行きは{}ですが、よろしいでしょうか？", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "保管室の設定値は{}となっております。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お持ち込みの荷物が{}を超えるとお預かりできません。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "担当者が確認した測定値は{}でした。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "申込書に記載された数値は{}で間違いありませんか？", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "店舗の駐車場から入口までは{}ほどです。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "資料の梱包は{}以内でお願いいたします。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "記録によると計測値は{}となっております。", "domain": "banking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "前回の受診時に測定された値は{}でした。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "本日の検温結果は{}です。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お薬は{}を目安に服用してください。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "受付で測った体温は{}でしたね。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "問診票には{}と記入されていますが、正しいですか？", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "カルテには前回の数値が{}と記録されています。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "採血の量は{}を予定しております。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "検査前日は{}以上の水分を控えてください。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お子さまの測定結果は{}でした。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "体重が{}を超えている場合は医師にご相談ください。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "看護師が確認した数値は{}です。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "処方されたシロップは{}ずつお飲みください。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "次回の予約時までに{}を目標にしましょう。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "病院から駅までは{}ほどの距離です。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "健康診断の記録は{}となっております。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "リハビリでは毎日{}歩くことをおすすめします。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "入院前の測定値は{}と記載されています。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "点滴の量は{}と指示されています。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ご自宅で測った値が{}を上回ったらご連絡ください。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "検査結果は{}でしたので、ご安心ください。", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "預け入れ手荷物は{}までとなっております。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ホテルから空港までの距離は{}です。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "機内持ち込み手荷物の制限は{}とご案内しています。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "現地の予想気温は{}ですので、服装にご注意ください。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お預かりしたスーツケースの重さは{}でした。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ハイキングコースの全長は{}となっております。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ご予約のツアーでは{}を歩く予定です。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "荷物が{}を超える場合は追加料金がかかります。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "港からホテルまでは{}ほど離れています。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "展望台の高さは{}だとご案内しております。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "レンタカーの返却場所までの距離は{}です。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ゲレンデの積雪は現在{}と発表されています。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "お客様の手荷物の申告値は{}でお間違いないですか？", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "空港の計量器では{}と表示されました。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ホテルのプールの水温は{}に設定されています。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "送迎バスの乗り場までは{}ほどです。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ご予約のカヌー体験は{}のコースとなります。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "予約記録には手荷物が{}と登録されています。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "山頂までの標高差は{}とされています。", "domain": "travel booking", "author": "measure_1"}
+{"lang": "ja", "class": "measure", "carrier": "ご希望の観光地まで{}あるのですが、よろしいですか？", "domain": "travel booking", "author": "measure_1"}

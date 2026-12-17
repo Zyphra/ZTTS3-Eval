@@ -1,0 +1,100 @@
+{"lang": "es", "class": "percent", "carrier": "Este mes su consumo de luz subió {} respecto al anterior.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La tarifa del agua tendrá un incremento de {} a partir de enero.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Sabía que su factura de gas bajó {} gracias al nuevo contrato?", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Le aplicamos {} de descuento por domiciliar el recibo.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Con la tarifa nocturna podría ahorrar hasta {} en electricidad.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El recargo por pago atrasado es de {} sobre el importe pendiente.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Según nuestros registros, {} de su energía procede de fuentes renovables.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Por favor, confirme si acepta la subida de {} en la cuota de mantenimiento.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Los paneles solares cubren ya {} de la demanda de su vivienda.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Desea saber por qué su consumo aumentó {} este trimestre?", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La comunidad aprobó una rebaja de {} en la tasa de basuras.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Hemos detectado una fuga que eleva el gasto de agua en {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El impuesto eléctrico representa {} del total de su recibo.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Recuerde que la bonificación social reduce su factura en {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Su caldera funciona actualmente al {} de su capacidad.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Si cambia a la tarifa plana, el ahorro estimado es de {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Indíquenos si prefiere el plan verde con {} de energía limpia.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El contador marca una desviación de {} frente a la lectura estimada.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Nuestra empresa garantiza {} de suministro sin cortes este invierno.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La revisión anual detectó que el aislamiento pierde {} del calor.", "domain": "utilities", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Si reserva hoy, obtendrá {} de descuento en el hotel.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La aerolínea retiene {} del billete en caso de cancelación.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Quiere aplicar el cupón de {} a esta reserva?", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El seguro de viaje reembolsa {} de los gastos médicos en el extranjero.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Para confirmar la habitación debe abonar ahora {} del precio total.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Los vuelos a la costa están ocupados al {} esta semana.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Con la tarjeta de socio ahorra {} en alquiler de coches.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Le informamos de que el paquete vacacional sube {} en temporada alta.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La tasa turística añade {} al importe de su estancia.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Sabía que los niños pagan solo {} de la tarifa de adulto?", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Por cambiar la fecha del tren se cobra {} del billete original.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Este crucero ofrece {} de rebaja si viaja en grupo.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La puntualidad de esa ruta ronda {} según nuestras estadísticas.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Al reservar con antelación, el apartamento le costará {} menos.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Le devolveremos {} del importe si anula antes del viernes.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El recargo por equipaje extra equivale a {} de la tarifa base.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Nuestros clientes valoran este hotel con {} de opiniones positivas.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Indique si desea pagar ahora {} y el resto al llegar.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Las tarifas de autobús bajaron {} desde la temporada pasada.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Gracias a su nivel oro, recibe {} de bonificación en millas.", "domain": "travel booking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Ha consumido {} de los datos móviles de este mes.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Su nueva tarifa de fibra incluye {} de descuento durante el año.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Desea activar la promoción que rebaja su cuota {}?", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La cobertura en su zona alcanza {} de los hogares.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Cuando supere {} de su bono, le enviaremos un aviso.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La batería del router se encuentra al {} ahora mismo.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Al unir móvil y fibra, su factura baja {} cada mes.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Le recordamos que la cuota subirá {} por actualización de precios.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Nuestra red registra una pérdida de paquetes de {} en su línea.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Con la portabilidad, le regalamos {} de rebaja en el terminal.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El uso compartido de datos está limitado a {} del total contratado.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Sabía que {} de nuestros clientes ya usan la tarjeta virtual?", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La velocidad real de su conexión es {} de la contratada.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Si paga por adelantado, ahorrará {} en la tarifa anual.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Por favor, revise la descarga, que va solo por {} desde hace rato.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El roaming en ese país tiene un recargo de {} sobre su tarifa.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Nuestro servicio técnico resolvió {} de las incidencias en remoto.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Le ofrecemos {} de descuento en la televisión si renueva hoy.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La señal de su antena ha caído {} desde la última revisión.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Tras la mejora, la estabilidad de la red llega a {} en su barrio.", "domain": "telecom", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Esta semana entregamos {} de los envíos en plazo.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El servicio urgente cuesta {} más que el envío estándar.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Quiere asegurar el paquete cubriendo {} de su valor declarado?", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Con su código de cliente obtiene {} de descuento en devoluciones.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El recargo por combustible aplicado este mes es de {}.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Según el seguimiento, la ruta de reparto está completada al {}.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Los envíos internacionales han subido {} por los nuevos aranceles.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Le reembolsaremos {} de los gastos si el pedido llega dañado.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La ocupación del almacén está ya al {} por la campaña navideña.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Indique si acepta pagar {} adicional por la entrega en sábado.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Los puntos de recogida gestionan ya {} de nuestras entregas.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Por envíos frecuentes le aplicamos {} de rebaja en la tarifa.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El reparto de hoy lleva {} de retraso respecto a lo previsto.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Sabía que {} de los paquetes se entregan antes del mediodía?", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Las incidencias de entrega bajaron {} desde que usamos taquillas.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La aduana retiene {} del valor del envío como impuesto.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Nuestra flota eléctrica cubre ya {} de los repartos urbanos.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Si recoge en tienda, el coste del envío se reduce {}.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Hemos completado {} de la carga del camión de su zona.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La tasa de devoluciones de su tienda online es de {}.", "domain": "parcel delivery", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El tipo de interés de su hipoteca será de {} anual.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Esta cuenta de ahorro le ofrece una rentabilidad de {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Desea amortizar ahora {} del préstamo pendiente?", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La comisión por retirar efectivo en el extranjero es de {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Su fondo de inversión ha ganado {} desde enero.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Le informamos de que la tasa anual equivalente del crédito es {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Por favor, confirme si quiere destinar {} de su nómina al plan de pensiones.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La cartera de valores perdió {} en la última sesión.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Con la tarjeta premium recupera {} de sus compras.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El banco financia hasta {} del valor de tasación de la vivienda.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "¿Sabía que el depósito a plazo fijo renta {} al vencimiento?", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Si se retrasa en el pago, se aplicará un interés de demora de {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Hemos revisado su perfil y su nivel de endeudamiento es de {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La inflación interanual se situó en {} según el último dato.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Su préstamo personal tiene ahora un tipo reducido de {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Al domiciliar la nómina, la comisión de mantenimiento baja {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "El dividendo de este año supone {} sobre el precio de la acción.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Le recomendamos no superar {} de sus ingresos en cuotas de deuda.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "Indique si acepta la revisión del diferencial a {} sobre el euríbor.", "domain": "banking", "author": "percent_2"}
+{"lang": "es", "class": "percent", "carrier": "La rentabilidad acumulada de su plan alcanza {} este ejercicio.", "domain": "banking", "author": "percent_2"}

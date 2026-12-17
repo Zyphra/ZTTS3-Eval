@@ -1,0 +1,26 @@
+{
+ "benchmark_version": "1",
+ "asr": "omniasr omniASR_LLM_Unlimited_7B_v2@omnilingual-asr==0.2.0",
+ "n_expected": 1162,
+ "n_transcribed": 1162,
+ "n_imputed": 0,
+ "n_rows": 1162,
+ "impute_policy": true,
+ "n_prefiltered": 0,
+ "prefilter": {
+  "rule": "obvious-runaway-v1",
+  "min_s": 60.0,
+  "ratio": 4.0,
+  "reference_s_per_text_unit": null,
+  "n_reference": 0,
+  "abstained": "not a plain generation leaf"
+ },
+ "asr_request": {
+  "backend": "omniasr",
+  "model": "omniASR_LLM_Unlimited_7B_v2",
+  "seed": 0,
+  "language": "lav_Latn"
+ },
+ "edge_pad": null,
+ "unscored": []
+}

@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "percent", "carrier": "Votre facture d'électricité augmente de {} cette année.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La consommation de gaz a baissé de {} depuis l'hiver dernier.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Pouvez-vous confirmer la réduction de {} sur l'abonnement d'eau ?", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le nouveau tarif d'électricité progresse de {} au prochain relevé.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Avec l'offre verte, vous économisez {} sur votre consommation annuelle.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre compteur indique que la consommation a grimpé de {} ce trimestre.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le fournisseur annonce {} de baisse sur le prix du gaz.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Les panneaux solaires couvrent {} de vos besoins en électricité.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Savez-vous que le chauffage représente {} de votre facture ?", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La part d'énergie renouvelable atteint désormais {} dans votre contrat.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le prélèvement mensuel sera ajusté de {} dès le prochain relevé.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre consommation d'eau dépasse la moyenne du quartier de {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Nous appliquons {} de remise aux clients qui paient en ligne.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le taux de TVA sur cet abonnement est de {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Grâce à l'isolation, vos dépenses de chauffage diminuent de {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Est-il vrai que la taxe locale pèse {} sur la facture d'eau ?", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La remise fidélité passe à {} pour les contrats signés avant l'été.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre réservoir de fioul est rempli à {} selon le dernier relevé.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Merci de noter que le tarif heures creuses baisse de {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le rendement de votre chaudière est estimé à {} par notre technicien.", "domain": "utilities", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le taux de remboursement de cette consultation est de {}.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre mutuelle prend en charge {} des frais de la séance.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La saturation en oxygène mesurée ce matin était de {}.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le médecin a noté {} de masse grasse lors du bilan.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre taux d'hémoglobine glyquée est à {}, selon les analyses.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le dépassement d'honoraires représente {} du tarif conventionné.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Les rendez-vous du jeudi sont déjà réservés à {}.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Pouvez-vous me dire si {} des frais restent à ma charge ?", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le taux d'absence aux rendez-vous a reculé de {} ce semestre.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Selon l'examen, votre capacité pulmonaire atteint {} de la normale.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le secrétariat confirme que l'acompte correspond à {} du devis dentaire.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre perte de poids depuis la dernière visite est de {}.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La clinique rembourse {} si vous annulez la veille.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le vaccin protège efficacement dans {} des cas, selon le médecin.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Avec la carte vitale, la part obligatoire couvre {} de la consultation.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le kinésithérapeute estime votre récupération à {} aujourd'hui.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Notre agenda est rempli à {} pour la semaine prochaine.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le résultat montre {} de cellules anormales, rien d'inquiétant selon le docteur.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Est-ce que la mutuelle rembourse vraiment {} des lunettes ?", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La franchise médicale baisse de {} pour les patients en affection longue durée.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Vous avez déjà consommé {} de votre forfait de données.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre batterie affichait {} au moment de la panne ?", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le prix de l'abonnement fibre augmente de {} à la rentrée.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Nous vous offrons {} de réduction sur le nouveau téléphone.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La couverture réseau atteint {} du territoire dans votre région.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le débit a chuté de {} pendant l'incident d'hier soir.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Les abonnés fidèles bénéficient de {} de remise sur leur facture mobile.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Pouvez-vous expliquer pourquoi ma facture a augmenté de {} ?", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Selon notre test, la perte de paquets est de {} sur votre ligne.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre box utilise {} de sa capacité en ce moment.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le taux de disponibilité garanti du service est de {}.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Les appels vers l'étranger sont facturés avec {} de majoration.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Il vous reste {} de données avant le ralentissement du débit.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La promotion de printemps donne {} de rabais sur les accessoires.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le taux de réussite des appels a progressé de {} grâce à la nouvelle antenne.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Savez-vous que la vidéo représente {} de votre consommation mobile ?", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre contrat prévoit {} de pénalité en cas de résiliation anticipée.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le signal de votre téléphone est descendu à {} dans le sous-sol.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Après la mise à jour, l'autonomie s'est améliorée de {}.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Merci de noter que l'option internationale coûte {} de plus que l'offre de base.", "domain": "telecom", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre prime d'assurance auto augmente de {} au renouvellement.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le bonus de conduite vous accorde {} de réduction cette année.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La franchise correspond à {} du montant des dommages.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "L'assureur prend en charge {} des réparations après le sinistre.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Pouvez-vous confirmer que la garantie couvre {} des frais d'hospitalisation ?", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre malus a été fixé à {} après le dernier accident.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "En regroupant vos contrats, vous économisez {} sur la cotisation.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le taux de vétusté appliqué à votre canapé est de {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Nous remboursons {} de la valeur d'achat au début du contrat.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La cotisation habitation baisse de {} grâce à votre alarme.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le rendement de votre assurance vie s'élève à {} cette année.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "L'expert a estimé votre responsabilité à {} dans cet accrochage.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Les frais de gestion du contrat représentent {} des versements.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Est-il possible d'obtenir {} de remise pour les jeunes conducteurs ?", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Selon le barème, l'invalidité est évaluée à {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La garantie bris de glace rembourse {} sans franchise.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre indemnité sera réduite de {} faute de déclaration rapide.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le contrat santé rembourse les soins dentaires à hauteur de {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La hausse générale des cotisations atteint {} pour les habitations en zone inondable.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre dossier indique {} de taux d'incapacité reconnu par le médecin conseil.", "domain": "insurance", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le taux d'intérêt de votre prêt immobilier est fixé à {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre livret d'épargne rapporte {} par an.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Pouvez-vous me dire si le taux annuel effectif global est de {} ?", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Les frais de change s'élèvent à {} du montant converti.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre taux d'endettement atteint {} avec ce nouveau crédit.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La banque exige {} d'apport personnel pour ce projet.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le découvert est facturé à {} sur l'année.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre portefeuille d'actions a progressé de {} depuis l'ouverture.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Merci de vérifier que le taux de rémunération affiché est bien de {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "L'inflation a atteint {} selon les dernières données de la banque centrale.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le remboursement anticipé entraîne des pénalités de {} du capital restant.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Nous proposons {} de bonification sur les versements programmés.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La valeur de vos parts a reculé de {} ce trimestre.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La commission d'intervention est plafonnée à {} du montant de l'opération.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Votre conseiller peut négocier {} de baisse sur les frais de dossier.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Est-ce que le taux variable peut monter au-delà de {} ?", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Le crédit à la consommation vous est proposé à {} hors assurance.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "La part de votre salaire consacrée à l'épargne est de {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Les retraits à l'étranger coûtent {} de frais supplémentaires.", "domain": "banking", "author": "percent_2"}
+{"lang": "fr", "class": "percent", "carrier": "Selon la simulation, votre taux d'usure plafond se situe à {}.", "domain": "banking", "author": "percent_2"}

@@ -1,0 +1,100 @@
+{"lang": "de", "class": "time", "carrier": "Ihr Paket wird heute voraussichtlich um {} zugestellt.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Zusteller kommt morgen gegen {} bei Ihnen vorbei.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Können Sie bitte bis {} zu Hause sein, damit wir die Sendung übergeben können?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Packstation wurde heute um {} befüllt.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ab {} können Sie Ihre Sendung in der Filiale abholen.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Bitte stellen Sie die Retoure bis spätestens {} bereit.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Unser Fahrer hat Sie um {} leider nicht angetroffen.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ist {} als Zustellzeit für Sie in Ordnung?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Filiale schließt heute bereits um {}, bitte kommen Sie rechtzeitig.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Laut Sendungsverfolgung wurde das Paket um {} im Verteilzentrum gescannt.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wir holen die Abholung morgen früh um {} bei Ihrer Firma ab.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Möchten Sie die Lieferung lieber auf {} verschieben?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die letzte Leerung des Briefkastens erfolgt heute um {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihre Sendung hat das Lager um {} verlassen.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Bitte geben Sie an, ob {} als Wunschzeit passt.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Kurier meldet sich kurz vor {} telefonisch bei Ihnen.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Annahmeschluss für Expresssendungen ist heute {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wurde Ihnen die Zustellung um {} angekündigt?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Ablieferung beim Nachbarn erfolgte um {} im Erdgeschoss.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Unsere Hotline ist morgen ab {} wieder für Sie erreichbar.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihre Überweisung wurde heute um {} ausgeführt.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Filiale öffnet am Montag wieder um {}.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Beratungstermin ist für {} im Kalender eingetragen.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Echtzeitüberweisungen, die vor {} eingehen, werden sofort gutgeschrieben.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Können wir das Gespräch mit Ihrem Berater auf {} legen?", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Karte wurde um {} vorsorglich gesperrt.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der letzte Login in Ihr Onlinebanking erfolgte um {}.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Bitte bestätigen Sie die Transaktion bis {} in Ihrer App.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ab {} steht der Geldautomat in der Vorhalle wieder zur Verfügung.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wann genau war die Abhebung, war das um {}?", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wartungsarbeiten am Onlinebanking beginnen heute Nacht um {}.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Kontoauszug wurde um {} im Postfach hinterlegt.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Schalter für Bargeldeinzahlungen schließt heute bereits um {}.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Laut Protokoll wurde die Lastschrift um {} zurückgegeben.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Kommen Sie gerne um {} vorbei, dann ist Ihr Berater frei.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Aufträge, die nach {} eingehen, bearbeiten wir am nächsten Werktag.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Kartenumsatz wurde um {} an der Tankstelle getätigt.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Passt Ihnen {} für das Telefonat zur Baufinanzierung?", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Kreditentscheidung erhalten Sie heute bis {} per Nachricht.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wir haben Ihren Anruf um {} entgegengenommen und weitergeleitet.", "domain": "banking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Medikament liegt ab {} zur Abholung bereit.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Apotheke hat heute bis {} geöffnet.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Bitte nehmen Sie die Tablette jeden Abend um {} mit etwas Wasser.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Notdienst beginnt heute um {} und endet morgen früh.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ist es in Ordnung, wenn Sie das Rezept um {} abholen?", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Lieferung vom Großhandel kommt heute gegen {}.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Bitte nehmen Sie das Antibiotikum zuletzt um {} und danach nicht mehr.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Unser Botendienst bringt Ihnen die Arznei um {} nach Hause.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wann haben Sie die letzte Dosis genommen, war es um {}?", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Impfberatung findet morgen um {} im Nebenraum statt.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Nach {} ist die Apotheke nur noch über die Klingel erreichbar.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Sie können die Salbe gerne ab {} bei uns abholen.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihre Bestellung über die App ist um {} bei uns eingegangen.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Bitte messen Sie den Blutdruck jeden Morgen um {} und notieren Sie den Wert.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Am Samstag schließen wir bereits um {}.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Mittagspause der Apotheke endet um {}.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Könnten Sie bis {} warten, bis die Rezeptur fertig ist?", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Beratung zur Hautpflege beginnt am Freitag um {}.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Termin für den Schnelltest ist um {} am Eingang.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Das Insulin sollte vor {} gekühlt bei Ihnen ankommen.", "domain": "pharmacy", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Zug fährt morgen um {} ab Gleis neben der Halle ab.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Check-in für Ihren Flug schließt um {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Bitte seien Sie bis {} am Abfluggate.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Das Hotel bietet den Check-in ab {} an.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Mietwagen steht ab {} am Schalter für Sie bereit.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Möchten Sie lieber die Verbindung um {} buchen?", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Landung ist für {} Ortszeit geplant.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Transfer zum Hotel holt Sie um {} am Terminal ab.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Frühstück wird im Restaurant bis {} serviert.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ist {} als Abfahrtszeit für Sie passend?", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Das Boarding beginnt heute um {} am Gate.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Check-out muss bis {} erfolgen, sonst berechnen wir einen Zuschlag.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Leider verschiebt sich Ihr Abflug auf {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Stadtführung startet um {} vor dem Rathaus.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Anschlusszug erreicht den Bahnhof um {}.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Können Sie das Zimmer bitte schon um {} bereitstellen?", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Fähre legt morgen pünktlich um {} ab.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Laut Fahrplan hält der Bus um {} an Ihrer Haltestelle.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wir haben Ihren Tisch im Hotelrestaurant für {} reserviert.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Shuttle zum Flughafen fährt jeden Morgen um {} ab.", "domain": "travel booking", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Schaden wurde laut Ihrer Meldung um {} verursacht.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Unser Gutachter kommt morgen um {} zu Ihnen.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Versicherungsschutz beginnt heute um {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Können Sie uns sagen, ob sich der Unfall um {} ereignet hat?", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Schadenshotline ist werktags ab {} erreichbar.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Bitte reichen Sie die Unterlagen heute bis {} ein.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Rückruf Ihres Sachbearbeiters ist für {} geplant.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Laut Polizeibericht wurde der Einbruch um {} bemerkt.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihre Schadenmeldung ist um {} bei uns eingegangen.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Passt Ihnen {} für die Besichtigung des Wasserschadens?", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Pannendienst ist um {} bei Ihnen eingetroffen.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihre Kündigung muss heute bis {} vorliegen.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Das Beratungsgespräch zur Altersvorsorge findet um {} in unserer Agentur statt.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wir haben den Abschleppwagen für {} bestellt.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Werkstatt hat Ihr Fahrzeug um {} angenommen.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Der Sturm hat den Schaden laut Wetterdienst gegen {} verursacht.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Unsere Agentur schließt freitags bereits um {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Wurde der Diebstahl um {} bei der Polizei angezeigt?", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Die Videoberatung mit Ihrem Vermittler beginnt um {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "de", "class": "time", "carrier": "Ihr Arzttermin für das Gutachten ist um {} bestätigt.", "domain": "insurance", "author": "time_1"}

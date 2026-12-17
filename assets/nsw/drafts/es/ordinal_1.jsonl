@@ -1,0 +1,100 @@
+{"lang": "es", "class": "ordinal", "carrier": "Su paquete ocupa el {} lugar en la ruta de reparto de hoy.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Sabe si mi envío está en el {} puesto de la cola de entrega?", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El repartidor intentará la entrega por {} intento esta tarde.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su pedido saldrá en el {} camión del turno de mañana.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Deje el paquete en el {} piso, junto a la puerta azul.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es el {} aviso de entrega que le enviamos.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor recoja su caja en el {} mostrador de la oficina.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Por qué mi bulto aparece en el {} puesto de la lista?", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El conductor llegará a su calle como {} destino del recorrido.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su devolución quedó registrada como {} envío de la semana.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Hemos colocado su paquete en el {} estante del almacén.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El sistema indica que es su {} pedido con nosotros.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Recuerde que vive en el {} piso según la etiqueta.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Puede confirmar si el {} intento de entrega fue fallido?", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su paquete está en el {} contenedor del centro logístico.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Mañana usted será el {} cliente visitado por el mensajero.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Firme el albarán en el {} recuadro, por favor.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Lamentamos que este sea el {} retraso en su envío.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su caja viaja en el {} vagón del tren de mercancías.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Indique al portero que el paquete va al {} piso.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su mesa está en el {} piso del restaurante.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Quiere reservar para nuestro {} aniversario de apertura?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Ustedes son el {} grupo en la lista de espera.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Celebramos el {} aniversario de la casa con un menú especial.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su plato saldrá en el {} turno de la cocina.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Esta es su {} visita, así que el postre corre por nuestra cuenta.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El camarero les atenderá como {} servicio de la noche.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Desean sentarse en el {} reservado junto a la ventana?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Nuestro chef quedó en el {} puesto del concurso regional.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El vino que pidió ocupa el {} lugar de nuestra carta.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor esperen, son el {} pedido en la cola.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su tarta de cumpleaños lleva velas por su {} cumpleaños.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "La terraza está en el {} nivel del edificio.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Sabían que este local celebra su {} año abierto?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Le hemos reservado el {} sitio de la barra.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El menú degustación incluye el {} plato como sorpresa.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su cena coincide con nuestro {} festival gastronómico.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Pidan el postre del {} apartado de la carta.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Quedaron en el {} lugar del sorteo de cenas gratis.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Puedo apuntarles como {} turno de comida?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su consulta es en el {} piso del centro médico.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Usted es el {} paciente de la lista de esta mañana.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Esta será su {} revisión con la doctora este año.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Acuda al {} despacho al final del pasillo.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Es esta su {} visita a nuestra clínica?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Le toca el {} turno en la sala de espera.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El análisis se hará en su {} control del tratamiento.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor suba al {} piso para la extracción de sangre.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su nombre figura en el {} puesto de la lista de espera.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "La enfermera le llamará como {} paciente de la tarde.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Puede venir a su {} control antes del viernes?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su cita quedó como {} hueco libre de la agenda.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "La vacuna corresponde a su {} refuerzo programado.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Espere en el {} banco frente a la consulta.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es su {} aviso de cita pendiente.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El especialista atiende en el {} consultorio de la planta.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Hoy realizamos su {} sesión de fisioterapia.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Recuerde que mañana tiene su {} control de tensión.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Desea anular su {} cita del ciclo de tratamiento?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su expediente está en el {} archivo del mostrador.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es su {} pago del préstamo hipotecario.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Le atenderá el {} cajero disponible en la sucursal.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Usted es el {} cliente en espera para un gestor.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su tarjeta fue rechazada en el {} intento de compra.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Desea abonar el {} plazo del crédito hoy?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Nuestras oficinas están en el {} piso del edificio.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Ha introducido mal el código por {} intento consecutivo.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Le recordamos que vence su {} recibo pendiente.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El sorteo de clientes premió su {} aniversario con nosotros.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor diríjase al {} mostrador del vestíbulo.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su solicitud ocupa el {} lugar en la cola de revisión.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Por qué me cobraron comisión en el {} reintegro del periodo?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es su {} aviso de descubierto en la cuenta.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su transferencia se procesará en el {} lote del día.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El banco celebra su {} aniversario con condiciones especiales.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Firme el contrato en el {} apartado del documento.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su cuenta figura como {} titular en el registro.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Le confirmamos el {} ingreso de nómina en su cuenta.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Espere su turno en el {} asiento de la fila.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Puede revisar el {} movimiento del extracto?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su asiento está en el {} vagón del tren.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su habitación se encuentra en el {} piso del hotel.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Usted es el {} pasajero en la lista de espera.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Embarque por el {} acceso del área internacional.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Es este su {} viaje con nuestra agencia?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su maleta salió como {} equipaje en la cinta.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Le hemos asignado el {} lugar en la cola de facturación.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El autobús hará su {} parada en el centro histórico.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Disfrute de su {} noche gratis por fidelidad.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Prefiere el {} vuelo de la mañana o el de la tarde?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su reserva quedó como {} cambio de fecha permitido.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "La excursión visita el {} mirador del recorrido.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su crucero celebra el {} aniversario de la naviera.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor suba al {} nivel del aparcamiento del aeropuerto.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su grupo viajará en el {} coche del tren nocturno.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es su {} aviso de check-in en línea.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "El guía les espera en el {} andén de la estación.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Su vuelo es el {} de la lista de salidas.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "Ha sido elegido como {} viajero del programa de puntos.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Desea cambiar al {} turno de visita del museo?", "domain": "travel booking", "author": "ordinal_1"}

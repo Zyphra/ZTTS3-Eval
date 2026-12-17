@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "money", "carrier": "今月の保険料は{}となっております。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お客様の自動車保険の年間保険料は{}です。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "更新後の保険料は{}に変更されます。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "今回お支払いする保険金は{}でございます。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "入院給付金として{}をお振り込みいたしました。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "解約返戻金はおよそ{}になる見込みです。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "毎月のお支払い額を{}に下げることは可能でしょうか？", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "自己負担額の{}は窓口でお支払いください。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}の保険金請求について確認させてください。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "手術給付金の{}は来週お振り込みの予定です。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "火災保険の補償額は{}までとなっております。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "特約を追加すると保険料が{}上がります。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "見積もりでは年払いの保険料が{}と出ています。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "未払いの保険料{}を至急お振り込みください。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}の返金手続きはすでに完了しております。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "免責金額は{}に設定されていますか？", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お見舞金として{}が支給されます。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "契約者貸付の上限は現在{}です。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "請求書に記載された{}をご確認いただけますか？", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "ご家族割引を適用すると{}になります。", "domain": "insurance", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "送料は{}でございます。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "代金引換のお荷物で、{}を配達員にお支払いください。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "クール便の追加料金は{}です。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "再配達の手数料として{}がかかります。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "大型荷物の配送料金は{}になります。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "着払いのお荷物ですので、{}をご用意ください。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}の代引き金額を確認してもよろしいですか？", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お届け先が離島のため、送料が{}加算されます。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "今回の発送料金は合計{}となります。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "補償額を{}まで引き上げることもできます。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "時間指定のオプション料金は{}ですか？", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "返送料の{}はお客様のご負担となります。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "荷物の申告価格は{}で登録されています。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "梱包資材の料金として{}を頂戴いたします。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}以上のご注文は送料無料でお届けします。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "関税と手数料を合わせて{}をお支払いください。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "配達員に{}をお渡しいただければ完了です。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "営業所止めにすると送料は{}になりますか？", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "速達便に変更する場合、差額の{}が発生します。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お預かりした代引き金額は{}で間違いありませんか？", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "本日の診察料は{}です。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "初診料として{}を受付でお支払いください。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "予防接種の費用は{}となっております。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "健康診断のオプション検査は{}追加になります。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "次回の検査費用はおよそ{}を見込んでおいてください。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "キャンセル料として{}を頂戴しております。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}のお会計はカードでもお支払いいただけます。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "本日の窓口負担額は{}になります。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "人間ドックの基本料金は{}ですか？", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "紹介状をお持ちでない場合、{}の追加料金がかかります。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "自費診療の場合は{}となりますがよろしいですか？", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "先週の未収金{}を本日あわせてご精算ください。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "診断書の発行手数料は{}です。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "こちらの検査は保険適用で{}になります。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お預かり金として{}を頂いております。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "レントゲン撮影を含めると、お会計は{}です。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}をお支払いいただければ予約が確定いたします。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "カウンセリング料金は{}で、事前にお振り込みください。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "領収書には{}と記載しておりますのでご確認ください。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "高額療養費として{}が戻ってくる予定です。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お薬代は{}になります。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "本日のお会計は合計{}です。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "ジェネリックに変更すると{}になります。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "こちらの目薬は税込みで{}です。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "調剤料を含めたお支払いは{}となります。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}のお釣りをお返しいたします。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "ポイントを使うと、お支払いは{}になりますがよろしいですか？", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お取り寄せの医薬品は{}ですが、ご注文なさいますか？", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "前回のお薬代{}がまだ未払いとなっております。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "湿布の大きいサイズは{}でございます。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "サプリメントのまとめ買いで{}お得になります。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お預かりしたのは{}でよろしいでしょうか？", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "市販の風邪薬でしたら{}のものがおすすめです。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "手帳をお持ちでない場合は{}高くなります。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "配送をご希望の場合、手数料は{}です。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "レシートの合計金額は{}と印字されています。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "今月の医療費控除の対象額は{}になります。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}以上お買い上げのお客様にはサンプルを差し上げます。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "お薬の差額{}は次回のご来店時に精算いたします。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "こちらの塗り薬は{}で、保険は使えません。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "今月のご利用料金は{}です。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "新しいプランの月額料金は{}になります。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "機種変更の手数料として{}がかかります。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "端末の分割支払い額は毎月{}です。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "解約金の{}は最終請求に含まれます。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "データ追加をされると{}が加算されます。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}の割引が来月から適用されます。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "先月の通話料は{}となっておりますがお間違いないですか？", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "光回線の工事費は{}ですが、キャンペーンで無料になります。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "未払い残高の{}を今週中にお支払いください。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "ポイントで{}を相殺することができます。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "海外ローミングの利用料は{}でした。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "家族割を適用すると、お支払いは{}になりますか？", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "請求明細では{}の通信料が計上されています。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "オプションを外すと料金が{}下がります。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "契約事務手数料は{}でございます。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "新規ご契約で{}のキャッシュバックをお受け取りいただけます。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "ご請求額は{}ですので、口座残高をご確認ください。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "修理の見積もり金額は{}と伺っております。", "domain": "telecom", "author": "money_1"}
+{"lang": "ja", "class": "money", "carrier": "{}をコンビニでお支払いいただくことも可能です。", "domain": "telecom", "author": "money_1"}

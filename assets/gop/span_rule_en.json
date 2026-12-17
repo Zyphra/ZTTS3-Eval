@@ -1,0 +1,115 @@
+{
+ "far_margin_min": -5.0,
+ "status": "adopted 2026-12-13: the rule is on at the value picked on the dev words (-5.0)",
+ "decided_by": "benchmark owner, 2026-12-13 (\"let's go with your preference\": rule on, with the rebuilt invented-word set), after the acceptance below passed on both bench sets",
+ "effect_on_live_leaves": "results/_gop_bench/pronsets/farleaves/far_on_leaves.json (2026-12-12): invented words 3 to 8 points lower, regular control 0 to 2.5, clusters 2 to 10",
+ "revert": "set far_margin_min to null and run score_pseudoword.py / score_phoneseq.py --refold on the leaves (CPU)",
+ "candidate": -5.0,
+ "what": "with a number here, a word of `pseudoword` / `phoneseq` passes only if, besides span phone error rate <= 0.25 and no flag, its best accepted reading is more likely than every clearly different reading one phone away by more than this many nats on the word's frames (utils/pron_neighbours.py, the `far` family: no vowel-against-schwa, voicing, cot/caught or r-colouring changes)",
+ "acceptance": "fixed with the first prototype: the grid value with the best dev balanced accuracy among those passing >= 0.90 of the dev known-right clips and >= 0.85 of the human clips; adopted only if its test balanced accuracy beats the shipped rule's with a paired word bootstrap excluding 0",
+ "evidence": {
+  "pseudoword": {
+   "picked_on_dev": -5.0,
+   "dev": {
+    "dev_right_pass": 0.9125,
+    "dev_balanced": 0.9,
+    "dev_wrong_v_fail": 0.9083,
+    "dev_wrong_k_fail": 0.8083,
+    "dev_wrong_d_fail": 0.9458,
+    "human_pass": 0.8752
+   },
+   "test": {
+    "right_pass": 0.9292,
+    "balanced": 0.9069,
+    "wrong_v_fail": 0.8875,
+    "wrong_k_fail": 0.8333,
+    "wrong_d_fail": 0.9333
+   },
+   "test_shipped": {
+    "right_pass": 0.9542,
+    "balanced": 0.6889,
+    "wrong_v_fail": 0.2417,
+    "wrong_k_fail": 0.5125,
+    "wrong_d_fail": 0.5167
+   },
+   "test_gain_balanced": [
+    0.2181,
+    0.1868,
+    0.2486
+   ],
+   "by_group_test": {
+    "pseudoword": {
+     "right_pass": 0.8814,
+     "wrong_v_fail": 0.8898,
+     "wrong_k_fail": 0.9068,
+     "wrong_d_fail": 0.9492
+    },
+    "regular": {
+     "right_pass": 0.9754,
+     "wrong_v_fail": 0.8852,
+     "wrong_k_fail": 0.7623,
+     "wrong_d_fail": 0.918
+    }
+   }
+  },
+  "phoneseq": {
+   "picked_on_dev": -5.0,
+   "dev": {
+    "dev_right_pass": 0.9278,
+    "dev_balanced": 0.8574,
+    "dev_wrong_v_fail": 0.8944,
+    "dev_wrong_k_fail": 0.65,
+    "dev_wrong_d_fail": 0.8167,
+    "human_pass": 0.8752
+   },
+   "test": {
+    "right_pass": 0.9,
+    "balanced": 0.8583,
+    "wrong_v_fail": 0.9222,
+    "wrong_k_fail": 0.6944,
+    "wrong_d_fail": 0.8333
+   },
+   "test_shipped": {
+    "right_pass": 0.9333,
+    "balanced": 0.687,
+    "wrong_v_fail": 0.4167,
+    "wrong_k_fail": 0.4222,
+    "wrong_d_fail": 0.4833
+   },
+   "test_gain_balanced": [
+    0.1713,
+    0.137,
+    0.2065
+   ],
+   "by_group_test": {
+    "common": {
+     "right_pass": 0.9828,
+     "wrong_v_fail": 0.8793,
+     "wrong_k_fail": 0.6207,
+     "wrong_d_fail": 0.8276
+    },
+    "mid": {
+     "right_pass": 0.8077,
+     "wrong_v_fail": 0.9231,
+     "wrong_k_fail": 0.7115,
+     "wrong_d_fail": 0.7308
+    },
+    "rare": {
+     "right_pass": 0.9,
+     "wrong_v_fail": 0.9571,
+     "wrong_k_fail": 0.7429,
+     "wrong_d_fail": 0.9143
+    }
+   }
+  }
+ },
+ "human_pass_shipped": [
+  0.9079,
+  0.8966,
+  0.9191
+ ],
+ "bench": [
+  "assets/gop/bench_span_kokoro_en.json",
+  "assets/gop/bench_span_human_en.json"
+ ]
+}

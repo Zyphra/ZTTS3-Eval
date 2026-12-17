@@ -1,0 +1,899 @@
+{"type": "person", "carrier": "I had a quick coffee with {} before the morning meeting started.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Could you ask {} to send me the updated report by tonight?", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "The manager said that {} will lead the new project next quarter.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "We are still waiting for {} to approve the budget.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Please forward this email to {} and copy me on the reply.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Our team threw a small party for {} on the last day before retirement.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Has anyone seen {} since we came back from lunch?", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "I think {} left the printer jammed again.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "The new hire sitting by the window is {}, and she starts today.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Ask {} if the conference room is free this afternoon.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "After the long call with the client, {} looked completely exhausted.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "I shared the slides with {} so we can practice the talk together.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "The whole office cheered when {} finally fixed the network.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Would you mind covering for {} while she is out next week?", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "My desk is right next to {}, so we chat a lot during the day.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Somebody needs to tell {} that the deadline moved up.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "We hired {} because she had great ideas and a calm voice.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "I owe {} a big thank you for helping me with the spreadsheet.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "The boss wants {} to train the interns this summer.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Before you sign anything, please check with {} in the legal team.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "It was {} who suggested we try working from home on fridays.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Let me introduce you to {}, who runs our support desk.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "I sent the invoice, but {} says it never arrived.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Every friday afternoon, {} brings donuts for the whole floor.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Did you know that {} got promoted last month?", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "The meeting ran long because {} had so many good questions.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "I will be out tomorrow, so talk to {} if anything comes up.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Our project would have failed without the hard work of {}.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "When the power went out, {} kept everyone calm and organized.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "You can leave the package with {} at the front desk.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "The best advice I ever got at work came from {}.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Remind me to call {} about the new contract after lunch.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Why did {} move to the other team so suddenly?", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "In the end, we gave the job to {}.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "I could not finish the report without some help from {}.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "On my first day here, {} showed me where everything was.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Nobody writes clearer emails than {} in this whole company.", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "Can you believe that {} has worked here for twenty years?", "domain": "workplace", "author": "person_1"}
+{"type": "person", "carrier": "My grandmother always saved the best seat at the table for {}.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "We are driving out to visit {} this weekend.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Did you remember to call {} on her birthday?", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "The kids love it when {} reads them a story before bed.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Last summer, {} taught me how to bake bread from scratch.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "I think {} would enjoy a quiet dinner at home tonight.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "At the family reunion, everyone wanted to sit next to {}.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "My little brother still looks up to {} like a hero.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Please save a slice of cake for {} because he is running late.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Our neighbors invited {} and me over for a barbecue.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "The baby smiled for the first time when {} picked her up.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Every holiday, {} tells the same funny story about the old farm.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Could you pick up {} from the train station at six?", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "We named our puppy after {}, and she was thrilled.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Mom says that {} is coming to stay with us for a while.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "I found an old photo of {} holding me as a baby.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Who is going to sit with {} at the wedding?", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "For years, {} has made the best soup in the family.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "On sunday mornings, I usually call {} to catch up.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "The whole family flew in to celebrate with {} last night.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "I asked {} to help me paint the kitchen this weekend.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "When I was small, {} would sing to me every night.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "My sister and {} are planning a surprise party for dad.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Let's bring some flowers when we go see {} in the hospital.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "After dinner, {} washed the dishes without being asked.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "It was so good to finally hug {} again after all these months.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "The twins could not stop laughing at the jokes from {}.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "We need to buy a gift for {} before the weekend.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Does {} still live in that little house by the lake?", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "I learned to ride a bike because {} never gave up on me.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Tonight it's my turn to cook, and {} will do the dishes.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "My dad and {} spent all afternoon fixing the old car.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "You should really write a letter to {} this week.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "The house feels so quiet now that {} has moved away.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Nobody tells a bedtime story quite like {}.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Grandpa finally let {} drive his truck around the yard.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Are we still having lunch with {} on saturday?", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "Our science teacher asked {} to explain the answer to the class.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "I sat next to {} in math class all through high school.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The school library is where I first met {}.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Did {} turn in the history essay on time?", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The principal gave a special award to {} at the end of the year.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "For the group project, I am working with {} and two others.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Everyone in the class laughed when {} answered the riddle.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "My best friend in third grade was a quiet boy named {}.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Please hand these papers back to {} after the bell rings.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The art teacher hung a painting by {} in the main hall.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Could you lend your notes to {} since he was sick yesterday?", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "At recess, the kids always chose {} to be the team captain.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "I studied for the final exam with {} at the kitchen table.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Our new music teacher is {}, and she plays the piano beautifully.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The whole class wrote get well cards for {} last week.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Who sits behind {} in the reading circle?", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "I still remember the funny speech that {} gave at graduation.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "After school, I walk home with {} because we live on the same street.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The spelling bee came down to me and {} in the last round.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Ask {} if she can help you with your homework tonight.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Our teacher was proud when {} read the whole poem from memory.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The bus driver waited an extra minute for {} this morning.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "During the field trip, {} found a tiny frog by the river.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "In my class, the best student at chemistry is easily {}.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Why was {} sent to the office during lunch?", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The coach of the debate team picked {} to speak first.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "We voted for {} to be the class president this year.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "My son says that {} is the kindest teacher in the whole school.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "I borrowed a pencil from {} and forgot to give it back.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Before the test, {} drew a little smiley face on every page.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The school nurse called home because {} had a fever.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Next year, {} will teach the youngest children to read.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The drama club gave the main role in the play to {}.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "On the first day of college, I shared a room with {}.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "That kind note on my desk came from {}.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "Has anyone told {} that school is closed tomorrow?", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "I helped {} carry the heavy books up to the third floor.", "domain": "school", "author": "person_1"}
+{"type": "person", "carrier": "The crowd went wild when {} scored in the final minute.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Our coach says that {} is the fastest runner on the team.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "I play tennis with {} every saturday morning at the park.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Did you see the amazing catch that {} made last night?", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "The trophy for best player this season goes to {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "After the race, {} could barely stand up.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "We need {} back on the field if we want to win this game.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Every morning before work, I go for a long swim with {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "The young goalkeeper learned everything from {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Fans waited for hours just to get a picture with {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Can {} really run a full marathon after only three months of training?", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "The referee showed a yellow card to {} for arguing.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "I heard that {} broke the club record for the long jump.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Our soccer team is much stronger since {} joined us.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "In the last round of the match, {} hit the ball out of the park.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "My son wants to play basketball just like {} someday.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Pass the ball to {}, she is wide open!", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "The news said that {} will retire after this season.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "I have been learning to climb with {} at the local gym.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "When the team lost, {} still thanked every single fan.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Nobody on our team can throw as far as {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "The coach benched {} for missing practice twice.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Who do you think will win the match, you or {}?", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Yesterday I finally beat {} at table tennis.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "The whole stadium stood up and clapped for {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "We went cycling along the river with {} on sunday.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "That was the best game I have ever seen from {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Before every match, the players shake hands with {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "My favorite skier when I was a child was {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Why did the team trade {} in the middle of the season?", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "The golf club named a small trophy in honor of {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "I am training for the big race with {} this spring.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "At the gym, everyone asks {} for advice on lifting weights.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Our team captain this year is {}, and she leads by example.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "Let's go watch {} play in the final tomorrow night.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "It took a while, but the fans finally forgave {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "The young boxer said he owes everything to {}.", "domain": "sports", "author": "person_1"}
+{"type": "person", "carrier": "I have never met anyone as patient with children as {}.", "domain": "family life", "author": "person_1"}
+{"type": "person", "carrier": "The nurse told me that {} would be ready to see me in a few minutes.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "I booked a check-up with {} for next week because my back still hurts.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Could you ask {} whether the test results have come back yet?", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "My mother has trusted {} with her health for almost twenty years.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "When I called the clinic, {} answered the phone and was very kind.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Please let {} know that I will be about ten minutes late.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "After the operation, {} came by to make sure I was feeling all right.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Have you ever been treated by {} at the hospital on the hill?", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "The dentist who cleaned my teeth today was {}, and she was very gentle.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "We waited nearly an hour before {} could finally see us.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "I need to pick up a new prescription from {} before the weekend.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "My little brother was scared of needles until he met {} last spring.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Is {} still working at the health centre near the station?", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "The doctor on duty that night was {}, who stayed calm the whole time.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "I asked {} if I could stop taking the pills once I felt better.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Our family doctor retired, so now we see {} instead.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "She said that {} gave her the best advice about sleeping well.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Would you mind driving me to my appointment with {} on the way to work?", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Everyone on the ward speaks highly of {} and the way she listens.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Last winter, {} helped my father get back on his feet after the fall.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Do you know if {} takes new patients, or is the list already full?", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "I left a message for {} asking him to call me back this afternoon.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "The physical therapist, {}, showed me some simple stretches to do at home.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "My appointment got moved because {} was called away for an emergency.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Can I speak with {} about changing the time of my visit?", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "The new eye doctor in town is {}, and people say he is very patient.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Before the blood test, {} reminded me not to eat anything that morning.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "My sister had her baby last night, and {} was the one who delivered it.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "I really hope {} is on shift when we bring grandma in tomorrow.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "The receptionist said that {} is fully booked until the end of the month.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "When my knee was swollen, {} told me to rest it and keep it raised.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Thank you so much for sending me to {}; she fixed the problem in one visit.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "I forgot to ask {} how often I should change the bandage.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Our school nurse, {}, always kept a jar of sweets on her desk.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "It was {} who finally figured out why I kept getting headaches.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "I can never remember if my next check-up is with {} or with someone else.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "If the pain comes back, call {} straight away and don't wait.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "The vet said that {} would be in charge of looking after our dog overnight.", "domain": "healthcare", "author": "person_2"}
+{"type": "person", "carrier": "Our new neighbour, {}, brought over a cake on the day she moved in.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "I asked {} to water the plants while we are away on holiday.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Have you met {} from the house across the street yet?", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Every morning I see {} walking his dog past our front window.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "The parcel was left with {} next door because nobody was home.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Could you return this ladder to {} when you get a chance?", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "We had a lovely chat with {} over the garden fence yesterday.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "My kids love playing in the yard with {} and her two cats.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "When the power went out, {} came round with candles and a torch.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "I think {} is the one who has been feeding the birds every morning.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "The noise last night was {} moving furniture until very late.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Let's invite {} to the barbecue on saturday; he always brings good food.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Nobody on our street knows more about gardening than {} does.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "After the storm, {} helped us clear the branches from the driveway.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Did you hear that {} is finally selling the old blue house?", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "I borrowed a cup of sugar from {} because the shops were already closed.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Please tell {} that her cat is sitting on our roof again.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "The old man at the end of the road, {}, has lived there for decades.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "We always leave a spare key with {} in case we lock ourselves out.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "On sunny afternoons, {} sits on the front steps and waves at everyone.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Is it true that {} looks after the whole street's bins every week?", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "My husband went next door to help {} fix a leaking pipe.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "The friendliest person in the building is {}, who lives on the top floor.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Whenever we travel, {} keeps an eye on the house for us.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "I still remember when {} taught me how to ride a bike in the lane.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Would you knock on the door and ask {} if he has seen our dog?", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "The flowers along the fence were planted by {} a few years ago.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "We should thank {} for shovelling the snow off our path this morning.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Apparently {} is organising a street party at the end of the summer.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "I bumped into {} at the post box and we talked for half an hour.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "The kids next door call him uncle, but his real name is {}.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Late at night, I can sometimes hear {} playing the piano upstairs.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "It was {} who called the fire service when the shed caught fire.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Do you think {} would mind if we parked in front of his gate?", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "When we first moved here, {} showed us around the neighbourhood.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "I made extra soup tonight, so I'm going to take some over to {}.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "Our quiet little road changed a lot after {} opened a bakery on the corner.", "domain": "neighbours", "author": "person_2"}
+{"type": "person", "carrier": "On the long train ride, I shared a table with {} and her son.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Our tour guide for the day was {}, who knew every story about the old town.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Could you check whether {} has already checked in at the front desk?", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The flight was delayed, so {} and I played cards at the gate.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "I met {} on a hiking trip, and we have been friends ever since.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The man who drove our taxi from the airport was called {}.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Please hold the bus for a moment, because {} is still buying a ticket!", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "We rented the cabin by the lake from {}, who lives in the village.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Have you heard back from {} about joining us on the road trip?", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "At the hotel, {} upgraded our room to one with a view of the sea.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "My best travel memory is cooking dinner with {} at a tiny campsite.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The passenger in the seat next to mine, {}, slept for the whole flight.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "I left my umbrella in the car, so I had to borrow one from {}.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Is {} meeting us at the station, or should we take a cab?", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "On our last night there, {} took us to a little place that served fresh fish.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The ferry crossing was rough, but {} kept everyone laughing.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "We almost missed the boat because {} forgot his passport in the room.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "If you get lost in the city, just call {} and she will come and find you.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Our host, {}, left a map and a bottle of wine on the kitchen table.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "I'd love to go backpacking again, but only if {} comes along.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The pilot introduced himself as {} and wished us a pleasant journey.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "At customs, the officer asked whether I was travelling with {}.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "We spent three days in the mountains with {} as our guide.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Before we left, {} gave us a long list of places we had to visit.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The couple who shared our cabin on the cruise were {} and her husband.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Why didn't {} tell us that the museum was closed on that day?", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "My cousin is flying in tonight, and {} has offered to pick her up.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "During the bus strike, {} gave us a lift all the way to the coast.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The best photos from the trip were taken by {}, not by me.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "I have a feeling that {} has booked the wrong hotel again.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "On the plane home, a woman named {} told me about her years living abroad.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Remember to send a postcard to {}, who looked after the cat while we were away.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "We had a long wait at the border, so {} told us funny stories about her trips.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The museum guide, {}, let us stay a little longer after closing time.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Would you rather sit next to {} or by the window on the coach?", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "I lost my wallet on the beach, but {} found it and handed it in.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "Next summer, we are planning to visit the islands with {} and the kids.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The hostel was full, so {} let us sleep on the floor of his flat.", "domain": "travel", "author": "person_2"}
+{"type": "person", "carrier": "The shop assistant who helped me find these shoes was {}.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Could you ask {} if they have this jacket in a smaller size?", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "I always buy my bread from {} at the little bakery by the park.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "At the market, {} gave me an extra apple for free.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The manager, {}, said I could return the lamp without a receipt.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Have you tried the cheese that {} sells at the corner stall?", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "When the card machine broke, {} let me pay the next day.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "We ordered a new sofa, and {} promised it would arrive by friday.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The butcher on the high street, {}, knows exactly how I like my meat cut.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Please wait here while I go and find {} to help us with the price.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Every saturday, my dad goes to the hardware store to chat with {}.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "I can't believe {} remembered my name after just one visit!", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The woman at the till, {}, told me about a sale starting next week.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Is {} still working at the bookshop, or did she leave last year?", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "We bought our wedding rings from {}, who has run the jewellery shop for years.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "My daughter wants to buy her school uniform from {} again this year.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The florist, {}, put together a beautiful bunch of roses for my mother.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "If the fridge stops working, just call {} and he'll send someone round.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "I spent the whole afternoon shopping for a dress with {} and her sister.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Ask {} at the counter whether the coffee beans are freshly roasted.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The tailor, {}, took in my trousers while I waited.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Somebody told me that {} sells the cheapest fruit in the whole market.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "We waited in line for ages, and then {} said the bread had sold out.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "I found a great old record player in the shop that {} runs downstairs.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Could you pick up the cake from {} on your way home tonight?", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The young man who packed our groceries was {}, and he was very polite.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "My grandmother refuses to buy fish from anyone but {}.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Before you pay, check with {} whether there is a discount for students.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Why did {} close the shop so early this evening?", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The phone I bought from {} stopped working after only two weeks.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "I'll meet you outside the shoe shop where {} works.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Last week, {} helped me carry all my bags to the car.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Thanks to {}, I finally found a pair of glasses that suit my face.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "My friend works at the toy shop, and {} is her boss.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "Honestly, nobody gives better advice on paint colours than {} at the shop.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "I lent my shopping bags to {} because she had forgotten hers.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The second-hand shop on the corner is owned by {}, who collects old clocks.", "domain": "shopping", "author": "person_2"}
+{"type": "person", "carrier": "The evening news opened with a short interview with {} about the new bridge.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Did you see the article that {} wrote for the morning paper?", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "According to the report, {} will speak to reporters later this afternoon.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The radio host asked {} whether the plan would really save money.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "I read a long profile of {} in the weekend magazine.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Our local station just hired {} to cover the weather.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Please send the press release to {} before noon.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Last night on the talk show, {} told a funny story about her first job.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The editor wants a quote from {} for the front page.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Have you heard the podcast where {} explains how the election works?", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Everyone at the paper was surprised when {} quit without warning.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The camera crew waited outside the hotel for {} to come out.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "She learned everything she knows about writing from {} at the city desk.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Can you check whether {} has answered the email from the newsroom?", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The headline was about {} and the strange letter found in the attic.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Our producer booked {} for tomorrow's early show.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "I think the story by {} was the best thing on the website this week.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "A spokesperson said that {} had no comment at this time.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The anchor turned to {} for the latest update from the scene.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Why did the network cancel the program hosted by {} so suddenly?", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "We need a photo of {} for the story that runs on page three.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Reporters crowded around {} as she left the courthouse.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The news blog credited {} with breaking the story first.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "He has been reading the columns of {} every single morning for years.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Tonight, {} joins us to talk about rising food prices.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The magazine sent {} to cover the floods in the north.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Let me know when {} is ready to go on air.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "It was {} who first noticed the mistake in the printed map.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Viewers wrote in to thank {} for the calm and honest report.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "After the debate, the panel asked {} to sum up the night.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "My aunt still keeps a signed copy of the book by {} on her shelf.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "I was told the interview with {} has been moved to next week.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Somebody leaked the draft, and now {} is answering questions about it.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The newsletter this month features a short chat with {}.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Would you rather interview {} in person or over the phone?", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "The paper printed a correction after {} pointed out the wrong date.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Most of the comments praised the way {} handled the tough questions.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "Before the broadcast, the sound engineer checked the microphone for {}.", "domain": "news and media", "author": "person_3"}
+{"type": "person", "carrier": "We bought tickets to see {} play at the old theater downtown.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The painting in the hallway was a gift from {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Have you ever listened to the first album by {}?", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "My sister takes piano lessons from {} every week after school.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The gallery is showing new work by {} until the end of the month.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "I cried a little when {} sang the last song of the night.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The choir director asked {} to lead the opening hymn.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Who designed the stage? I heard it was {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Our class spent the afternoon studying the sketches of {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The crowd stood up and cheered as {} walked onto the stage.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Could you ask {} if she still has a spare guitar string?", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "That song always reminds me of the summer I met {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The young dancer said that {} was her greatest teacher.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Last week the museum bought a small sculpture made by {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "After the show we waited by the side door to meet {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "I can't believe {} wrote that whole symphony in one winter.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The band plays much better now that {} is on drums.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "If you like quiet music, you should try the records of {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The poster for the festival has a big picture of {} in the middle.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Our drama club is putting on the play that {} wrote in college.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The film was directed by {}, and it won several awards.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Please give these flowers to {} after the concert.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The novel was so good that I now want to read everything by {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Everybody in the studio went silent when {} began to play.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "My grandfather once shared a bus ride with {} on a long tour.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The critics loved the new show, especially the part played by {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Do you know if {} is still teaching the evening drawing class?", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The art school named its new hall after {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "When the lights went down, {} started with a slow and gentle tune.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "She has been learning the violin ever since she heard {} on the radio.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The photographs in the book were all taken by {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "We are hoping that {} will sign our programs after the opera.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The opening night belonged to {}, without any doubt.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Is it true that {} painted the mural on the school wall?", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "I like the cover version, but the original by {} is still better.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The theater sold out in minutes once people heard about {}.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "For our wedding, we asked {} to play a few quiet songs.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "The poem on the card was written by {} many years ago.", "domain": "music and arts", "author": "person_3"}
+{"type": "person", "carrier": "Thank you for calling; my name is {}, how can I help you today?", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Your order was packed this morning by {} at our main warehouse.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Please ask for {} when you come to pick up your repair.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "I spoke with {} on the phone, and she fixed the billing problem.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Could you transfer me to {} in the returns department?", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "The manager said that {} would call me back within the hour.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Hello, this is {} from the help desk, returning your call.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Your case has been assigned to {}, who will contact you soon.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "I want to thank {} for being so patient with my questions.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Is {} working today, or should I come back tomorrow?", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "The note on my receipt says the refund was approved by {}.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "If the problem comes back, just send a message to {} directly.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "We were helped at the front counter by {}, who was very kind.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "The online chat said I was talking to {}, but the answers felt automatic.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "My new phone was set up for me in ten minutes by {}.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Please hold while I check with {} about your delivery date.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Last time I called, {} promised that the fee would be removed.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Our team leader, {}, will review your complaint this week.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "The technician who came to fix the heater was {}.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Can I leave a note for {} about the missing package?", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "I would like to give a good review to {} for the great service.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "When I lost my card, {} cancelled it and ordered a new one right away.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "The store sent a letter signed by {} apologizing for the delay.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "You should speak to {} because she handles all the warranty claims.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Why did {} tell me the item was in stock when it wasn't?", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Our records show that {} updated your address last month.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Every question I had was answered clearly by {}.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "I'm sorry for the wait; {} will be with you in a moment.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "The hotel guest asked for {} by name when she checked in again.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "After three calls, it was {} who finally solved the problem.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Please tell {} that the printer on the second floor is broken again.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "We have a new member of the support team: say hello to {}!", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "The bank teller, {}, helped my father open his first savings account.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Do you remember whether it was {} who took my order?", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Our delivery driver today will be {}, and he will arrive before lunch.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "I asked the waiter to pass my compliments to {} in the kitchen.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "Your appointment at the service desk is with {} on the next floor.", "domain": "customer service", "author": "person_3"}
+{"type": "person", "carrier": "I had lunch with {} after the meeting.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "We have been best friends since {} moved in next door.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Do you want to invite {} to the party on the weekend?", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "My oldest friend, {}, still calls me every birthday.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I ran into {} at the grocery store this morning.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Last summer we went camping by the lake with {} and her brother.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Can you believe that {} remembered my favorite cake after all these years?", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I'm going to the movies with {} later tonight.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "She told me that {} had been a great help during the move.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "We all laughed when {} fell asleep in the middle of the game.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Please save a seat for {} at the table near the window.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "It has been ages since I last talked to {}.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Why don't we ask {} to come hiking with us this weekend?", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "He spent the whole afternoon helping {} paint the kitchen.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I miss the long walks I used to take with {} after school.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Our dog gets so excited whenever {} comes over to visit.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I wrote a long letter to {} but never sent it.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "The two of them met at college, and {} has been his closest friend ever since.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "We should send a card to {} to cheer her up.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Have you heard from {} since she started her new job?", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "My brother and {} used to build forts in the backyard.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Tell {} that I said hello and that I miss her.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "On rainy days, I like to sit and drink tea with {}.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Nobody tells better jokes than {}, at least in my opinion.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I borrowed a jacket from {} and forgot to give it back.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "We stayed up all night talking with {} about the old days.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "When I was sick, {} brought me soup and a pile of books.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Are you still planning the road trip with {} next month?", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Somehow {} always knows exactly what to say when I feel down.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I finally introduced my parents to {}, and they got along well.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Our weekly card game is not the same without {}.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "She waved at {} from across the busy street.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I think I'll call {} tonight and ask how the wedding went.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "We had a silly argument, but I made up with {} the next day.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "Every year on the first warm day, we have a picnic with {}.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I was so happy to see {} at the train station after so long!", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "If you need help moving, just ask {}, he never says no.", "domain": "friendships", "author": "person_3"}
+{"type": "person", "carrier": "I just finished a long book about {} and the life she lived.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Have you ever read the letters that {} wrote to her family?", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "My teacher told us that {} changed the way people thought about money.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "The library has a whole shelf of books about {} near the back.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "We learned about {} in school, but I forgot most of it.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Did you know that {} started writing when she was very young?", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "There is a new biography of {} that everyone seems to be reading.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Our book club picked a novel by {} for next month.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "My grandfather loved telling stories about {} after dinner.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "I found an old newspaper article about {} in the attic.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "In the museum, we saw a painting of {} standing by the sea.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "The guide said that {} lived in this house for many years.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Can you recommend a good book about {} for a beginner?", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Most people remember {} for one speech, but there is much more to the story.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "She wrote her school report on {} and got the best grade in class.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "I keep a copy of the poems by {} on my desk.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "According to the book, {} walked to work every single morning.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "The film was based on the true story of {} and her brothers.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Who wrote the famous letter to {} about the war?", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "My aunt has been reading about {} all summer long.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "I borrowed a book on {} from the library and lost it.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "They named the old bridge after {} a long time ago.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "The history class spent a whole week talking about {} and his ideas.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Please return the book about {} before the end of the week.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "It turns out that {} never actually said those famous words.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "My favorite chapter is the one where {} finally comes home.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "We watched a short film about {} on the train.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "I always confuse {} with someone else from the same time.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "The diary of {} was found many years after she died.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Our teacher asked us to write a short essay about {} for homework.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "I didn't expect to enjoy the book about {} so much.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "There's a small statue of {} in the middle of the park.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Long before anyone knew her name, {} was quietly writing at night.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "The old photo shows {} sitting at a kitchen table with her children.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "He gave me a used copy of the stories by {} for my birthday.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Do you think {} would be famous today if she were alive?", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "The new edition includes a long letter from {} to his sister.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Nobody in my class had heard of {} before the trip.", "domain": "history and books", "author": "person_4"}
+{"type": "person", "carrier": "Could you call {} back when you have a minute?", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I missed a call from {} while I was in the shower.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Please let {} know that I'll be running a little late.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Did you get the message I sent to {} this morning?", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I've been trying to reach {} all day, but nobody picks up.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "My phone died right in the middle of my call with {}.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Text me when you hear from {} about the plan.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I left a voice message for {} asking about the keys.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Somebody named {} called and asked for you.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Can you send {} a quick message to say thanks?", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I'll be on the phone with {} for about an hour.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "The last text I got from {} just said see you soon.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Why didn't {} answer any of my calls last night?", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I need to remember to call {} before the weekend.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "She sent a long message to {} and then turned off her phone.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Tell {} that the meeting moved to the afternoon.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "My mom keeps asking whether I've called {} yet.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I think {} changed her number, because my messages don't go through.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "After a long talk with {}, I finally felt better.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "He hung up the phone and told us that {} says hello.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "We talked to {} on a video call for almost two hours.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Did {} ever write back to you about the job?", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I'll forward the email from {} to you right now.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "There's a note on the fridge that says call {} today.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Sorry, I was on another line with {} and couldn't answer.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Do you have a phone number for {} that still works?", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "She keeps sending me funny pictures from {} every morning.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I got a sweet card in the mail from {} last week.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "When you get a chance, please give {} a call about dinner.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "The message from {} was so short that I didn't understand it.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I put my phone on silent, so I missed three calls from {}.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Can you ask {} to send me the address again?", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "My brother spent the whole evening texting {} instead of eating.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Is that {} calling, or is it someone else?", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "We should send {} a message to wish her good luck.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "Every weekend I call {} to catch up on the week.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "I have an unread message from {} that I keep putting off.", "domain": "phone calls and messages", "author": "person_4"}
+{"type": "person", "carrier": "We're throwing a surprise party for {} next weekend.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Did you see the cake that {} made for the wedding?", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "I sat next to {} at dinner and we talked all night.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Everyone stood up and cheered when {} walked into the room.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "The party was great, but I wish {} could have come.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Who is going to give the toast for {} at the wedding?", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "My sister danced with {} for almost the whole evening.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "We need someone to pick up {} from the train after the show.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "I'm making a card for {} and everyone should sign it.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "The best moment of the night was when {} started singing.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Let's save a seat for {} near the front.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "I met {} at a birthday party a few years ago.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "At the end of the evening, {} thanked everyone for coming.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Is {} bringing anything to the picnic tomorrow?", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "We hung balloons all over the house before {} arrived.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "The music was so loud that I couldn't hear a word {} said.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Have you already bought a gift for {}?", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "I was so happy to finally meet {} at the party.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Our neighbors invited {} and me to their summer barbecue.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Somebody spilled juice on the dress that {} wore to the dance.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Please don't tell {} about the party; it's a surprise.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "The game night was a lot more fun once {} showed up.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "We took a big group photo with {} right in the middle.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "I think the welcome speech by {} was a little too long.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "It's a small party, just a few friends and {} from work.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Who invited {} to the wedding, and when did they get here?", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "My cousin and {} were the last ones to leave the party.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Last year at the holiday dinner, {} told the funniest story.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "We baked cookies together while {} decorated the tree.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Could you ask {} whether she's coming to the concert tonight?", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "I can't believe {} remembered my birthday this year!", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "The whole family flew in to celebrate with {} after graduation.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "During the reception, {} gave a short and lovely speech.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Let me know if {} needs a ride home after the party.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "It was the first time I saw {} laugh so hard.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "They played her favorite song as {} cut the cake.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "We should plan a small dinner for {} before she moves away.", "domain": "events and parties", "author": "person_4"}
+{"type": "person", "carrier": "Twice a month, I help {} at the food bank downtown.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "The new garden was started by {} and a few neighbors.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Have you signed up to help {} clean the park this weekend?", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Our school asked {} to speak about working at the shelter.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "I first met {} while we were painting the old library.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "The neighborhood held a small lunch to thank {} for her help.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Could you ask {} how many people we need for the clothing drive?", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Most of the coats we collected came from {} and her friends.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "We spent the afternoon with {} planting trees by the river.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "If you have questions about the book sale, talk to {} first.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "The kids loved reading with {} at the community center.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "I'm driving older neighbors to the store with {} tomorrow morning.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Thanks to {}, the soup kitchen stayed open all winter.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Who is in charge of the bake sale, you or {}?", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "After the storm, {} went door to door asking if people were okay.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "The volunteers gave {} a small plant to say thank you.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "I've been helping {} sort donations at the church every week.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Please let {} know that we still need more volunteers.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Our town meeting ran late because {} had so many good ideas.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "My son spent the summer helping {} fix up bikes for kids.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "We need to thank {} for all the hours she gave this year.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "The local paper wrote a short story about {} and the shelter.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Did {} finish making the signs for the charity walk?", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "I'll be at the animal shelter with {} until about five.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Ask {} where to drop off the books for the school.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "The cleanup went so well that {} wants to do it every month.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "A group of us joined {} to serve dinner at the shelter.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Our street looks so much better since {} organized the cleanup.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Is it true that {} has been volunteering here for twenty years?", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "I'm making a list of everyone who helped, starting with {}.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "When the roof leaked, {} was the first one to show up with a ladder.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Every year, the club gives an award to someone like {}.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "She learned to cook for large groups while working with {}.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "I would love to join {} at the next blood drive.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "We collected warm blankets and gave them to {} for the shelter.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "On the first day, {} showed me how everything works.", "domain": "community and volunteering", "author": "person_4"}
+{"type": "person", "carrier": "Can somebody help {} carry the tables back inside?", "domain": "community and volunteering", "author": "person_4"}
+{"type": "place", "carrier": "We drove through {} on the way home.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "The last train to {} leaves at ten past nine tonight.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Is this the right bus for {}, or do I need to change?", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Our flight was diverted to {} because of the fog.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "How long does it take to get from here to {} by car?", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "She cycled all the way to {} and back in a single day.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Please let me know when we are getting close to {}.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "I missed my connection in {} and had to wait for hours.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "The road into {} was closed for repairs all week.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "They say the ferry to {} is much cheaper in the spring.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Could you book me a seat on the morning coach to {}?", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "We stopped for coffee in {} before driving on to the coast.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "My brother takes the night bus from {} every other weekend.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "If the trains are running late, we might stay over in {} instead.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Traffic was so heavy near {} that we turned around.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Do you know whether the airport in {} has a direct link to the city?", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "I fell asleep on the train and woke up in {}.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Our pilot told us we would be landing in {} a little early.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "The cheapest ticket I found goes through {} with one short stop.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "He rented a small car at the station and headed for {}.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Is there a quicker way to {} that avoids the motorway?", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "After the strike ended, the buses to {} started running again.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "We took the scenic route through {} and loved every minute.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "My suitcase was sent to {} by mistake, and I am still waiting for it.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "The sign said {} was only a few miles further down the road.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Remember to fill up the tank before we reach {}, because there is nowhere to stop after that.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "I think we should leave early if we want to reach {} by lunch.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "The train from {} was packed with students going home.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "We got completely lost trying to find our way out of {}.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Every summer the road to {} fills up with caravans and bikes.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "I would rather fly to {} than spend twelve hours on a bus.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "It has been raining in {} for three days straight.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Have you seen the forecast for {} this weekend?", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "The storm is expected to reach {} late tomorrow evening.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "My aunt says the snow in {} is up to her knees.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "It was so hot in {} that we stayed indoors all afternoon.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Strong winds knocked down several trees across {} last night.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Is it usually this foggy in {} at this time of year?", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "They have warned people in {} to stay away from the river.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "I checked the weather in {} before packing, and it looks mild.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "The sun finally came out over {} after a very grey week.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Apparently the coldest night of the year was recorded in {}.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "We were caught in a huge thunderstorm just outside {}.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "If it keeps raining like this, the fields around {} will flood.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "The weather in {} changes so quickly that you need a coat and sunglasses.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Do you think it will still be warm in {} next month?", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Heavy snow has closed most of the schools in {} today.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "The air in {} felt fresh and cool after the rain.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "My phone keeps sending me storm alerts for {}, even though I left.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "They had a dry summer in {}, and the gardens all turned brown.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "I heard there might be ice on the roads near {} tomorrow morning.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "It almost never snows in {}, so everyone was out taking pictures.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "The wind off the sea makes {} feel colder than it really is.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Last spring a sudden hailstorm damaged half the cars in {}.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Should we cancel the picnic, or is the rain in {} supposed to stop soon?", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "The weather report said {} would be sunny, but it poured all day.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Even in winter, the afternoons in {} can be surprisingly pleasant.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "A thick layer of cloud sat over {} for most of the week.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "We could see the lightning over {} from our kitchen window.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "People in {} are used to long, dark winters and short summers.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "We are moving to {} at the end of the summer.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "My parents finally sold their house and bought a small flat in {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Have you found a place to live in {} yet?", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "It took us four trips with the van to move everything to {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "She grew up in {} but moved away when she was twenty.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "The rent in {} is much lower than anywhere near the city.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "I still miss our old neighbours from {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "They packed up the whole house in two days and left for {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Moving to {} was the best decision we ever made.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Do you know any good removal companies that work in {}?", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Our new house in {} has a garden, so the dog is very happy.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "I am thinking about moving back to {} to be closer to my family.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "The kids were nervous about starting at a new school in {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "We spent the whole weekend unpacking boxes in our flat in {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "He took a job in {} and had to find a home in less than a month.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Is it hard to find a quiet street in {} with good schools nearby?", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "The movers called to say they were stuck in traffic outside {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "After ten years in {}, it feels strange to live somewhere else.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "My sister just signed a lease on a lovely little cottage in {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "We looked at six houses in {} before we found the right one.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Everyone told me that {} would be too quiet, but I love it here.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Please send any letters to our new address in {} from now on.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "I hope the piano survives the long drive to {} in one piece.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Our neighbours in {} brought us a cake on the day we arrived.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "How much did it cost you to move all your things to {}?", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "The house we rented in {} needed a lot of painting before we moved in.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "When we moved from {}, we gave away most of our old furniture.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "My grandmother has lived in {} her whole life and refuses to leave.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "We spent our holiday in {} last year.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Are you going back to {} for the winter break?", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "My best friend sent me a postcard from {} this morning.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "The hotel we stayed at in {} had a pool on the roof.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "I would love to spend a whole month in {} one day.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "We celebrated our anniversary with a long weekend in {}.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "The food in {} was the best part of the whole trip.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Every year my family rents the same little house near {}.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Have you ever been to {} during the summer festival?", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Our honeymoon in {} was quiet, sunny and very relaxing.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "I bought this scarf at a market in {} for almost nothing.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "The beaches near {} were crowded, but the water was lovely.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "We are planning a short trip to {} as soon as the kids finish school.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Is {} worth visiting, or is it just full of tourists?", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "My parents went to {} for their holiday and came back with a hundred photos.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "We walked for hours through the old streets of {} without a map.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "The children still talk about the zoo we visited in {}.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "I found a lovely little campsite just outside {} by the lake.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Last spring we hiked in the hills above {} for a week.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Do you have any tips for a first visit to {}?", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "It was raining when we arrived in {}, but the rest of the week was perfect.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "They want to spend their retirement travelling, starting with {}.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "We had dinner on a boat in {} and watched the sun go down.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Next time we go to {}, I want to stay longer than three nights.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "The best holiday I ever had was a quiet week in {} with no phone.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "My cousin works as a tour guide in {} during the summer months.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "We are saving up for a family trip to {} next year.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "On the last day of our holiday in {}, we bought far too many souvenirs.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "I keep looking at photos of {} and wishing I were still there.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Our friends invited us to join them in {} for the new year.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "The museums in {} are free on the first weekend of each month.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "When does the first boat leave for {} on a weekend?", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Excuse me, which platform does the train for {} leave from?", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "The taxi driver had never heard of {} and kept asking for directions.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "We ran out of petrol just a few miles short of {}.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "I usually take the slow train to {}, because I like the view.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Our bus broke down halfway to {}, so we walked the rest.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Can you pick me up from the station in {} tomorrow?", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "The new bridge has made the drive to {} much shorter.", "domain": "travel and transport", "author": "place_1"}
+{"type": "place", "carrier": "Pack an umbrella, because it always rains when I visit {}.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "The heat wave in {} is finally starting to ease.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "According to the news, a cold wind is blowing in from {}.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "How do people in {} cope with such humid summers?", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "Bright blue skies over {} made it a perfect day for a walk.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "There was so much rain that the main road through {} turned into a river.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "The morning frost in {} had melted by the time we went out.", "domain": "weather", "author": "place_1"}
+{"type": "place", "carrier": "We bought an old farmhouse just outside {} and we are fixing it up slowly.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Moving house is stressful, but settling into {} has been easy.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "The estate agent showed us a sunny flat right in the middle of {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "My uncle offered to lend us his trailer for the move to {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Why did you decide to leave the city and move out to {}?", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "It took the cat a few weeks to get used to our new home in {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "I wrote down the address wrong and sent the movers to {} instead.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Once the boxes are unpacked, we will invite you to visit us in {}.", "domain": "moving house", "author": "place_1"}
+{"type": "place", "carrier": "Wow, the photos from your trip to {} look amazing!", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "We went skiing near {} and I fell over at least twenty times.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "My dream is to see the northern lights from somewhere near {}.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "The guide in {} told us stories about every old building we passed.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Let's book the cottage in {} again, since everyone enjoyed it so much.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Somebody told me the markets in {} open very early in the morning.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "For the school holidays, the whole family is heading to {}.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "Our neighbours are flying to {} next week, and they asked us to water their plants.", "domain": "holidays", "author": "place_1"}
+{"type": "place", "carrier": "The evening news opened with a long report from {} about the storm.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Did you hear that the power went out across most of {} last night?", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "A small fire closed the main road into {} for several hours this morning.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The paper ran a story about a new bridge being built near {}.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "I read that schools in {} will stay closed until the end of the week.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Heavy rain caused flooding in parts of {} over the weekend.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Reporters from all over the world have gathered in {} for the big vote.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Can you check whether the trains to {} are running again?", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The mayor of {} spoke to the press about the new park.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "According to the radio, a strong wind is moving toward {} tonight.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "There was a short piece on the morning show about the market in {}.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "People in {} lined the streets to watch the parade go by.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "My sister called to tell me the snow in {} is almost a meter deep.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The station sent a crew to {} to cover the opening of the new hospital.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Officials say the water in {} is safe to drink again.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Have you seen the pictures of the flood damage in {}?", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The local team from {} won the final in front of a huge crowd.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "A new study found that people in {} walk more than anyone else in the country.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The road between here and {} will be closed for repairs next month.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Please turn up the radio, they are talking about {} again.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Thousands of people marched through {} on a quiet sunday afternoon.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The weather report says it will be sunny in {} all week.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "News of the strike in {} spread quickly across the region.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "After the earthquake, help arrived in {} within a few hours.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The old theater in {} is finally opening its doors again after ten years.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "I heard on the news that {} is getting a brand new airport.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Why is everyone talking about {} on the news today?", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Most of the shops in {} were closed because of the holiday.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The fire service in {} asked people to stay away from the woods.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Our neighbor works as a reporter and was sent to {} last week.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "A large crowd waited outside the town hall in {} for the results.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The bus strike in {} is expected to end by friday.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Late last night, the river near {} rose higher than it has in years.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The election results from {} came in much later than expected.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The headline this morning was all about the heat wave in {}.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "They say the new law will change daily life in {} quite a lot.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "The morning paper had a photo of the festival in {} on the front page.", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Can you believe the prices of houses in {} went up again?", "domain": "news", "author": "place_2"}
+{"type": "place", "carrier": "Our company is opening a new office in {} early next year.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The shipment of coffee beans from {} should arrive by the end of the month.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "My manager flew to {} to meet with a new supplier.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "We buy most of our cotton from a small farm outside {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Sales in {} have doubled since we started selling online.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Could you book me a hotel near the conference center in {}?", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The factory in {} makes almost every part we need.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Our biggest customer is a grocery chain based in {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "I have a video call with the team in {} at nine tomorrow morning.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The price of oil from {} dropped sharply this quarter.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "She left her old job and started a small bakery in {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Trade between our country and {} has grown steadily for years.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The boss wants a full report on the market in {} by monday.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Have you ever done business with anyone in {}?", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Most of our wine is shipped straight from {} to the stores.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "They are thinking about moving the whole warehouse to {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "A large tech firm just announced plans to hire hundreds of people in {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Our sales team will spend the whole week visiting clients in {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The new store in {} has been busy since the day it opened.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "We had to delay the order because the port in {} was closed.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "I am flying out to {} for a trade fair next week.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Their tea is grown on the hills above {} and packed by hand.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "How long does it take for a package to get here from {}?", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Rents for shop space in {} are much lower than in the city.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The bank opened a new branch in {} to serve the growing town.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Our clothing line is made in a small workshop in {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "My uncle sells fresh fish to restaurants all over {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The meeting with the buyers from {} went better than we hoped.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Please send the signed contract to our partners in {} today.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "We are looking for a new distributor who knows the market in {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The cheapest flights for the sales trip go through {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Workers at the car plant in {} agreed to a new deal yesterday.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Last year, more than half of our profits came from {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "Is it true that the new branch in {} is already making money?", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The farmers near {} sell most of their fruit to export companies.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "She runs a small travel agency with offices here and in {}.", "domain": "business and trade", "author": "place_2"}
+{"type": "place", "carrier": "The best noodles I have ever eaten were from a street stall in {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "My grandmother learned to bake this bread while living in {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "Have you ever tried the spicy soup they make in {}?", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "This cheese is made by hand on a farm just outside {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "We spent a whole afternoon tasting olive oil in {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The music festival in {} draws a huge crowd every summer.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "I bought this beautiful rug at a market in {} years ago.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "Every dish on the menu is based on recipes from {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "They say the coffee in {} is strong enough to wake the dead.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "On our last trip, we took a cooking class in {} and loved it.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The dancers came all the way from {} to perform at the show.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "What kind of food do people usually eat for breakfast in {}?", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "This little restaurant serves the same lamb stew you would find in {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "My friend brought back a box of sweets from {} for everyone.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "I still remember the smell of fresh bread in the streets of {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The museum has a whole room of pottery from {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "Our chef spent three years working in a kitchen in {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "If you ever go to {}, you have to try the fried dumplings.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The song they played at the wedding is very popular in {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "People in {} often eat dinner very late in the evening.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "Tonight we are cooking a simple fish dish from {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The film was shot in {} and shows a lot of the local food.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "She sells honey from {} at the farmers market every saturday.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "Is it true that people in {} drink tea with every single meal?", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The spices in this curry were sent to us from {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "We danced all night at a small village party near {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "My favorite cookbook is full of family recipes from {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "A new bakery opened downtown that sells pastries just like the ones in {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The best part of our holiday in {} was the food at the night market.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "Please pass the sauce; my aunt brought it back from {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "That painting shows a busy fish market in {} early in the morning.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "For the party, everyone made a dish from {} to share.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The writer spent most of her life in {} and wrote about its kitchens.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "The wine they served at dinner came from a small hill town near {}.", "domain": "food and culture", "author": "place_2"}
+{"type": "place", "carrier": "My great grandfather was born in {} and moved here as a young man.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Our family lived in {} for more than three generations.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Do you know if your grandparents ever went back to {}?", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "I found an old letter from a cousin who still lives in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "My mother grew up on a small farm near {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "We are planning a trip to {} to see the house where my father was born.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "The old family photos were all taken in {} before the war.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "My grandmother still talks about the long winters in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "According to the records, our name first appears in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "I always wanted to visit {}, where my parents first met.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "His family left {} with nothing but a single suitcase.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "The church records in {} helped us find my great aunt.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "My aunt keeps a map of {} on her kitchen wall.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "When my grandfather was a boy, he worked at a mill in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "We still have relatives in {}, but we rarely see them.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "This old wooden chest came with my family from {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Every summer, my father told us stories about growing up in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Did your family come from {} or from somewhere else?", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "My cousin is putting together a family tree that starts in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "The town hall in {} sent us a copy of my grandmother's birth record.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Our family name is quite common in {}, I am told.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "My parents saved for years before they could leave {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "The house where my mother was born in {} is still standing.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "I recently learned that my great grandmother taught school in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Some of my earliest memories are of the market in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "The letters my grandfather wrote from {} are kept in a box upstairs.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Long ago, my family ran a small shop in the center of {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "She plans to move back to {} to be closer to her family.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "We found my grandfather's name on a ship list leaving {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "My father never forgot the songs he learned as a child in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Why did your grandparents decide to leave {} in the first place?", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "The old graveyard in {} holds four generations of my family.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Before they settled here, my parents spent ten years in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "I wish I had asked my grandmother more about her life in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "My brother and I want to walk the streets of {} where our father played as a boy.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "At the reunion, an old man told me he knew my family from {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "The language my grandparents spoke at home was the one they learned in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "It took my family almost a year to travel from {} to this country.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "My grandmother kept a jar of soil from {} on her shelf until she died.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "In {}, our family still owns a small piece of land by the river.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "These recipes came down to us from my grandmother in {}.", "domain": "family roots and history", "author": "place_2"}
+{"type": "place", "carrier": "Last spring, I finally visited the village near {} where my family began.", "domain": "family roots and history", "author": "place_2"}

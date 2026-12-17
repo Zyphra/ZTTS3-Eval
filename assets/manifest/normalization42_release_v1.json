@@ -1,0 +1,68 @@
+{
+  "scorer_version": "normalization42-release-v1",
+  "frozen_at": "2026-09-23T22:52:20.650682+00:00",
+  "thresholds": {
+    "min_fit": -0.12536453812089685,
+    "min_margin": -0.02454349945190034
+  },
+  "development_objective": 0.7618877390679717,
+  "method": "Binary acoustic best estimate: expected_fit >= min_fit AND margin >= min_margin means accepted; otherwise rejected. Unsupported evidence remains unassessed; definitive text-ledger outcomes may supply a fallback.",
+  "selection": "Maximize mean source-specific balanced accuracy on SpeechJudge and SNuC development only. Each source/label stratum receives equal total weight. Fixed empirical 21 fit x101 margin quantiles; ties rounded to 12 decimals prefer stricter margin then fit. No zero-observed-error requirement.",
+  "calibration_sources": {
+    "speechjudge": {
+      "path": "assets/probes/speechjudge42_calibration_2026-09-22/results.json",
+      "sha256": "37f8ad9099b94b72be773e1c30063235f3750c4757d45335116af1aa5a9d9aa5",
+      "development_scored": 1198,
+      "correct": 1050,
+      "incorrect": 148,
+      "development_groups": 581
+    },
+    "snuc": {
+      "path": "assets/probes/numeric42_2026-09-23/snuc/results.json",
+      "sha256": "08e89aa7c76b2f1e5d12892cd7370728143a03412958b78e153c5ca53b03a99e",
+      "development_scored": 729,
+      "correct": 600,
+      "incorrect": 129,
+      "development_groups": 25
+    }
+  },
+  "heldout_used_for_threshold_selection": false,
+  "sut_panel_used_for_threshold_selection": false,
+  "validation_status": "provisional_pending_human_review",
+  "label_limitations": [
+    "SpeechJudge uses user-approved empirical mapping 0=correct, 1=error, not confirmed by publisher codebook.",
+    "SNuC transcripts are ASR-initialized with conditional human correction; labels are ambiguity-filtered, case-control sampled and not uniformly human gold.",
+    "Heldout cohorts were inspected in earlier experiments. Their reused evaluation here is not a new untouched validation study.",
+    "Training is domain/class balanced, not natural-prevalence probability calibration. Output is a provisional decision, not a calibrated correctness probability.",
+    "Reference alternatives are incomplete; multiple-form and normalization-domain transfer remain assumptions."
+  ],
+  "verifier_sha256": "60d5a9661faa8f6abcceaef30459cf7f871a6a8b6844aefc89bc182c081a4c2f",
+  "model_files": {
+    "model.safetensors": {
+      "sha256": "0f1d95ce43d27e03d5d8dd56c697c805460f967c793dd2cbec2e8e8012deda98",
+      "bytes": 3859521128
+    },
+    "adapter.eng.safetensors": {
+      "sha256": "4347384ac33c808dc7821bca6e4baaf1408b03b585e7caf81267b9d0ef8cca29",
+      "bytes": 9428832
+    },
+    "config.json": {
+      "sha256": "ee172ef39a0e40c55403fb811fa0f56c6198c7ed21a2bdf5bd0e72e52c07a41c",
+      "bytes": 2040
+    },
+    "vocab.json": {
+      "sha256": "0375a07a977a599040a7ff333b6974996965cd93754020619518c15db7691f01",
+      "bytes": 1340148
+    },
+    "tokenizer_config.json": {
+      "sha256": "42a65547cf0654d12263ece7c909c4b0c574b660c78658f806c772cc223bc01b",
+      "bytes": 397
+    },
+    "preprocessor_config.json": {
+      "sha256": "f724fdad65341e79bd9741888fe4e8ce1bb2e7b44fc8216c28c591afb1e202f4",
+      "bytes": 254
+    }
+  },
+  "nc": true,
+  "calibration_runner_sha256": "522fa3b3d626d7c41dc6878b39b9fe02774a73e1cdb2222dba80e5fd23e9fe19"
+}

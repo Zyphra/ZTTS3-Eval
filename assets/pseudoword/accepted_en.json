@@ -1,0 +1,1018 @@
+{
+ "rule": "the generator's reading, plus every reading given by at least two of CharsiuG2P eng-us, espeak-ng and the spelling-legal list (first vowel tense in an open syllable, later vowels reduced), compared as broad phonemes (utils.phone_fold)",
+ "date": "2026-12-12",
+ "builder": "scripts/prep/build_nonce_readings.py",
+ "n_words": 120,
+ "n_with_alternates": 47,
+ "words": {
+  "glosin": {
+   "accepted": [
+    "ɡlɑsɪn"
+   ],
+   "charsiu": "ɡlɑsɪn",
+   "espeak": "ɡlɑsɪn",
+   "n_legal": 4
+  },
+  "flustot": {
+   "accepted": [
+    "flʌstɑt"
+   ],
+   "charsiu": "fləstət",
+   "espeak": "flʌstɑt",
+   "n_legal": 3
+  },
+  "blastat": {
+   "accepted": [
+    "blæstæt"
+   ],
+   "charsiu": "blæstæt",
+   "espeak": "blæstæt",
+   "n_legal": 3
+  },
+  "trepim": {
+   "accepted": [
+    "tɹɛpɪm"
+   ],
+   "charsiu": "tɹɛpɪm",
+   "espeak": "tɹɛpɪm",
+   "n_legal": 4
+  },
+  "snespan": {
+   "accepted": [
+    "snɛspən"
+   ],
+   "charsiu": "snɛspən",
+   "espeak": "snɛspæn",
+   "n_legal": 1
+  },
+  "clendup": {
+   "accepted": [
+    "klɛndʌp",
+    "klɛndəp"
+   ],
+   "charsiu": "klɛndəp",
+   "espeak": "klɛndʌp",
+   "n_legal": 3
+  },
+  "fuspak": {
+   "accepted": [
+    "fʌspæk"
+   ],
+   "charsiu": "fəspək",
+   "espeak": "fʌspæk",
+   "n_legal": 3
+  },
+  "stispol": {
+   "accepted": [
+    "stɪspɑl",
+    "stɪspəl"
+   ],
+   "charsiu": "stɪspəl",
+   "espeak": "stɪspɑl",
+   "n_legal": 3
+  },
+  "glastim": {
+   "accepted": [
+    "ɡlæstɪm"
+   ],
+   "charsiu": "ɡlæstɪm",
+   "espeak": "ɡlæstɪm",
+   "n_legal": 2
+  },
+  "twekip": {
+   "accepted": [
+    "twɛkɪp"
+   ],
+   "charsiu": "twɛkɪp",
+   "espeak": "twɛkɪp",
+   "n_legal": 4
+  },
+  "spepat": {
+   "accepted": [
+    "spɛpæt",
+    "spɛpət"
+   ],
+   "charsiu": "spɛpət",
+   "espeak": "spɛpæt",
+   "n_legal": 6
+  },
+  "brampik": {
+   "accepted": [
+    "bɹæmpɪk"
+   ],
+   "charsiu": "bɹæmpɪk",
+   "espeak": "bɹæmpɪk",
+   "n_legal": 2
+  },
+  "skundup": {
+   "accepted": [
+    "skʌndʌp"
+   ],
+   "charsiu": "skəndəp",
+   "espeak": "skʌndʌp",
+   "n_legal": 3
+  },
+  "fompak": {
+   "accepted": [
+    "fɑmpæk"
+   ],
+   "charsiu": "fɑmpæk",
+   "espeak": "fɑmpæk",
+   "n_legal": 3
+  },
+  "grekik": {
+   "accepted": [
+    "ɡɹɛkɪk"
+   ],
+   "charsiu": "ɡɹɛkɪk",
+   "espeak": "ɡɹɛkɪk",
+   "n_legal": 4
+  },
+  "plitim": {
+   "accepted": [
+    "plɪtɪm"
+   ],
+   "charsiu": "plɪtɪm",
+   "espeak": "plɪTɪm",
+   "n_legal": 4
+  },
+  "nondel": {
+   "accepted": [
+    "nɑndəl",
+    "nɑndɛl"
+   ],
+   "charsiu": "nɑndɛl",
+   "espeak": "nɑndɛl",
+   "n_legal": 1
+  },
+  "smuset": {
+   "accepted": [
+    "smʌsɪt",
+    "smusɪt"
+   ],
+   "charsiu": "smusɪt",
+   "espeak": "smjuzɛt",
+   "n_legal": 4
+  },
+  "glentel": {
+   "accepted": [
+    "ɡlɛntəl"
+   ],
+   "charsiu": "ɡlɛntəl",
+   "espeak": "ɡlɛntəl",
+   "n_legal": 1
+  },
+  "smeltot": {
+   "accepted": [
+    "smɛltɑt",
+    "smɛltət"
+   ],
+   "charsiu": "smɛltət",
+   "espeak": "smɛltɑt",
+   "n_legal": 3
+  },
+  "stotak": {
+   "accepted": [
+    "stɑtæk",
+    "stoʊtək"
+   ],
+   "charsiu": "stoʊtək",
+   "espeak": "stoʊTæk",
+   "n_legal": 6
+  },
+  "graskon": {
+   "accepted": [
+    "ɡɹæskən"
+   ],
+   "charsiu": "ɡɹæskən",
+   "espeak": "ɡɹæskən",
+   "n_legal": 1
+  },
+  "ziskip": {
+   "accepted": [
+    "zɪskɪp"
+   ],
+   "charsiu": "zɪskɪp",
+   "espeak": "zɪskɪp",
+   "n_legal": 2
+  },
+  "viskik": {
+   "accepted": [
+    "vɪskɪk"
+   ],
+   "charsiu": "vɪskɪk",
+   "espeak": "vɪskɪk",
+   "n_legal": 2
+  },
+  "twulan": {
+   "accepted": [
+    "twʌlən",
+    "twulən"
+   ],
+   "charsiu": "twulən",
+   "espeak": "twulæn",
+   "n_legal": 2
+  },
+  "spokol": {
+   "accepted": [
+    "spɑkɑl",
+    "spɑkəl"
+   ],
+   "charsiu": "spɑkəl",
+   "espeak": "spɑkɑl",
+   "n_legal": 6
+  },
+  "zaltet": {
+   "accepted": [
+    "zæltɪt",
+    "zɔltɛt"
+   ],
+   "charsiu": "zɔltɛt",
+   "espeak": "zɔltɛt",
+   "n_legal": 2
+  },
+  "truntik": {
+   "accepted": [
+    "tɹʌntɪk"
+   ],
+   "charsiu": "tɹəntɪk",
+   "espeak": "tɹʌntɪk",
+   "n_legal": 2
+  },
+  "drimip": {
+   "accepted": [
+    "dɹɪmɪp"
+   ],
+   "charsiu": "dɹɪmɪp",
+   "espeak": "dɹɪmɪp",
+   "n_legal": 4
+  },
+  "frinat": {
+   "accepted": [
+    "fɹɪnæt"
+   ],
+   "charsiu": "fɹinət",
+   "espeak": "fɹɪnæt",
+   "n_legal": 6
+  },
+  "cliskip": {
+   "accepted": [
+    "klɪskɪp"
+   ],
+   "charsiu": "klɪskɪp",
+   "espeak": "klɪskɪp",
+   "n_legal": 2
+  },
+  "bloskip": {
+   "accepted": [
+    "blɑskɪp"
+   ],
+   "charsiu": "blɑskɪp",
+   "espeak": "blɑskɪp",
+   "n_legal": 2
+  },
+  "dostip": {
+   "accepted": [
+    "dɑstɪp"
+   ],
+   "charsiu": "dɑstɪp",
+   "espeak": "dɑstɪp",
+   "n_legal": 2
+  },
+  "slinan": {
+   "accepted": [
+    "slɪnən"
+   ],
+   "charsiu": "slɪnən",
+   "espeak": "slɪnən",
+   "n_legal": 2
+  },
+  "vespik": {
+   "accepted": [
+    "vɛspɪk"
+   ],
+   "charsiu": "vɛspɪk",
+   "espeak": "vɛspɪk",
+   "n_legal": 2
+  },
+  "sleltol": {
+   "accepted": [
+    "slɛltɑl",
+    "slɛltəl"
+   ],
+   "charsiu": "slɛltəl",
+   "espeak": "slɛltɑl",
+   "n_legal": 3
+  },
+  "grumpot": {
+   "accepted": [
+    "ɡɹʌmpɑt"
+   ],
+   "charsiu": "ɡɹəmpɑt",
+   "espeak": "ɡɹʌmpɑt",
+   "n_legal": 3
+  },
+  "brunum": {
+   "accepted": [
+    "bɹʌnəm"
+   ],
+   "charsiu": "bɹənəm",
+   "espeak": "bɹʌnəm",
+   "n_legal": 2
+  },
+  "clolin": {
+   "accepted": [
+    "klɑlɪn",
+    "kloʊlɪn"
+   ],
+   "charsiu": "kloʊlɪn",
+   "espeak": "klɑlɪn",
+   "n_legal": 4
+  },
+  "skompat": {
+   "accepted": [
+    "skɑmpæt",
+    "skɑmpət"
+   ],
+   "charsiu": "skɑmpət",
+   "espeak": "skɑmpæt",
+   "n_legal": 3
+  },
+  "crospup": {
+   "accepted": [
+    "kɹɑspʌp"
+   ],
+   "charsiu": "kɹɔspəp",
+   "espeak": "kɹɑspʌp",
+   "n_legal": 3
+  },
+  "spisik": {
+   "accepted": [
+    "spɪsɪk"
+   ],
+   "charsiu": "spɪsɪk",
+   "espeak": "spɪsɪk",
+   "n_legal": 4
+  },
+  "brindat": {
+   "accepted": [
+    "bɹɪndæt",
+    "bɹɪndət"
+   ],
+   "charsiu": "bɹɪndət",
+   "espeak": "bɹɪndæt",
+   "n_legal": 3
+  },
+  "clumpan": {
+   "accepted": [
+    "klʌmpən"
+   ],
+   "charsiu": "kləmpən",
+   "espeak": "klʌmpæn",
+   "n_legal": 1
+  },
+  "frumpen": {
+   "accepted": [
+    "fɹʌmpən"
+   ],
+   "charsiu": "fɹəmpən",
+   "espeak": "fɹʌmpən",
+   "n_legal": 1
+  },
+  "crelip": {
+   "accepted": [
+    "kɹɛlɪp"
+   ],
+   "charsiu": "kɹɛlɪp",
+   "espeak": "kɹɛlɪp",
+   "n_legal": 4
+  },
+  "frenip": {
+   "accepted": [
+    "fɹɛnɪp"
+   ],
+   "charsiu": "fɹɛnɪp",
+   "espeak": "fɹɛnɪp",
+   "n_legal": 4
+  },
+  "plopon": {
+   "accepted": [
+    "plɑpən"
+   ],
+   "charsiu": "plɑpən",
+   "espeak": "plɑpɑn",
+   "n_legal": 2
+  },
+  "snonen": {
+   "accepted": [
+    "snɑnən"
+   ],
+   "charsiu": "snɑnən",
+   "espeak": "snɑnən",
+   "n_legal": 2
+  },
+  "drultin": {
+   "accepted": [
+    "dɹʌltɪn"
+   ],
+   "charsiu": "dɹəltɪn",
+   "espeak": "dɹʌltɪn",
+   "n_legal": 2
+  },
+  "flokum": {
+   "accepted": [
+    "flɑkəm",
+    "floʊkəm"
+   ],
+   "charsiu": "floʊkəm",
+   "espeak": "floʊkəm",
+   "n_legal": 2
+  },
+  "slofim": {
+   "accepted": [
+    "slɑfɪm"
+   ],
+   "charsiu": "slɑfɪm",
+   "espeak": "slɑfɪm",
+   "n_legal": 4
+  },
+  "skeltin": {
+   "accepted": [
+    "skɛltɪn"
+   ],
+   "charsiu": "skɛltɪn",
+   "espeak": "skɛltɪn",
+   "n_legal": 2
+  },
+  "trastet": {
+   "accepted": [
+    "tɹæstɪt",
+    "tɹæstət"
+   ],
+   "charsiu": "tɹæstət",
+   "espeak": "tɹæstɛt",
+   "n_legal": 2
+  },
+  "crukon": {
+   "accepted": [
+    "kɹʌkən",
+    "kɹukən"
+   ],
+   "charsiu": "kɹukən",
+   "espeak": "kɹukən",
+   "n_legal": 2
+  },
+  "filtim": {
+   "accepted": [
+    "fɪltɪm"
+   ],
+   "charsiu": "fɪltɪm",
+   "espeak": "fɪltɪm",
+   "n_legal": 2
+  },
+  "spafat": {
+   "accepted": [
+    "spæfæt"
+   ],
+   "charsiu": "spæfæt",
+   "espeak": "spæfæt",
+   "n_legal": 6
+  },
+  "vampik": {
+   "accepted": [
+    "væmpɪk"
+   ],
+   "charsiu": "væmpɪk",
+   "espeak": "væmpɪk",
+   "n_legal": 2
+  },
+  "multel": {
+   "accepted": [
+    "mʌltəl"
+   ],
+   "charsiu": "məltəl",
+   "espeak": "mʌltəl",
+   "n_legal": 1
+  },
+  "twopip": {
+   "accepted": [
+    "twɑpɪp",
+    "tupɪp"
+   ],
+   "charsiu": "tupɪp",
+   "espeak": "tupɪp",
+   "n_legal": 4
+  },
+  "plolen": {
+   "accepted": [
+    "plɑlən",
+    "ploʊlən"
+   ],
+   "charsiu": "ploʊlən",
+   "espeak": "ploʊlən",
+   "n_legal": 2
+  },
+  "sminan": {
+   "accepted": [
+    "smɪnən"
+   ],
+   "charsiu": "smɪnən",
+   "espeak": "smɪnən",
+   "n_legal": 2
+  },
+  "trosen": {
+   "accepted": [
+    "tɹɑsən"
+   ],
+   "charsiu": "tɹoʊzənə",
+   "espeak": "tɹoʊzən",
+   "n_legal": 2
+  },
+  "prompen": {
+   "accepted": [
+    "pɹɑmpən"
+   ],
+   "charsiu": "pɹɑmpən",
+   "espeak": "pɹɑmpən",
+   "n_legal": 1
+  },
+  "dustan": {
+   "accepted": [
+    "dʌstən"
+   ],
+   "charsiu": "dəstən",
+   "espeak": "dʌstən",
+   "n_legal": 1
+  },
+  "stilat": {
+   "accepted": [
+    "stɪlæt",
+    "staɪlət"
+   ],
+   "charsiu": "staɪlət",
+   "espeak": "stɪlæt",
+   "n_legal": 6
+  },
+  "twiskim": {
+   "accepted": [
+    "twɪskɪm"
+   ],
+   "charsiu": "twɪskɪm",
+   "espeak": "twɪskɪm",
+   "n_legal": 2
+  },
+  "snaman": {
+   "accepted": [
+    "snæmən"
+   ],
+   "charsiu": "snɑmən",
+   "espeak": "snæmən",
+   "n_legal": 2
+  },
+  "skospan": {
+   "accepted": [
+    "skɑspən"
+   ],
+   "charsiu": "skɑspən",
+   "espeak": "skɑspæn",
+   "n_legal": 1
+  },
+  "grekon": {
+   "accepted": [
+    "ɡɹɛkən"
+   ],
+   "charsiu": "ɡɹɛkən",
+   "espeak": "ɡɹɛkən",
+   "n_legal": 2
+  },
+  "crefak": {
+   "accepted": [
+    "kɹɛfæk",
+    "kɹɛfək"
+   ],
+   "charsiu": "kɹɛfək",
+   "espeak": "kɹɛfæk",
+   "n_legal": 6
+  },
+  "preskot": {
+   "accepted": [
+    "pɹɛskɑt",
+    "pɹɛskət"
+   ],
+   "charsiu": "pɹɛskət",
+   "espeak": "pɹɪskɑt",
+   "n_legal": 3
+  },
+  "smisol": {
+   "accepted": [
+    "smɪsɑl",
+    "smɪsəl"
+   ],
+   "charsiu": "smɪsəl",
+   "espeak": "smɪsɑl",
+   "n_legal": 6
+  },
+  "twuson": {
+   "accepted": [
+    "twʌsən",
+    "twusən"
+   ],
+   "charsiu": "twusən",
+   "espeak": "twusən",
+   "n_legal": 2
+  },
+  "slimip": {
+   "accepted": [
+    "slɪmɪp"
+   ],
+   "charsiu": "slɪmɪp",
+   "espeak": "slɪmɪp",
+   "n_legal": 4
+  },
+  "slaten": {
+   "accepted": [
+    "slætən",
+    "sleɪtən"
+   ],
+   "charsiu": "sleɪtən",
+   "espeak": "sleɪtn",
+   "n_legal": 2
+  },
+  "smepol": {
+   "accepted": [
+    "smɛpɑl",
+    "smɛpəl"
+   ],
+   "charsiu": "smɛpəl",
+   "espeak": "smɛpɑl",
+   "n_legal": 6
+  },
+  "blenik": {
+   "accepted": [
+    "blɛnɪk"
+   ],
+   "charsiu": "blɛnɪk",
+   "espeak": "blɛnɪk",
+   "n_legal": 4
+  },
+  "trufim": {
+   "accepted": [
+    "tɹʌfɪm",
+    "tɹufɪm"
+   ],
+   "charsiu": "tɹufɪm",
+   "espeak": "tɹufɪm",
+   "n_legal": 4
+  },
+  "skostik": {
+   "accepted": [
+    "skɑstɪk"
+   ],
+   "charsiu": "skɑstɪk",
+   "espeak": "skɑstɪk",
+   "n_legal": 2
+  },
+  "dastup": {
+   "accepted": [
+    "dæstʌp",
+    "dæstəp"
+   ],
+   "charsiu": "dæstəp",
+   "espeak": "dæstʌp",
+   "n_legal": 3
+  },
+  "spentin": {
+   "accepted": [
+    "spɛntɪn"
+   ],
+   "charsiu": "spɛntɪn",
+   "espeak": "spɛntɪn",
+   "n_legal": 2
+  },
+  "brompot": {
+   "accepted": [
+    "bɹɑmpɑt"
+   ],
+   "charsiu": "bɹɑmpɑt",
+   "espeak": "bɹɑmpɑt",
+   "n_legal": 3
+  },
+  "trompin": {
+   "accepted": [
+    "tɹɑmpɪn"
+   ],
+   "charsiu": "tɹɑmpɪn",
+   "espeak": "tɹɑmpɪn",
+   "n_legal": 2
+  },
+  "stakim": {
+   "accepted": [
+    "stækɪm"
+   ],
+   "charsiu": "stækɪm",
+   "espeak": "stækɪm",
+   "n_legal": 4
+  },
+  "slomin": {
+   "accepted": [
+    "slɑmɪn",
+    "sloʊmɪn"
+   ],
+   "charsiu": "sloʊmɪn",
+   "espeak": "slɑmɪn",
+   "n_legal": 4
+  },
+  "clundim": {
+   "accepted": [
+    "klʌndɪm"
+   ],
+   "charsiu": "kləndɪm",
+   "espeak": "klʌndɪm",
+   "n_legal": 2
+  },
+  "snoltip": {
+   "accepted": [
+    "snɑltɪp",
+    "snoʊltɪp"
+   ],
+   "charsiu": "snoʊltɪp",
+   "espeak": "snoʊltɪp",
+   "n_legal": 2
+  },
+  "spendak": {
+   "accepted": [
+    "spɛndæk",
+    "spɛndək"
+   ],
+   "charsiu": "spɛndək",
+   "espeak": "spɛndæk",
+   "n_legal": 3
+  },
+  "stentat": {
+   "accepted": [
+    "stɛntæt",
+    "stɛntət"
+   ],
+   "charsiu": "stɛntət",
+   "espeak": "stɛntæt",
+   "n_legal": 3
+  },
+  "droskup": {
+   "accepted": [
+    "dɹɑskʌp",
+    "dɹɑskəp"
+   ],
+   "charsiu": "dɹɑskəp",
+   "espeak": "dɹɑskʌp",
+   "n_legal": 3
+  },
+  "frostot": {
+   "accepted": [
+    "fɹɑstɑt",
+    "fɹɑstət"
+   ],
+   "charsiu": "fɹɑstət",
+   "espeak": "fɹɔstɑt",
+   "n_legal": 3
+  },
+  "snisan": {
+   "accepted": [
+    "snɪsən"
+   ],
+   "charsiu": "snɪsən",
+   "espeak": "snɪsən",
+   "n_legal": 2
+  },
+  "plulak": {
+   "accepted": [
+    "plʌlæk",
+    "plulæk",
+    "plulək"
+   ],
+   "charsiu": "plulək",
+   "espeak": "plulæk",
+   "n_legal": 6
+  },
+  "blapum": {
+   "accepted": [
+    "blæpəm"
+   ],
+   "charsiu": "blæpəm",
+   "espeak": "blæpəm",
+   "n_legal": 2
+  },
+  "plandup": {
+   "accepted": [
+    "plændʌp",
+    "plændəp"
+   ],
+   "charsiu": "plændəp",
+   "espeak": "plændʌp",
+   "n_legal": 3
+  },
+  "smiman": {
+   "accepted": [
+    "smɪmən"
+   ],
+   "charsiu": "smɪmən",
+   "espeak": "smɪmən",
+   "n_legal": 2
+  },
+  "primel": {
+   "accepted": [
+    "pɹɪməl"
+   ],
+   "charsiu": "pɹɪməl",
+   "espeak": "pɹɪməl",
+   "n_legal": 2
+  },
+  "frulol": {
+   "accepted": [
+    "fɹʌlɑl",
+    "fɹulɑl",
+    "fɹuləl"
+   ],
+   "charsiu": "fɹuləl",
+   "espeak": "fɹulɑl",
+   "n_legal": 6
+  },
+  "drundan": {
+   "accepted": [
+    "dɹʌndən"
+   ],
+   "charsiu": "dɹəndən",
+   "espeak": "dɹʌndən",
+   "n_legal": 1
+  },
+  "spaltip": {
+   "accepted": [
+    "spæltɪp"
+   ],
+   "charsiu": "spɔltɪp",
+   "espeak": "spæltɪp",
+   "n_legal": 2
+  },
+  "sputot": {
+   "accepted": [
+    "spʌtɑt"
+   ],
+   "charsiu": "spjutət",
+   "espeak": "spjuTɑt",
+   "n_legal": 6
+  },
+  "twonel": {
+   "accepted": [
+    "twɑnəl",
+    "twoʊnəl"
+   ],
+   "charsiu": "twoʊnəl",
+   "espeak": "tunɛl",
+   "n_legal": 2
+  },
+  "gremen": {
+   "accepted": [
+    "ɡɹɛmən"
+   ],
+   "charsiu": "ɡɹɛmən",
+   "espeak": "ɡɹɛmɛn",
+   "n_legal": 2
+  },
+  "fromat": {
+   "accepted": [
+    "fɹɑmæt",
+    "fɹoʊmæt"
+   ],
+   "charsiu": "fɹoʊmæt",
+   "espeak": "fɹɑmæt",
+   "n_legal": 6
+  },
+  "twuntot": {
+   "accepted": [
+    "twʌntɑt"
+   ],
+   "charsiu": "twəntɑt",
+   "espeak": "twʌntɑt",
+   "n_legal": 3
+  },
+  "crukel": {
+   "accepted": [
+    "kɹʌkəl",
+    "kɹukəl"
+   ],
+   "charsiu": "kɹukəl",
+   "espeak": "kɹukəl",
+   "n_legal": 2
+  },
+  "twespak": {
+   "accepted": [
+    "twɛspæk",
+    "twɛspək"
+   ],
+   "charsiu": "twɛspək",
+   "espeak": "twɛspæk",
+   "n_legal": 3
+  },
+  "prifol": {
+   "accepted": [
+    "pɹɪfɑl",
+    "pɹɪfəl"
+   ],
+   "charsiu": "pɹɪfəl",
+   "espeak": "pɹɪfɑl",
+   "n_legal": 6
+  },
+  "prundum": {
+   "accepted": [
+    "pɹʌndəm"
+   ],
+   "charsiu": "pɹəndəm",
+   "espeak": "pɹʌndəm",
+   "n_legal": 1
+  },
+  "floltat": {
+   "accepted": [
+    "flɑltæt"
+   ],
+   "charsiu": "floʊltət",
+   "espeak": "floʊltæt",
+   "n_legal": 3
+  },
+  "blemik": {
+   "accepted": [
+    "blɛmɪk"
+   ],
+   "charsiu": "blɛmɪk",
+   "espeak": "blɛmɪk",
+   "n_legal": 4
+  },
+  "blelat": {
+   "accepted": [
+    "blɛlæt",
+    "blɛlət"
+   ],
+   "charsiu": "blɛlət",
+   "espeak": "blɛlæt",
+   "n_legal": 6
+  },
+  "floson": {
+   "accepted": [
+    "flɑsən",
+    "floʊsən"
+   ],
+   "charsiu": "floʊsən",
+   "espeak": "flɑsən",
+   "n_legal": 2
+  },
+  "blantip": {
+   "accepted": [
+    "blæntɪp"
+   ],
+   "charsiu": "blæntɪp",
+   "espeak": "blæntɪp",
+   "n_legal": 2
+  },
+  "fasket": {
+   "accepted": [
+    "fæskɪt",
+    "fæskət"
+   ],
+   "charsiu": "fæskət",
+   "espeak": "fæskɪt",
+   "n_legal": 2
+  },
+  "vempik": {
+   "accepted": [
+    "vɛmpɪk"
+   ],
+   "charsiu": "vɛmpɪk",
+   "espeak": "vɛmpɪk",
+   "n_legal": 2
+  },
+  "blospup": {
+   "accepted": [
+    "blɑspʌp",
+    "blɑspəp"
+   ],
+   "charsiu": "blɑspəp",
+   "espeak": "blɑspʌp",
+   "n_legal": 3
+  },
+  "spipum": {
+   "accepted": [
+    "spɪpəm"
+   ],
+   "charsiu": "spɪpəm",
+   "espeak": "spɪpəm",
+   "n_legal": 2
+  },
+  "snentup": {
+   "accepted": [
+    "snɛntʌp",
+    "snɛntəp"
+   ],
+   "charsiu": "snɛntəp",
+   "espeak": "snɛntʌp",
+   "n_legal": 3
+  }
+ }
+}

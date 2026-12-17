@@ -1,0 +1,100 @@
+{"lang": "en", "class": "decimal", "carrier": "The scanner at the depot logged a dimensional factor of {} for this parcel.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your shipment has a volumetric ratio of {} according to our system.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Could you confirm whether the label shows a size index of {} on the box?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our driver entered {} as the handling score for your delivery.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The tracking page lists a route efficiency rating of {} for this order.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please check that the declared density value reads {} before dropping it off.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Is the adjustment factor really {} on the shipping manifest?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "We applied a surcharge multiplier of {} because the package was oversized.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The courier noted a fragility index of {} on the handover form.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "According to the warehouse, the stacking ratio for your pallet is {} today.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your parcel was assigned a priority coefficient of {} by the sorting center.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please enter {} in the field marked declared factor on the return form.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The delivery estimate uses an average delay value of {} for your area.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Did the agent mention a correction value of {} for the address match?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our records show {} as the scan quality score for that label.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The customs broker listed {} as the conversion factor on your invoice.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Write down {} as the reference value when you call the depot.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The van's load balance index came out at {} this morning.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "A route variance of {} was flagged for your package yesterday.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Can you tell me why the system shows {} as the delivery score?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your meter reading this cycle came in at {} on our display.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The adjustment factor applied to your bill is {} this period.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please confirm that the gauge on your boiler shows {} right now.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our technician recorded a pressure value of {} at your property.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Is the reading on the water meter still {} after the repair?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The tariff multiplier for your plan has changed to {} this season.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "We estimated your usage index at {} because no reading was submitted.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The inspector noted {} as the efficiency rating of your furnace.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please submit {} as your latest reading through the online portal.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your average daily consumption score is now {} according to our records.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The voltage ratio measured at the panel was {} during the visit.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Could you read me the value on the display, which should be close to {}?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our system flagged {} as an unusual reading for your account.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The correction factor for your gas supply is listed as {} on the statement.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "After the upgrade, your home's energy score improved to {} overall.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Did the engineer write {} as the flow rate on the report?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The water hardness index for your district was measured at {} last week.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "We have updated your conversion coefficient to {} for future bills.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Enter {} in the box labelled previous reading when you log in.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The load factor for your building came out at {} this quarter.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your loyalty tier multiplier is currently {} on every purchase.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The product rating shown on the shelf tag is {} from our shoppers.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please confirm that the item weight factor on the receipt reads {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our store applied a points multiplier of {} to your basket today.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Is the customer satisfaction score for this brand really {} online?", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The size conversion chart lists {} for that particular style.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "We calculated your rewards ratio as {} after the latest promotion.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The jacket you liked has an average review score of {} on our site.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Could you check whether the scale displays {} for these apples?", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your basket earned a bonus factor of {} during the weekend event.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The manager set the markdown coefficient to {} for clearance items.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please type {} into the adjustment field at the checkout screen.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "This blender carries a durability rating of {} from independent testers.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our system recorded {} as the exchange ratio for your store credit.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Did the cashier say the coupon factor was {} for this order?", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The fabric thickness grade for this sweater is listed as {} on the label.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Shoppers gave our delivery service an average score of {} this year.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Remember that {} is the multiplier for members during the sale.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The lens strength printed on the box is {} for those reading glasses.", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Why does my account show a spending index of {} this month?", "domain": "retail", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our kitchen gives this dish a spice rating of {} on the menu.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The average guest score for our dinner service is now {} online.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please note that the sugar ratio in this dessert is {} by design.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Is the hygiene score posted by the door still {} this year?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The chef adjusted the brine ratio to {} for the new pickles.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Diners rated our brunch menu at {} on the review site.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our sommelier lists {} as the acidity value for this white wine.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Could you confirm that the tip multiplier was set to {} on my bill?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The thermometer in the walk-in cooler showed {} during inspection.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "We recorded {} as the portion factor for the catering order.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The bitterness index of our house ale is {} according to the brewer.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your table's service charge factor was entered as {} by mistake.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Guests gave the new tasting menu an average of {} last weekend.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please write {} as the ratio when you prepare the dressing.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The health inspector noted a cleanliness rating of {} at our last visit.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Did the manager approve {} as the discount factor for the group?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our pastry chef keeps the dough hydration value at {} for this bread.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The delivery app shows {} as our rating for takeaway orders.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Remember that {} is the salt ratio for the house stock.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Why was my loyalty multiplier changed to {} after the last visit?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your lab result for that marker came back at {} this morning.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The doctor recorded a ratio of {} from your recent blood test.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please bring the report showing {} to your appointment tomorrow.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Is the value on your previous test still {} or has it changed?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The nurse noted {} as your body mass index during the visit.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your eye exam showed a lens correction of {} for the left side.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "We will compare today's reading against the earlier result of {} at your visit.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Could you confirm that your last reading at home was {}?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The specialist wants to discuss the score of {} from your assessment.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your clotting ratio was measured at {} before the procedure.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Please mention {} when the receptionist asks for your latest result.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The pharmacist said your dose factor should stay at {} for now.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Our system shows {} as the index from your kidney panel.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Did the clinic tell you that your thyroid value was {} last time?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The physiotherapist rated your mobility at {} after the session.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your glucose reading of {} has been added to your file.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Remember to report {} as the result when you book the follow-up.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "The cardiologist noted an ejection value of {} on the echo report.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Your hearing test produced an average score of {} this year.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "en", "class": "decimal", "carrier": "Why does the portal list my cholesterol ratio as {} now?", "domain": "clinic appointments", "author": "decimal_2"}

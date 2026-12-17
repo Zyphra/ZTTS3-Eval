@@ -1,0 +1,12 @@
+{
+ "lang": "zh",
+ "method": "gop_sf_pc",
+ "lambda": 0.0,
+ "norm": 1,
+ "inventory_min_prior": 0.0001,
+ "flag_percentile": 0.01,
+ "calibration": "assets/gop/calibration_zh.json",
+ "calibration_sha256": "96076a75e856c1e9fb5d11e752d64f9b8e39b3100253fdf8915dfa08050ca8fe",
+ "selected_on": "carried over from config_en.json (selected on kokoro_inject_en dev phone AUC); no fr/zh injection benchmark exists. Used only for the exemplar QC (QC_PMR) and the CTC alignment of the target span; the fr/zh grade itself is EXC.",
+ "date": "2026-10-31"
+}

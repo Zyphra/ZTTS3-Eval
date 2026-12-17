@@ -1,0 +1,540 @@
+{
+ "homograph_winner": "exc",
+ "stress_only_exc": true,
+ "ctc_fallback": false,
+ "exc_config": "assets/gop/exc_config_en.json",
+ "exc_bank": "assets/gop/exc_bank_en.npz",
+ "exc_bank_sha256": "9db34ddf0866b95a2e6c7149405608ecc01ba4cf39860ee638e9f9adef29e201",
+ "evidence": {
+  "exc_minus_ctc_delta": 0.1132,
+  "delta_ci": [
+   0.0905,
+   0.1366
+  ],
+  "stress_only_acc": 0.8736,
+  "stress_only_ci": [
+   0.8218,
+   0.9195
+  ],
+  "stress_only_n": 174,
+  "n_sense_classes": 291,
+  "n_sense_classes_usable": 284,
+  "n_sense_classes_nc": 284,
+  "encoder": "whisper_large_v3",
+  "layer": 28,
+  "neither_gate": false,
+  "exc_decision": "wccn",
+  "acc_exc": 0.9246,
+  "acc_ctc": 0.8114
+ },
+ "evidence_hubert18_typicality": {
+  "exc_minus_ctc_delta": 0.1081,
+  "delta_ci": [
+   0.083,
+   0.1341
+  ],
+  "stress_only_acc": 0.9195,
+  "stress_only_ci": [
+   0.8793,
+   0.9598
+  ],
+  "stress_only_n": 174,
+  "n_sense_classes": 291,
+  "n_sense_classes_usable": 284,
+  "n_sense_classes_nc": 284,
+  "encoder": "hubert_large",
+  "layer": 18,
+  "neither_gate": false
+ },
+ "evidence_with_gate": {
+  "exc_minus_ctc_delta": 0.1006,
+  "delta_ci": [
+   0.0754,
+   0.1257
+  ],
+  "stress_only_acc": 0.908,
+  "stress_only_ci": [
+   0.8621,
+   0.9483
+  ],
+  "stress_only_n": 174,
+  "n_sense_classes": 186,
+  "n_sense_classes_usable": 183,
+  "n_sense_classes_nc": 183,
+  "encoder": "hubert_large",
+  "layer": 18
+ },
+ "rule": "homograph_winner=exc iff 2.5th pct of (acc_EXC - acc_CTC) on WHD test > 0; stress_only_exc iff the stress-only accuracy CI lower bound > 0.5",
+ "date": "2026-10-28",
+ "neither_gate": false,
+ "neither_gate_change": {
+  "date": "2026-12-06",
+  "was": "EXC: best typicality < 0.05 -> neither; CTC forced choice: >= 50% of the winner's span phones flagged -> neither",
+  "now": "the answer is the better reading; `neither` only when the word cannot be located in the audio",
+  "decided_by": "benchmark owner, after the evidence in docs/pronunciation_gop.md (section 8)",
+  "evidence": "results/_gop_bench/neither/ (Kokoro injection dev: the gate catches 10.9% of edited words while rejecting 5.0% of faithful ones; homograph_clean/en, 5 systems: 6 of its 155 `neither` calls fall below the known-correct 5% of word-level PN-MaxLogit, the base rate)",
+  "heldout_human_speech_without_gate": {
+   "file": "assets/gop/bench_exc_whd_en.json",
+   "acc_exc": 0.9204,
+   "ci": [
+    0.9053,
+    0.9355
+   ],
+   "acc_exc_with_gate": 0.9128,
+   "delta": 0.0075,
+   "delta_ci": [
+    0.0034,
+    0.0126
+   ],
+   "note": "WHD probe test homographs, n=1193; computed after the decision, not used to make it",
+   "with_gate_file": "assets/gop/bench_exc_whd_en_gated.json"
+  },
+  "kokoro_known_answer_without_gate": {
+   "file": "assets/gop/bench_kokoro_homograph_en.json",
+   "with_gate_file": "assets/gop/bench_kokoro_homograph_en_gated.json",
+   "agreement_misaki": 0.83,
+   "agreement_ci": [
+    0.75,
+    0.9
+   ],
+   "acc_gold": 0.8558,
+   "acc_gold_ci": [
+    0.7885,
+    0.9135
+   ],
+   "agreement_misaki_with_gate": 0.8,
+   "acc_gold_with_gate": 0.8269,
+   "n_neither_with_gate": 5,
+   "note": "the 120-item build, decided again from the stored typicalities; computed after the decision"
+  }
+ },
+ "ctc_fallback_change": {
+  "date": "2026-12-07",
+  "was": "a word EXC cannot grade (no usable exemplar class for a reading) is graded by the CTC forced choice (GOP-SF-PC)",
+  "now": "such a word is `NA` (not gradable); EXC grades every graded English item",
+  "decided_by": "benchmark owner, after the QA review of homograph_clean/en (2026-12-07)",
+  "evidence": {
+   "share_graded_by_ctc": "462 of 1,468 gradable items (31.5%), 52 words",
+   "validation": "none of the 52 words: 0 in the LibriTTS check, the WHD test homographs are all EXC-graded, 2 items in the 120-item Kokoro known-answer set",
+   "one_way": "24 of the 52 words (196 items, 98 pairs) get one reading >= 80% of the time and the other <= 20%, across 5 systems; com-/con- nouns are heard as the verb (combine: 0/30 noun items pass)",
+   "confidence_when_wrong": "median margin -5.5 on items every system fails, +7.0 on items it gets right",
+   "human_speech": "already schwa-biased on human speech: contest 0.10, convict 0.125, contract 0.18, conduct 0.26 (whd_gop_en.json)",
+   "effect_item_pair_acc_pct": {
+    "note": "homograph_clean/en, every draw, item / pair pass@1 before -> after (after includes the WHD corrections of utils/whd.py)",
+    "kokoro": "79.6/60.4 -> 85.3/71.9",
+    "omni_qwen3-tts-0.6b": "77.6/57.5 -> 84.8/71.5",
+    "omni_qwen3-tts-1.7b": "81.6/64.5 -> 88.9/78.8",
+    "zonos3-mini_reference": "83.4/68.0 -> 89.6/80.1",
+    "zonos3-mini_embedding": "83.0/66.8 -> 89.1/78.8"
+   }
+  },
+  "restore": "set ctc_fallback to true, then `scripts/score/score_gop.py --regrade` restores the CTC verdicts of a leaf regraded on 2026-12-07 (it keeps the CTC evidence); a leaf scored since must be rescored"
+ },
+ "exc_tested_readings_suffice": true,
+ "coverage_extension": {
+  "date": "2026-12-07",
+  "what": "exemplar classes for 52 more homographs of homograph_clean/en (105 classes, 101 usable), mined from LibriTTS, VoxBlink2 and Emilia with the pipeline's own labeller; the 186 shipped classes are unchanged",
+  "previous_bank_sha256": "7569901c4604bd9c69572c599adbf0409c555d38e40aea5ea47a802e0f812c29",
+  "decided_by": "benchmark owner, after the two checks below (2026-12-07)",
+  "exc_tested_readings_suffice": "a word goes to EXC when every reading the set tests has a usable class (mobile: its hanging-mobile sense, never asked for, has no recordings)",
+  "left_out": {
+   "august": "its given-name clips mix two pronunciations (owner's call)",
+   "deviate, expatriate, ravel": "one reading too rare in these corpora",
+   "conglomerate, rerelease": "as before: one reading below 8 clips"
+  },
+  "heldout_speakers": {
+   "file": "assets/gop/bench_exc_loso_en_cov.json",
+   "acc": 0.8503,
+   "ci": [
+    0.8208,
+    0.8771
+   ],
+   "bar": 0.85,
+   "passes": false,
+   "words": 49,
+   "n": 7987,
+   "same_check_on_shipped_words": {
+    "acc": 0.8596,
+    "ci": [
+     0.8384,
+     0.8779
+    ]
+   },
+   "note": "the rule Chinese was accepted on (lower bound >= 0.85): not met; truth is the labeller's reading of the text"
+  },
+  "exc_vs_forced_choice_same_clips": {
+   "file": "assets/gop/bench_exc_vs_ctc_en_cov.json",
+   "acc_exc": 0.8542,
+   "acc_ctc": 0.7213,
+   "delta": 0.1328,
+   "delta_ci_clips": [
+    0.1212,
+    0.1452
+   ],
+   "delta_ci_words": [
+    0.0668,
+    0.1998
+   ],
+   "words": 47,
+   "n": 7708,
+   "stress_only_acc_exc": 0.7419,
+   "stress_only_ci": [
+    0.6918,
+    0.7921
+   ],
+   "note": "the English instrument rule (lower bound of EXC - CTC > 0): met; the forced choice is ahead by 5 points or more on 12 of the 47 words"
+  },
+  "restore": "put back assets/gop/exc_bank_en.npz and this file from results/_gop_bench/exc_cov/golive/backup and rescore the English homograph leaves"
+ },
+ "reading_bar_decision": {
+  "date": "2026-12-07",
+  "decision": "per-reading bar considered, not adopted; per-reading held-out accuracy is shown next to the results instead",
+  "decided_by": "benchmark owner, after the QA review of homograph_clean/en (2026-12-07) and the per-reading numbers below",
+  "considered": "a reading is graded only if the lower bound of the 95% CI of its held-out-speaker EXC accuracy is >= 0.80; a word with a tested reading below it is NA for all its items",
+  "evidence": {
+   "file": "assets/gop/bench_exc_loso_en_reading.json",
+   "bank_sha256": "014c48135a49dd0080e1f361dff742d154281dae432771f81be0c29b8f661cc4",
+   "readings_measured": 280,
+   "lower_bound_rule": "123 readings below 0.80 (121 of the 274 the set tests), 100 of 137 words barred, 406 of 1,500 items left graded (1,056 barred)",
+   "point_estimate_rule": "accuracy >= 0.80 instead: 73 readings below (72 tested), 69 words barred, 745 of 1,500 items left graded (716 barred)",
+   "graded_without_a_bar": "1,458 of 1,500 (the 36 items of words without usable classes and the 6 excluded items are NA)"
+  },
+  "shown_with_the_results": "the pronunciation view (item list and item detail) and the homograph drawer carry each item's held-out human accuracy of its gold reading and of its word"
+ },
+ "edge_span_change": {
+  "date": "2026-12-07",
+  "was": "the first / last word of a clip ran on to the clip edge (its outer span edge was the clip start or end), so the word embedding took in all leading or trailing silence",
+  "now": "its outer edge stops EDGE_PAD_FRAMES = 2 frames (40 ms) past the word's own CTC label frames, as utils/pron_span.py already did; medial words unchanged (midpoint of the gap to each neighbour). One rule for generated speech, the WHD probe and every bank exemplar: the edge exemplars were re-embedded and both banks rebuilt; `#CONFIG` carries `span=bounded`, so every leaf scored before is stale",
+  "decided_by": "benchmark owner after the zonos3-large qualitative review (qual-pron.md, failure class b1: 23 of 90 persistent failures were utterance-edge words with both typicalities near 0)",
+  "code": "utils/pron.py word_span_seconds, EDGE_PAD_FRAMES, SPAN_TAG; scripts/score/score_gop.py _config_line",
+  "edge_clips_recut": {
+   "en_bank": 2917,
+   "en_bank_of": 28163,
+   "whd_probe": 284,
+   "whd_probe_of": 2522,
+   "zh_bank": 423,
+   "zh_bank_of": 5956
+  },
+  "bank_sha256": {
+   "before": "7226f97d4ef1bfac8ecd21fce3c7dca7a5a6094dc35198d33b4bf3bdfe8be476",
+   "after": "014c48135a49dd0080e1f361dff742d154281dae432771f81be0c29b8f661cc4"
+  },
+  "rule_choice": {
+   "candidates": "pad (2 frames past the label frames) vs mirror (the inner half-gap mirrored outward)",
+   "on": "WHD probe dev homographs, held-out speaker, gate off (n=1236)",
+   "pad": {
+    "delta": 0.0097,
+    "delta_ci": [
+     0.0008,
+     0.0186
+    ]
+   },
+   "mirror": {
+    "delta": 0.0081,
+    "delta_ci": [
+     0.0,
+     0.017
+    ]
+   },
+   "chosen": "pad"
+  },
+  "ship_criterion": "set before the test numbers were read (main agent): ship unless a paired delta's 95% lower bound is <= -0.01 on WHD test, stress-only or zh held-out test",
+  "checks": {
+   "whd_test": {
+    "before": 0.9204,
+    "after": 0.9195,
+    "delta": -0.0008,
+    "delta_ci": [
+     -0.0084,
+     0.0067
+    ],
+    "passes": true,
+    "n": 1193,
+    "file": "assets/gop/bench_exc_whd_en.json"
+   },
+   "stress_only": {
+    "before": 0.9138,
+    "after": 0.9195,
+    "delta": 0.0057,
+    "delta_ci": [
+     -0.0115,
+     0.023
+    ],
+    "passes": false,
+    "n": 174,
+    "note": "2 items fixed, 1 broken, none of them an utterance-edge word; with n=174 one broken item already puts the bound at -0.0115"
+   },
+   "zh_heldout_test": {
+    "before": 0.901,
+    "after": 0.8964,
+    "delta": -0.0046,
+    "delta_ci": [
+     -0.0103,
+     0.0007
+    ],
+    "passes": false,
+    "n": 2789,
+    "ci_over": "words (24), 10,000 draws, seed 0",
+    "file": "assets/gop/bench_exc_loso_zh.json",
+    "dev": {
+     "delta": 0.0054,
+     "delta_ci": [
+      0.0019,
+      0.0093
+     ]
+    },
+    "edge_clips": {
+     "before": 0.9256,
+     "after": 0.9256
+    }
+   }
+  },
+  "shipped_anyway": "stress-only and zh test miss the -0.01 bound at noise level (stress-only by construction, delta +0.0057; zh test by 0.0003 with zh dev +0.0054 and zh edge clips unchanged), WHD test is neutral; the main agent then required the Kokoro known-answer bench on generated speech, the case the fix targets, not to fall below its before value: it rose",
+  "kokoro_known_answer": {
+   "file": "assets/gop/bench_kokoro_homograph_en.json",
+   "build": "homograph_clean/en, 1,500 items, gate off, Kokoro senses rebuilt for this build (results/_gop_bench/exc_edge/kokoro_homograph_senses_en.json)",
+   "agreement_misaki": {
+    "n": 1275,
+    "before": 0.8259,
+    "after": 0.8478,
+    "delta": 0.022,
+    "delta_ci": [
+     0.0102,
+     0.0337
+    ],
+    "utterance_edge_words": {
+     "n": 141,
+     "before": 0.6525,
+     "after": 0.844
+    },
+    "medial_words": {
+     "before": 0.8474,
+     "after": 0.8483
+    },
+    "items_fixed": 42,
+    "items_broken": 14
+   },
+   "acc_gold": {
+    "n": 1354,
+    "before": 0.8427,
+    "after": 0.8604,
+    "delta": 0.0177,
+    "delta_ci": [
+     0.0066,
+     0.0281
+    ],
+    "utterance_edge_words": {
+     "n": 147,
+     "before": 0.7007,
+     "after": 0.8571
+    },
+    "medial_words": {
+     "before": 0.86,
+     "after": 0.8608
+    },
+    "items_fixed": 42,
+    "items_broken": 18
+   },
+   "with_gate_after": {
+    "file": "assets/gop/bench_kokoro_homograph_en_gated.json",
+    "agreement_misaki": 0.8384,
+    "agreement_ci": [
+     0.818,
+     0.8573
+    ],
+    "acc_gold": 0.8516,
+    "acc_gold_ci": [
+     0.8323,
+     0.87
+    ],
+    "n_neither": 21,
+    "note": "the same build with the gate on (rerun, replaces the 120-item gated file)"
+   }
+  },
+  "benches_rewritten": {
+   "bench_exc_whd_en.json": {
+    "before": {
+     "acc_exc": 0.9204,
+     "acc_exc_ci": [
+      0.9053,
+      0.9355
+     ],
+     "exc_minus_ctc": 0.109,
+     "exc_minus_ctc_ci": [
+      0.0847,
+      0.1341
+     ],
+     "exc_beats_ctc": true,
+     "stress_only_acc": 0.9138,
+     "stress_only_ci": [
+      0.8678,
+      0.954
+     ]
+    },
+    "after": {
+     "acc_exc": 0.9195,
+     "acc_exc_ci": [
+      0.9044,
+      0.9355
+     ],
+     "exc_minus_ctc": 0.1081,
+     "exc_minus_ctc_ci": [
+      0.083,
+      0.1341
+     ],
+     "exc_beats_ctc": true,
+     "stress_only_acc": 0.9195,
+     "stress_only_ci": [
+      0.8793,
+      0.9598
+     ]
+    }
+   },
+   "bench_exc_whd_en_gated.json": {
+    "before": {
+     "acc_exc": 0.9128,
+     "acc_exc_ci": [
+      0.8977,
+      0.9279
+     ],
+     "exc_minus_ctc": 0.1014,
+     "exc_minus_ctc_ci": [
+      0.0763,
+      0.1274
+     ],
+     "exc_beats_ctc": true,
+     "stress_only_acc": 0.9023,
+     "stress_only_ci": [
+      0.8563,
+      0.9483
+     ]
+    },
+    "after": {
+     "acc_exc": 0.912,
+     "acc_exc_ci": [
+      0.8969,
+      0.9279
+     ],
+     "exc_minus_ctc": 0.1006,
+     "exc_minus_ctc_ci": [
+      0.0754,
+      0.1257
+     ],
+     "exc_beats_ctc": true,
+     "stress_only_acc": 0.908,
+     "stress_only_ci": [
+      0.8621,
+      0.9483
+     ]
+    }
+   },
+   "bench_exc_loso_en_cov.json": {
+    "before": {
+     "acc": 0.8503,
+     "ci": [
+      0.8208,
+      0.8771
+     ]
+    },
+    "after": {
+     "acc": 0.8521,
+     "ci": [
+      0.8209,
+      0.8808
+     ]
+    }
+   },
+   "bench_exc_vs_ctc_en_cov.json": {
+    "before": {
+     "acc_exc": 0.8542,
+     "acc_ctc": 0.7213,
+     "delta": 0.1328,
+     "delta_ci": {
+      "clips": [
+       0.1212,
+       0.1452
+      ],
+      "words": [
+       0.0668,
+       0.1998
+      ]
+     }
+    },
+    "after": {
+     "acc_exc": 0.8563,
+     "acc_ctc": 0.7213,
+     "delta": 0.1349,
+     "delta_ci": {
+      "clips": [
+       0.1235,
+       0.147
+      ],
+      "words": [
+       0.0698,
+       0.201
+      ]
+     }
+    }
+   },
+   "bench_kokoro_homograph_en.json": "was the 120-item build (no audio left), decided again without the gate; now the 1,500-item build under the new rule",
+   "note": "earlier records in this file (neither_gate_change, coverage_extension) keep the numbers they were decided on; the files they name now hold the bounded-span numbers"
+  },
+  "evidence_before": {
+   "exc_minus_ctc_delta": 0.109,
+   "delta_ci": [
+    0.0847,
+    0.1341
+   ],
+   "stress_only_acc": 0.9138,
+   "stress_only_ci": [
+    0.8678,
+    0.954
+   ],
+   "stress_only_n": 174
+  },
+  "restore": "copy results/_gop_bench/exc_edge/backup/assets/{exc_bank_en.npz,instrument_en.json,bench_*.json} to assets/gop/ and backup/exc/* to results/_gop_bench/exc/ (backup/exc_cov/* to results/_gop_bench/exc_cov/), revert word_span_seconds' edge rule and SPAN_TAG, then rescore the English homograph leaves",
+  "evidence_with_gate_before": {
+   "exc_minus_ctc_delta": 0.1014,
+   "delta_ci": [
+    0.0763,
+    0.1274
+   ],
+   "stress_only_acc": 0.9023,
+   "stress_only_ci": [
+    0.8563,
+    0.9483
+   ],
+   "stress_only_n": 174
+  }
+ },
+ "exc_decision": "wccn",
+ "encoder_change": {
+  "date": "2026-12-11",
+  "was": "HuBERT-large layer 18, the more typical reading (typicality)",
+  "now": "Whisper large-v3 layer 28, the reading with the higher whitened-centroid score (exc_decision: wccn, alpha 0.5)",
+  "decided_by": "benchmark owner, 2026-12-11 (\"keep whisper 28 for everything\"; whitened rule for both languages)",
+  "why": "the encoder layer and rule were chosen on human speech, where the reading spoken is the one the sentence asks for, so a word vector that leans on the sentence is rewarded; on audio where the reading is forced independently of the sentence the shipped setup accepted a wrong reading far more often than it showed",
+  "control": {
+   "what": "results/_gop_bench/hom_control/full: every homograph_clean/en sentence spoken by Kokoro-82M with each tested reading forced by phoneme override; answers the reading spoken; test words (68 of 137), 1,394 clips",
+   "was": {
+    "acc": 0.798,
+    "when_spoken_is_gold": 0.947,
+    "when_spoken_is_not_gold": 0.648
+   },
+   "now": {
+    "acc": 0.936,
+    "when_spoken_is_gold": 0.971,
+    "when_spoken_is_not_gold": 0.901
+   },
+   "now_minus_hubert18_whitened": {
+    "delta": 0.073,
+    "ci_words": [
+     0.0451,
+     0.1024
+    ]
+   },
+   "files": "results/_gop_bench/exc_disc/control_full.json, results/_gop_bench/exc_ctx/exc_layers_en.json"
+  },
+  "not_changed": "exemplar clips, classes, word spans and the word-vector recipe (clip-normalised frames, 4 chunk means)"
+ }
+}

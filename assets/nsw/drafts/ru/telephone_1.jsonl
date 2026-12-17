@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "telephone", "carrier": "Для оформления доставки укажите номер {} в комментарии к заказу.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваш заказ привязан к телефону {}, всё верно?", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Если товар не подошёл, позвоните в магазин по номеру {}.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Скидочная карта оформлена на номер {}.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Подскажите, пожалуйста, это ваш контактный телефон {}?", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Курьер свяжется с вами по телефону {} перед приездом.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Справки о наличии товара можно получить по номеру {}.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Мы отправили код подтверждения на {}, проверьте сообщения.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Номер {} уже зарегистрирован в программе лояльности.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Чтобы узнать статус возврата, наберите {} в рабочее время.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Продавец просил перезвонить ему на {} после обеда.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Укажите, пожалуйста, телефон получателя: {}, верно?", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "По вопросам гарантии обращайтесь в сервисный центр по номеру {}.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Можно я запишу ваш номер {} для уведомлений о поступлении?", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Горячая линия магазина работает по номеру {} без выходных.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Изменить адрес доставки можно, позвонив по номеру {}.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "В квитанции к заказу указан телефон {} для связи.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Вы хотите получать сообщения об акциях на номер {}?", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Замените старый контакт на {} в личном кабинете покупателя.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Менеджер интернет-магазина ждёт вашего звонка по номеру {}.", "domain": "retail", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Бронирование гостиницы оформлено на контактный номер {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Если рейс задержат, мы сообщим вам по телефону {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Для изменения даты поездки позвоните агенту по номеру {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваш гид будет доступен по телефону {} в течение всей экскурсии.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Пожалуйста, подтвердите, что номер пассажира {} указан правильно.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Служба поддержки авиакомпании отвечает по номеру {} круглосуточно.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Трансфер из аэропорта можно заказать по телефону {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Администратор отеля просил связаться с ним по номеру {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "На какой номер отправить подтверждение брони: на {}?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Электронный билет привязан к телефону {}, указанному при покупке.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Чтобы отменить бронь, наберите {} не позднее чем за сутки.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Водитель такси позвонит вам с номера {} по прибытии.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "В случае утери багажа звоните в справочную по номеру {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Наш туроператор принимает заявки по телефону {} ежедневно.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Контактное лицо в поездке указано с телефоном {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваше место в поезде забронировано, справки по номеру {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Хозяйка квартиры просила звонить ей только на {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Уточните, пожалуйста, можно ли связаться с вами по номеру {}?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Все изменения маршрута согласуйте по телефону {} заранее.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Экстренная помощь путешественникам доступна по номеру {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Чтобы узнать, есть ли лекарство в наличии, позвоните по номеру {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Заказ в аптеке оформлен на телефон {}, верно?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Фармацевт перезвонит вам на {}, когда препарат поступит.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Сообщение о готовности заказа придёт на номер {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Консультацию по рецептурным препаратам дают по телефону {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Аптека принимает предварительные заказы по номеру {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Пожалуйста, оставьте ваш номер {} для уведомления о поступлении.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Справочная служба аптечной сети работает по номеру {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Если появятся побочные эффекты, звоните врачу по номеру {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Можно ли забронировать лекарство по телефону {} заранее?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваша дисконтная карта аптеки привязана к номеру {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Доставку лекарств на дом можно заказать по номеру {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Провизор указал на упаковке телефон {} для вопросов.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Мы свяжемся с вами по номеру {}, если рецепт потребует уточнения.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Уточните условия хранения препарата у производителя по телефону {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Дежурная аптека отвечает на звонки по номеру {} ночью.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Запишите, пожалуйста, телефон {} для заказа редких препаратов.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Курьер аптеки позвонит вам на {} за полчаса до приезда.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Жалобы на качество обслуживания принимаются по номеру {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Подтвердите, что ваш контактный телефон {} актуален.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Показания счётчиков можно передать по телефону {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Аварийная служба водоканала принимает вызовы по номеру {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "При запахе газа немедленно звоните по номеру {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваш лицевой счёт привязан к телефону {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Диспетчер управляющей компании доступен по номеру {} круглосуточно.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Уведомления об отключении воды приходят на номер {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "По вопросам начислений обращайтесь в расчётный центр по телефону {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Мастер по ремонту позвонит вам с номера {} перед визитом.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Чтобы вызвать электрика, наберите {} в рабочие дни.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Пожалуйста, обновите контактный телефон на {} в договоре.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "О перебоях с электричеством сообщайте по номеру {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Квитанция за отопление содержит телефон {} для справок.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Можно ли оформить рассрочку долга по телефону {}?", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Заявку на замену счётчика примут по номеру {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Сотрудник энергосбыта просил перезвонить ему на {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Информацию о тарифах можно уточнить по номеру {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваше обращение зарегистрировано, ответ придёт на номер {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Вывоз крупногабаритного мусора заказывают по телефону {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Скажите, это правильный номер диспетчерской: {}?", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Для подключения интернета в доме позвоните по номеру {}.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "О страховом случае сообщите по номеру {} как можно скорее.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Ваш полис оформлен на контактный телефон {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Агент по страхованию свяжется с вами по номеру {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Аварийный комиссар выезжает по вызову на номер {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Подтвердите, пожалуйста, что телефон {} принадлежит вам.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Консультации по продлению полиса дают по телефону {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Медицинская помощь по полису организуется через номер {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Уведомление о выплате придёт сообщением на номер {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Если вы попали в аварию, звоните страховщику по номеру {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Можно ли изменить условия договора, позвонив на {}?", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Претензии по выплатам принимаются по телефону {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Оценщик позвонит вам с номера {}, чтобы согласовать осмотр.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Запишите номер {} на случай поездки за границу.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Личный кабинет страхователя привязан к телефону {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Справки о статусе заявления можно получить по номеру {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Сотрудник страховой компании просил перезвонить ему на {}.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Сервис помощи на дорогах работает по номеру {} круглосуточно.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Укажите в анкете телефон {} как основной для связи.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Скажите, на номер {} можно отправлять документы по полису?", "domain": "insurance", "author": "telephone_1"}
+{"lang": "ru", "class": "telephone", "carrier": "Горячая линия страховой компании доступна по телефону {}.", "domain": "insurance", "author": "telephone_1"}

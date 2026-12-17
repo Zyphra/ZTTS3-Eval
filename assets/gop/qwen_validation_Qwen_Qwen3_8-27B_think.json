@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen3.8-27B@1d4bf0f",
+  "prompt_version": "whd-sense-v1",
+  "date": "2026-10-29",
+  "temperature": 0,
+  "seed": 0,
+  "frozen_before_sut_audio": true,
+  "thinking": true,
+  "reasoning_effort": "xhigh (chat-template default)",
+  "validation": {
+    "split": "eval",
+    "n": 1615,
+    "accuracy": 0.9913,
+    "ci": [
+      0.9864,
+      0.9957
+    ],
+    "bar": 0.975,
+    "passes": true,
+    "errors": 14,
+    "unparsed_first_pass": 9,
+    "unparsed": 0
+  }
+}

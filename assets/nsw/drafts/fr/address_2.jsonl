@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "address", "carrier": "Votre table est réservée dans notre établissement situé au {} pour ce soir.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pouvez-vous livrer la commande au {} avant le service du soir ?", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Notre nouveau restaurant ouvre ses portes au {} la semaine prochaine.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le traiteur doit déposer les plateaux au {} demain matin.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Merci de confirmer que la livraison des pizzas se fait bien au {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Notre brasserie a déménagé au {} depuis le printemps dernier.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le chef vous attend au {} pour la dégustation privée.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Indiquez au livreur que l'entrée se trouve au {}, côté cour.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Est-ce que le repas de groupe aura lieu au {} comme prévu ?", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Les clients réguliers nous retrouvent désormais au {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pour la soirée d'entreprise, rendez-vous au {} vers le début de soirée.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "La facture du banquet sera envoyée au {} à l'attention du gérant.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Notre terrasse, au {}, reste ouverte tout l'été.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Veuillez noter que le retrait des plats à emporter se fait au {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le coursier n'a trouvé personne au {}, pouvez-vous le rappeler ?", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Nos desserts sont préparés dans l'atelier du {} chaque matin.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le chèque cadeau est valable uniquement dans notre établissement du {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Confirmez-vous l'adresse de livraison suivante : {} ?", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Après votre repas, pensez à laisser votre avis sur notre restaurant du {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le dîner de mariage est organisé au {}, salle du fond.", "domain": "restaurant", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre colis sera livré au {} entre midi et le soir.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le transporteur a tenté de livrer votre paquet au {} ce matin.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pouvez-vous confirmer l'adresse de livraison {} pour ce colis ?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre envoi est disponible au point relais situé au {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le destinataire habite au {}, merci de sonner chez le gardien.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Nous avons modifié l'adresse de livraison vers le {} à votre demande.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le facteur a déposé l'avis de passage au {} hier soir.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Merci de retirer votre colis à l'agence du {} avant vendredi.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre retour doit être expédié depuis le {} avant la fin de la semaine.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le livreur indique que personne n'a répondu au {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "L'adresse {} figure-t-elle bien sur l'étiquette du carton ?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre commande partira de notre entrepôt du {} dès demain.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le paquet a été laissé chez le voisin du {}, comme convenu.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Notre centre de tri, au {}, traite votre envoi en ce moment.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Souhaitez-vous recevoir le colis au {} plutôt qu'au bureau ?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le chauffeur arrive bientôt au {}, restez joignable s'il vous plaît.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Merci d'indiquer le code d'entrée de l'immeuble du {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "La livraison au {} est confirmée pour demain après-midi.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pour l'enlèvement, notre coursier passera au {} dans la journée.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre lettre recommandée vous attend au bureau de poste du {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre hôtel se trouve au {}, à quelques pas du centre historique.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le taxi viendra vous chercher au {} tôt le matin.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pouvez-vous me confirmer l'adresse de l'appartement loué, soit le {} ?", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Notre agence de voyages vous accueille au {} du lundi au samedi.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Les clés de la location sont à récupérer au {} auprès de la concierge.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le point de rendez-vous pour l'excursion est fixé au {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre chambre d'hôtes est réservée au {} pour tout le séjour.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "La navette de l'aéroport dessert aussi le {} sur demande.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Merci de présenter votre bon de réservation à l'accueil du {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Est-ce bien au {} que se trouve l'auberge de jeunesse ?", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le loueur de voitures vous attend dans son agence du {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Les billets imprimés vous seront envoyés au {} par courrier.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pour le départ du circuit, retrouvez le guide au {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre résidence de vacances, au {}, dispose de son propre parking.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le chauffeur privé déposera les bagages au {} avant votre arrivée.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Nous avons noté {} comme adresse de facturation de votre voyage.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "L'office de tourisme a déménagé au {} cette année.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Signalez au réceptionniste que votre adresse personnelle est le {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le gîte que vous avez choisi est situé au {}, en plein cœur du village.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre visa sera retourné par courrier au {} sous peu.", "domain": "travel booking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre nouvelle carte bancaire sera envoyée au {} dans les prochains jours.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Notre agence bancaire du {} est fermée exceptionnellement samedi.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pouvez-vous confirmer que votre adresse postale est toujours le {} ?", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Nous avons enregistré le {} comme nouvelle adresse sur votre compte.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le conseiller vous reçoit dans nos bureaux du {} sur rendez-vous.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Les relevés de compte seront désormais adressés au {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Merci de fournir votre justificatif de domicile au {} pour finaliser le dossier.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le distributeur de billets le plus proche se trouve au {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre chéquier est disponible au guichet de l'agence du {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le bien immobilier financé par ce prêt est situé au {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Est-ce que vous résidez bien au {} depuis l'ouverture du compte ?", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pour toute réclamation écrite, adressez votre courrier au {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le coffre-fort loué se trouve dans notre succursale du {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre déclaration de changement d'adresse vers le {} a bien été traitée.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le siège de votre société, au {}, figure sur le contrat de prêt.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Nos conseillers en patrimoine vous accueillent au {} chaque matin.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le code confidentiel vous sera posté séparément au {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Veuillez vérifier l'adresse du titulaire, actuellement le {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "L'expertise du logement situé au {} est prévue la semaine prochaine.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Notre service clients a transféré vos documents vers l'agence du {}.", "domain": "banking", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre rendez-vous a lieu au cabinet médical du {} demain matin.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le centre de radiologie se trouve au {}, au rez-de-chaussée.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pouvez-vous vous présenter au {} quelques minutes avant votre consultation ?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le laboratoire d'analyses du {} ouvre très tôt le matin.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Notre clinique dentaire a déménagé au {} le mois dernier.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le médecin de garde consulte ce soir au {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Merci de noter que la kinésithérapeute reçoit désormais au {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "L'ordonnance vous sera envoyée au {} par courrier.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Est-ce que le cabinet d'ophtalmologie est bien au {} ?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre bilan sanguin peut être réalisé au {} sans rendez-vous.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "L'infirmière passera à votre domicile au {} pour le pansement.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le service de pédiatrie consulte maintenant au {}, à l'étage.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Veuillez signaler à l'accueil que vous habitez désormais au {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "La maison de santé du {} propose des créneaux le samedi.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Les résultats de votre examen sont à retirer au {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le psychologue vous attend dans son cabinet du {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Pour la prise de sang, rendez-vous au {} à jeun.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Le centre de vaccination temporaire s'installe au {} cette semaine.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Votre dossier médical a été transféré au cabinet du {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "fr", "class": "address", "carrier": "Avez-vous bien trouvé l'entrée du cabinet au {} ?", "domain": "clinic appointments", "author": "address_2"}

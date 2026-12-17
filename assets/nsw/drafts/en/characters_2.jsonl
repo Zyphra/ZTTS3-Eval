@@ -1,0 +1,100 @@
+{"lang": "en", "class": "characters", "carrier": "Your transfer reference is {} for this payment.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please quote {} when you call about the wire.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The confirmation code for your new card is {}.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Could you read me the reference {} printed on the statement?", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "We have recorded {} for your account.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your online banking user name is now {}, so please keep it safe.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Enter {} on the screen to finish the transaction.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the reference shown on your cheque?", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The branch has logged your request under {} today.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Use the temporary password {} at your next login.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Our records show {} as the identifier for this loan.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please write {} on the back of the deposit slip.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The dispute you opened is filed as {}.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Did the text message give you the code {} or something else?", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your safe deposit box key is tagged {} in our system.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "For the mortgage file, the case reference is {}.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The standing order you set up carries the label {}.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Keep {} handy in case the fraud team calls you back.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Can we confirm that your customer code is {}?", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The card replacement was approved under reference {}.", "domain": "banking", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your new router password is {}, printed under the device.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The support ticket for your outage is {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please type {} into the activation page.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Can you confirm that the unlock code you received was {}?", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your broadband account is listed as {} in our records.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The engineer visit is booked under reference {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Write down {} before you reset the modem.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your porting authorisation code is {}, valid until the end of the month.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "We sent {} to your email to verify the change.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Is the network name on your sticker {} or something different?", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The voucher {} adds extra data to your plan.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your complaint has been escalated as case {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please give the technician the code {} when they arrive.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The device registration shows {} for this handset.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Our chat agent created ticket {} for your billing question.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Enter {} when the automated line asks for your reference.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The promotion code {} applies to your next bill.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Could you spell out {} for me once more, slowly?", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your replacement card was shipped with tracking label {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The order for your new phone is reference {}.", "domain": "telecom", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your prescription is ready under reference {}.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please show {} at the counter when you collect your medicine.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The refill request was saved as {} this morning.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the code written on your prescription slip?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The batch printed on the box is {}, so please check it.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your repeat order is linked to the number {} in our system.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "We have placed your order on hold under {}.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The pharmacist asked me to give you the code {} for pickup.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please keep {} until your medication arrives.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your delivery from the pharmacy will carry the label {}.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Could you check whether the lot {} matches your inhaler?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The online order you placed shows reference {}.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Mention {} if you ring us about the missing item.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your patient profile is stored under {} at this branch.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The recall notice lists lot {} as affected.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Text {} to our service line to confirm the collection.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The locker code for your parcel of medicine is {}.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your vaccination booking is confirmed as {}.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Did the doctor give you the reference {} for this script?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "We matched your request to {} and it is now being prepared.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your claim reference is {}, so please keep it for later.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please quote {} in every letter about this policy.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The policy you hold is registered as {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Can you confirm the claim code {} from your email?", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The assessor will refer to your case as {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your renewal has been processed under reference {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Enter {} on the portal to upload your photos.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the policy reference on your certificate?", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "We opened a new claim for the water damage as {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The garage should use {} when it sends the invoice.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your travel cover is listed under {} for this trip.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please mention {} when you call the emergency line.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The quote we prepared for you is saved as {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Our letter gave the reference {} for your complaint.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your vehicle cover note carries the code {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The broker has filed your application under {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Keep {} with your documents in case you need to claim.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Was the reference on the accident form {}?", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your pet insurance is now active under {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The payout was approved and recorded as {}.", "domain": "insurance", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your gas account reference is {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please give us {} so we can find your meter.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The meter serial printed on the casing reads {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the customer reference at the top of your bill?", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "We booked the smart meter installation under {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your water account is registered as {} at this address.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Quote {} when you report a leak to the helpline.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The direct debit for your electricity uses the reference {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your moving home request was saved as {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Could you read me the code {} from the meter display?", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The supply point for your property is listed as {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "We have logged the power cut in your street as {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Please enter {} on the website to submit your reading.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your payment plan agreement is filed under {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The technician will ask for the access code {} at the door.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Was the reference on the reminder letter {} or something else?", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Your new tariff starts under contract {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Keep {} safe, because you will need it to switch suppliers.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "The refund for your overpayment is listed as {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "en", "class": "characters", "carrier": "Our crew closed the repair job as {} this afternoon.", "domain": "utilities", "author": "characters_2"}

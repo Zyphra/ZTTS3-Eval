@@ -1,0 +1,73 @@
+{
+  "note": "exploratory; T chosen on dev; uncalibrated scores, lambda=0, restricted competitors",
+  "temps": [
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "n_test_units": 12642,
+  "n_test_pos": 358,
+  "auc": {
+    "gop_sf_sd_norm T=1.0": {
+      "dev": 0.8161,
+      "test": 0.8013
+    },
+    "gop_sf_sd_norm T=1.5": {
+      "dev": 0.8108,
+      "test": 0.7994
+    },
+    "gop_sf_sd_norm T=2.0": {
+      "dev": 0.8079,
+      "test": 0.7995
+    },
+    "gop_sf_sd_norm T=3.0": {
+      "dev": 0.817,
+      "test": 0.8086
+    },
+    "gop_sf_sd_norm T=5.0": {
+      "dev": 0.8177,
+      "test": 0.8061
+    },
+    "pp_af T=1.0": {
+      "dev": 0.8162,
+      "test": 0.7971
+    },
+    "pp_af T=1.5": {
+      "dev": 0.8125,
+      "test": 0.7942
+    },
+    "pp_af T=2.0": {
+      "dev": 0.8087,
+      "test": 0.7905
+    },
+    "pp_af T=3.0": {
+      "dev": 0.8,
+      "test": 0.7821
+    },
+    "pp_af T=5.0": {
+      "dev": 0.7826,
+      "test": 0.7696
+    },
+    "pn_maxlogit": {
+      "dev": 0.8811,
+      "test": 0.8733
+    }
+  },
+  "chosen_on_dev": "gop_sf_sd_norm T=5.0",
+  "chosen_vs_T1": {
+    "delta": 0.0048,
+    "ci": [
+      -0.0066,
+      0.0161
+    ]
+  },
+  "chosen_vs_pn_maxlogit": {
+    "delta": -0.0672,
+    "ci": [
+      -0.0813,
+      -0.0541
+    ]
+  }
+}

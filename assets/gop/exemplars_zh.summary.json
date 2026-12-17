@@ -1,0 +1,955 @@
+{
+ "n_classes": 111,
+ "n_usable": 108,
+ "classes": {
+  "hom:\u4e27:sang4": {
+   "n": 51,
+   "n_speakers": 51,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 1
+   },
+   "usable": true
+  },
+  "hom:\u4e27:sang1": {
+   "n": 43,
+   "n_speakers": 41,
+   "corpora": {
+    "emilia": 43
+   },
+   "usable": true
+  },
+  "hom:\u4f97:dong4": {
+   "n": 31,
+   "n_speakers": 27,
+   "corpora": {
+    "emilia": 31
+   },
+   "usable": true
+  },
+  "hom:\u5012:dao3": {
+   "n": 68,
+   "n_speakers": 64,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 18
+   },
+   "usable": true
+  },
+  "hom:\u5012:dao4": {
+   "n": 54,
+   "n_speakers": 54,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 4
+   },
+   "usable": true
+  },
+  "hom:\u5047:jia3": {
+   "n": 82,
+   "n_speakers": 79,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 32
+   },
+   "usable": true
+  },
+  "hom:\u5047:jia4": {
+   "n": 64,
+   "n_speakers": 64,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 14
+   },
+   "usable": true
+  },
+  "hom:\u51a0:guan4": {
+   "n": 43,
+   "n_speakers": 43,
+   "corpora": {
+    "emilia": 40,
+    "voxblink2": 3
+   },
+   "usable": true
+  },
+  "hom:\u51a0:guan1": {
+   "n": 63,
+   "n_speakers": 62,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 13
+   },
+   "usable": true
+  },
+  "hom:\u51e0:ji3": {
+   "n": 100,
+   "n_speakers": 95,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u51e0:ji1": {
+   "n": 84,
+   "n_speakers": 81,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 34
+   },
+   "usable": true
+  },
+  "hom:\u5207:qie1": {
+   "n": 46,
+   "n_speakers": 46,
+   "corpora": {
+    "emilia": 41,
+    "voxblink2": 5
+   },
+   "usable": true
+  },
+  "hom:\u5207:qie4": {
+   "n": 74,
+   "n_speakers": 69,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 24
+   },
+   "usable": true
+  },
+  "hom:\u53a6:sha4": {
+   "n": 45,
+   "n_speakers": 44,
+   "corpora": {
+    "emilia": 44,
+    "voxblink2": 1
+   },
+   "usable": true
+  },
+  "hom:\u53a6:xia4": {
+   "n": 50,
+   "n_speakers": 47,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u53e5:ju4": {
+   "n": 100,
+   "n_speakers": 92,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u5413:xia4": {
+   "n": 55,
+   "n_speakers": 55,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 5
+   },
+   "usable": true
+  },
+  "hom:\u5413:he4": {
+   "n": 18,
+   "n_speakers": 18,
+   "corpora": {
+    "emilia": 18
+   },
+   "usable": true
+  },
+  "hom:\u5427:ba5": {
+   "n": 100,
+   "n_speakers": 96,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u5427:ba1": {
+   "n": 10,
+   "n_speakers": 10,
+   "corpora": {
+    "emilia": 8,
+    "voxblink2": 2
+   },
+   "usable": true
+  },
+  "hom:\u54af:ge1": {
+   "n": 17,
+   "n_speakers": 17,
+   "corpora": {
+    "emilia": 17
+   },
+   "usable": true
+  },
+  "hom:\u54af:luo4": {
+   "n": 24,
+   "n_speakers": 24,
+   "corpora": {
+    "emilia": 24
+   },
+   "usable": true
+  },
+  "hom:\u54bd:yan4": {
+   "n": 51,
+   "n_speakers": 51,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 1
+   },
+   "usable": true
+  },
+  "hom:\u54bd:yan1": {
+   "n": 21,
+   "n_speakers": 21,
+   "corpora": {
+    "emilia": 21
+   },
+   "usable": true
+  },
+  "hom:\u5566:la5": {
+   "n": 81,
+   "n_speakers": 79,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 31
+   },
+   "usable": true
+  },
+  "hom:\u5566:la1": {
+   "n": 16,
+   "n_speakers": 16,
+   "corpora": {
+    "emilia": 16
+   },
+   "usable": true
+  },
+  "hom:\u574a:fang1": {
+   "n": 55,
+   "n_speakers": 54,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 5
+   },
+   "usable": true
+  },
+  "hom:\u574a:fang2": {
+   "n": 47,
+   "n_speakers": 47,
+   "corpora": {
+    "emilia": 47
+   },
+   "usable": true
+  },
+  "hom:\u5904:chu3": {
+   "n": 87,
+   "n_speakers": 83,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 37
+   },
+   "usable": true
+  },
+  "hom:\u5904:chu4": {
+   "n": 95,
+   "n_speakers": 90,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 45
+   },
+   "usable": true
+  },
+  "hom:\u5954:ben1": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u5954:ben4": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u5b50:zi5": {
+   "n": 100,
+   "n_speakers": 92,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u5b50:zi3": {
+   "n": 22,
+   "n_speakers": 22,
+   "corpora": {
+    "emilia": 16,
+    "voxblink2": 6
+   },
+   "usable": true
+  },
+  "hom:\u5e72:gan4": {
+   "n": 80,
+   "n_speakers": 77,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 30
+   },
+   "usable": true
+  },
+  "hom:\u5e72:gan1": {
+   "n": 60,
+   "n_speakers": 58,
+   "corpora": {
+    "emilia": 37,
+    "voxblink2": 23
+   },
+   "usable": true
+  },
+  "hom:\u5f04:nong4": {
+   "n": 51,
+   "n_speakers": 51,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 1
+   },
+   "usable": true
+  },
+  "hom:\u5f04:long4": {
+   "n": 1,
+   "n_speakers": 1,
+   "corpora": {
+    "emilia": 1
+   },
+   "usable": false
+  },
+  "hom:\u5f39:dan4": {
+   "n": 66,
+   "n_speakers": 66,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 16
+   },
+   "usable": true
+  },
+  "hom:\u5f39:tan2": {
+   "n": 52,
+   "n_speakers": 52,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 2
+   },
+   "usable": true
+  },
+  "hom:\u6311:tiao3": {
+   "n": 96,
+   "n_speakers": 87,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 46
+   },
+   "usable": true
+  },
+  "hom:\u6311:tiao1": {
+   "n": 59,
+   "n_speakers": 59,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 9
+   },
+   "usable": true
+  },
+  "hom:\u6323:zheng1": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u6323:zheng4": {
+   "n": 51,
+   "n_speakers": 51,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 1
+   },
+   "usable": true
+  },
+  "hom:\u6328:ai1": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u6328:ai2": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u63e3:chuai3": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u63e3:chuai1": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u64c2:lei4": {
+   "n": 38,
+   "n_speakers": 37,
+   "corpora": {
+    "emilia": 38
+   },
+   "usable": true
+  },
+  "hom:\u64c2:lei2": {
+   "n": 50,
+   "n_speakers": 49,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u6512:zan3": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u6512:cuan2": {
+   "n": 25,
+   "n_speakers": 25,
+   "corpora": {
+    "emilia": 25
+   },
+   "usable": true
+  },
+  "hom:\u6563:san4": {
+   "n": 59,
+   "n_speakers": 59,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 9
+   },
+   "usable": true
+  },
+  "hom:\u6563:san3": {
+   "n": 34,
+   "n_speakers": 34,
+   "corpora": {
+    "emilia": 34
+   },
+   "usable": true
+  },
+  "hom:\u6734:pu3": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u6734:piao2": {
+   "n": 50,
+   "n_speakers": 46,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u67cf:bo2": {
+   "n": 48,
+   "n_speakers": 46,
+   "corpora": {
+    "emilia": 48
+   },
+   "usable": true
+  },
+  "hom:\u67cf:bai3": {
+   "n": 50,
+   "n_speakers": 48,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u6c13:mang2": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u6c13:meng2": {
+   "n": 1,
+   "n_speakers": 1,
+   "corpora": {
+    "emilia": 1
+   },
+   "usable": false
+  },
+  "hom:\u6cca:bo2": {
+   "n": 52,
+   "n_speakers": 52,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 2
+   },
+   "usable": true
+  },
+  "hom:\u6cca:po1": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u6f02:piao1": {
+   "n": 52,
+   "n_speakers": 52,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 2
+   },
+   "usable": true
+  },
+  "hom:\u6f02:piao4": {
+   "n": 73,
+   "n_speakers": 72,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 23
+   },
+   "usable": true
+  },
+  "hom:\u725f:mou2": {
+   "n": 50,
+   "n_speakers": 49,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u725f:mu4": {
+   "n": 50,
+   "n_speakers": 45,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u7387:lu:4": {
+   "n": 91,
+   "n_speakers": 84,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 41
+   },
+   "usable": true
+  },
+  "hom:\u7387:shuai4": {
+   "n": 20,
+   "n_speakers": 19,
+   "corpora": {
+    "emilia": 20
+   },
+   "usable": true
+  },
+  "hom:\u76f8:xiang1": {
+   "n": 100,
+   "n_speakers": 96,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u76f8:xiang4": {
+   "n": 59,
+   "n_speakers": 59,
+   "corpora": {
+    "emilia": 48,
+    "voxblink2": 11
+   },
+   "usable": true
+  },
+  "hom:\u7f1d:feng4": {
+   "n": 51,
+   "n_speakers": 51,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 1
+   },
+   "usable": true
+  },
+  "hom:\u7f1d:feng2": {
+   "n": 37,
+   "n_speakers": 37,
+   "corpora": {
+    "emilia": 37
+   },
+   "usable": true
+  },
+  "hom:\u8096:xiao1": {
+   "n": 51,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 1
+   },
+   "usable": true
+  },
+  "hom:\u8096:xiao4": {
+   "n": 38,
+   "n_speakers": 38,
+   "corpora": {
+    "emilia": 38
+   },
+   "usable": true
+  },
+  "hom:\u831c:xi1": {
+   "n": 23,
+   "n_speakers": 22,
+   "corpora": {
+    "emilia": 23
+   },
+   "usable": true
+  },
+  "hom:\u831c:qian4": {
+   "n": 13,
+   "n_speakers": 13,
+   "corpora": {
+    "emilia": 13
+   },
+   "usable": true
+  },
+  "hom:\u8398:shen1": {
+   "n": 10,
+   "n_speakers": 10,
+   "corpora": {
+    "emilia": 10
+   },
+   "usable": true
+  },
+  "hom:\u8499:meng2": {
+   "n": 56,
+   "n_speakers": 55,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 6
+   },
+   "usable": true
+  },
+  "hom:\u8499:meng3": {
+   "n": 31,
+   "n_speakers": 31,
+   "corpora": {
+    "emilia": 29,
+    "voxblink2": 2
+   },
+   "usable": true
+  },
+  "hom:\u85c9:ji2": {
+   "n": 50,
+   "n_speakers": 48,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u85c9:jie4": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u89d2:jiao3": {
+   "n": 100,
+   "n_speakers": 91,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u89d2:jue2": {
+   "n": 67,
+   "n_speakers": 64,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 17
+   },
+   "usable": true
+  },
+  "hom:\u8c03:diao4": {
+   "n": 91,
+   "n_speakers": 84,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 41
+   },
+   "usable": true
+  },
+  "hom:\u8c03:tiao2": {
+   "n": 63,
+   "n_speakers": 62,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 13
+   },
+   "usable": true
+  },
+  "hom:\u8f6c:zhuan3": {
+   "n": 100,
+   "n_speakers": 94,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u8f6c:zhuan4": {
+   "n": 2,
+   "n_speakers": 2,
+   "corpora": {
+    "emilia": 2
+   },
+   "usable": false
+  },
+  "hom:\u8f9f:pi4": {
+   "n": 50,
+   "n_speakers": 50,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u8f9f:bi4": {
+   "n": 50,
+   "n_speakers": 47,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u90fd:dou1": {
+   "n": 100,
+   "n_speakers": 98,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u90fd:du1": {
+   "n": 14,
+   "n_speakers": 14,
+   "corpora": {
+    "emilia": 6,
+    "voxblink2": 8
+   },
+   "usable": true
+  },
+  "hom:\u91cd:chong2": {
+   "n": 78,
+   "n_speakers": 77,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 28
+   },
+   "usable": true
+  },
+  "hom:\u91cd:zhong4": {
+   "n": 100,
+   "n_speakers": 96,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u9489:ding1": {
+   "n": 50,
+   "n_speakers": 49,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u9489:ding4": {
+   "n": 40,
+   "n_speakers": 40,
+   "corpora": {
+    "emilia": 40
+   },
+   "usable": true
+  },
+  "hom:\u957f:zhang3": {
+   "n": 92,
+   "n_speakers": 87,
+   "corpora": {
+    "emilia": 48,
+    "voxblink2": 44
+   },
+   "usable": true
+  },
+  "hom:\u957f:chang2": {
+   "n": 87,
+   "n_speakers": 83,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 37
+   },
+   "usable": true
+  },
+  "hom:\u95f7:men4": {
+   "n": 55,
+   "n_speakers": 55,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 5
+   },
+   "usable": true
+  },
+  "hom:\u95f7:men1": {
+   "n": 47,
+   "n_speakers": 47,
+   "corpora": {
+    "emilia": 47
+   },
+   "usable": true
+  },
+  "hom:\u9619:que4": {
+   "n": 50,
+   "n_speakers": 49,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u9619:que1": {
+   "n": 12,
+   "n_speakers": 12,
+   "corpora": {
+    "emilia": 12
+   },
+   "usable": true
+  },
+  "hom:\u964d:jiang4": {
+   "n": 98,
+   "n_speakers": 91,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 48
+   },
+   "usable": true
+  },
+  "hom:\u964d:xiang2": {
+   "n": 41,
+   "n_speakers": 41,
+   "corpora": {
+    "emilia": 39,
+    "voxblink2": 2
+   },
+   "usable": true
+  },
+  "hom:\u96bd:juan4": {
+   "n": 50,
+   "n_speakers": 48,
+   "corpora": {
+    "emilia": 50
+   },
+   "usable": true
+  },
+  "hom:\u96bd:jun4": {
+   "n": 16,
+   "n_speakers": 14,
+   "corpora": {
+    "emilia": 16
+   },
+   "usable": true
+  },
+  "hom:\u96be:nan2": {
+   "n": 100,
+   "n_speakers": 95,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 50
+   },
+   "usable": true
+  },
+  "hom:\u96be:nan4": {
+   "n": 41,
+   "n_speakers": 41,
+   "corpora": {
+    "emilia": 33,
+    "voxblink2": 8
+   },
+   "usable": true
+  },
+  "hom:\u9761:mi3": {
+   "n": 51,
+   "n_speakers": 51,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 1
+   },
+   "usable": true
+  },
+  "hom:\u9761:mi2": {
+   "n": 49,
+   "n_speakers": 49,
+   "corpora": {
+    "emilia": 49
+   },
+   "usable": true
+  },
+  "hom:\u9c9c:xian3": {
+   "n": 41,
+   "n_speakers": 40,
+   "corpora": {
+    "emilia": 39,
+    "voxblink2": 2
+   },
+   "usable": true
+  },
+  "hom:\u9c9c:xian1": {
+   "n": 65,
+   "n_speakers": 63,
+   "corpora": {
+    "emilia": 50,
+    "voxblink2": 15
+   },
+   "usable": true
+  }
+ }
+}

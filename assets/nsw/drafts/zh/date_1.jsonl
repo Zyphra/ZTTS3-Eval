@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "date", "carrier": "您这盒药的有效期截止到{}，请在此之前服用完毕。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "处方开具时间是{}，过期后需要重新就诊。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请问您上次在本店取药是{}吗？", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "这批疫苗预计{}到货，届时我们会短信通知您。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您预约的药师咨询安排在{}，请准时到店。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "会员积分将在{}过期作废，请尽快兑换礼品。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "根据系统记录，您的慢病药品最近一次续方在{}。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "药品召回公告显示，问题批次生产于{}。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "{}之后购买的这款药都可以凭小票退换。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的医保报销单据已于{}提交，请耐心等待审核。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "麻烦您确认一下，这张处方是不是{}开的？", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "本店将在{}起暂停夜间配药服务。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请您记下复诊时间{}，并按时来取药。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "新到的眼药水生产日期为{}，可以放心使用。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的电子处方会在{}失效，请抓紧购药。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "店长说缺货的降压药要等到{}才能补齐。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "我们查到您在{}购买过同款感冒药。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请在{}前把未使用的药品送回药房回收。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "药房的冬季促销活动从{}开始。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的用药提醒已设置为从{}起每天推送。", "domain": "pharmacy", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的信用卡还款截止时间是{}，请按时还款。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "这笔定期存款将于{}到期，届时自动转存。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请问您的账户是在{}开立的吗？", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "根据流水显示，这笔转账发生在{}。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的贷款合同签署时间为{}，请妥善保管。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "新的借记卡会在{}前寄到您登记的地址。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "我们将于{}对网上银行系统进行升级维护。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您申请的理财产品起息时间为{}。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "麻烦您核对一下，开户时填写的出生时间是不是{}？", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "{}以后发生的交易都可以在手机银行里查询。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的身份证件将于{}过期，请及时更新信息。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "本行新版利率自{}起正式执行。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请您记下{}，以便后续查询这笔汇款。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "客户经理已经为您约好在{}到网点面签。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "这张支票的出票时间填写的是{}，请确认无误。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的账户在{}被临时冻结，原因是异常登录。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请问您希望把转账预约在{}吗？", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的年费减免优惠将持续到{}为止。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "根据记录，您的上次密码修改时间为{}。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "系统显示这笔退款已于{}原路退回。", "domain": "banking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您家的燃气表计划在{}上门检修，请留人在家。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "本季度水费的缴费截止时间是{}。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "由于线路改造，小区将在{}全天停电。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请问您上次抄表的时间是{}吗？", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的电费账单已于{}生成，请登录查看。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "自来水管道维修预计在{}完工。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "新的阶梯电价从{}开始执行。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的燃气开户手续于{}办理完成。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "根据记录，您家暖气最后一次报修是在{}。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请在{}之前完成燃气安全检查的预约。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "宽带安装师傅会在{}上门，请保持电话畅通。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "{}起，物业费可以通过手机缴纳了。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的欠费提醒短信是在{}发出的。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "麻烦您确认一下，您是在{}申请的过户吗？", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "本市冬季供暖将于{}正式开始。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "系统显示您的水表更换时间为{}。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的停水申诉已登记，处理结果将在{}前反馈。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "我们会在{}对您所在楼栋进行管道冲洗。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请您留意，预存电费的优惠活动截止到{}。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的用电合同将于{}到期，请及时续签。", "domain": "utilities", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您预订的航班出发时间是{}，请提前到达机场。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "酒店入住时间已为您安排在{}。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请问您打算在{}返程吗？", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "这张火车票的乘车时间为{}，请核对后付款。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的护照将于{}到期，建议尽快办理换发。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "旅行团的集合时间定在{}，地点是酒店大堂。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "{}之前取消预订可以全额退款。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的签证申请已于{}递交，请等待通知。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "我们为您改签到了{}的同一班次。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "麻烦您确认一下，退房时间是不是{}？", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "根据订单记录，您在{}预订了这间海景房。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "本次邮轮将于{}从港口启航。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的里程积分会在{}过期，请尽快使用。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请您记下出发时间{}，以免错过行程。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "景区门票的有效期截止到{}。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "导游会在{}联系您确认接机安排。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您申请的退款预计在{}到账。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请问需要把租车时间改到{}吗？", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "这条旅游线路在{}之后就不再开放预订了。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的会员等级将保留到{}。", "domain": "travel booking", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的包间已经预订在{}晚上，请准时到店。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请问您想把聚餐安排在{}吗？", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "本店将于{}起推出全新的秋季菜单。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的储值卡余额有效期截止到{}。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "{}餐厅内部装修，暂停营业。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "我们已为您记下生日宴的时间为{}。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "这张优惠券在{}之后就不能使用了。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "麻烦您确认一下，婚宴的举办时间是不是{}？", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "根据预订记录，您上次光临本店是在{}。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "厨师长的品鉴晚宴定在{}，名额有限。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的外卖订单是在{}下的，请问有什么问题吗？", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请您记下取餐时间{}，届时凭短信到前台领取。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "餐厅的会员招募活动将持续到{}。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您预订的蛋糕会在{}准备好。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "本店的周年庆活动从{}开始。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "我们会在{}前把发票寄到您的邮箱。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "请问{}晚上还有靠窗的位子吗？", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您的团购套餐需要在{}之前预约使用。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "这批进口食材的到货时间为{}。", "domain": "restaurant", "author": "date_1"}
+{"lang": "zh", "class": "date", "carrier": "您好，您订的年夜饭桌位已确认在{}。", "domain": "restaurant", "author": "date_1"}

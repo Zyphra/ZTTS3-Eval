@@ -1,0 +1,56 @@
+"""`longform` sources: prose, one module for all languages."""
+from .common import az as _az, entry as _e, gb as _gb, ws as _ws
+
+_ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
+SOURCES = []
+# ---- longform ----
+SOURCES += [
+    _e("longform", "de", "de_pg5323", "Effi Briest", "Theodor Fontane", 1898, "prose",
+       _gb(5323), "In Front des schon seit Kurfürst", "das ist ein zu weites Feld.«"),
+    _e("longform", "de", "de_pg26686", "Unterm Birnbaum", "Theodor Fontane", 1898, "prose",
+       _gb(26686), "Vor dem in dem großen und reichen Oderbruchdorfe",
+       "kommt doch alles an die Sonnen.'«"),
+    _e("longform", "de", "de_pg74008", "Der Schimmelreiter", "Theodor Storm", 1888, "prose",
+       _gb(74008), "Was ich zu berichten beabsichtige", "zur Stadt hinunter."),
+    _e("longform", "de", "de_pg28042", "Die Leute von Seldwyla II", "Gottfried Keller", 1890,
+       "prose", _gb(28042), "An einem unfreundlichen Novembertage", "was ihm einer vorgab."),
+    _e("longform", "fr", "fr_pg14155", "Madame Bovary", "Gustave Flaubert", 1880, "prose",
+       _gb(14155), "Nous étions à l’Étude", "la croix d’honneur."),
+    _e("longform", "fr", "fr_pg5711", "Germinal", "Émile Zola", 1902, "prose",
+       _gb(5711), "Dans la plaine rase", "éclater la terre."),
+    _e("longform", "fr", "fr_pg57430", "Bel-Ami", "Guy de Maupassant", 1893, "prose",
+       _gb(57430), "QUAND la caissière", "au sortir du lit."),
+    _e("longform", "fr", "fr_pg5250", "Nana", "Émile Zola", 1902, "prose",
+       _gb(5250), "A neuf heures, la salle", None),
+    _e("longform", "es", "es_pg17013", "Fortunata y Jacinta", "Benito Pérez Galdós", 1920,
+       "prose", _gb(17013), "Las noticias más remotas", "lo mismo da»."),
+    _e("longform", "es", "es_pg18005", "Los pazos de Ulloa", "Emilia Pardo Bazán", 1921,
+       "prose", _gb(18005), "Por más que el jinete", "iba descalza."),
+    _e("longform", "es", "es_pg17340", "Marianela", "Benito Pérez Galdós", 1920, "prose",
+       _gb(17340), "Se puso el sol.", "el de Celipín."),
+    _e("longform", "it", "it_pg45334", "I promessi sposi", "Alessandro Manzoni", 1873,
+       "prose", _gb(45334), "Quel ramo del lago di Como", "non s'è fatto apposta."),
+    _e("longform", "it", "it_pg22504", "Il mistero del poeta", "Antonio Fogazzaro", 1911,
+       "prose", _gb(22504), "Oggi, 2 novembre 1881", "Addio, amica mia."),
+    _e("longform", "it", "it_pg43226", "Dopo il divorzio", "Grazia Deledda", 1936, "prose",
+       _gb(43226), "1904. In casa Porru", "si trovarono abbracciati."),
+    _e("longform", "it", "it_pg56958", "L'umorismo", "Luigi Pirandello", 1936, "prose",
+       _gb(56958), "Alessandro D'Ancona, in quel suo notissimo studio",
+       "di Chamisso informi."),
+    _e("longform", "ja", "ja_kokoro", "こころ", "夏目漱石", 1916, "prose",
+       _az("000148", "773_ruby_5968.zip")),
+    _e("longform", "ja", "ja_ningen_shikkaku", "人間失格", "太宰治", 1948, "prose",
+       _az("000035", "301_ruby_5915.zip")),
+    _e("longform", "ja", "ja_ginga_tetsudo", "銀河鉄道の夜", "宮沢賢治", 1933, "prose",
+       _az("000081", "43737_ruby_19028.zip")),
+    _e("longform", "ko", "ko_memil", "메밀꽃 필 무렵", "이효석", 1942, "prose",
+       _ws("ko", page="메밀꽃 필 무렵")),
+    _e("longform", "ko", "ko_dongbaek", "동백꽃", "김유정", 1937, "prose",
+       _ws("ko", page="동백꽃")),
+    _e("longform", "ko", "ko_unsu", "운수 좋은 날", "현진건", 1943, "prose",
+       _ws("ko", page="운수 좋은 날")),
+]
+for _i, _r in enumerate(_ROMAN, 1):
+    SOURCES.append(_e("longform", "ru", f"ru_zolotoy_telenok_{_i:02d}",
+                      f"Золотой телёнок, глава {_r}", "Илья Ильф и Евгений Петров", 1942,
+                      "prose", _ws("ru", page=f"Золотой телёнок (Ильф и Петров)/Глава {_r}")))

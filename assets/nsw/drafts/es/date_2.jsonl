@@ -1,0 +1,100 @@
+{"lang": "es", "class": "date", "carrier": "Su póliza de hogar vence el {}, así que conviene renovarla antes.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Podría confirmarme si la cobertura sigue activa el {}?", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El siniestro quedó registrado con fecha del {} en nuestro sistema.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La nueva prima se aplicará a partir del {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Le recordamos que el periodo de carencia termina el {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿El accidente ocurrió el {} o fue más tarde?", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Necesitamos que nos envíe el parte firmado antes del {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El perito visitará su vivienda el {} por la mañana.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Según el contrato, la cobertura de viaje empieza el {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Indique, por favor, si el vehículo estaba asegurado el {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La indemnización se transferirá a su cuenta el {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El {} recibimos su solicitud de baja de la póliza.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Tenga en cuenta que el seguro de vida se revisa el {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Desea que la póliza dental entre en vigor el {}?", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su reclamación fue aprobada el {} por el departamento de siniestros.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El recibo pendiente debe abonarse antes del {} para evitar la suspensión.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Hemos anotado el {} como fecha de inicio de su seguro de salud.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La revisión anual de su contrato está prevista para el {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Por favor, guarde el justificante del pago realizado el {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Si cancela antes del {}, no se aplicará ninguna penalización.", "domain": "insurance", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La transferencia se ejecutará el {} si hay saldo suficiente.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Me puede decir qué movimientos hubo en mi cuenta el {}?", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su tarjeta de crédito caduca el {}, y le enviaremos otra.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El préstamo quedó formalizado ante notario el {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El próximo cargo de la hipoteca se realizará el {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Hemos bloqueado la tarjeta desde el {} por seguridad.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Recuerde que el plazo fijo vence el {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Quiere programar la orden de pago para el {}?", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El extracto incluye todas las operaciones hasta el {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su cuenta fue abierta el {} en la sucursal del centro.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La domiciliación del recibo de la luz comenzará el {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Le confirmamos que el ingreso del cheque se registró el {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El {} cambiarán las condiciones de su cuenta nómina.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Por favor, acuda a la oficina antes del {} para firmar la documentación.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El reembolso del cargo duplicado se abonará el {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Recuerda si hizo alguna retirada en cajero el {}?", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El tipo de interés se revisará el {} según el índice de referencia.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su solicitud de financiación caduca el {} si no la firma.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Hemos detectado un cargo sospechoso realizado el {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La nueva banca en línea estará disponible a partir del {}.", "domain": "banking", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su cita con la dermatóloga está programada para el {}.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Le viene bien venir a consulta el {}?", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Tenemos un hueco libre el {} con el doctor Ruiz.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Le recordamos que el análisis de sangre es el {} en ayunas.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La revisión de control quedará fijada para el {}.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Necesito cambiar la cita del {} porque estaré de viaje.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El {} tiene consulta de seguimiento con su médico de cabecera.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La cirugía se ha aplazado al {} por falta de quirófano.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Podría anular mi cita del {}, por favor?", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Los resultados de la resonancia estarán listos el {}.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su vacuna de recuerdo le corresponde el {}.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Hemos reservado la sesión de fisioterapia para el {}.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Por favor, traiga el informe anterior a la consulta del {}.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La pediatra no pasa consulta el {}, así que buscaremos otra opción.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Me confirma que la ecografía sigue siendo el {}?", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Le hemos dado cita para el oftalmólogo el {}.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su baja médica termina el {} y deberá pasar revisión.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El centro de salud estará cerrado el {} por obras.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Apunte en su agenda la cita con el dentista del {}.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El {} le llamaremos para comentar los resultados de la biopsia.", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su paquete será entregado el {} entre la mañana y el mediodía.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Puedo cambiar la entrega al {}?", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El envío salió de nuestro almacén el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Según el seguimiento, el pedido llegó a la oficina de reparto el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Intentamos entregarle el paquete el {}, pero no había nadie.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Podrá recoger su envío en el punto de recogida hasta el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El repartidor pasará de nuevo el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La devolución debe enviarse antes del {} para recibir el reembolso.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su pedido internacional se retuvo en aduanas el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Me confirma si el paquete se entregó realmente el {}?", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Hemos programado la recogida en su domicilio para el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El {} se registró la firma del destinatario.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La entrega estimada de su pedido es el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Si no recoge el envío antes del {}, volverá al remitente.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El transportista nos informó de un retraso; ahora llegará el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Por favor, esté en casa el {} para recibir el mueble.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La reclamación por el paquete dañado se abrió el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su envío urgente fue depositado en el buzón el {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Quisiera reprogramar la entrega para el {}, si es posible.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Nuestro sistema registra el {} como fecha de envío de este pedido.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Este medicamento caduca el {}, así que revise el envase.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su receta electrónica es válida hasta el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Puede pasar a recoger el encargo el {}?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El jarabe que pidió llegará a la farmacia el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Le dispensamos la última caja de este tratamiento el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La farmacia permanecerá de guardia el {} toda la noche.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Por favor, no use las gotas abiertas después del {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Su tratamiento para la tensión debe renovarse antes del {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Me podría decir si esta crema sigue siendo buena el {}?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El {} empezará a tomar la nueva dosis que indicó su médico.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Hemos apartado su pedido de leche infantil hasta el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "La vacuna de la gripe estará disponible en la farmacia a partir del {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El lote retirado por sanidad se fabricó el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Según el registro, compró este antibiótico el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Recuerde que la tarjeta sanitaria debe actualizarse antes del {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El fabricante dejará de suministrar este producto el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Le avisaremos cuando llegue el pedido, como muy tarde el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "El visado de inspección para su receta caduca el {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "¿Desea que le guardemos el inhalador hasta el {}?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "es", "class": "date", "carrier": "Por favor, anote el {} como fecha de inicio del tratamiento.", "domain": "pharmacy", "author": "date_2"}

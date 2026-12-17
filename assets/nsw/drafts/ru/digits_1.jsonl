@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "digits", "carrier": "Ваш код бронирования на сайте: {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Назовите, пожалуйста, номер брони {} ещё раз по буквам.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашего заказа на билеты — {}, сохраните его.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Подтвердите, что код бронирования {} указан верно.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Код подтверждения {} отправлен вам в сообщении.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Для регистрации на рейс введите код {} на сайте.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, вы получили письмо с кодом {}?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваша бронь отеля оформлена под номером {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, продиктуйте оператору номер {} из письма.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Мы нашли бронирование {} на ваше имя.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер электронного билета {} напечатан внизу квитанции.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Запишите номер заявки {} для связи с нами.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Код доступа {} действует до конца поездки.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Можно уточнить номер бронирования {}, который вы назвали?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Изменения внесены в заказ {} и уже подтверждены.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Для возврата билета укажите код {} в форме.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш номер участника программы лояльности: {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "По заявке {} осталось только оплатить проживание.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Отмена брони {} прошла успешно, деньги вернутся скоро.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код {} при посадке в автобус.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш номер заказа в ресторане: {}.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Столик забронирован, код брони {}.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, назовите курьеру код {} при получении.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Заказ {} уже готов и ждёт вас на стойке.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, это ваш заказ под номером {}?", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Код скидки {} можно применить при оплате.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Покажите официанту код {} на экране телефона.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашей карты гостя: {}.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш заказ {} передан на кухню.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Для отмены доставки сообщите номер {} оператору.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Мы зарезервировали банкетный зал по заявке {}.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Уточните, пожалуйста, номер чека {} из вашей покупки.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Код подтверждения {} пришёл вам в сообщении.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Курьер везёт заказ {} и скоро будет у вас.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Назовите код {} на кассе самовывоза.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "По номеру {} мы нашли ваш предварительный заказ.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш персональный промокод на десерт: {}.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Отзыв о заказе {} можно оставить на сайте.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Проверьте, совпадает ли номер {} на пакете.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер стола {} закреплён за вашей компанией на вечер.", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашего рецепта в системе: {}.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Для получения лекарства назовите код {} фармацевту.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш заказ {} можно забрать в аптеке.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Код электронного рецепта {} отправлен вам в сообщении.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, проверьте серию препарата {} на упаковке.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, у вас есть рецепт с номером {}?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер бонусной карты {} привязан к вашему телефону.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Мы отложили препарат по заказу {} до вечера.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код {} в терминале выдачи заказов.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер партии {} указан на обратной стороне коробки.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Укажите номер полиса {} при оформлении льготы.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "По рецепту {} выдача уже произведена.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш код получения в аптеке: {}.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Можете продиктовать номер заказа {} ещё раз?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Лекарство по заявке {} поступит в аптеку завтра.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Запишите код {} и покажите его на кассе.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Аптека подтвердила бронь {} на ваше имя.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер справки {} нужно сообщить врачу.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Обращение {} зарегистрировано, мы перезвоним вам.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Скидка по карте {} начислена автоматически.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Код подтверждения этой операции: {}, не передавайте его.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Никому не сообщайте код {}, даже сотрудникам банка.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашего договора {} указан в правом углу.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Перевод отправлен, номер платежа {}.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, вы ожидали перевод с номером {}?", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код {} для входа в мобильный банк.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер обращения {} поможет быстрее найти ваш вопрос.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, назовите последние цифры карты {} для проверки.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш лицевой счёт {} открыт сегодня.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Кредитная заявка {} одобрена банком.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Мы заблокировали карту, номер заявки {}.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Проверьте, что идентификатор {} совпадает с указанным в письме.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Код {} действует только несколько минут.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Для восстановления доступа используйте код {}.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Платёж {} ещё обрабатывается системой.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш персональный номер клиента: {}.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Уточните, пожалуйста, номер счёта {} получателя.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Квитанция по операции {} сохранена в истории.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер ячейки {} закреплён за вами по договору.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Сообщите оператору код {} из сообщения.", "domain": "banking", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш номер записи к врачу: {}.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер медицинской карты {} указан на обложке.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Для приёма покажите код {} в регистратуре.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, вы записаны под номером {}?", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Талон {} действителен на завтрашний приём.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Результаты анализов по заявке {} уже готовы.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код {} в терминале у входа.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, назовите номер полиса {} полностью.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Ваша запись {} перенесена на следующую неделю.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер направления {} нужно показать медсестре.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Мы отменили визит по записи {} по вашей просьбе.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Код доступа к личному кабинету: {}.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Уточните номер пациента {} у администратора.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Справка по обращению {} будет готова к пятнице.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Пропуск {} выдан на время вашего лечения.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Можно продиктовать номер записи {} ещё раз?", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Заключение врача по визиту {} отправлено вам на почту.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Запишите код {} для получения результатов онлайн.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Анализы по направлению {} нужно сдать натощак.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашей очереди в регистратуре: {}.", "domain": "clinic appointments", "author": "digits_1"}

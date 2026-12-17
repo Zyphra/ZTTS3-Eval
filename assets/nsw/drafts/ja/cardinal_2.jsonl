@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "cardinal", "carrier": "今月の電気メーターの指示数は{}と記録されています。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "検針票に印字された数値{}をお手元でご確認ください。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "水道メーターの現在の表示は{}で間違いありませんか？", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "前回のガスメーターの指示数は{}でございました。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年度の停電に関するお問い合わせは、合計{}件にのぼりました。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "当社の電力供給先は現在{}軒となっております。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お手数ですが、メーターに表示されている{}という数字をお読み上げください。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今回の点検で確認した設備の総数は{}台です。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "契約者数が{}世帯を超えたことをお知らせいたします。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "このエリアで工事の対象となる住宅は{}戸です。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨年度に回収した使用済み機器は、全部で{}個でした。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様のポイント残高は現在{}ポイントです。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今月中に処理予定の申込書は{}通あります。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご確認ですが、累計の検針値は{}でよろしいでしょうか？", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "節電キャンペーンへの参加者は、昨日までに{}名となりました。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "配管の交換が必要な箇所は{}か所と見込まれています。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "新しいメーターの初期値として{}が設定されています。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "省エネ診断のご依頼は今年{}件いただいております。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "システム上の記録では、指示数は{}と登録されています。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今週お送りした請求書は、合わせて{}通になります。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨日のご来店客数は{}名でした。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "当店の会員登録数が{}人を突破しました！", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今月お出ししたランチセットは合計{}食です。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "本日の予約件数は{}件となっております。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご注文いただいた餃子は{}個でよろしいですか？", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "開店以来、看板メニューは{}皿以上売れています。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "スタンプカードの発行枚数は{}枚に達しました。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の獲得ポイントは{}ポイントとなります。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年のテイクアウト注文は{}件を超えました。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "冷凍庫に保管しているお肉の在庫は{}パックです。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "アンケートの回答数が{}件集まりました。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "レシピ本の販売部数は{}部と聞いています。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今シーズンに仕込んだ梅干しは{}粒あります。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "厨房で使ったお皿は、昨晩だけで{}枚でした。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "クーポンの利用回数は全店で{}回と報告されています。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "ケータリングのご注文は弁当{}個で承りました。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "本店のレビュー投稿数は{}件です。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "こちらの席までの整理番号は{}番になります。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "系列店全体で提供したコーヒーは{}杯にのぼります。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "公式アプリのダウンロード数は、先月{}回を記録しました。", "domain": "restaurant", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今月の振込件数は{}件となっております。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の保有ポイントは現在{}ポイントです。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "当行の個人口座数は{}口座を超えました。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨日のコンビニATMの利用回数は{}回でした。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お取引明細に記載された件数は{}件で合っていますか？", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今期に発行したデビットカードは{}枚です。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "住宅ローンのご相談は今年度{}件いただきました。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "アプリの登録者数が{}人に達したことをご報告します。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お手元の通帳に印字された取引件数{}件をご確認ください。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "申込書の受付件数は、昨日までに{}件となりました。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "保管している書類の総数は{}冊と記録されています。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "不正利用の検知件数は、今四半期で{}件でした。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様が保有する株式は{}株でお間違いないでしょうか？", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "投資信託の口数は{}口と登録されています。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "窓口での手続きは今月{}件処理されました。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "キャンペーンの応募総数は{}通にのぼりました。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "新規の積立契約は{}件増えています。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご予約いただいた記念硬貨の枚数は{}枚です。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "システムに登録されたお取引先は{}社となっております。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "現在の待ち人数は{}人です、少々お待ちください。", "domain": "banking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様のマイル残高は{}マイルとなっております。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今シーズンの予約件数は{}件を超えました。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "このホテルの口コミは{}件寄せられています。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "ツアーの参加者は合計{}名を予定しています。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "会員ポイントは{}ポイント貯まっています。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年の夏の航空券予約は{}枚に達しました。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お選びいただいたプランの残り席数は{}席です。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "旅行アプリの利用者数が{}人を突破しました！", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨年の宿泊者数は延べ{}泊と報告されています。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "空港から届いた手荷物の件数は{}件でよろしいですか？", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "団体予約の総人数として{}名が登録されています。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今月の問い合わせメールは{}通ありました。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "レンタカーの貸出件数は、今週{}件でした。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご利用可能な客室は全国で{}室ございます。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "運航便の総数は、昨年度{}便となりました。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "貯まったポイントの数字{}をマイページでご確認ください。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今回の旅行商品の申込者は{}人です。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "こちらの船の乗客定員は{}名となっております。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨日の検索件数は{}回を記録しました。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "送付したパンフレットの部数は{}部で間違いありませんか？", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "当社の契約回線数は{}回線となりました。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今月の通話回数は{}回と記録されています。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の送信メッセージ数は今月{}通です。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "新しい基地局の数は{}局に増えました。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨日の障害に関するお問い合わせは{}件でした。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "獲得ポイントは{}ポイントでお間違いないですか？", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "光回線の新規申込は{}件を超えています。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご家族割の加入者は全国で{}人です。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "出荷したスマートフォンの台数は{}台と報告されています。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "通信エラーの発生件数は{}件となっております。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "ショップでの受付件数は、今週{}件でした。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "現在サポートしている端末の機種数は{}機種です。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "アプリへのログイン回数が{}回に達しました。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お手元の画面に表示されている数値{}をお知らせください。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年度に設置したアンテナは{}本になります。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "解約の手続きは今月{}件処理されました。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の累計ご利用日数は{}日です。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "本日のチャット窓口の対応件数は{}件でございました。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "保守点検を行った設備は合計{}か所です。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "ja", "class": "cardinal", "carrier": "公衆無線の接続回数は{}回と集計されています。", "domain": "telecom", "author": "cardinal_2"}

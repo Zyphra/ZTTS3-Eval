@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "characters", "carrier": "您的处方取药码是{}，请到窗口出示。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问取药凭证上的编码是不是{}？", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "药品批号为{}的这批药已经召回，请尽快退回。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您好，请把会员卡背面的{}报给收银员。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "这盒药的追溯码是{}，请您妥善保存。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "麻烦您核对下，订单上的药品编码是{}吗？", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "线上问诊开具的电子处方编号为{}。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请凭验证码{}到药房自提柜取药。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您预订的药品已到店，提货编码是{}。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "医保结算时，请提供您的参保识别码{}。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "这款进口药的注册证号是{}，可以放心使用。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问您刚才说的优惠券码是{}对吧？", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "系统显示您的配药单号为{}，正在备药中。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "如需退换药品，请在申请中填写{}。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "药师已为您生成用药指导编号{}。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请在小程序里输入{}，即可查看说明书。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的慢病续方登记号是{}，下次直接报给我们。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "抱歉，编码{}对应的药品目前缺货。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请把这张小票上的流水码{}拍照留存。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "麻烦您告诉店员，您的预约号是{}。", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的快递单号是{}，请注意查收。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问运单号{}的包裹现在到哪里了？", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的包裹已放入快递柜，取件码为{}。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "麻烦把退货寄件码{}写在包裹外面。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "快递员上门时，请出示寄件码{}。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "查询物流时，请输入单号{}。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您好，包裹{}因地址不详被退回网点。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您寄出的件已揽收，运单编号是{}。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问您是要查询{}这票货吗？", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "签收时请向快递员核对验证码{}。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "驿站通知您凭{}领取包裹。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "这件国际包裹的追踪号码是{}，可在官网查询。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "包裹{}已经派送成功，感谢您的耐心等待。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请记住您的提货码{}，过期将退回。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "系统里没有找到{}，请您再确认下单号。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的同城急送订单号为{}，骑手正在赶来。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "如需改派地址，请回复单号{}给客服。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请您在面单上找到{}这串编码。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "我们已经为运单{}登记了理赔申请。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "海关清关时需要您提供包裹编号{}。", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的挂号凭证编码是{}，请按时到诊。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问您的就诊卡号是{}吗？", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "预约成功，确认码为{}，请截图保存。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "到院后请在自助机输入{}完成签到。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的检查预约单号为{}，请空腹前来。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "如需取消预约，请提供编号{}。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "护士站会根据{}叫您的名字。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "化验报告可以凭查询码{}在线查看。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您好，病历号{}的患者请到诊室就诊。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问复诊登记时用的是{}这个号码吗？", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的体检套餐兑换码是{}，有效期内使用。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "候诊时请留意屏幕上显示的{}。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "医生已为您开具转诊单，编号为{}。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请把检验条码{}贴在样本管上。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您改约后的新凭证是{}，旧的已作废。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "住院登记请报您的预约识别码{}。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问是不是用{}帮您查询预约记录？", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "疫苗接种预约码为{}，请携带身份证件。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的线上咨询单{}已由医生接诊。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "影像资料可凭提取码{}下载。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的交易流水号是{}，请妥善保管。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问转账回单上的业务编号是不是{}？", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "本次汇款的跟踪编码为{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您申请的信用卡进度可用{}查询。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请在网银登录页输入动态口令{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "银行代码{}对应的是哪家分行？", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的贷款申请受理编号为{}，审核中。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "开户时请填写推荐人工号{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "柜员已为您生成业务办理号{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "国际汇款需要填写收款行代码{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请凭取号码{}到柜台办理业务。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的理财产品代码是{}，请核对后确认。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "如有疑问，请向客服报出工单号{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "这笔争议交易的投诉编号是{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问您的客户识别码是{}对吗？", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "挂失成功，挂失凭证号为{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "系统已为您分配授权码{}，请勿泄露。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请把参考号{}写在汇款附言里。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您好，账单查询编号为{}，请保存好。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "对公业务预约成功，预约码是{}。", "domain": "banking", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的燃气户号是{}，缴费时请核对。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问电费账户编号是不是{}？", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "报修工单{}已派给维修师傅。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请在缴费页面输入用户编号{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您家水表的表号为{}，请拍照上传。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "宽带账号{}已经恢复正常使用。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "如需办理过户，请提供户号{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的停电报修编号是{}，师傅会尽快联系您。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请问您要查询的是{}这户的账单吗？", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "抄表员会核对表身上的编码{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您的预付费购电凭证码为{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "热力公司已受理您的申请，受理号为{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请把缴费凭证上的{}发给客服。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "系统提示户号{}存在欠费，请及时缴纳。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您申请的智能电表安装单号是{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "如需开具发票，请报出缴费流水{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "物业缴费时，请在备注里填写{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "您好，充值卡密码是{}，请尽快使用。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "请您确认，需要过户的燃气户号为{}。", "domain": "utilities", "author": "characters_2"}
+{"lang": "zh", "class": "characters", "carrier": "自来水公司已为{}这户安排上门检修。", "domain": "utilities", "author": "characters_2"}

@@ -1,0 +1,26 @@
+{
+ "en": {
+  "dtype": "bf16",
+  "q": 22.897,
+  "w": 10.552,
+  "pct": 97.5,
+  "n_gt": 1279,
+  "source": "results/gt_clean/en/stutter.jsonl"
+ },
+ "de": {
+  "dtype": "bf16",
+  "q": 21.241,
+  "w": 10.369,
+  "pct": 97.5,
+  "n_gt": 1899,
+  "source": "results/gt_clean/de/stutter.jsonl"
+ },
+ "zh": {
+  "dtype": "bf16",
+  "q": 37.87,
+  "w": 17.161,
+  "pct": 97.5,
+  "n_gt": 2089,
+  "source": "results/gt_clean/zh/stutter.jsonl"
+ }
+}

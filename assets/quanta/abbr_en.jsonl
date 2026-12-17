@@ -1,0 +1,962 @@
+{"quantum": "abbr.initialism", "target": "FBI", "carrier": "Two {} agents knocked on the door at dawn.", "correct_ipa": "ɛfbiaɪ", "foil_ipa": "fəbi", "accepted_ipa": ["ɛfbiaɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "FBI", "carrier": "Her uncle spent twenty years as an {} analyst.", "correct_ipa": "ɛfbiaɪ", "foil_ipa": "fəbi", "accepted_ipa": ["ɛfbiaɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CIA", "carrier": "Some old {} files were finally released.", "correct_ipa": "siaɪeɪ", "foil_ipa": "sɪə", "accepted_ipa": ["siaɪeɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CIA", "carrier": "He claimed his father was a {} officer.", "correct_ipa": "siaɪeɪ", "foil_ipa": "sɪə", "accepted_ipa": ["siaɪeɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "BBC", "carrier": "She heard the news on {} radio this morning.", "correct_ipa": "bibisi", "foil_ipa": "bəbək", "accepted_ipa": ["bibisi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "BBC", "carrier": "Their new {} series starts in May.", "correct_ipa": "bibisi", "foil_ipa": "bəbək", "accepted_ipa": ["bibisi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CNN", "carrier": "We watched {} coverage until midnight.", "correct_ipa": "siɛnɛn", "foil_ipa": "kənən", "accepted_ipa": ["siɛnɛn"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CNN", "carrier": "A {} reporter called the office twice.", "correct_ipa": "siɛnɛn", "foil_ipa": "kənən", "accepted_ipa": ["siɛnɛn"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NFL", "carrier": "Several {} teams sent scouts to the game.", "correct_ipa": "ɛnɛfɛl", "foil_ipa": "nəfəl", "accepted_ipa": ["ɛnɛfɛl"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NFL", "carrier": "Her brother never missed an {} game.", "correct_ipa": "ɛnɛfɛl", "foil_ipa": "nəfəl", "accepted_ipa": ["ɛnɛfɛl"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NBA", "carrier": "Every {} team sent a scout.", "correct_ipa": "ɛnbieɪ", "foil_ipa": "nəbə", "accepted_ipa": ["ɛnbieɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NBA", "carrier": "He signed his first {} contract at nineteen.", "correct_ipa": "ɛnbieɪ", "foil_ipa": "nəbə", "accepted_ipa": ["ɛnbieɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "IRS", "carrier": "An {} agent reviewed the forms.", "correct_ipa": "aɪɑɹɛs", "foil_ipa": "ɪɹəs", "accepted_ipa": ["aɪɑɹɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "IRS", "carrier": "We finally got our {} refund in June.", "correct_ipa": "aɪɑɹɛs", "foil_ipa": "ɪɹəs", "accepted_ipa": ["aɪɑɹɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "EU", "carrier": "Several {} leaders met in Brussels.", "correct_ipa": "iju", "foil_ipa": "ɛu", "accepted_ipa": ["iju"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "EU", "carrier": "New {} rules took effect this week.", "correct_ipa": "iju", "foil_ipa": "ɛu", "accepted_ipa": ["iju"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "UN", "carrier": "Two {} inspectors visited the site.", "correct_ipa": "juɛn", "foil_ipa": "ʌn", "accepted_ipa": ["juɛn"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "UN", "carrier": "She works as a {} translator in Geneva.", "correct_ipa": "juɛn", "foil_ipa": "ʌn", "accepted_ipa": ["juɛn"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "NHS", "carrier": "Many {} nurses work long shifts.", "correct_ipa": "ɛneɪt͡ʃɛs", "foil_ipa": "nəhəs", "accepted_ipa": ["ɛneɪt͡ʃɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NHS", "carrier": "His {} dentist retired last year.", "correct_ipa": "ɛneɪt͡ʃɛs", "foil_ipa": "nəhəs", "accepted_ipa": ["ɛneɪt͡ʃɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "FDA", "carrier": "An {} panel reviewed the drug.", "correct_ipa": "ɛfdieɪ", "foil_ipa": "fədə", "accepted_ipa": ["ɛfdieɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "FDA", "carrier": "The pills still lacked {} approval.", "correct_ipa": "ɛfdieɪ", "foil_ipa": "fədə", "accepted_ipa": ["ɛfdieɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "EPA", "carrier": "New {} limits apply to the plant.", "correct_ipa": "ipieɪ", "foil_ipa": "ɛpə", "accepted_ipa": ["ipieɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "EPA", "carrier": "An {} inspector tested the river.", "correct_ipa": "ipieɪ", "foil_ipa": "ɛpə", "accepted_ipa": ["ipieɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NSA", "carrier": "Two former {} analysts spoke at the event.", "correct_ipa": "ɛnɛseɪ", "foil_ipa": "nəsə", "accepted_ipa": ["ɛnɛseɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NSA", "carrier": "He once worked as an {} contractor.", "correct_ipa": "ɛnɛseɪ", "foil_ipa": "nəsə", "accepted_ipa": ["ɛnɛseɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "IMF", "carrier": "An {} loan helped the country recover.", "correct_ipa": "aɪɛmɛf", "foil_ipa": "ɪməf", "accepted_ipa": ["aɪɛmɛf"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "IMF", "carrier": "Senior {} economists warned of a slowdown.", "correct_ipa": "aɪɛmɛf", "foil_ipa": "ɪməf", "accepted_ipa": ["aɪɛmɛf"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CDC", "carrier": "New {} guidance came out on Friday.", "correct_ipa": "sidisi", "foil_ipa": "kədək", "accepted_ipa": ["sidisi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CDC", "carrier": "A {} scientist explained the results.", "correct_ipa": "sidisi", "foil_ipa": "kədək", "accepted_ipa": ["sidisi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NBC", "carrier": "Her {} interview aired last night.", "correct_ipa": "ɛnbisi", "foil_ipa": "nəbək", "accepted_ipa": ["ɛnbisi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NBC", "carrier": "Two {} cameras followed the team.", "correct_ipa": "ɛnbisi", "foil_ipa": "nəbək", "accepted_ipa": ["ɛnbisi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CBS", "carrier": "A {} crew filmed the parade.", "correct_ipa": "sibiɛs", "foil_ipa": "kəbəs", "accepted_ipa": ["sibiɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CBS", "carrier": "Their {} show was canceled after one season.", "correct_ipa": "sibiɛs", "foil_ipa": "kəbəs", "accepted_ipa": ["sibiɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "ABC", "carrier": "An {} reporter covered the fire.", "correct_ipa": "eɪbisi", "foil_ipa": "æbək", "accepted_ipa": ["eɪbisi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "ABC", "carrier": "Her favorite {} sitcom ended in May.", "correct_ipa": "eɪbisi", "foil_ipa": "æbək", "accepted_ipa": ["eɪbisi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NPR", "carrier": "I heard that {} story on the drive home.", "correct_ipa": "ɛnpiɑɹ", "foil_ipa": "nəpə˞", "accepted_ipa": ["ɛnpiɑɹ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NPR", "carrier": "Our local {} station asked for donations.", "correct_ipa": "ɛnpiɑɹ", "foil_ipa": "nəpə˞", "accepted_ipa": ["ɛnpiɑɹ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "PBS", "carrier": "Kids love that {} cartoon about a bear.", "correct_ipa": "pibiɛs", "foil_ipa": "pəbəs", "accepted_ipa": ["pibiɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "PBS", "carrier": "A new {} documentary follows two farmers.", "correct_ipa": "pibiɛs", "foil_ipa": "pəbəs", "accepted_ipa": ["pibiɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "MLB", "carrier": "Every {} team plays a long season.", "correct_ipa": "ɛmɛlbi", "foil_ipa": "mələb", "accepted_ipa": ["ɛmɛlbi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "MLB", "carrier": "He hopes to make an {} roster soon.", "correct_ipa": "ɛmɛlbi", "foil_ipa": "mələb", "accepted_ipa": ["ɛmɛlbi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NHL", "carrier": "Two {} players visited the hospital.", "correct_ipa": "ɛneɪt͡ʃɛl", "foil_ipa": "nəhəl", "accepted_ipa": ["ɛneɪt͡ʃɛl"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NHL", "carrier": "Her first {} game was in Boston.", "correct_ipa": "ɛneɪt͡ʃɛl", "foil_ipa": "nəhəl", "accepted_ipa": ["ɛneɪt͡ʃɛl"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NIH", "carrier": "An {} grant paid for the study.", "correct_ipa": "ɛnaɪeɪt͡ʃ", "foil_ipa": "nɪ", "accepted_ipa": ["ɛnaɪeɪt͡ʃ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NIH", "carrier": "Several {} researchers joined the project.", "correct_ipa": "ɛnaɪeɪt͡ʃ", "foil_ipa": "nɪ", "accepted_ipa": ["ɛnaɪeɪt͡ʃ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "FAA", "carrier": "An {} rule grounded the small planes.", "correct_ipa": "ɛfeɪeɪ", "foil_ipa": "fæə", "accepted_ipa": ["ɛfeɪeɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "FAA", "carrier": "Two {} investigators arrived at the airport.", "correct_ipa": "ɛfeɪeɪ", "foil_ipa": "fæə", "accepted_ipa": ["ɛfeɪeɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "MIT", "carrier": "Two {} students won the robotics prize.", "correct_ipa": "ɛmaɪti", "foil_ipa": "mɪt", "accepted_ipa": ["ɛmaɪti"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "MIT", "carrier": "Her {} degree hangs in the hallway.", "correct_ipa": "ɛmaɪti", "foil_ipa": "mɪt", "accepted_ipa": ["ɛmaɪti"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "UCLA", "carrier": "Several {} doctors joined the trial.", "correct_ipa": "jusiɛleɪ", "foil_ipa": "ʌkələ", "accepted_ipa": ["jusiɛleɪ"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "UCLA", "carrier": "He coached {} basketball for a decade.", "correct_ipa": "jusiɛleɪ", "foil_ipa": "ʌkələ", "accepted_ipa": ["jusiɛleɪ"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "NYPD", "carrier": "Two {} officers blocked the street.", "correct_ipa": "ɛnwaɪpidi", "foil_ipa": "nɪpəd", "accepted_ipa": ["ɛnwaɪpidi"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "NYPD", "carrier": "A retired {} detective wrote the book.", "correct_ipa": "ɛnwaɪpidi", "foil_ipa": "nɪpəd", "accepted_ipa": ["ɛnwaɪpidi"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "ESPN", "carrier": "She works as an {} analyst.", "correct_ipa": "iɛspiɛn", "foil_ipa": "ɛsəpən", "accepted_ipa": ["iɛspiɛn"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "ESPN", "carrier": "We watched {} highlights after dinner.", "correct_ipa": "iɛspiɛn", "foil_ipa": "ɛsəpən", "accepted_ipa": ["iɛspiɛn"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "HBO", "carrier": "Their new {} drama has a huge cast.", "correct_ipa": "eɪt͡ʃbioʊ", "foil_ipa": "həboʊ", "accepted_ipa": ["eɪt͡ʃbioʊ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "HBO", "carrier": "He canceled his {} subscription in March.", "correct_ipa": "eɪt͡ʃbioʊ", "foil_ipa": "həboʊ", "accepted_ipa": ["eɪt͡ʃbioʊ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "IBM", "carrier": "His first job was writing {} software.", "correct_ipa": "aɪbiɛm", "foil_ipa": "ɪbəm", "accepted_ipa": ["aɪbiɛm"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "IBM", "carrier": "Two {} engineers built the prototype.", "correct_ipa": "aɪbiɛm", "foil_ipa": "ɪbəm", "accepted_ipa": ["aɪbiɛm"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NYU", "carrier": "She studied film at {} for two years.", "correct_ipa": "ɛnwaɪju", "foil_ipa": "nɪu", "accepted_ipa": ["ɛnwaɪju"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "NYU", "carrier": "An {} professor won the award.", "correct_ipa": "ɛnwaɪju", "foil_ipa": "nɪu", "accepted_ipa": ["ɛnwaɪju"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "KFC", "carrier": "We grabbed {} on the way home.", "correct_ipa": "keɪɛfsi", "foil_ipa": "kəfək", "accepted_ipa": ["keɪɛfsi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "KFC", "carrier": "A new {} opened near the station.", "correct_ipa": "keɪɛfsi", "foil_ipa": "kəfək", "accepted_ipa": ["keɪɛfsi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CEO", "carrier": "Their new {} starts on Monday.", "correct_ipa": "siioʊ", "foil_ipa": "sɛoʊ", "accepted_ipa": ["siioʊ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CEO", "carrier": "Our {} gave a short speech at dinner.", "correct_ipa": "siioʊ", "foil_ipa": "sɛoʊ", "accepted_ipa": ["siioʊ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "DNA", "carrier": "A {} test confirmed the match.", "correct_ipa": "diɛneɪ", "foil_ipa": "dənə", "accepted_ipa": ["diɛneɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "DNA", "carrier": "Scientists sequenced its {} in a week.", "correct_ipa": "diɛneɪ", "foil_ipa": "dənə", "accepted_ipa": ["diɛneɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "ATM", "carrier": "Our nearest {} was out of cash.", "correct_ipa": "eɪtiɛm", "foil_ipa": "ætəm", "accepted_ipa": ["eɪtiɛm"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "ATM", "carrier": "He forgot his card in an {} downtown.", "correct_ipa": "eɪtiɛm", "foil_ipa": "ætəm", "accepted_ipa": ["eɪtiɛm"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "PDF", "carrier": "Please send me a {} copy of the report.", "correct_ipa": "pidiɛf", "foil_ipa": "pədəf", "accepted_ipa": ["pidiɛf"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "PDF", "carrier": "This {} file is too large to email.", "correct_ipa": "pidiɛf", "foil_ipa": "pədəf", "accepted_ipa": ["pidiɛf"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "USB", "carrier": "Plug that {} cable into the back.", "correct_ipa": "juɛsbi", "foil_ipa": "ʌsəb", "accepted_ipa": ["juɛsbi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "USB", "carrier": "My old {} drive finally died.", "correct_ipa": "juɛsbi", "foil_ipa": "ʌsəb", "accepted_ipa": ["juɛsbi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "DVD", "carrier": "We rented a {} for the long weekend.", "correct_ipa": "dividi", "foil_ipa": "dəvəd", "accepted_ipa": ["dividi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "DVD", "carrier": "His {} collection fills two shelves.", "correct_ipa": "dividi", "foil_ipa": "dəvəd", "accepted_ipa": ["dividi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "GPS", "carrier": "Our {} sent us down a dirt road.", "correct_ipa": "d͡ʒipiɛs", "foil_ipa": "ɡəpəs", "accepted_ipa": ["d͡ʒipiɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "GPS", "carrier": "Every truck has a {} tracker now.", "correct_ipa": "d͡ʒipiɛs", "foil_ipa": "ɡəpəs", "accepted_ipa": ["d͡ʒipiɛs"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "SUV", "carrier": "They bought a big {} for the trip.", "correct_ipa": "ɛsjuvi", "foil_ipa": "sʌv", "accepted_ipa": ["ɛsjuvi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "SUV", "carrier": "A red {} blocked the driveway.", "correct_ipa": "ɛsjuvi", "foil_ipa": "sʌv", "accepted_ipa": ["ɛsjuvi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CPU", "carrier": "This {} runs hot under heavy load.", "correct_ipa": "sipiju", "foil_ipa": "kəpu", "accepted_ipa": ["sipiju"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CPU", "carrier": "His new {} cost more than the case.", "correct_ipa": "sipiju", "foil_ipa": "kəpu", "accepted_ipa": ["sipiju"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "GPU", "carrier": "Each {} draws a lot of power.", "correct_ipa": "d͡ʒipiju", "foil_ipa": "ɡəpu", "accepted_ipa": ["d͡ʒipiju"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "GPU", "carrier": "We rented a {} cluster for the project.", "correct_ipa": "d͡ʒipiju", "foil_ipa": "ɡəpu", "accepted_ipa": ["d͡ʒipiju"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "MRI", "carrier": "Her {} scan showed nothing unusual.", "correct_ipa": "ɛmɑɹaɪ", "foil_ipa": "mə˞i", "accepted_ipa": ["ɛmɑɹaɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "MRI", "carrier": "He waited two hours for an {} appointment.", "correct_ipa": "ɛmɑɹaɪ", "foil_ipa": "mə˞i", "accepted_ipa": ["ɛmɑɹaɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "TV", "carrier": "Our {} broke during the final.", "correct_ipa": "tivi", "foil_ipa": "təv", "accepted_ipa": ["tivi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "TV", "carrier": "She rarely watches {} anymore.", "correct_ipa": "tivi", "foil_ipa": "təv", "accepted_ipa": ["tivi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "PC", "carrier": "His old {} still runs that game.", "correct_ipa": "pisi", "foil_ipa": "pək", "accepted_ipa": ["pisi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "PC", "carrier": "Every {} in the lab was replaced.", "correct_ipa": "pisi", "foil_ipa": "pək", "accepted_ipa": ["pisi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "CD", "carrier": "She bought his first {} in high school.", "correct_ipa": "sidi", "foil_ipa": "kəd", "accepted_ipa": ["sidi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "CD", "carrier": "This {} skips on the second track.", "correct_ipa": "sidi", "foil_ipa": "kəd", "accepted_ipa": ["sidi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "IQ", "carrier": "His {} score was never published.", "correct_ipa": "aɪkju", "foil_ipa": "ɪk", "accepted_ipa": ["aɪkju"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "IQ", "carrier": "An {} test is not a perfect measure.", "correct_ipa": "aɪkju", "foil_ipa": "ɪk", "accepted_ipa": ["aɪkju"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "HIV", "carrier": "Free {} testing is offered on Fridays.", "correct_ipa": "eɪt͡ʃaɪvi", "foil_ipa": "hɪv", "accepted_ipa": ["eɪt͡ʃaɪvi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "HIV", "carrier": "New {} cases fell last year.", "correct_ipa": "eɪt͡ʃaɪvi", "foil_ipa": "hɪv", "accepted_ipa": ["eɪt͡ʃaɪvi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "ICU", "carrier": "Her {} nurse stayed past midnight.", "correct_ipa": "aɪsiju", "foil_ipa": "ɪku", "accepted_ipa": ["aɪsiju"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "ICU", "carrier": "He spent three days in an {} bed.", "correct_ipa": "aɪsiju", "foil_ipa": "ɪku", "accepted_ipa": ["aɪsiju"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "ADHD", "carrier": "Her son was diagnosed with {} at six.", "correct_ipa": "eɪdieɪt͡ʃdi", "foil_ipa": "ædəhəd", "accepted_ipa": ["eɪdieɪt͡ʃdi"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "ADHD", "carrier": "New {} drugs are being tested.", "correct_ipa": "eɪdieɪt͡ʃdi", "foil_ipa": "ædəhəd", "accepted_ipa": ["eɪdieɪt͡ʃdi"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "PTSD", "carrier": "Many veterans live with {} for years.", "correct_ipa": "pitiɛsdi", "foil_ipa": "pətəsəd", "accepted_ipa": ["pitiɛsdi"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "PTSD", "carrier": "His {} symptoms improved with therapy.", "correct_ipa": "pitiɛsdi", "foil_ipa": "pətəsəd", "accepted_ipa": ["pitiɛsdi"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "CPR", "carrier": "Every lifeguard must know {} well.", "correct_ipa": "sipiɑɹ", "foil_ipa": "kəpə˞", "accepted_ipa": ["sipiɑɹ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "CPR", "carrier": "She took a {} class at the library.", "correct_ipa": "sipiɑɹ", "foil_ipa": "kəpə˞", "accepted_ipa": ["sipiɑɹ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "GDP", "carrier": "Last year's {} grew faster than expected.", "correct_ipa": "d͡ʒidipi", "foil_ipa": "ɡədəp", "accepted_ipa": ["d͡ʒidipi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "GDP", "carrier": "Rising {} figures pleased investors.", "correct_ipa": "d͡ʒidipi", "foil_ipa": "ɡədəp", "accepted_ipa": ["d͡ʒidipi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "IPO", "carrier": "Their {} raised more money than planned.", "correct_ipa": "aɪpioʊ", "foil_ipa": "ɪpoʊ", "accepted_ipa": ["aɪpioʊ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "IPO", "carrier": "Two {} filings were delayed.", "correct_ipa": "aɪpioʊ", "foil_ipa": "ɪpoʊ", "accepted_ipa": ["aɪpioʊ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "VIP", "carrier": "We had {} passes for the concert.", "correct_ipa": "viaɪpi", "foil_ipa": "vɪp", "accepted_ipa": ["viaɪpi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "VIP", "carrier": "A {} lounge opened at the airport.", "correct_ipa": "viaɪpi", "foil_ipa": "vɪp", "accepted_ipa": ["viaɪpi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "DIY", "carrier": "His {} projects take over the garage.", "correct_ipa": "diaɪwaɪ", "foil_ipa": "dɪi", "accepted_ipa": ["diaɪwaɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "DIY", "carrier": "She runs a popular {} blog.", "correct_ipa": "diaɪwaɪ", "foil_ipa": "dɪi", "accepted_ipa": ["diaɪwaɪ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "MVP", "carrier": "Last season's {} signed a new deal.", "correct_ipa": "ɛmvipi", "foil_ipa": "məvəp", "accepted_ipa": ["ɛmvipi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "MVP", "carrier": "He won his second {} award.", "correct_ipa": "ɛmvipi", "foil_ipa": "məvəp", "accepted_ipa": ["ɛmvipi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "DJ", "carrier": "A local {} played until midnight.", "correct_ipa": "did͡ʒeɪ", "foil_ipa": "dəd͡ʒ", "accepted_ipa": ["did͡ʒeɪ"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "DJ", "carrier": "Her brother works as a wedding {}.", "correct_ipa": "did͡ʒeɪ", "foil_ipa": "dəd͡ʒ", "accepted_ipa": ["did͡ʒeɪ"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "HTML", "carrier": "Each {} page loads in a second.", "correct_ipa": "eɪt͡ʃtiɛmɛl", "foil_ipa": "hətəməl", "accepted_ipa": ["eɪt͡ʃtiɛmɛl"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "HTML", "carrier": "She taught herself {} at twelve.", "correct_ipa": "eɪt͡ʃtiɛmɛl", "foil_ipa": "hətəməl", "accepted_ipa": ["eɪt͡ʃtiɛmɛl"], "stress_nucleus": 3}
+{"quantum": "abbr.initialism", "target": "URL", "carrier": "This {} is too long to type.", "correct_ipa": "juɑɹɛl", "foil_ipa": "ʌɹəl", "accepted_ipa": ["juɑɹɛl"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "URL", "carrier": "Copy that {} into your browser.", "correct_ipa": "juɑɹɛl", "foil_ipa": "ʌɹəl", "accepted_ipa": ["juɑɹɛl"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "HR", "carrier": "Our {} manager left in June.", "correct_ipa": "eɪt͡ʃɑɹ", "foil_ipa": "hə˞", "accepted_ipa": ["eɪt͡ʃɑɹ"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "HR", "carrier": "She filed a complaint with {} on Monday.", "correct_ipa": "eɪt͡ʃɑɹ", "foil_ipa": "hə˞", "accepted_ipa": ["eɪt͡ʃɑɹ"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "PR", "carrier": "Their {} team handled the crisis.", "correct_ipa": "piɑɹ", "foil_ipa": "pə˞", "accepted_ipa": ["piɑɹ"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "PR", "carrier": "A {} firm wrote the statement.", "correct_ipa": "piɑɹ", "foil_ipa": "pə˞", "accepted_ipa": ["piɑɹ"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "LCD", "carrier": "This {} screen is hard to read in sunlight.", "correct_ipa": "ɛlsidi", "foil_ipa": "ləkəd", "accepted_ipa": ["ɛlsidi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "LCD", "carrier": "Her old {} monitor flickers.", "correct_ipa": "ɛlsidi", "foil_ipa": "ləkəd", "accepted_ipa": ["ɛlsidi"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "UV", "carrier": "Strong {} light can damage your eyes.", "correct_ipa": "juvi", "foil_ipa": "ʌv", "accepted_ipa": ["juvi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "UV", "carrier": "Wear {} protection at the beach.", "correct_ipa": "juvi", "foil_ipa": "ʌv", "accepted_ipa": ["juvi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "RV", "carrier": "They drove an {} across the country.", "correct_ipa": "ɑɹvi", "foil_ipa": "ɹəv", "accepted_ipa": ["ɑɹvi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "RV", "carrier": "Our {} needs a new battery.", "correct_ipa": "ɑɹvi", "foil_ipa": "ɹəv", "accepted_ipa": ["ɑɹvi"], "stress_nucleus": 1}
+{"quantum": "abbr.initialism", "target": "SEO", "carrier": "Good {} brings steady traffic.", "correct_ipa": "ɛsioʊ", "foil_ipa": "sɛoʊ", "accepted_ipa": ["ɛsioʊ"], "stress_nucleus": 2}
+{"quantum": "abbr.initialism", "target": "SEO", "carrier": "She works as an {} consultant.", "correct_ipa": "ɛsioʊ", "foil_ipa": "sɛoʊ", "accepted_ipa": ["ɛsioʊ"], "stress_nucleus": 2}
+{"quantum": "abbr.acronym_word", "target": "NASA", "carrier": "Two {} engineers explained the launch.", "correct_ipa": "næsə", "foil_ipa": "ɛneɪɛseɪ", "accepted_ipa": ["næsə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NASA", "carrier": "Her {} badge hung by the door.", "correct_ipa": "næsə", "foil_ipa": "ɛneɪɛseɪ", "accepted_ipa": ["næsə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NATO", "carrier": "Several {} members sent troops.", "correct_ipa": "neɪtoʊ", "foil_ipa": "ɛneɪtioʊ", "accepted_ipa": ["neɪtoʊ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NATO", "carrier": "A {} summit opened in Madrid.", "correct_ipa": "neɪtoʊ", "foil_ipa": "ɛneɪtioʊ", "accepted_ipa": ["neɪtoʊ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "UNESCO", "carrier": "A {} team visited the old temple.", "correct_ipa": "junɛskoʊ", "foil_ipa": "juɛniɛssioʊ", "accepted_ipa": ["junɛskoʊ"], "stress_nucleus": 1}
+{"quantum": "abbr.acronym_word", "target": "UNESCO", "carrier": "The castle became a {} site in May.", "correct_ipa": "junɛskoʊ", "foil_ipa": "juɛniɛssioʊ", "accepted_ipa": ["junɛskoʊ"], "stress_nucleus": 1}
+{"quantum": "abbr.acronym_word", "target": "UNICEF", "carrier": "A {} report described the shortage.", "correct_ipa": "junəsɛf", "foil_ipa": "juɛnaɪsiiɛf", "accepted_ipa": ["junəsɛf"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "UNICEF", "carrier": "She volunteers with {} every summer.", "correct_ipa": "junəsɛf", "foil_ipa": "juɛnaɪsiiɛf", "accepted_ipa": ["junəsɛf"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "FIFA", "carrier": "A {} official confirmed the date.", "correct_ipa": "fifə", "foil_ipa": "ɛfaɪɛfeɪ", "accepted_ipa": ["fifə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "FIFA", "carrier": "He played {} with his cousins all night.", "correct_ipa": "fifə", "foil_ipa": "ɛfaɪɛfeɪ", "accepted_ipa": ["fifə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "OPEC", "carrier": "Several {} members cut output.", "correct_ipa": "oʊpɛk", "foil_ipa": "oʊpiisi", "accepted_ipa": ["oʊpɛk"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "OPEC", "carrier": "An {} meeting ended without a deal.", "correct_ipa": "oʊpɛk", "foil_ipa": "oʊpiisi", "accepted_ipa": ["oʊpɛk"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SWAT", "carrier": "A {} team surrounded the building.", "correct_ipa": "swɑt", "foil_ipa": "ɛsdʌbəljueɪti", "accepted_ipa": ["swɑt"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SWAT", "carrier": "He trained with {} officers for a year.", "correct_ipa": "swɑt", "foil_ipa": "ɛsdʌbəljueɪti", "accepted_ipa": ["swɑt"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NAFTA", "carrier": "Critics blamed {} for the closures.", "correct_ipa": "næftə", "foil_ipa": "ɛneɪɛftieɪ", "accepted_ipa": ["næftə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NAFTA", "carrier": "Under {} rules, tariffs fell.", "correct_ipa": "næftə", "foil_ipa": "ɛneɪɛftieɪ", "accepted_ipa": ["næftə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "ASEAN", "carrier": "Several {} leaders met in Jakarta.", "correct_ipa": "æsiæn", "foil_ipa": "eɪɛsieɪɛn", "accepted_ipa": ["æsiæn"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "ASEAN", "carrier": "An {} summit drew large crowds.", "correct_ipa": "æsiæn", "foil_ipa": "eɪɛsieɪɛn", "accepted_ipa": ["æsiæn"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "FEMA", "carrier": "A {} trailer arrived after the flood.", "correct_ipa": "fimə", "foil_ipa": "ɛfiɛmeɪ", "accepted_ipa": ["fimə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "FEMA", "carrier": "Two {} workers checked the houses.", "correct_ipa": "fimə", "foil_ipa": "ɛfiɛmeɪ", "accepted_ipa": ["fimə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "DARPA", "carrier": "A {} grant funded the robot.", "correct_ipa": "dɑɹpə", "foil_ipa": "dieɪɑɹpieɪ", "accepted_ipa": ["dɑɹpə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "DARPA", "carrier": "Two {} scientists visited the lab.", "correct_ipa": "dɑɹpə", "foil_ipa": "dieɪɑɹpieɪ", "accepted_ipa": ["dɑɹpə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "OSHA", "carrier": "An {} inspector closed the site.", "correct_ipa": "oʊʃə", "foil_ipa": "oʊɛseɪt͡ʃeɪ", "accepted_ipa": ["oʊʃə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "OSHA", "carrier": "New {} rules require hard hats.", "correct_ipa": "oʊʃə", "foil_ipa": "oʊɛseɪt͡ʃeɪ", "accepted_ipa": ["oʊʃə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "PETA", "carrier": "Several {} activists protested outside.", "correct_ipa": "pitə", "foil_ipa": "piitieɪ", "accepted_ipa": ["pitə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "PETA", "carrier": "A {} campaign targeted the circus.", "correct_ipa": "pitə", "foil_ipa": "piitieɪ", "accepted_ipa": ["pitə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SARS", "carrier": "A {} outbreak closed schools in Asia.", "correct_ipa": "sɑɹz", "foil_ipa": "ɛseɪɑɹɛs", "accepted_ipa": ["sɑɹz"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SARS", "carrier": "Several {} patients recovered quickly.", "correct_ipa": "sɑɹz", "foil_ipa": "ɛseɪɑɹɛs", "accepted_ipa": ["sɑɹz"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "MERS", "carrier": "A {} case was reported in May.", "correct_ipa": "mɜ˞z", "foil_ipa": "ɛmiɑɹɛs", "accepted_ipa": ["mɜ˞z"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "MERS", "carrier": "Two {} patients were moved to a clinic.", "correct_ipa": "mɜ˞z", "foil_ipa": "ɛmiɑɹɛs", "accepted_ipa": ["mɜ˞z"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "COVID", "carrier": "A {} test is required before travel.", "correct_ipa": "koʊvɪd", "foil_ipa": "sioʊviaɪdi", "accepted_ipa": ["koʊvɪd"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "COVID", "carrier": "Her {} symptoms lasted two weeks.", "correct_ipa": "koʊvɪd", "foil_ipa": "sioʊviaɪdi", "accepted_ipa": ["koʊvɪd"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "ISIS", "carrier": "Several {} fighters surrendered.", "correct_ipa": "aɪsɪs", "foil_ipa": "aɪɛsaɪɛs", "accepted_ipa": ["aɪsɪs"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "ISIS", "carrier": "A {} video spread online.", "correct_ipa": "aɪsɪs", "foil_ipa": "aɪɛsaɪɛs", "accepted_ipa": ["aɪsɪs"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "ASCII", "carrier": "Every {} character fits in one byte.", "correct_ipa": "æski", "foil_ipa": "eɪɛssiaɪaɪ", "accepted_ipa": ["æski"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "ASCII", "carrier": "He drew a cat in {} art.", "correct_ipa": "æski", "foil_ipa": "eɪɛssiaɪaɪ", "accepted_ipa": ["æski"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "COBOL", "carrier": "Old {} programs still run the bank.", "correct_ipa": "koʊbɑl", "foil_ipa": "sioʊbioʊɛl", "accepted_ipa": ["koʊbɑl"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "COBOL", "carrier": "She learned {} in the seventies.", "correct_ipa": "koʊbɑl", "foil_ipa": "sioʊbioʊɛl", "accepted_ipa": ["koʊbɑl"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "CERN", "carrier": "Two {} physicists won the prize.", "correct_ipa": "sɜ˞n", "foil_ipa": "siiɑɹɛn", "accepted_ipa": ["sɜ˞n"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "CERN", "carrier": "Her lab at {} is near Geneva.", "correct_ipa": "sɜ˞n", "foil_ipa": "siiɑɹɛn", "accepted_ipa": ["sɜ˞n"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NASDAQ", "carrier": "Shares on {} fell sharply.", "correct_ipa": "næzdæk", "foil_ipa": "ɛneɪɛsdieɪkju", "accepted_ipa": ["næzdæk"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NASDAQ", "carrier": "Her firm listed on {} in March.", "correct_ipa": "næzdæk", "foil_ipa": "ɛneɪɛsdieɪkju", "accepted_ipa": ["næzdæk"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NASCAR", "carrier": "Several {} drivers signed autographs.", "correct_ipa": "næskɑɹ", "foil_ipa": "ɛneɪɛssieɪɑɹ", "accepted_ipa": ["næskɑɹ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NASCAR", "carrier": "He watched {} races every Sunday.", "correct_ipa": "næskɑɹ", "foil_ipa": "ɛneɪɛssieɪɑɹ", "accepted_ipa": ["næskɑɹ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "DEFCON", "carrier": "Officials raised {} levels that night.", "correct_ipa": "dɛfkɑn", "foil_ipa": "diiɛfsioʊɛn", "accepted_ipa": ["dɛfkɑn"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "DEFCON", "carrier": "A {} alert put the base on edge.", "correct_ipa": "dɛfkɑn", "foil_ipa": "diiɛfsioʊɛn", "accepted_ipa": ["dɛfkɑn"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "POTUS", "carrier": "Several {} aides left in March.", "correct_ipa": "poʊtəs", "foil_ipa": "pioʊtijuɛs", "accepted_ipa": ["poʊtəs"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "POTUS", "carrier": "Reporters wrote {} in every headline.", "correct_ipa": "poʊtəs", "foil_ipa": "pioʊtijuɛs", "accepted_ipa": ["poʊtəs"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SCOTUS", "carrier": "A {} ruling changed the law.", "correct_ipa": "skoʊtəs", "foil_ipa": "ɛssioʊtijuɛs", "accepted_ipa": ["skoʊtəs"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SCOTUS", "carrier": "Several {} justices disagreed.", "correct_ipa": "skoʊtəs", "foil_ipa": "ɛssioʊtijuɛs", "accepted_ipa": ["skoʊtəs"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NORAD", "carrier": "Kids track Santa with {} every year.", "correct_ipa": "nɔɹæd", "foil_ipa": "ɛnoʊɑɹeɪdi", "accepted_ipa": ["nɔɹæd"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "NORAD", "carrier": "A {} radar spotted the balloon.", "correct_ipa": "nɔɹæd", "foil_ipa": "ɛnoʊɑɹeɪdi", "accepted_ipa": ["nɔɹæd"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "JPEG", "carrier": "Save the photo as a {} file.", "correct_ipa": "d͡ʒeɪpɛɡ", "foil_ipa": "d͡ʒeɪpiid͡ʒi", "accepted_ipa": ["d͡ʒeɪpɛɡ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "JPEG", "carrier": "Each {} image was compressed.", "correct_ipa": "d͡ʒeɪpɛɡ", "foil_ipa": "d͡ʒeɪpiid͡ʒi", "accepted_ipa": ["d͡ʒeɪpɛɡ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "IMAX", "carrier": "We saw the movie in {} last night.", "correct_ipa": "aɪmæks", "foil_ipa": "aɪɛmeɪɛks", "accepted_ipa": ["aɪmæks"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "IMAX", "carrier": "An {} screen fills the whole wall.", "correct_ipa": "aɪmæks", "foil_ipa": "aɪɛmeɪɛks", "accepted_ipa": ["aɪmæks"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "HIPAA", "carrier": "Strict {} rules protect patient records.", "correct_ipa": "hɪpə", "foil_ipa": "eɪt͡ʃaɪpieɪeɪ", "accepted_ipa": ["hɪpə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "HIPAA", "carrier": "A {} violation cost the clinic a fine.", "correct_ipa": "hɪpə", "foil_ipa": "eɪt͡ʃaɪpieɪeɪ", "accepted_ipa": ["hɪpə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "LASIK", "carrier": "Her {} surgery took twenty minutes.", "correct_ipa": "leɪsɪk", "foil_ipa": "ɛleɪɛsaɪkeɪ", "accepted_ipa": ["leɪsɪk"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "LASIK", "carrier": "He saved up for {} for years.", "correct_ipa": "leɪsɪk", "foil_ipa": "ɛleɪɛsaɪkeɪ", "accepted_ipa": ["leɪsɪk"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "UEFA", "carrier": "A {} official inspected the stadium.", "correct_ipa": "jueɪfə", "foil_ipa": "juiɛfeɪ", "accepted_ipa": ["jueɪfə"], "stress_nucleus": 1}
+{"quantum": "abbr.acronym_word", "target": "UEFA", "carrier": "Several {} clubs signed the deal.", "correct_ipa": "jueɪfə", "foil_ipa": "juiɛfeɪ", "accepted_ipa": ["jueɪfə"], "stress_nucleus": 1}
+{"quantum": "abbr.acronym_word", "target": "BAFTA", "carrier": "She won a {} for the role.", "correct_ipa": "bæftə", "foil_ipa": "bieɪɛftieɪ", "accepted_ipa": ["bæftə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "BAFTA", "carrier": "Two {} nominees attended the party.", "correct_ipa": "bæftə", "foil_ipa": "bieɪɛftieɪ", "accepted_ipa": ["bæftə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "FICA", "carrier": "Every paycheck shows {} taxes.", "correct_ipa": "faɪkə", "foil_ipa": "ɛfaɪsieɪ", "accepted_ipa": ["faɪkə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "FICA", "carrier": "Her {} withholding seemed too high.", "correct_ipa": "faɪkə", "foil_ipa": "ɛfaɪsieɪ", "accepted_ipa": ["faɪkə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "FOMO", "carrier": "Plenty of {} drove the ticket rush.", "correct_ipa": "foʊmoʊ", "foil_ipa": "ɛfoʊɛmoʊ", "accepted_ipa": ["foʊmoʊ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "FOMO", "carrier": "Her {} kept her at the party.", "correct_ipa": "foʊmoʊ", "foil_ipa": "ɛfoʊɛmoʊ", "accepted_ipa": ["foʊmoʊ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "MIDI", "carrier": "This {} keyboard plugs into the laptop.", "correct_ipa": "mɪdi", "foil_ipa": "ɛmaɪdiaɪ", "accepted_ipa": ["mɪdi"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "MIDI", "carrier": "He wrote the song with {} files.", "correct_ipa": "mɪdi", "foil_ipa": "ɛmaɪdiaɪ", "accepted_ipa": ["mɪdi"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SETI", "carrier": "A {} team scanned the sky.", "correct_ipa": "sɛti", "foil_ipa": "ɛsitiaɪ", "accepted_ipa": ["sɛti"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SETI", "carrier": "Several {} researchers heard nothing.", "correct_ipa": "sɛti", "foil_ipa": "ɛsitiaɪ", "accepted_ipa": ["sɛti"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "QWERTY", "carrier": "Most {} keyboards look the same.", "correct_ipa": "kwɜ˞ti", "foil_ipa": "kjudʌbəljuiɑɹtiwaɪ", "accepted_ipa": ["kwɜ˞ti"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "QWERTY", "carrier": "She learned to type on a {} layout.", "correct_ipa": "kwɜ˞ti", "foil_ipa": "kjudʌbəljuiɑɹtiwaɪ", "accepted_ipa": ["kwɜ˞ti"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SCUBA", "carrier": "Their {} instructor checked every tank.", "correct_ipa": "skubə", "foil_ipa": "ɛssijubieɪ", "accepted_ipa": ["skubə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "SCUBA", "carrier": "He took {} lessons in Mexico.", "correct_ipa": "skubə", "foil_ipa": "ɛssijubieɪ", "accepted_ipa": ["skubə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "CAPTCHA", "carrier": "Every {} asks me to find buses.", "correct_ipa": "kæpt͡ʃə", "foil_ipa": "sieɪpitisieɪt͡ʃeɪ", "accepted_ipa": ["kæpt͡ʃə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "CAPTCHA", "carrier": "This {} test is impossible.", "correct_ipa": "kæpt͡ʃə", "foil_ipa": "sieɪpitisieɪt͡ʃeɪ", "accepted_ipa": ["kæpt͡ʃə"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "LIDAR", "carrier": "A {} sensor sits on the roof.", "correct_ipa": "laɪdɑɹ", "foil_ipa": "ɛlaɪdieɪɑɹ", "accepted_ipa": ["laɪdɑɹ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "LIDAR", "carrier": "The car uses {} to see the road.", "correct_ipa": "laɪdɑɹ", "foil_ipa": "ɛlaɪdieɪɑɹ", "accepted_ipa": ["laɪdɑɹ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "CRISPR", "carrier": "A {} study fixed the mutation.", "correct_ipa": "kɹɪspə˞", "foil_ipa": "siɑɹaɪɛspiɑɹ", "accepted_ipa": ["kɹɪspə˞"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "CRISPR", "carrier": "She uses {} in her lab.", "correct_ipa": "kɹɪspə˞", "foil_ipa": "siɑɹaɪɛspiɑɹ", "accepted_ipa": ["kɹɪspə˞"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "CENTCOM", "carrier": "A {} spokesman confirmed the strike.", "correct_ipa": "sɛntkɑm", "foil_ipa": "siiɛntisioʊɛm", "accepted_ipa": ["sɛntkɑm"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "CENTCOM", "carrier": "Two {} officers briefed the press.", "correct_ipa": "sɛntkɑm", "foil_ipa": "siiɛntisioʊɛm", "accepted_ipa": ["sɛntkɑm"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "YOLO", "carrier": "Their {} attitude worried their parents.", "correct_ipa": "joʊloʊ", "foil_ipa": "waɪoʊɛloʊ", "accepted_ipa": ["joʊloʊ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "YOLO", "carrier": "He shouted {} and jumped in the lake.", "correct_ipa": "joʊloʊ", "foil_ipa": "waɪoʊɛloʊ", "accepted_ipa": ["joʊloʊ"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "BIOS", "carrier": "Open your {} settings at startup.", "correct_ipa": "baɪɑs", "foil_ipa": "biaɪoʊɛs", "accepted_ipa": ["baɪɑs"], "stress_nucleus": 0}
+{"quantum": "abbr.acronym_word", "target": "BIOS", "carrier": "An old {} chip failed.", "correct_ipa": "baɪɑs", "foil_ipa": "biaɪoʊɛs", "accepted_ipa": ["baɪɑs"], "stress_nucleus": 0}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Bring something warm, {} a scarf or a sweater.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Many birds, {} robins and sparrows, stay all winter.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Pick a short word, {} cat or dog.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Some fruits, {} lemons and limes, taste sour.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Use a soft brush, {} one made for babies.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Several cities, {} Denver and Boston, raised their fees.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Choose a quiet hobby, {} reading or knitting.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Big cats, {} lions and tigers, sleep most of the day.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Some metals, {} copper and silver, carry heat well.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Avoid sugary drinks, {} soda and sweet tea.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Plant hardy herbs, {} mint or thyme.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Some games, {} chess and checkers, need no luck.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Pack light snacks, {} nuts or dried fruit.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Several planets, {} Mars and Venus, are visible tonight.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Name a primary color, {} red or blue.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Some languages, {} Spanish and Italian, share many words.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "e.g.", "carrier": "Simple tools, {} hammers and pliers, were left behind.", "correct": "for example", "foil": "E G"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "The meeting is at the usual place, {} the library.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "She works the night shift, {} from ten until six.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "Use the metric system, {} meters and grams.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "He chose the cheaper option, {} the bus.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "We need a final answer soon, {} by Friday.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "They hired a new head coach, {} the third one this year.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "Bring your own lunch, {} nothing will be provided.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "The plant is a perennial, {} it returns every spring.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "Return the form by mail, {} not by email.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "We won by forfeit, {} the other side never showed up.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "Only adults may enter, {} people over eighteen.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "The fee is waived for members, {} anyone with a card.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "Cook it until it is done, {} golden on both sides.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "We moved to the coast, {} closer to her parents.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "Keep it brief, {} under a minute.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "He took the red eye, {} the overnight flight.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "i.e.", "carrier": "The shop sells only used books, {} nothing new.", "correct": "that is", "foil": "I E"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "We packed tents, stoves, lamps, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "The drawer was full of pens, clips, stamps, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "She grows beans, peas, squash, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "Bring towels, sunscreen, hats, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "The store sells nails, screws, bolts, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "He collects coins, cards, posters, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "They discussed taxes, roads, schools, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "The kit includes gloves, masks, bandages, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "Her desk was covered in notes, cups, wrappers, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "We need flour, eggs, butter, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "The garage held bikes, skis, rakes, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "The menu lists soups, salads, sandwiches, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "He repairs clocks, radios, toasters, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "The class covers grammar, spelling, reading, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "They sold chairs, tables, rugs, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "The museum shows maps, letters, photographs, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "etc.", "carrier": "Pack socks, shirts, sweaters, {}", "correct": "et cetera", "foil": "E T C"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "Tonight's final is Lakers {} Celtics.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The famous case was Brown {} Board of Education.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The office debate is coffee {} tea.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The old poster said Godzilla {} Kong.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The headline read city {} county.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "It was a classic battle of cats {} dogs.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The match is Spain {} Brazil on Sunday.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The case on the docket is Smith {} Jones.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "Our seminar compared renting {} buying.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The old rivalry is Yankees {} Red Sox.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The chart compares cost {} benefit.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The video tested speed {} accuracy.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The question is quality {} quantity.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "In the end it came down to man {} machine.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The opener is Chicago {} Detroit.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "Her essay weighed nature {} nurture.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "vs.", "carrier": "The vote split urban {} rural.", "correct": "versus", "foil": "V S"}
+{"quantum": "abbr.latin", "target": "No. 3", "carrier": "The winning horse was {}.", "correct": "number three", "foil": "no three"}
+{"quantum": "abbr.latin", "target": "No. 4", "carrier": "Fire Station {} is just down the road.", "correct": "number four", "foil": "no four"}
+{"quantum": "abbr.latin", "target": "No. 5", "carrier": "Engine {} pulled into the yard at noon.", "correct": "number five", "foil": "no five"}
+{"quantum": "abbr.latin", "target": "No. 6", "carrier": "She signed the lease for Lot {}.", "correct": "number six", "foil": "no six"}
+{"quantum": "abbr.latin", "target": "No. 8", "carrier": "The judge called Case {} after lunch.", "correct": "number eight", "foil": "no eight"}
+{"quantum": "abbr.latin", "target": "No. 9", "carrier": "The orchestra played Symphony {} after the break.", "correct": "number nine", "foil": "no nine"}
+{"quantum": "abbr.latin", "target": "No. 11", "carrier": "The ballot listed Proposition {} near the bottom.", "correct": "number eleven", "foil": "no eleven"}
+{"quantum": "abbr.latin", "target": "No. 12", "carrier": "Mine {} closed many years ago.", "correct": "number twelve", "foil": "no twelve"}
+{"quantum": "abbr.latin", "target": "No. 14", "carrier": "Gate {} was closed for repairs.", "correct": "number fourteen", "foil": "no fourteen"}
+{"quantum": "abbr.latin", "target": "No. 15", "carrier": "The prize went to entry {}.", "correct": "number fifteen", "foil": "no fifteen"}
+{"quantum": "abbr.latin", "target": "No. 17", "carrier": "He wore jersey {} all season.", "correct": "number seventeen", "foil": "no seventeen"}
+{"quantum": "abbr.latin", "target": "No. 19", "carrier": "The quartet played String Quartet {} last.", "correct": "number nineteen", "foil": "no nineteen"}
+{"quantum": "abbr.latin", "target": "No. 21", "carrier": "Platform {} is at the far end of the station.", "correct": "number twenty one", "foil": "no twenty one"}
+{"quantum": "abbr.latin", "target": "No. 23", "carrier": "Item {} on the agenda is the budget.", "correct": "number twenty three", "foil": "no twenty three"}
+{"quantum": "abbr.latin", "target": "No. 27", "carrier": "District {} elected a new council member.", "correct": "number twenty seven", "foil": "no twenty seven"}
+{"quantum": "abbr.latin", "target": "No. 31", "carrier": "Her favorite piece is Nocturne {} in the set.", "correct": "number thirty one", "foil": "no thirty one"}
+{"quantum": "abbr.latin", "target": "No. 42", "carrier": "Pier {} was rebuilt after the storm.", "correct": "number forty two", "foil": "no forty two"}
+{"quantum": "abbr.honorific", "target": "Dr. Smith", "carrier": "We waited an hour to speak with {}.", "correct": "Doctor Smith", "foil": "D R Smith"}
+{"quantum": "abbr.honorific", "target": "Dr. Jones", "carrier": "The letter was signed by {}.", "correct": "Doctor Jones", "foil": "D R Jones"}
+{"quantum": "abbr.honorific", "target": "Dr. Brown", "carrier": "I have an appointment with {} on Tuesday.", "correct": "Doctor Brown", "foil": "D R Brown"}
+{"quantum": "abbr.honorific", "target": "Dr. Miller", "carrier": "Nobody had heard from {} since spring.", "correct": "Doctor Miller", "foil": "D R Miller"}
+{"quantum": "abbr.honorific", "target": "Dr. Davis", "carrier": "Please give this note to {}.", "correct": "Doctor Davis", "foil": "D R Davis"}
+{"quantum": "abbr.honorific", "target": "Dr. Wilson", "carrier": "The reporters followed {} down the hall.", "correct": "Doctor Wilson", "foil": "D R Wilson"}
+{"quantum": "abbr.honorific", "target": "Dr. Taylor", "carrier": "{} smiled and shook my hand.", "correct": "Doctor Taylor", "foil": "D R Taylor"}
+{"quantum": "abbr.honorific", "target": "Mr. Anderson", "carrier": "{} arrived late to the meeting.", "correct": "Mister Anderson", "foil": "M R Anderson"}
+{"quantum": "abbr.honorific", "target": "Mr. Thomas", "carrier": "Everyone stood up when {} walked in.", "correct": "Mister Thomas", "foil": "M R Thomas"}
+{"quantum": "abbr.honorific", "target": "Mr. Moore", "carrier": "The award went to {} this year.", "correct": "Mister Moore", "foil": "M R Moore"}
+{"quantum": "abbr.honorific", "target": "Mr. Clark", "carrier": "The class was taught by {} last fall.", "correct": "Mister Clark", "foil": "M R Clark"}
+{"quantum": "abbr.honorific", "target": "Mr. Lewis", "carrier": "{} answered every question calmly.", "correct": "Mister Lewis", "foil": "M R Lewis"}
+{"quantum": "abbr.honorific", "target": "Mr. Walker", "carrier": "Our neighbor knows {} quite well.", "correct": "Mister Walker", "foil": "M R Walker"}
+{"quantum": "abbr.honorific", "target": "Mr. Allen", "carrier": "We waited an hour to speak with {}.", "correct": "Mister Allen", "foil": "M R Allen"}
+{"quantum": "abbr.honorific", "target": "Mrs. Wright", "carrier": "The letter was signed by {}.", "correct": "Missus Wright", "foil": "M R S Wright"}
+{"quantum": "abbr.honorific", "target": "Mrs. Baker", "carrier": "I have an appointment with {} on Tuesday.", "correct": "Missus Baker", "foil": "M R S Baker"}
+{"quantum": "abbr.honorific", "target": "Mrs. Adams", "carrier": "Nobody had heard from {} since spring.", "correct": "Missus Adams", "foil": "M R S Adams"}
+{"quantum": "abbr.honorific", "target": "Mrs. Nelson", "carrier": "Please give this note to {}.", "correct": "Missus Nelson", "foil": "M R S Nelson"}
+{"quantum": "abbr.honorific", "target": "Mrs. Carter", "carrier": "The reporters followed {} down the hall.", "correct": "Missus Carter", "foil": "M R S Carter"}
+{"quantum": "abbr.honorific", "target": "Mrs. Turner", "carrier": "{} smiled and shook my hand.", "correct": "Missus Turner", "foil": "M R S Turner"}
+{"quantum": "abbr.honorific", "target": "Mrs. Parker", "carrier": "{} arrived late to the meeting.", "correct": "Missus Parker", "foil": "M R S Parker"}
+{"quantum": "abbr.honorific", "target": "Prof. Collins", "carrier": "Everyone stood up when {} walked in.", "correct": "Professor Collins", "foil": "Prof Collins"}
+{"quantum": "abbr.honorific", "target": "Prof. Edwards", "carrier": "The award went to {} this year.", "correct": "Professor Edwards", "foil": "Prof Edwards"}
+{"quantum": "abbr.honorific", "target": "Prof. Stewart", "carrier": "The class was taught by {} last fall.", "correct": "Professor Stewart", "foil": "Prof Stewart"}
+{"quantum": "abbr.honorific", "target": "Prof. Morris", "carrier": "{} answered every question calmly.", "correct": "Professor Morris", "foil": "Prof Morris"}
+{"quantum": "abbr.honorific", "target": "Prof. Murphy", "carrier": "Our neighbor knows {} quite well.", "correct": "Professor Murphy", "foil": "Prof Murphy"}
+{"quantum": "abbr.honorific", "target": "Prof. Rogers", "carrier": "We waited an hour to speak with {}.", "correct": "Professor Rogers", "foil": "Prof Rogers"}
+{"quantum": "abbr.honorific", "target": "Prof. Morgan", "carrier": "The letter was signed by {}.", "correct": "Professor Morgan", "foil": "Prof Morgan"}
+{"quantum": "abbr.honorific", "target": "Sgt. Cooper", "carrier": "I have an appointment with {} on Tuesday.", "correct": "Sergeant Cooper", "foil": "S G T Cooper"}
+{"quantum": "abbr.honorific", "target": "Sgt. Peterson", "carrier": "Nobody had heard from {} since spring.", "correct": "Sergeant Peterson", "foil": "S G T Peterson"}
+{"quantum": "abbr.honorific", "target": "Sgt. Bailey", "carrier": "Please give this note to {}.", "correct": "Sergeant Bailey", "foil": "S G T Bailey"}
+{"quantum": "abbr.honorific", "target": "Sgt. Kelly", "carrier": "The reporters followed {} down the hall.", "correct": "Sergeant Kelly", "foil": "S G T Kelly"}
+{"quantum": "abbr.honorific", "target": "Sgt. Howard", "carrier": "{} smiled and shook my hand.", "correct": "Sergeant Howard", "foil": "S G T Howard"}
+{"quantum": "abbr.honorific", "target": "Sgt. Watson", "carrier": "{} arrived late to the meeting.", "correct": "Sergeant Watson", "foil": "S G T Watson"}
+{"quantum": "abbr.honorific", "target": "Sgt. Bennett", "carrier": "Everyone stood up when {} walked in.", "correct": "Sergeant Bennett", "foil": "S G T Bennett"}
+{"quantum": "abbr.honorific", "target": "Lt. Hughes", "carrier": "The award went to {} this year.", "correct": "Lieutenant Hughes", "foil": "L T Hughes"}
+{"quantum": "abbr.honorific", "target": "Lt. Sanders", "carrier": "The class was taught by {} last fall.", "correct": "Lieutenant Sanders", "foil": "L T Sanders"}
+{"quantum": "abbr.honorific", "target": "Lt. Ross", "carrier": "{} answered every question calmly.", "correct": "Lieutenant Ross", "foil": "L T Ross"}
+{"quantum": "abbr.honorific", "target": "Lt. Foster", "carrier": "Our neighbor knows {} quite well.", "correct": "Lieutenant Foster", "foil": "L T Foster"}
+{"quantum": "abbr.honorific", "target": "Lt. Hayes", "carrier": "We waited an hour to speak with {}.", "correct": "Lieutenant Hayes", "foil": "L T Hayes"}
+{"quantum": "abbr.honorific", "target": "Lt. Russell", "carrier": "The letter was signed by {}.", "correct": "Lieutenant Russell", "foil": "L T Russell"}
+{"quantum": "abbr.honorific", "target": "Lt. Griffin", "carrier": "I have an appointment with {} on Tuesday.", "correct": "Lieutenant Griffin", "foil": "L T Griffin"}
+{"quantum": "abbr.honorific", "target": "Gen. Palmer", "carrier": "Nobody had heard from {} since spring.", "correct": "General Palmer", "foil": "G E N Palmer"}
+{"quantum": "abbr.honorific", "target": "Gen. Fisher", "carrier": "Please give this note to {}.", "correct": "General Fisher", "foil": "G E N Fisher"}
+{"quantum": "abbr.honorific", "target": "Gen. Harper", "carrier": "The reporters followed {} down the hall.", "correct": "General Harper", "foil": "G E N Harper"}
+{"quantum": "abbr.honorific", "target": "Gen. Mason", "carrier": "{} smiled and shook my hand.", "correct": "General Mason", "foil": "G E N Mason"}
+{"quantum": "abbr.honorific", "target": "Gen. Warren", "carrier": "{} arrived late to the meeting.", "correct": "General Warren", "foil": "G E N Warren"}
+{"quantum": "abbr.honorific", "target": "Gen. Dixon", "carrier": "Everyone stood up when {} walked in.", "correct": "General Dixon", "foil": "G E N Dixon"}
+{"quantum": "abbr.honorific", "target": "Gen. Hunt", "carrier": "The award went to {} this year.", "correct": "General Hunt", "foil": "G E N Hunt"}
+{"quantum": "abbr.honorific", "target": "Rev. Holmes", "carrier": "The class was taught by {} last fall.", "correct": "Reverend Holmes", "foil": "Rev Holmes"}
+{"quantum": "abbr.honorific", "target": "Rev. Porter", "carrier": "{} answered every question calmly.", "correct": "Reverend Porter", "foil": "Rev Porter"}
+{"quantum": "abbr.honorific", "target": "Rev. Gibson", "carrier": "Our neighbor knows {} quite well.", "correct": "Reverend Gibson", "foil": "Rev Gibson"}
+{"quantum": "abbr.honorific", "target": "Rev. Smith", "carrier": "We waited an hour to speak with {}.", "correct": "Reverend Smith", "foil": "Rev Smith"}
+{"quantum": "abbr.honorific", "target": "Rev. Jones", "carrier": "The letter was signed by {}.", "correct": "Reverend Jones", "foil": "Rev Jones"}
+{"quantum": "abbr.honorific", "target": "Rev. Brown", "carrier": "I have an appointment with {} on Tuesday.", "correct": "Reverend Brown", "foil": "Rev Brown"}
+{"quantum": "abbr.honorific", "target": "Rev. Miller", "carrier": "Nobody had heard from {} since spring.", "correct": "Reverend Miller", "foil": "Rev Miller"}
+{"quantum": "abbr.honorific", "target": "Gov. Davis", "carrier": "Please give this note to {}.", "correct": "Governor Davis", "foil": "G O V Davis"}
+{"quantum": "abbr.honorific", "target": "Gov. Wilson", "carrier": "The reporters followed {} down the hall.", "correct": "Governor Wilson", "foil": "G O V Wilson"}
+{"quantum": "abbr.honorific", "target": "Gov. Taylor", "carrier": "{} smiled and shook my hand.", "correct": "Governor Taylor", "foil": "G O V Taylor"}
+{"quantum": "abbr.honorific", "target": "Gov. Anderson", "carrier": "{} arrived late to the meeting.", "correct": "Governor Anderson", "foil": "G O V Anderson"}
+{"quantum": "abbr.honorific", "target": "Gov. Thomas", "carrier": "Everyone stood up when {} walked in.", "correct": "Governor Thomas", "foil": "G O V Thomas"}
+{"quantum": "abbr.honorific", "target": "Gov. Moore", "carrier": "The award went to {} this year.", "correct": "Governor Moore", "foil": "G O V Moore"}
+{"quantum": "abbr.honorific", "target": "Gov. Clark", "carrier": "The class was taught by {} last fall.", "correct": "Governor Clark", "foil": "G O V Clark"}
+{"quantum": "abbr.honorific", "target": "Col. Lewis", "carrier": "{} answered every question calmly.", "correct": "Colonel Lewis", "foil": "C O L Lewis"}
+{"quantum": "abbr.honorific", "target": "Col. Walker", "carrier": "Our neighbor knows {} quite well.", "correct": "Colonel Walker", "foil": "C O L Walker"}
+{"quantum": "abbr.honorific", "target": "Col. Allen", "carrier": "We waited an hour to speak with {}.", "correct": "Colonel Allen", "foil": "C O L Allen"}
+{"quantum": "abbr.honorific", "target": "Col. Wright", "carrier": "The letter was signed by {}.", "correct": "Colonel Wright", "foil": "C O L Wright"}
+{"quantum": "abbr.honorific", "target": "Col. Baker", "carrier": "I have an appointment with {} on Tuesday.", "correct": "Colonel Baker", "foil": "C O L Baker"}
+{"quantum": "abbr.honorific", "target": "Col. Adams", "carrier": "Nobody had heard from {} since spring.", "correct": "Colonel Adams", "foil": "C O L Adams"}
+{"quantum": "abbr.honorific", "target": "Col. Nelson", "carrier": "Please give this note to {}.", "correct": "Colonel Nelson", "foil": "C O L Nelson"}
+{"quantum": "abbr.honorific", "target": "Fr. Carter", "carrier": "The reporters followed {} down the hall.", "correct": "Father Carter", "foil": "F R Carter"}
+{"quantum": "abbr.honorific", "target": "Fr. Turner", "carrier": "{} smiled and shook my hand.", "correct": "Father Turner", "foil": "F R Turner"}
+{"quantum": "abbr.honorific", "target": "Fr. Parker", "carrier": "{} arrived late to the meeting.", "correct": "Father Parker", "foil": "F R Parker"}
+{"quantum": "abbr.honorific", "target": "Fr. Collins", "carrier": "Everyone stood up when {} walked in.", "correct": "Father Collins", "foil": "F R Collins"}
+{"quantum": "abbr.honorific", "target": "Fr. Edwards", "carrier": "The award went to {} this year.", "correct": "Father Edwards", "foil": "F R Edwards"}
+{"quantum": "abbr.honorific", "target": "Fr. Stewart", "carrier": "The class was taught by {} last fall.", "correct": "Father Stewart", "foil": "F R Stewart"}
+{"quantum": "abbr.honorific", "target": "Fr. Morris", "carrier": "{} answered every question calmly.", "correct": "Father Morris", "foil": "F R Morris"}
+{"quantum": "abbr.honorific", "target": "Sen. Murphy", "carrier": "Our neighbor knows {} quite well.", "correct": "Senator Murphy", "foil": "S E N Murphy"}
+{"quantum": "abbr.honorific", "target": "Sen. Rogers", "carrier": "We waited an hour to speak with {}.", "correct": "Senator Rogers", "foil": "S E N Rogers"}
+{"quantum": "abbr.honorific", "target": "Sen. Morgan", "carrier": "The letter was signed by {}.", "correct": "Senator Morgan", "foil": "S E N Morgan"}
+{"quantum": "abbr.honorific", "target": "Sen. Cooper", "carrier": "I have an appointment with {} on Tuesday.", "correct": "Senator Cooper", "foil": "S E N Cooper"}
+{"quantum": "abbr.honorific", "target": "Sen. Peterson", "carrier": "Nobody had heard from {} since spring.", "correct": "Senator Peterson", "foil": "S E N Peterson"}
+{"quantum": "abbr.honorific", "target": "Sen. Bailey", "carrier": "Please give this note to {}.", "correct": "Senator Bailey", "foil": "S E N Bailey"}
+{"quantum": "abbr.honorific", "target": "Sen. Kelly", "carrier": "The reporters followed {} down the hall.", "correct": "Senator Kelly", "foil": "S E N Kelly"}
+{"quantum": "abbr.honorific", "target": "Rep. Howard", "carrier": "{} smiled and shook my hand.", "correct": "Representative Howard", "foil": "R E P Howard"}
+{"quantum": "abbr.honorific", "target": "Rep. Watson", "carrier": "{} arrived late to the meeting.", "correct": "Representative Watson", "foil": "R E P Watson"}
+{"quantum": "abbr.honorific", "target": "Rep. Bennett", "carrier": "Everyone stood up when {} walked in.", "correct": "Representative Bennett", "foil": "R E P Bennett"}
+{"quantum": "abbr.honorific", "target": "Rep. Hughes", "carrier": "The award went to {} this year.", "correct": "Representative Hughes", "foil": "R E P Hughes"}
+{"quantum": "abbr.honorific", "target": "Rep. Sanders", "carrier": "The class was taught by {} last fall.", "correct": "Representative Sanders", "foil": "R E P Sanders"}
+{"quantum": "abbr.honorific", "target": "Rep. Ross", "carrier": "{} answered every question calmly.", "correct": "Representative Ross", "foil": "R E P Ross"}
+{"quantum": "abbr.honorific", "target": "Rep. Foster", "carrier": "Our neighbor knows {} quite well.", "correct": "Representative Foster", "foil": "R E P Foster"}
+{"quantum": "abbr.st_context", "target": "St. Louis", "carrier": "She grew up near {} and still visits often.", "correct": "Saint Louis", "foil": "Street Louis"}
+{"quantum": "abbr.st_context", "target": "St. Paul", "carrier": "Our flight to {} was delayed by fog.", "correct": "Saint Paul", "foil": "Street Paul"}
+{"quantum": "abbr.st_context", "target": "St. Petersburg", "carrier": "They spent a week in {} last summer.", "correct": "Saint Petersburg", "foil": "Street Petersburg"}
+{"quantum": "abbr.st_context", "target": "St. Augustine", "carrier": "The conference moves to {} next year.", "correct": "Saint Augustine", "foil": "Street Augustine"}
+{"quantum": "abbr.st_context", "target": "St. Lucia", "carrier": "She grew up near {} and still visits often.", "correct": "Saint Lucia", "foil": "Street Lucia"}
+{"quantum": "abbr.st_context", "target": "St. Kitts", "carrier": "Our flight to {} was delayed by fog.", "correct": "Saint Kitts", "foil": "Street Kitts"}
+{"quantum": "abbr.st_context", "target": "St. Helena", "carrier": "They spent a week in {} last summer.", "correct": "Saint Helena", "foil": "Street Helena"}
+{"quantum": "abbr.st_context", "target": "St. Andrews", "carrier": "The conference moves to {} next year.", "correct": "Saint Andrews", "foil": "Street Andrews"}
+{"quantum": "abbr.st_context", "target": "St. Moritz", "carrier": "She grew up near {} and still visits often.", "correct": "Saint Moritz", "foil": "Street Moritz"}
+{"quantum": "abbr.st_context", "target": "St. Tropez", "carrier": "Our flight to {} was delayed by fog.", "correct": "Saint Tropez", "foil": "Street Tropez"}
+{"quantum": "abbr.st_context", "target": "St. Albans", "carrier": "They spent a week in {} last summer.", "correct": "Saint Albans", "foil": "Street Albans"}
+{"quantum": "abbr.st_context", "target": "St. Ives", "carrier": "The conference moves to {} next year.", "correct": "Saint Ives", "foil": "Street Ives"}
+{"quantum": "abbr.st_context", "target": "St. Cloud", "carrier": "She grew up near {} and still visits often.", "correct": "Saint Cloud", "foil": "Street Cloud"}
+{"quantum": "abbr.st_context", "target": "St. Charles", "carrier": "Our flight to {} was delayed by fog.", "correct": "Saint Charles", "foil": "Street Charles"}
+{"quantum": "abbr.st_context", "target": "St. Joseph", "carrier": "They spent a week in {} last summer.", "correct": "Saint Joseph", "foil": "Street Joseph"}
+{"quantum": "abbr.st_context", "target": "St. Thomas", "carrier": "The conference moves to {} next year.", "correct": "Saint Thomas", "foil": "Street Thomas"}
+{"quantum": "abbr.st_context", "target": "St. Martin", "carrier": "She grew up near {} and still visits often.", "correct": "Saint Martin", "foil": "Street Martin"}
+{"quantum": "abbr.st_context", "target": "St. Lawrence", "carrier": "Our flight to {} was delayed by fog.", "correct": "Saint Lawrence", "foil": "Street Lawrence"}
+{"quantum": "abbr.st_context", "target": "St. Gallen", "carrier": "They spent a week in {} last summer.", "correct": "Saint Gallen", "foil": "Street Gallen"}
+{"quantum": "abbr.st_context", "target": "St. Malo", "carrier": "The conference moves to {} next year.", "correct": "Saint Malo", "foil": "Street Malo"}
+{"quantum": "abbr.st_context", "target": "St. Austell", "carrier": "She grew up near {} and still visits often.", "correct": "Saint Austell", "foil": "Street Austell"}
+{"quantum": "abbr.st_context", "target": "St. Davids", "carrier": "Our flight to {} was delayed by fog.", "correct": "Saint Davids", "foil": "Street Davids"}
+{"quantum": "abbr.st_context", "target": "St. Simons", "carrier": "They spent a week in {} last summer.", "correct": "Saint Simons", "foil": "Street Simons"}
+{"quantum": "abbr.st_context", "target": "St. Patrick", "carrier": "The chapel has a small statue of {}.", "correct": "Saint Patrick", "foil": "Street Patrick"}
+{"quantum": "abbr.st_context", "target": "St. Francis", "carrier": "The old painting shows {} holding a lamp.", "correct": "Saint Francis", "foil": "Street Francis"}
+{"quantum": "abbr.st_context", "target": "St. Anthony", "carrier": "The village church was named after {}.", "correct": "Saint Anthony", "foil": "Street Anthony"}
+{"quantum": "abbr.st_context", "target": "St. Valentine", "carrier": "Her grandmother kept a medal of {}.", "correct": "Saint Valentine", "foil": "Street Valentine"}
+{"quantum": "abbr.st_context", "target": "St. Nicholas", "carrier": "The chapel has a small statue of {}.", "correct": "Saint Nicholas", "foil": "Street Nicholas"}
+{"quantum": "abbr.st_context", "target": "St. Jude", "carrier": "The old painting shows {} holding a lamp.", "correct": "Saint Jude", "foil": "Street Jude"}
+{"quantum": "abbr.st_context", "target": "St. Christopher", "carrier": "The village church was named after {}.", "correct": "Saint Christopher", "foil": "Street Christopher"}
+{"quantum": "abbr.st_context", "target": "St. Bernard", "carrier": "Her grandmother kept a medal of {}.", "correct": "Saint Bernard", "foil": "Street Bernard"}
+{"quantum": "abbr.st_context", "target": "St. Peter", "carrier": "The chapel has a small statue of {}.", "correct": "Saint Peter", "foil": "Street Peter"}
+{"quantum": "abbr.st_context", "target": "St. Michael", "carrier": "The old painting shows {} holding a lamp.", "correct": "Saint Michael", "foil": "Street Michael"}
+{"quantum": "abbr.st_context", "target": "St. Mark", "carrier": "The village church was named after {}.", "correct": "Saint Mark", "foil": "Street Mark"}
+{"quantum": "abbr.st_context", "target": "St. Luke", "carrier": "Her grandmother kept a medal of {}.", "correct": "Saint Luke", "foil": "Street Luke"}
+{"quantum": "abbr.st_context", "target": "St. Matthew", "carrier": "The chapel has a small statue of {}.", "correct": "Saint Matthew", "foil": "Street Matthew"}
+{"quantum": "abbr.st_context", "target": "St. Catherine", "carrier": "The old painting shows {} holding a lamp.", "correct": "Saint Catherine", "foil": "Street Catherine"}
+{"quantum": "abbr.st_context", "target": "St. Barbara", "carrier": "The village church was named after {}.", "correct": "Saint Barbara", "foil": "Street Barbara"}
+{"quantum": "abbr.st_context", "target": "St. Teresa", "carrier": "Her grandmother kept a medal of {}.", "correct": "Saint Teresa", "foil": "Street Teresa"}
+{"quantum": "abbr.st_context", "target": "St. Benedict", "carrier": "The chapel has a small statue of {}.", "correct": "Saint Benedict", "foil": "Street Benedict"}
+{"quantum": "abbr.st_context", "target": "St. Vincent", "carrier": "The old painting shows {} holding a lamp.", "correct": "Saint Vincent", "foil": "Street Vincent"}
+{"quantum": "abbr.st_context", "target": "St. Stephen", "carrier": "The village church was named after {}.", "correct": "Saint Stephen", "foil": "Street Stephen"}
+{"quantum": "abbr.st_context", "target": "St. Andrew", "carrier": "Her grandmother kept a medal of {}.", "correct": "Saint Andrew", "foil": "Street Andrew"}
+{"quantum": "abbr.st_context", "target": "St. David", "carrier": "The chapel has a small statue of {}.", "correct": "Saint David", "foil": "Street David"}
+{"quantum": "abbr.st_context", "target": "St. Agnes", "carrier": "The old painting shows {} holding a lamp.", "correct": "Saint Agnes", "foil": "Street Agnes"}
+{"quantum": "abbr.st_context", "target": "St. Joan", "carrier": "The village church was named after {}.", "correct": "Saint Joan", "foil": "Street Joan"}
+{"quantum": "abbr.st_context", "target": "Main St.", "carrier": "The bakery on {} closes at noon.", "correct": "Main Street", "foil": "Main Saint"}
+{"quantum": "abbr.st_context", "target": "Elm St.", "carrier": "Their office moved to {} last year.", "correct": "Elm Street", "foil": "Elm Saint"}
+{"quantum": "abbr.st_context", "target": "Oak St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Oak Street", "foil": "Oak Saint"}
+{"quantum": "abbr.st_context", "target": "Pine St.", "carrier": "We rented a small flat on {}.", "correct": "Pine Street", "foil": "Pine Saint"}
+{"quantum": "abbr.st_context", "target": "Maple St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Maple Street", "foil": "Maple Saint"}
+{"quantum": "abbr.st_context", "target": "Cedar St.", "carrier": "The bakery on {} closes at noon.", "correct": "Cedar Street", "foil": "Cedar Saint"}
+{"quantum": "abbr.st_context", "target": "Market St.", "carrier": "Their office moved to {} last year.", "correct": "Market Street", "foil": "Market Saint"}
+{"quantum": "abbr.st_context", "target": "Church St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Church Street", "foil": "Church Saint"}
+{"quantum": "abbr.st_context", "target": "Water St.", "carrier": "We rented a small flat on {}.", "correct": "Water Street", "foil": "Water Saint"}
+{"quantum": "abbr.st_context", "target": "Bridge St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Bridge Street", "foil": "Bridge Saint"}
+{"quantum": "abbr.st_context", "target": "Mill St.", "carrier": "The bakery on {} closes at noon.", "correct": "Mill Street", "foil": "Mill Saint"}
+{"quantum": "abbr.st_context", "target": "Spring St.", "carrier": "Their office moved to {} last year.", "correct": "Spring Street", "foil": "Spring Saint"}
+{"quantum": "abbr.st_context", "target": "Union St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Union Street", "foil": "Union Saint"}
+{"quantum": "abbr.st_context", "target": "Lincoln St.", "carrier": "We rented a small flat on {}.", "correct": "Lincoln Street", "foil": "Lincoln Saint"}
+{"quantum": "abbr.st_context", "target": "Washington St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Washington Street", "foil": "Washington Saint"}
+{"quantum": "abbr.st_context", "target": "Franklin St.", "carrier": "The bakery on {} closes at noon.", "correct": "Franklin Street", "foil": "Franklin Saint"}
+{"quantum": "abbr.st_context", "target": "Jefferson St.", "carrier": "Their office moved to {} last year.", "correct": "Jefferson Street", "foil": "Jefferson Saint"}
+{"quantum": "abbr.st_context", "target": "Madison St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Madison Street", "foil": "Madison Saint"}
+{"quantum": "abbr.st_context", "target": "Jackson St.", "carrier": "We rented a small flat on {}.", "correct": "Jackson Street", "foil": "Jackson Saint"}
+{"quantum": "abbr.st_context", "target": "Hudson St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Hudson Street", "foil": "Hudson Saint"}
+{"quantum": "abbr.st_context", "target": "Canal St.", "carrier": "The bakery on {} closes at noon.", "correct": "Canal Street", "foil": "Canal Saint"}
+{"quantum": "abbr.st_context", "target": "Spruce St.", "carrier": "Their office moved to {} last year.", "correct": "Spruce Street", "foil": "Spruce Saint"}
+{"quantum": "abbr.st_context", "target": "Walnut St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Walnut Street", "foil": "Walnut Saint"}
+{"quantum": "abbr.st_context", "target": "Chestnut St.", "carrier": "We rented a small flat on {}.", "correct": "Chestnut Street", "foil": "Chestnut Saint"}
+{"quantum": "abbr.st_context", "target": "Locust St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Locust Street", "foil": "Locust Saint"}
+{"quantum": "abbr.st_context", "target": "Front St.", "carrier": "The bakery on {} closes at noon.", "correct": "Front Street", "foil": "Front Saint"}
+{"quantum": "abbr.st_context", "target": "Grove St.", "carrier": "Their office moved to {} last year.", "correct": "Grove Street", "foil": "Grove Saint"}
+{"quantum": "abbr.st_context", "target": "Prospect St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Prospect Street", "foil": "Prospect Saint"}
+{"quantum": "abbr.st_context", "target": "Center St.", "carrier": "We rented a small flat on {}.", "correct": "Center Street", "foil": "Center Saint"}
+{"quantum": "abbr.st_context", "target": "Court St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Court Street", "foil": "Court Saint"}
+{"quantum": "abbr.st_context", "target": "Pearl St.", "carrier": "The bakery on {} closes at noon.", "correct": "Pearl Street", "foil": "Pearl Saint"}
+{"quantum": "abbr.st_context", "target": "Wall St.", "carrier": "Their office moved to {} last year.", "correct": "Wall Street", "foil": "Wall Saint"}
+{"quantum": "abbr.st_context", "target": "Fulton St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Fulton Street", "foil": "Fulton Saint"}
+{"quantum": "abbr.st_context", "target": "Broad St.", "carrier": "We rented a small flat on {}.", "correct": "Broad Street", "foil": "Broad Saint"}
+{"quantum": "abbr.st_context", "target": "Liberty St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Liberty Street", "foil": "Liberty Saint"}
+{"quantum": "abbr.st_context", "target": "School St.", "carrier": "The bakery on {} closes at noon.", "correct": "School Street", "foil": "School Saint"}
+{"quantum": "abbr.st_context", "target": "Railroad St.", "carrier": "Their office moved to {} last year.", "correct": "Railroad Street", "foil": "Railroad Saint"}
+{"quantum": "abbr.st_context", "target": "Cherry St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Cherry Street", "foil": "Cherry Saint"}
+{"quantum": "abbr.st_context", "target": "Willow St.", "carrier": "We rented a small flat on {}.", "correct": "Willow Street", "foil": "Willow Saint"}
+{"quantum": "abbr.st_context", "target": "Birch St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Birch Street", "foil": "Birch Saint"}
+{"quantum": "abbr.st_context", "target": "Pleasant St.", "carrier": "The bakery on {} closes at noon.", "correct": "Pleasant Street", "foil": "Pleasant Saint"}
+{"quantum": "abbr.st_context", "target": "Highland St.", "carrier": "Their office moved to {} last year.", "correct": "Highland Street", "foil": "Highland Saint"}
+{"quantum": "abbr.st_context", "target": "Vine St.", "carrier": "Turn left onto {} after the gas station.", "correct": "Vine Street", "foil": "Vine Saint"}
+{"quantum": "abbr.st_context", "target": "Poplar St.", "carrier": "We rented a small flat on {}.", "correct": "Poplar Street", "foil": "Poplar Saint"}
+{"quantum": "abbr.st_context", "target": "Laurel St.", "carrier": "The parade will go down {} on Sunday.", "correct": "Laurel Street", "foil": "Laurel Saint"}
+{"quantum": "abbr.st_context", "target": "Holly St.", "carrier": "The bakery on {} closes at noon.", "correct": "Holly Street", "foil": "Holly Saint"}
+{"quantum": "abbr.regnal", "target": "Henry I", "carrier": "The museum displays a letter written by {}.", "correct": "Henry the first", "foil": "Henry I"}
+{"quantum": "abbr.regnal", "target": "Henry I", "carrier": "A new biography of {} came out this spring.", "correct": "Henry the first", "foil": "Henry I"}
+{"quantum": "abbr.regnal", "target": "Henry II", "carrier": "Historians still argue about the reign of {}.", "correct": "Henry the second", "foil": "Henry I I"}
+{"quantum": "abbr.regnal", "target": "Henry III", "carrier": "She wrote her thesis on {}.", "correct": "Henry the third", "foil": "Henry I I I"}
+{"quantum": "abbr.regnal", "target": "Henry IV", "carrier": "A new biography of {} came out this spring.", "correct": "Henry the fourth", "foil": "Henry I V"}
+{"quantum": "abbr.regnal", "target": "Henry IV", "carrier": "The play tells the story of {}.", "correct": "Henry the fourth", "foil": "Henry I V"}
+{"quantum": "abbr.regnal", "target": "Henry V", "carrier": "The coin shows a portrait of {}.", "correct": "Henry the fifth", "foil": "Henry V"}
+{"quantum": "abbr.regnal", "target": "Henry VI", "carrier": "Few people today remember {}.", "correct": "Henry the sixth", "foil": "Henry V I"}
+{"quantum": "abbr.regnal", "target": "Henry VII", "carrier": "The play tells the story of {}.", "correct": "Henry the seventh", "foil": "Henry V I I"}
+{"quantum": "abbr.regnal", "target": "Henry VII", "carrier": "That chapter of the textbook covers {}.", "correct": "Henry the seventh", "foil": "Henry V I I"}
+{"quantum": "abbr.regnal", "target": "Henry VIII", "carrier": "Our guide spoke for an hour about {}.", "correct": "Henry the eighth", "foil": "Henry V I I I"}
+{"quantum": "abbr.regnal", "target": "Edward I", "carrier": "The treaty was signed by {}.", "correct": "Edward the first", "foil": "Edward I"}
+{"quantum": "abbr.regnal", "target": "Edward II", "carrier": "That chapter of the textbook covers {}.", "correct": "Edward the second", "foil": "Edward I I"}
+{"quantum": "abbr.regnal", "target": "Edward II", "carrier": "She wrote her thesis on {}.", "correct": "Edward the second", "foil": "Edward I I"}
+{"quantum": "abbr.regnal", "target": "Edward III", "carrier": "The museum displays a letter written by {}.", "correct": "Edward the third", "foil": "Edward I I I"}
+{"quantum": "abbr.regnal", "target": "Edward IV", "carrier": "Historians still argue about the reign of {}.", "correct": "Edward the fourth", "foil": "Edward I V"}
+{"quantum": "abbr.regnal", "target": "Edward V", "carrier": "She wrote her thesis on {}.", "correct": "Edward the fifth", "foil": "Edward V"}
+{"quantum": "abbr.regnal", "target": "Edward V", "carrier": "Few people today remember {}.", "correct": "Edward the fifth", "foil": "Edward V"}
+{"quantum": "abbr.regnal", "target": "Edward VI", "carrier": "A new biography of {} came out this spring.", "correct": "Edward the sixth", "foil": "Edward V I"}
+{"quantum": "abbr.regnal", "target": "Edward VII", "carrier": "The coin shows a portrait of {}.", "correct": "Edward the seventh", "foil": "Edward V I I"}
+{"quantum": "abbr.regnal", "target": "Edward VIII", "carrier": "Few people today remember {}.", "correct": "Edward the eighth", "foil": "Edward V I I I"}
+{"quantum": "abbr.regnal", "target": "Edward VIII", "carrier": "The treaty was signed by {}.", "correct": "Edward the eighth", "foil": "Edward V I I I"}
+{"quantum": "abbr.regnal", "target": "George I", "carrier": "The play tells the story of {}.", "correct": "George the first", "foil": "George I"}
+{"quantum": "abbr.regnal", "target": "George II", "carrier": "Our guide spoke for an hour about {}.", "correct": "George the second", "foil": "George I I"}
+{"quantum": "abbr.regnal", "target": "George III", "carrier": "The treaty was signed by {}.", "correct": "George the third", "foil": "George I I I"}
+{"quantum": "abbr.regnal", "target": "George III", "carrier": "Historians still argue about the reign of {}.", "correct": "George the third", "foil": "George I I I"}
+{"quantum": "abbr.regnal", "target": "George IV", "carrier": "That chapter of the textbook covers {}.", "correct": "George the fourth", "foil": "George I V"}
+{"quantum": "abbr.regnal", "target": "George V", "carrier": "The museum displays a letter written by {}.", "correct": "George the fifth", "foil": "George V"}
+{"quantum": "abbr.regnal", "target": "George VI", "carrier": "Historians still argue about the reign of {}.", "correct": "George the sixth", "foil": "George V I"}
+{"quantum": "abbr.regnal", "target": "George VI", "carrier": "The coin shows a portrait of {}.", "correct": "George the sixth", "foil": "George V I"}
+{"quantum": "abbr.regnal", "target": "William I", "carrier": "She wrote her thesis on {}.", "correct": "William the first", "foil": "William I"}
+{"quantum": "abbr.regnal", "target": "William II", "carrier": "A new biography of {} came out this spring.", "correct": "William the second", "foil": "William I I"}
+{"quantum": "abbr.regnal", "target": "William III", "carrier": "The coin shows a portrait of {}.", "correct": "William the third", "foil": "William I I I"}
+{"quantum": "abbr.regnal", "target": "William III", "carrier": "Our guide spoke for an hour about {}.", "correct": "William the third", "foil": "William I I I"}
+{"quantum": "abbr.regnal", "target": "William IV", "carrier": "Few people today remember {}.", "correct": "William the fourth", "foil": "William I V"}
+{"quantum": "abbr.regnal", "target": "Richard I", "carrier": "The play tells the story of {}.", "correct": "Richard the first", "foil": "Richard I"}
+{"quantum": "abbr.regnal", "target": "Richard II", "carrier": "Our guide spoke for an hour about {}.", "correct": "Richard the second", "foil": "Richard I I"}
+{"quantum": "abbr.regnal", "target": "Richard II", "carrier": "The museum displays a letter written by {}.", "correct": "Richard the second", "foil": "Richard I I"}
+{"quantum": "abbr.regnal", "target": "Richard III", "carrier": "The treaty was signed by {}.", "correct": "Richard the third", "foil": "Richard I I I"}
+{"quantum": "abbr.regnal", "target": "Charles I", "carrier": "That chapter of the textbook covers {}.", "correct": "Charles the first", "foil": "Charles I"}
+{"quantum": "abbr.regnal", "target": "Charles II", "carrier": "The museum displays a letter written by {}.", "correct": "Charles the second", "foil": "Charles I I"}
+{"quantum": "abbr.regnal", "target": "Charles II", "carrier": "A new biography of {} came out this spring.", "correct": "Charles the second", "foil": "Charles I I"}
+{"quantum": "abbr.regnal", "target": "Charles III", "carrier": "Historians still argue about the reign of {}.", "correct": "Charles the third", "foil": "Charles I I I"}
+{"quantum": "abbr.regnal", "target": "Charles V", "carrier": "She wrote her thesis on {}.", "correct": "Charles the fifth", "foil": "Charles V"}
+{"quantum": "abbr.regnal", "target": "James I", "carrier": "A new biography of {} came out this spring.", "correct": "James the first", "foil": "James I"}
+{"quantum": "abbr.regnal", "target": "James I", "carrier": "The play tells the story of {}.", "correct": "James the first", "foil": "James I"}
+{"quantum": "abbr.regnal", "target": "James II", "carrier": "The coin shows a portrait of {}.", "correct": "James the second", "foil": "James I I"}
+{"quantum": "abbr.regnal", "target": "Elizabeth I", "carrier": "Few people today remember {}.", "correct": "Elizabeth the first", "foil": "Elizabeth I"}
+{"quantum": "abbr.regnal", "target": "Elizabeth II", "carrier": "The play tells the story of {}.", "correct": "Elizabeth the second", "foil": "Elizabeth I I"}
+{"quantum": "abbr.regnal", "target": "Elizabeth II", "carrier": "That chapter of the textbook covers {}.", "correct": "Elizabeth the second", "foil": "Elizabeth I I"}
+{"quantum": "abbr.regnal", "target": "Mary I", "carrier": "Our guide spoke for an hour about {}.", "correct": "Mary the first", "foil": "Mary I"}
+{"quantum": "abbr.regnal", "target": "Mary II", "carrier": "The treaty was signed by {}.", "correct": "Mary the second", "foil": "Mary I I"}
+{"quantum": "abbr.regnal", "target": "Louis IX", "carrier": "That chapter of the textbook covers {}.", "correct": "Louis the ninth", "foil": "Louis I X"}
+{"quantum": "abbr.regnal", "target": "Louis IX", "carrier": "She wrote her thesis on {}.", "correct": "Louis the ninth", "foil": "Louis I X"}
+{"quantum": "abbr.regnal", "target": "Louis XI", "carrier": "The museum displays a letter written by {}.", "correct": "Louis the eleventh", "foil": "Louis X I"}
+{"quantum": "abbr.regnal", "target": "Louis XIII", "carrier": "Historians still argue about the reign of {}.", "correct": "Louis the thirteenth", "foil": "Louis X I I I"}
+{"quantum": "abbr.regnal", "target": "Louis XIV", "carrier": "She wrote her thesis on {}.", "correct": "Louis the fourteenth", "foil": "Louis X I V"}
+{"quantum": "abbr.regnal", "target": "Louis XIV", "carrier": "Few people today remember {}.", "correct": "Louis the fourteenth", "foil": "Louis X I V"}
+{"quantum": "abbr.regnal", "target": "Louis XV", "carrier": "A new biography of {} came out this spring.", "correct": "Louis the fifteenth", "foil": "Louis X V"}
+{"quantum": "abbr.regnal", "target": "Louis XVI", "carrier": "The coin shows a portrait of {}.", "correct": "Louis the sixteenth", "foil": "Louis X V I"}
+{"quantum": "abbr.regnal", "target": "Louis XVIII", "carrier": "Few people today remember {}.", "correct": "Louis the eighteenth", "foil": "Louis X V I I I"}
+{"quantum": "abbr.regnal", "target": "Louis XVIII", "carrier": "The treaty was signed by {}.", "correct": "Louis the eighteenth", "foil": "Louis X V I I I"}
+{"quantum": "abbr.regnal", "target": "John Paul II", "carrier": "The play tells the story of {}.", "correct": "John Paul the second", "foil": "John Paul I I"}
+{"quantum": "abbr.regnal", "target": "Benedict XVI", "carrier": "Our guide spoke for an hour about {}.", "correct": "Benedict the sixteenth", "foil": "Benedict X V I"}
+{"quantum": "abbr.regnal", "target": "Pius XII", "carrier": "The treaty was signed by {}.", "correct": "Pius the twelfth", "foil": "Pius X I I"}
+{"quantum": "abbr.regnal", "target": "Pius XII", "carrier": "Historians still argue about the reign of {}.", "correct": "Pius the twelfth", "foil": "Pius X I I"}
+{"quantum": "abbr.regnal", "target": "Leo XIII", "carrier": "That chapter of the textbook covers {}.", "correct": "Leo the thirteenth", "foil": "Leo X I I I"}
+{"quantum": "abbr.regnal", "target": "John XXIII", "carrier": "The museum displays a letter written by {}.", "correct": "John the twenty third", "foil": "John X X I I I"}
+{"quantum": "abbr.regnal", "target": "Gregory XIII", "carrier": "Historians still argue about the reign of {}.", "correct": "Gregory the thirteenth", "foil": "Gregory X I I I"}
+{"quantum": "abbr.regnal", "target": "Gregory XIII", "carrier": "The coin shows a portrait of {}.", "correct": "Gregory the thirteenth", "foil": "Gregory X I I I"}
+{"quantum": "abbr.regnal", "target": "Innocent III", "carrier": "She wrote her thesis on {}.", "correct": "Innocent the third", "foil": "Innocent I I I"}
+{"quantum": "abbr.regnal", "target": "Urban II", "carrier": "A new biography of {} came out this spring.", "correct": "Urban the second", "foil": "Urban I I"}
+{"quantum": "abbr.regnal", "target": "Clement VII", "carrier": "The coin shows a portrait of {}.", "correct": "Clement the seventh", "foil": "Clement V I I"}
+{"quantum": "abbr.regnal", "target": "Clement VII", "carrier": "Our guide spoke for an hour about {}.", "correct": "Clement the seventh", "foil": "Clement V I I"}
+{"quantum": "abbr.regnal", "target": "Paul VI", "carrier": "Few people today remember {}.", "correct": "Paul the sixth", "foil": "Paul V I"}
+{"quantum": "abbr.regnal", "target": "Pius IX", "carrier": "The play tells the story of {}.", "correct": "Pius the ninth", "foil": "Pius I X"}
+{"quantum": "abbr.regnal", "target": "Peter I", "carrier": "Our guide spoke for an hour about {}.", "correct": "Peter the first", "foil": "Peter I"}
+{"quantum": "abbr.regnal", "target": "Peter I", "carrier": "The museum displays a letter written by {}.", "correct": "Peter the first", "foil": "Peter I"}
+{"quantum": "abbr.regnal", "target": "Catherine II", "carrier": "The treaty was signed by {}.", "correct": "Catherine the second", "foil": "Catherine I I"}
+{"quantum": "abbr.regnal", "target": "Frederick II", "carrier": "That chapter of the textbook covers {}.", "correct": "Frederick the second", "foil": "Frederick I I"}
+{"quantum": "abbr.regnal", "target": "Philip II", "carrier": "The museum displays a letter written by {}.", "correct": "Philip the second", "foil": "Philip I I"}
+{"quantum": "abbr.regnal", "target": "Philip II", "carrier": "A new biography of {} came out this spring.", "correct": "Philip the second", "foil": "Philip I I"}
+{"quantum": "abbr.regnal", "target": "Ferdinand VII", "carrier": "Historians still argue about the reign of {}.", "correct": "Ferdinand the seventh", "foil": "Ferdinand V I I"}
+{"quantum": "abbr.regnal", "target": "Alfonso XIII", "carrier": "She wrote her thesis on {}.", "correct": "Alfonso the thirteenth", "foil": "Alfonso X I I I"}
+{"quantum": "abbr.regnal", "target": "Ludwig II", "carrier": "A new biography of {} came out this spring.", "correct": "Ludwig the second", "foil": "Ludwig I I"}
+{"quantum": "abbr.regnal", "target": "Ludwig II", "carrier": "The play tells the story of {}.", "correct": "Ludwig the second", "foil": "Ludwig I I"}
+{"quantum": "abbr.regnal", "target": "Napoleon III", "carrier": "The coin shows a portrait of {}.", "correct": "Napoleon the third", "foil": "Napoleon I I I"}
+{"quantum": "abbr.regnal", "target": "Gustav III", "carrier": "Few people today remember {}.", "correct": "Gustav the third", "foil": "Gustav I I I"}
+{"quantum": "abbr.regnal", "target": "Wilhelm II", "carrier": "The play tells the story of {}.", "correct": "Wilhelm the second", "foil": "Wilhelm I I"}
+{"quantum": "abbr.regnal", "target": "Wilhelm II", "carrier": "That chapter of the textbook covers {}.", "correct": "Wilhelm the second", "foil": "Wilhelm I I"}
+{"quantum": "abbr.regnal", "target": "Nicholas II", "carrier": "Our guide spoke for an hour about {}.", "correct": "Nicholas the second", "foil": "Nicholas I I"}
+{"quantum": "abbr.regnal", "target": "Alexander III", "carrier": "The treaty was signed by {}.", "correct": "Alexander the third", "foil": "Alexander I I I"}
+{"quantum": "abbr.regnal", "target": "Ivan IV", "carrier": "That chapter of the textbook covers {}.", "correct": "Ivan the fourth", "foil": "Ivan I V"}
+{"quantum": "abbr.regnal", "target": "Ivan IV", "carrier": "She wrote her thesis on {}.", "correct": "Ivan the fourth", "foil": "Ivan I V"}
+{"quantum": "abbr.regnal", "target": "Ramesses II", "carrier": "The museum displays a letter written by {}.", "correct": "Ramesses the second", "foil": "Ramesses I I"}
+{"quantum": "abbr.regnal", "target": "Rudolf II", "carrier": "Historians still argue about the reign of {}.", "correct": "Rudolf the second", "foil": "Rudolf I I"}
+{"quantum": "abbr.regnal", "target": "Leopold II", "carrier": "She wrote her thesis on {}.", "correct": "Leopold the second", "foil": "Leopold I I"}
+{"quantum": "abbr.regnal", "target": "Leopold II", "carrier": "Few people today remember {}.", "correct": "Leopold the second", "foil": "Leopold I I"}
+{"quantum": "abbr.regnal", "target": "Haakon VII", "carrier": "A new biography of {} came out this spring.", "correct": "Haakon the seventh", "foil": "Haakon V I I"}
+{"quantum": "abbr.regnal", "target": "Christian IV", "carrier": "The coin shows a portrait of {}.", "correct": "Christian the fourth", "foil": "Christian I V"}
+{"quantum": "abbr.regnal", "target": "Felipe VI", "carrier": "Few people today remember {}.", "correct": "Felipe the sixth", "foil": "Felipe V I"}
+{"quantum": "abbr.regnal", "target": "Felipe VI", "carrier": "The treaty was signed by {}.", "correct": "Felipe the sixth", "foil": "Felipe V I"}
+{"quantum": "abbr.regnal", "target": "Juan Carlos I", "carrier": "The play tells the story of {}.", "correct": "Juan Carlos the first", "foil": "Juan Carlos I"}
+{"quantum": "abbr.numbered_title", "target": "World War I", "carrier": "My grandfather served in the navy during {}.", "correct": "World War one", "foil": "World War I"}
+{"quantum": "abbr.numbered_title", "target": "World War I", "carrier": "The museum has a new exhibit on {}.", "correct": "World War one", "foil": "World War I"}
+{"quantum": "abbr.numbered_title", "target": "World War I", "carrier": "Rationing was common at home during {}.", "correct": "World War one", "foil": "World War I"}
+{"quantum": "abbr.numbered_title", "target": "World War I", "carrier": "Few letters from {} survived in the family.", "correct": "World War one", "foil": "World War I"}
+{"quantum": "abbr.numbered_title", "target": "World War II", "carrier": "The museum has a new exhibit on {}.", "correct": "World War two", "foil": "World War I I"}
+{"quantum": "abbr.numbered_title", "target": "World War II", "carrier": "Rationing was common at home during {}.", "correct": "World War two", "foil": "World War I I"}
+{"quantum": "abbr.numbered_title", "target": "World War II", "carrier": "Few letters from {} survived in the family.", "correct": "World War two", "foil": "World War I I"}
+{"quantum": "abbr.numbered_title", "target": "World War II", "carrier": "My grandfather served in the navy during {}.", "correct": "World War two", "foil": "World War I I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl X", "carrier": "Tickets for {} sold out within hours.", "correct": "Super Bowl ten", "foil": "Super Bowl X"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XX", "carrier": "He still talks about the last drive of {}.", "correct": "Super Bowl twenty", "foil": "Super Bowl X X"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XXV", "carrier": "The halftime show at {} drew a huge audience.", "correct": "Super Bowl twenty five", "foil": "Super Bowl X X V"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XXX", "carrier": "They watched {} at a crowded bar downtown.", "correct": "Super Bowl thirty", "foil": "Super Bowl X X X"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XXXVI", "carrier": "Tickets for {} sold out within hours.", "correct": "Super Bowl thirty six", "foil": "Super Bowl X X X V I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XL", "carrier": "He still talks about the last drive of {}.", "correct": "Super Bowl forty", "foil": "Super Bowl X L"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XLII", "carrier": "The halftime show at {} drew a huge audience.", "correct": "Super Bowl forty two", "foil": "Super Bowl X L I I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XLV", "carrier": "They watched {} at a crowded bar downtown.", "correct": "Super Bowl forty five", "foil": "Super Bowl X L V"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XLVIII", "carrier": "Tickets for {} sold out within hours.", "correct": "Super Bowl forty eight", "foil": "Super Bowl X L V I I I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl XLIX", "carrier": "He still talks about the last drive of {}.", "correct": "Super Bowl forty nine", "foil": "Super Bowl X L I X"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl L", "carrier": "The halftime show at {} drew a huge audience.", "correct": "Super Bowl fifty", "foil": "Super Bowl L"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl LI", "carrier": "They watched {} at a crowded bar downtown.", "correct": "Super Bowl fifty one", "foil": "Super Bowl L I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl LII", "carrier": "Tickets for {} sold out within hours.", "correct": "Super Bowl fifty two", "foil": "Super Bowl L I I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl LIII", "carrier": "He still talks about the last drive of {}.", "correct": "Super Bowl fifty three", "foil": "Super Bowl L I I I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl LIV", "carrier": "The halftime show at {} drew a huge audience.", "correct": "Super Bowl fifty four", "foil": "Super Bowl L I V"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl LV", "carrier": "They watched {} at a crowded bar downtown.", "correct": "Super Bowl fifty five", "foil": "Super Bowl L V"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl LVI", "carrier": "Tickets for {} sold out within hours.", "correct": "Super Bowl fifty six", "foil": "Super Bowl L V I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl LVII", "carrier": "He still talks about the last drive of {}.", "correct": "Super Bowl fifty seven", "foil": "Super Bowl L V I I"}
+{"quantum": "abbr.numbered_title", "target": "Super Bowl LVIII", "carrier": "The halftime show at {} drew a huge audience.", "correct": "Super Bowl fifty eight", "foil": "Super Bowl L V I I I"}
+{"quantum": "abbr.numbered_title", "target": "Stage I", "carrier": "The tumor was already at {} when doctors found it.", "correct": "Stage one", "foil": "Stage I"}
+{"quantum": "abbr.numbered_title", "target": "Stage I", "carrier": "Patients with {} disease joined the trial.", "correct": "Stage one", "foil": "Stage I"}
+{"quantum": "abbr.numbered_title", "target": "Stage II", "carrier": "Patients with {} disease joined the trial.", "correct": "Stage two", "foil": "Stage I I"}
+{"quantum": "abbr.numbered_title", "target": "Stage II", "carrier": "The tumor was already at {} when doctors found it.", "correct": "Stage two", "foil": "Stage I I"}
+{"quantum": "abbr.numbered_title", "target": "Stage III", "carrier": "The tumor was already at {} when doctors found it.", "correct": "Stage three", "foil": "Stage I I I"}
+{"quantum": "abbr.numbered_title", "target": "Stage III", "carrier": "Patients with {} disease joined the trial.", "correct": "Stage three", "foil": "Stage I I I"}
+{"quantum": "abbr.numbered_title", "target": "Stage IV", "carrier": "Patients with {} disease joined the trial.", "correct": "Stage four", "foil": "Stage I V"}
+{"quantum": "abbr.numbered_title", "target": "Stage IV", "carrier": "The tumor was already at {} when doctors found it.", "correct": "Stage four", "foil": "Stage I V"}
+{"quantum": "abbr.numbered_title", "target": "Type I", "carrier": "Her brother was diagnosed with {} diabetes.", "correct": "Type one", "foil": "Type I"}
+{"quantum": "abbr.numbered_title", "target": "Type I", "carrier": "The study followed adults with {} diabetes.", "correct": "Type one", "foil": "Type I"}
+{"quantum": "abbr.numbered_title", "target": "Type II", "carrier": "The study followed adults with {} diabetes.", "correct": "Type two", "foil": "Type I I"}
+{"quantum": "abbr.numbered_title", "target": "Type II", "carrier": "Her brother was diagnosed with {} diabetes.", "correct": "Type two", "foil": "Type I I"}
+{"quantum": "abbr.numbered_title", "target": "Phase I", "carrier": "The drug has now entered {} trials.", "correct": "Phase one", "foil": "Phase I"}
+{"quantum": "abbr.numbered_title", "target": "Phase I", "carrier": "Results from the {} study looked promising.", "correct": "Phase one", "foil": "Phase I"}
+{"quantum": "abbr.numbered_title", "target": "Phase II", "carrier": "Results from the {} study looked promising.", "correct": "Phase two", "foil": "Phase I I"}
+{"quantum": "abbr.numbered_title", "target": "Phase II", "carrier": "The drug has now entered {} trials.", "correct": "Phase two", "foil": "Phase I I"}
+{"quantum": "abbr.numbered_title", "target": "Phase III", "carrier": "The drug has now entered {} trials.", "correct": "Phase three", "foil": "Phase I I I"}
+{"quantum": "abbr.numbered_title", "target": "Phase III", "carrier": "Results from the {} study looked promising.", "correct": "Phase three", "foil": "Phase I I I"}
+{"quantum": "abbr.numbered_title", "target": "Part I", "carrier": "We finally watched {} of the documentary.", "correct": "Part one", "foil": "Part I"}
+{"quantum": "abbr.numbered_title", "target": "Part I", "carrier": "Most of {} is set in Paris.", "correct": "Part one", "foil": "Part I"}
+{"quantum": "abbr.numbered_title", "target": "Part II", "carrier": "Most of {} is set in Paris.", "correct": "Part two", "foil": "Part I I"}
+{"quantum": "abbr.numbered_title", "target": "Part II", "carrier": "We finally watched {} of the documentary.", "correct": "Part two", "foil": "Part I I"}
+{"quantum": "abbr.numbered_title", "target": "Part III", "carrier": "We finally watched {} of the documentary.", "correct": "Part three", "foil": "Part I I I"}
+{"quantum": "abbr.numbered_title", "target": "Part III", "carrier": "Most of {} is set in Paris.", "correct": "Part three", "foil": "Part I I I"}
+{"quantum": "abbr.numbered_title", "target": "Part IV", "carrier": "Most of {} is set in Paris.", "correct": "Part four", "foil": "Part I V"}
+{"quantum": "abbr.numbered_title", "target": "Part IV", "carrier": "We finally watched {} of the documentary.", "correct": "Part four", "foil": "Part I V"}
+{"quantum": "abbr.numbered_title", "target": "Act I", "carrier": "The duel takes place in {} of the play.", "correct": "Act one", "foil": "Act I"}
+{"quantum": "abbr.numbered_title", "target": "Act II", "carrier": "Everyone in the audience cried during {}.", "correct": "Act two", "foil": "Act I I"}
+{"quantum": "abbr.numbered_title", "target": "Act III", "carrier": "The duel takes place in {} of the play.", "correct": "Act three", "foil": "Act I I I"}
+{"quantum": "abbr.numbered_title", "target": "Act IV", "carrier": "Everyone in the audience cried during {}.", "correct": "Act four", "foil": "Act I V"}
+{"quantum": "abbr.numbered_title", "target": "Act V", "carrier": "The duel takes place in {} of the play.", "correct": "Act five", "foil": "Act V"}
+{"quantum": "abbr.numbered_title", "target": "Chapter II", "carrier": "Please read {} before class on Friday.", "correct": "Chapter two", "foil": "Chapter I I"}
+{"quantum": "abbr.numbered_title", "target": "Chapter III", "carrier": "Please read {} before class on Friday.", "correct": "Chapter three", "foil": "Chapter I I I"}
+{"quantum": "abbr.numbered_title", "target": "Chapter IV", "carrier": "Please read {} before class on Friday.", "correct": "Chapter four", "foil": "Chapter I V"}
+{"quantum": "abbr.numbered_title", "target": "Chapter V", "carrier": "Please read {} before class on Friday.", "correct": "Chapter five", "foil": "Chapter V"}
+{"quantum": "abbr.numbered_title", "target": "Chapter VI", "carrier": "Please read {} before class on Friday.", "correct": "Chapter six", "foil": "Chapter V I"}
+{"quantum": "abbr.numbered_title", "target": "Chapter VII", "carrier": "Please read {} before class on Friday.", "correct": "Chapter seven", "foil": "Chapter V I I"}
+{"quantum": "abbr.numbered_title", "target": "Chapter IX", "carrier": "Please read {} before class on Friday.", "correct": "Chapter nine", "foil": "Chapter I X"}
+{"quantum": "abbr.numbered_title", "target": "Chapter XII", "carrier": "Please read {} before class on Friday.", "correct": "Chapter twelve", "foil": "Chapter X I I"}
+{"quantum": "abbr.numbered_title", "target": "Category I", "carrier": "The storm grew into a {} hurricane overnight.", "correct": "Category one", "foil": "Category I"}
+{"quantum": "abbr.numbered_title", "target": "Category II", "carrier": "Forecasters warned that a {} storm could reach the coast.", "correct": "Category two", "foil": "Category I I"}
+{"quantum": "abbr.numbered_title", "target": "Category III", "carrier": "The storm grew into a {} hurricane overnight.", "correct": "Category three", "foil": "Category I I I"}
+{"quantum": "abbr.numbered_title", "target": "Category IV", "carrier": "Forecasters warned that a {} storm could reach the coast.", "correct": "Category four", "foil": "Category I V"}
+{"quantum": "abbr.numbered_title", "target": "Category V", "carrier": "The storm grew into a {} hurricane overnight.", "correct": "Category five", "foil": "Category V"}
+{"quantum": "abbr.numbered_title", "target": "Title IX", "carrier": "{} changed college sports for women.", "correct": "Title nine", "foil": "Title I X"}
+{"quantum": "abbr.numbered_title", "target": "Title IX", "carrier": "The school was sued under {}.", "correct": "Title nine", "foil": "Title I X"}
+{"quantum": "abbr.numbered_title", "target": "Schedule I", "carrier": "The agency lists the drug as a {} substance.", "correct": "Schedule one", "foil": "Schedule I"}
+{"quantum": "abbr.numbered_title", "target": "Schedule II", "carrier": "The agency lists the drug as a {} substance.", "correct": "Schedule two", "foil": "Schedule I I"}
+{"quantum": "abbr.numbered_title", "target": "Schedule III", "carrier": "The agency lists the drug as a {} substance.", "correct": "Schedule three", "foil": "Schedule I I I"}
+{"quantum": "abbr.numbered_title", "target": "Schedule IV", "carrier": "The agency lists the drug as a {} substance.", "correct": "Schedule four", "foil": "Schedule I V"}
+{"quantum": "abbr.numbered_title", "target": "Schedule V", "carrier": "The agency lists the drug as a {} substance.", "correct": "Schedule five", "foil": "Schedule V"}
+{"quantum": "abbr.numbered_title", "target": "Volume II", "carrier": "The library only owns {} of the encyclopedia.", "correct": "Volume two", "foil": "Volume I I"}
+{"quantum": "abbr.numbered_title", "target": "Volume III", "carrier": "The library only owns {} of the encyclopedia.", "correct": "Volume three", "foil": "Volume I I I"}
+{"quantum": "abbr.numbered_title", "target": "Volume IV", "carrier": "The library only owns {} of the encyclopedia.", "correct": "Volume four", "foil": "Volume I V"}
+{"quantum": "abbr.numbered_title", "target": "Volume VI", "carrier": "The library only owns {} of the encyclopedia.", "correct": "Volume six", "foil": "Volume V I"}
+{"quantum": "abbr.numbered_title", "target": "Vatican II", "carrier": "The church changed many rituals after {}.", "correct": "Vatican two", "foil": "Vatican I I"}
+{"quantum": "abbr.numbered_title", "target": "Vatican II", "carrier": "Her professor wrote a book about {}.", "correct": "Vatican two", "foil": "Vatican I I"}
+{"quantum": "abbr.numbered_title", "target": "Episode IV", "carrier": "Star Wars {} is still her favorite film.", "correct": "Episode four", "foil": "Episode I V"}
+{"quantum": "abbr.numbered_title", "target": "Episode V", "carrier": "Star Wars {} is still her favorite film.", "correct": "Episode five", "foil": "Episode V"}
+{"quantum": "abbr.numbered_title", "target": "Episode VI", "carrier": "Star Wars {} is still her favorite film.", "correct": "Episode six", "foil": "Episode V I"}
+{"quantum": "abbr.numbered_title", "target": "Rocky II", "carrier": "We watched {} on the long flight home.", "correct": "Rocky two", "foil": "Rocky I I"}
+{"quantum": "abbr.numbered_title", "target": "Rocky III", "carrier": "We watched {} on the long flight home.", "correct": "Rocky three", "foil": "Rocky I I I"}
+{"quantum": "abbr.numbered_title", "target": "Rocky IV", "carrier": "We watched {} on the long flight home.", "correct": "Rocky four", "foil": "Rocky I V"}
+{"quantum": "abbr.numbered_title", "target": "Final Fantasy VII", "carrier": "He played {} all weekend.", "correct": "Final Fantasy seven", "foil": "Final Fantasy V I I"}
+{"quantum": "abbr.numbered_title", "target": "Final Fantasy X", "carrier": "He played {} all weekend.", "correct": "Final Fantasy ten", "foil": "Final Fantasy X"}
+{"quantum": "abbr.numbered_title", "target": "Street Fighter II", "carrier": "They played {} at the arcade after school.", "correct": "Street Fighter two", "foil": "Street Fighter I I"}
+{"quantum": "abbr.unit_symbol", "target": "30 km/h", "carrier": "The bus slowed down and kept below {} near the school.", "correct": "thirty kilometers per hour", "foil": "thirty K M H"}
+{"quantum": "abbr.unit_symbol", "target": "50 km/h", "carrier": "Winds reached {} along the coast.", "correct": "fifty kilometers per hour", "foil": "fifty K M H"}
+{"quantum": "abbr.unit_symbol", "target": "80 km/h", "carrier": "The bus slowed down and kept below {} near the school.", "correct": "eighty kilometers per hour", "foil": "eighty K M H"}
+{"quantum": "abbr.unit_symbol", "target": "90 km/h", "carrier": "Winds reached {} along the coast.", "correct": "ninety kilometers per hour", "foil": "ninety K M H"}
+{"quantum": "abbr.unit_symbol", "target": "5 km", "carrier": "The trail runs about {} through the forest.", "correct": "five kilometers", "foil": "five K M"}
+{"quantum": "abbr.unit_symbol", "target": "12 km", "carrier": "The nearest town is {} from the farm.", "correct": "twelve kilometers", "foil": "twelve K M"}
+{"quantum": "abbr.unit_symbol", "target": "40 km", "carrier": "The trail runs about {} through the forest.", "correct": "forty kilometers", "foil": "forty K M"}
+{"quantum": "abbr.unit_symbol", "target": "300 km", "carrier": "The nearest town is {} from the farm.", "correct": "three hundred kilometers", "foil": "three hundred K M"}
+{"quantum": "abbr.unit_symbol", "target": "3 mi", "carrier": "The trail runs about {} through the forest.", "correct": "three miles", "foil": "three M I"}
+{"quantum": "abbr.unit_symbol", "target": "8 mi", "carrier": "The nearest town is {} from the farm.", "correct": "eight miles", "foil": "eight M I"}
+{"quantum": "abbr.unit_symbol", "target": "25 mi", "carrier": "The trail runs about {} through the forest.", "correct": "twenty five miles", "foil": "twenty five M I"}
+{"quantum": "abbr.unit_symbol", "target": "200 mi", "carrier": "The nearest town is {} from the farm.", "correct": "two hundred miles", "foil": "two hundred M I"}
+{"quantum": "abbr.unit_symbol", "target": "6 ft", "carrier": "The old wall stands about {} high.", "correct": "six feet", "foil": "six F T"}
+{"quantum": "abbr.unit_symbol", "target": "20 ft", "carrier": "Their boat is {} long.", "correct": "twenty feet", "foil": "twenty F T"}
+{"quantum": "abbr.unit_symbol", "target": "45 ft", "carrier": "The old wall stands about {} high.", "correct": "forty five feet", "foil": "forty five F T"}
+{"quantum": "abbr.unit_symbol", "target": "400 ft", "carrier": "Their boat is {} long.", "correct": "four hundred feet", "foil": "four hundred F T"}
+{"quantum": "abbr.unit_symbol", "target": "10 yd", "carrier": "He ran {} on the first play.", "correct": "ten yards", "foil": "ten Y D"}
+{"quantum": "abbr.unit_symbol", "target": "40 yd", "carrier": "The ball landed {} from the green.", "correct": "forty yards", "foil": "forty Y D"}
+{"quantum": "abbr.unit_symbol", "target": "75 yd", "carrier": "He ran {} on the first play.", "correct": "seventy five yards", "foil": "seventy five Y D"}
+{"quantum": "abbr.unit_symbol", "target": "300 yd", "carrier": "The ball landed {} from the green.", "correct": "three hundred yards", "foil": "three hundred Y D"}
+{"quantum": "abbr.unit_symbol", "target": "4 cm", "carrier": "The crack was about {} wide.", "correct": "four centimeters", "foil": "four C M"}
+{"quantum": "abbr.unit_symbol", "target": "15 cm", "carrier": "The seedlings grew {} in a week.", "correct": "fifteen centimeters", "foil": "fifteen C M"}
+{"quantum": "abbr.unit_symbol", "target": "30 cm", "carrier": "The crack was about {} wide.", "correct": "thirty centimeters", "foil": "thirty C M"}
+{"quantum": "abbr.unit_symbol", "target": "80 cm", "carrier": "The seedlings grew {} in a week.", "correct": "eighty centimeters", "foil": "eighty C M"}
+{"quantum": "abbr.unit_symbol", "target": "2 mm", "carrier": "The screw is {} long.", "correct": "two millimeters", "foil": "two M M"}
+{"quantum": "abbr.unit_symbol", "target": "8 mm", "carrier": "Last night it rained about {} in the hills.", "correct": "eight millimeters", "foil": "eight M M"}
+{"quantum": "abbr.unit_symbol", "target": "35 mm", "carrier": "The screw is {} long.", "correct": "thirty five millimeters", "foil": "thirty five M M"}
+{"quantum": "abbr.unit_symbol", "target": "50 mm", "carrier": "Last night it rained about {} in the hills.", "correct": "fifty millimeters", "foil": "fifty M M"}
+{"quantum": "abbr.unit_symbol", "target": "3 kg", "carrier": "The package weighed {} on the scale.", "correct": "three kilograms", "foil": "three K G"}
+{"quantum": "abbr.unit_symbol", "target": "20 kg", "carrier": "That bag of rice weighs {}.", "correct": "twenty kilograms", "foil": "twenty K G"}
+{"quantum": "abbr.unit_symbol", "target": "65 kg", "carrier": "The package weighed {} on the scale.", "correct": "sixty five kilograms", "foil": "sixty five K G"}
+{"quantum": "abbr.unit_symbol", "target": "500 kg", "carrier": "That bag of rice weighs {}.", "correct": "five hundred kilograms", "foil": "five hundred K G"}
+{"quantum": "abbr.unit_symbol", "target": "5 lbs", "carrier": "The dog weighs about {} now.", "correct": "five pounds", "foil": "five L B S"}
+{"quantum": "abbr.unit_symbol", "target": "12 lbs", "carrier": "He lost {} over the summer.", "correct": "twelve pounds", "foil": "twelve L B S"}
+{"quantum": "abbr.unit_symbol", "target": "150 lbs", "carrier": "The dog weighs about {} now.", "correct": "one hundred and fifty pounds", "foil": "one hundred and fifty L B S"}
+{"quantum": "abbr.unit_symbol", "target": "200 lbs", "carrier": "He lost {} over the summer.", "correct": "two hundred pounds", "foil": "two hundred L B S"}
+{"quantum": "abbr.unit_symbol", "target": "30 g", "carrier": "Each bar contains {} of sugar.", "correct": "thirty grams", "foil": "thirty G"}
+{"quantum": "abbr.unit_symbol", "target": "40 g", "carrier": "Add {} of butter to the pan.", "correct": "forty grams", "foil": "forty G"}
+{"quantum": "abbr.unit_symbol", "target": "75 g", "carrier": "Each bar contains {} of sugar.", "correct": "seventy five grams", "foil": "seventy five G"}
+{"quantum": "abbr.unit_symbol", "target": "200 g", "carrier": "Add {} of butter to the pan.", "correct": "two hundred grams", "foil": "two hundred G"}
+{"quantum": "abbr.unit_symbol", "target": "5 mg", "carrier": "The doctor prescribed {} twice a day.", "correct": "five milligrams", "foil": "five M G"}
+{"quantum": "abbr.unit_symbol", "target": "20 mg", "carrier": "Each tablet contains {} of the drug.", "correct": "twenty milligrams", "foil": "twenty M G"}
+{"quantum": "abbr.unit_symbol", "target": "50 mg", "carrier": "The doctor prescribed {} twice a day.", "correct": "fifty milligrams", "foil": "fifty M G"}
+{"quantum": "abbr.unit_symbol", "target": "400 mg", "carrier": "Each tablet contains {} of the drug.", "correct": "four hundred milligrams", "foil": "four hundred M G"}
+{"quantum": "abbr.unit_symbol", "target": "4 oz", "carrier": "Add {} of cream to the sauce.", "correct": "four ounces", "foil": "four O Z"}
+{"quantum": "abbr.unit_symbol", "target": "8 oz", "carrier": "The glass holds about {} of juice.", "correct": "eight ounces", "foil": "eight O Z"}
+{"quantum": "abbr.unit_symbol", "target": "12 oz", "carrier": "Add {} of cream to the sauce.", "correct": "twelve ounces", "foil": "twelve O Z"}
+{"quantum": "abbr.unit_symbol", "target": "16 oz", "carrier": "The glass holds about {} of juice.", "correct": "sixteen ounces", "foil": "sixteen O Z"}
+{"quantum": "abbr.unit_symbol", "target": "5 ml", "carrier": "Pour {} of water into the pot.", "correct": "five milliliters", "foil": "five M L"}
+{"quantum": "abbr.unit_symbol", "target": "30 ml", "carrier": "The bottle holds {} of oil.", "correct": "thirty milliliters", "foil": "thirty M L"}
+{"quantum": "abbr.unit_symbol", "target": "60 ml", "carrier": "Pour {} of water into the pot.", "correct": "sixty milliliters", "foil": "sixty M L"}
+{"quantum": "abbr.unit_symbol", "target": "500 ml", "carrier": "The bottle holds {} of oil.", "correct": "five hundred milliliters", "foil": "five hundred M L"}
+{"quantum": "abbr.unit_symbol", "target": "2 qt", "carrier": "The soup pot holds {} when full.", "correct": "two quarts", "foil": "two Q T"}
+{"quantum": "abbr.unit_symbol", "target": "3 qt", "carrier": "We bought {} of milk for the party.", "correct": "three quarts", "foil": "three Q T"}
+{"quantum": "abbr.unit_symbol", "target": "6 qt", "carrier": "The soup pot holds {} when full.", "correct": "six quarts", "foil": "six Q T"}
+{"quantum": "abbr.unit_symbol", "target": "8 qt", "carrier": "We bought {} of milk for the party.", "correct": "eight quarts", "foil": "eight Q T"}
+{"quantum": "abbr.unit_symbol", "target": "2 tsp", "carrier": "Stir in {} of salt.", "correct": "two teaspoons", "foil": "two T S P"}
+{"quantum": "abbr.unit_symbol", "target": "3 tsp", "carrier": "The recipe calls for {} of vanilla.", "correct": "three teaspoons", "foil": "three T S P"}
+{"quantum": "abbr.unit_symbol", "target": "4 tsp", "carrier": "Stir in {} of salt.", "correct": "four teaspoons", "foil": "four T S P"}
+{"quantum": "abbr.unit_symbol", "target": "5 tsp", "carrier": "The recipe calls for {} of vanilla.", "correct": "five teaspoons", "foil": "five T S P"}
+{"quantum": "abbr.unit_symbol", "target": "2 tbsp", "carrier": "Melt {} of butter in a pan.", "correct": "two tablespoons", "foil": "two T B S P"}
+{"quantum": "abbr.unit_symbol", "target": "3 tbsp", "carrier": "Whisk in {} of honey.", "correct": "three tablespoons", "foil": "three T B S P"}
+{"quantum": "abbr.unit_symbol", "target": "4 tbsp", "carrier": "Melt {} of butter in a pan.", "correct": "four tablespoons", "foil": "four T B S P"}
+{"quantum": "abbr.unit_symbol", "target": "6 tbsp", "carrier": "Whisk in {} of honey.", "correct": "six tablespoons", "foil": "six T B S P"}
+{"quantum": "abbr.unit_symbol", "target": "3 hrs", "carrier": "The drive took about {} each way.", "correct": "three hours", "foil": "three H R S"}
+{"quantum": "abbr.unit_symbol", "target": "6 hrs", "carrier": "The battery lasts {} on a single charge.", "correct": "six hours", "foil": "six H R S"}
+{"quantum": "abbr.unit_symbol", "target": "12 hrs", "carrier": "The drive took about {} each way.", "correct": "twelve hours", "foil": "twelve H R S"}
+{"quantum": "abbr.unit_symbol", "target": "48 hrs", "carrier": "The battery lasts {} on a single charge.", "correct": "forty eight hours", "foil": "forty eight H R S"}
+{"quantum": "abbr.unit_symbol", "target": "5 kW", "carrier": "The engine produces {} at full speed.", "correct": "five kilowatts", "foil": "five K W"}
+{"quantum": "abbr.unit_symbol", "target": "40 kW", "carrier": "The heater draws {} when it starts.", "correct": "forty kilowatts", "foil": "forty K W"}
+{"quantum": "abbr.unit_symbol", "target": "90 kW", "carrier": "The engine produces {} at full speed.", "correct": "ninety kilowatts", "foil": "ninety K W"}
+{"quantum": "abbr.unit_symbol", "target": "300 kW", "carrier": "The heater draws {} when it starts.", "correct": "three hundred kilowatts", "foil": "three hundred K W"}
+{"quantum": "abbr.unit_symbol", "target": "10 kWh", "carrier": "The house used {} last month.", "correct": "ten kilowatt hours", "foil": "ten K W H"}
+{"quantum": "abbr.unit_symbol", "target": "30 kWh", "carrier": "The new battery stores {}.", "correct": "thirty kilowatt hours", "foil": "thirty K W H"}
+{"quantum": "abbr.unit_symbol", "target": "60 kWh", "carrier": "The house used {} last month.", "correct": "sixty kilowatt hours", "foil": "sixty K W H"}
+{"quantum": "abbr.unit_symbol", "target": "900 kWh", "carrier": "The new battery stores {}.", "correct": "nine hundred kilowatt hours", "foil": "nine hundred K W H"}
+{"quantum": "abbr.unit_symbol", "target": "20 Hz", "carrier": "The tone was set at {}.", "correct": "twenty hertz", "foil": "twenty H Z"}
+{"quantum": "abbr.unit_symbol", "target": "50 Hz", "carrier": "The hum in the speakers sat near {}.", "correct": "fifty hertz", "foil": "fifty H Z"}
+{"quantum": "abbr.unit_symbol", "target": "60 Hz", "carrier": "The tone was set at {}.", "correct": "sixty hertz", "foil": "sixty H Z"}
+{"quantum": "abbr.unit_symbol", "target": "440 Hz", "carrier": "The hum in the speakers sat near {}.", "correct": "four hundred and forty hertz", "foil": "four hundred and forty H Z"}
+{"quantum": "abbr.unit_symbol", "target": "8 kHz", "carrier": "The recorder samples at {}.", "correct": "eight kilohertz", "foil": "eight K H Z"}
+{"quantum": "abbr.unit_symbol", "target": "16 kHz", "carrier": "The signal peaked near {}.", "correct": "sixteen kilohertz", "foil": "sixteen K H Z"}
+{"quantum": "abbr.unit_symbol", "target": "44 kHz", "carrier": "The recorder samples at {}.", "correct": "forty four kilohertz", "foil": "forty four K H Z"}
+{"quantum": "abbr.unit_symbol", "target": "96 kHz", "carrier": "The signal peaked near {}.", "correct": "ninety six kilohertz", "foil": "ninety six K H Z"}
+{"quantum": "abbr.unit_symbol", "target": "27 MHz", "carrier": "The radio was tuned near {}.", "correct": "twenty seven megahertz", "foil": "twenty seven M H Z"}
+{"quantum": "abbr.unit_symbol", "target": "88 MHz", "carrier": "The old chip runs at {}.", "correct": "eighty eight megahertz", "foil": "eighty eight M H Z"}
+{"quantum": "abbr.unit_symbol", "target": "98 MHz", "carrier": "The radio was tuned near {}.", "correct": "ninety eight megahertz", "foil": "ninety eight M H Z"}
+{"quantum": "abbr.unit_symbol", "target": "900 MHz", "carrier": "The old chip runs at {}.", "correct": "nine hundred megahertz", "foil": "nine hundred M H Z"}
+{"quantum": "abbr.unit_symbol", "target": "2 GHz", "carrier": "The processor runs at {}.", "correct": "two gigahertz", "foil": "two G H Z"}
+{"quantum": "abbr.unit_symbol", "target": "3 GHz", "carrier": "Our router also uses the {} band.", "correct": "three gigahertz", "foil": "three G H Z"}
+{"quantum": "abbr.unit_symbol", "target": "5 GHz", "carrier": "The processor runs at {}.", "correct": "five gigahertz", "foil": "five G H Z"}
+{"quantum": "abbr.unit_symbol", "target": "60 GHz", "carrier": "Our router also uses the {} band.", "correct": "sixty gigahertz", "foil": "sixty G H Z"}
+{"quantum": "abbr.unit_symbol", "target": "80 sq ft", "carrier": "The apartment has {} of living space.", "correct": "eighty square feet", "foil": "eighty S Q F T"}
+{"quantum": "abbr.unit_symbol", "target": "600 sq ft", "carrier": "Their new office covers {} in total.", "correct": "six hundred square feet", "foil": "six hundred S Q F T"}
+{"quantum": "abbr.unit_symbol", "target": "900 sq ft", "carrier": "The apartment has {} of living space.", "correct": "nine hundred square feet", "foil": "nine hundred S Q F T"}
+{"quantum": "abbr.unit_symbol", "target": "300 sq ft", "carrier": "Their new office covers {} in total.", "correct": "three hundred square feet", "foil": "three hundred S Q F T"}
+{"quantum": "abbr.month", "target": "Jan. 5", "carrier": "The festival starts on {} this year.", "correct": "January fifth", "foil": "Jan fifth"}
+{"quantum": "abbr.month", "target": "Jan. 9", "carrier": "Her flight leaves on {} at dawn.", "correct": "January ninth", "foil": "Jan ninth"}
+{"quantum": "abbr.month", "target": "Jan. 14", "carrier": "Rent is due on {} as usual.", "correct": "January fourteenth", "foil": "Jan fourteenth"}
+{"quantum": "abbr.month", "target": "Jan. 21", "carrier": "The museum reopens on {} after repairs.", "correct": "January twenty first", "foil": "Jan twenty first"}
+{"quantum": "abbr.month", "target": "Jan. 2", "carrier": "We signed the contract on {} last year.", "correct": "January second", "foil": "Jan second"}
+{"quantum": "abbr.month", "target": "Jan. 17", "carrier": "The results will be posted on {} online.", "correct": "January seventeenth", "foil": "Jan seventeenth"}
+{"quantum": "abbr.month", "target": "Jan. 28", "carrier": "His birthday falls on {} again.", "correct": "January twenty eighth", "foil": "Jan twenty eighth"}
+{"quantum": "abbr.month", "target": "Jan. 11", "carrier": "The deadline was moved up to {} without warning.", "correct": "January eleventh", "foil": "Jan eleventh"}
+{"quantum": "abbr.month", "target": "Jan. 30", "carrier": "Classes resume on {} after the break.", "correct": "January thirtieth", "foil": "Jan thirtieth"}
+{"quantum": "abbr.month", "target": "Feb. 3", "carrier": "Her flight leaves on {} at dawn.", "correct": "February third", "foil": "Feb third"}
+{"quantum": "abbr.month", "target": "Feb. 8", "carrier": "Rent is due on {} as usual.", "correct": "February eighth", "foil": "Feb eighth"}
+{"quantum": "abbr.month", "target": "Feb. 12", "carrier": "The museum reopens on {} after repairs.", "correct": "February twelfth", "foil": "Feb twelfth"}
+{"quantum": "abbr.month", "target": "Feb. 19", "carrier": "We signed the contract on {} last year.", "correct": "February nineteenth", "foil": "Feb nineteenth"}
+{"quantum": "abbr.month", "target": "Feb. 22", "carrier": "The results will be posted on {} online.", "correct": "February twenty second", "foil": "Feb twenty second"}
+{"quantum": "abbr.month", "target": "Feb. 6", "carrier": "His birthday falls on {} again.", "correct": "February sixth", "foil": "Feb sixth"}
+{"quantum": "abbr.month", "target": "Feb. 25", "carrier": "The deadline was moved up to {} without warning.", "correct": "February twenty fifth", "foil": "Feb twenty fifth"}
+{"quantum": "abbr.month", "target": "Feb. 15", "carrier": "Classes resume on {} after the break.", "correct": "February fifteenth", "foil": "Feb fifteenth"}
+{"quantum": "abbr.month", "target": "Feb. 27", "carrier": "The festival starts on {} this year.", "correct": "February twenty seventh", "foil": "Feb twenty seventh"}
+{"quantum": "abbr.month", "target": "Mar. 4", "carrier": "Rent is due on {} as usual.", "correct": "March fourth", "foil": "Mar fourth"}
+{"quantum": "abbr.month", "target": "Mar. 10", "carrier": "The museum reopens on {} after repairs.", "correct": "March tenth", "foil": "Mar tenth"}
+{"quantum": "abbr.month", "target": "Mar. 13", "carrier": "We signed the contract on {} last year.", "correct": "March thirteenth", "foil": "Mar thirteenth"}
+{"quantum": "abbr.month", "target": "Mar. 18", "carrier": "The results will be posted on {} online.", "correct": "March eighteenth", "foil": "Mar eighteenth"}
+{"quantum": "abbr.month", "target": "Mar. 23", "carrier": "His birthday falls on {} again.", "correct": "March twenty third", "foil": "Mar twenty third"}
+{"quantum": "abbr.month", "target": "Mar. 7", "carrier": "The deadline was moved up to {} without warning.", "correct": "March seventh", "foil": "Mar seventh"}
+{"quantum": "abbr.month", "target": "Mar. 29", "carrier": "Classes resume on {} after the break.", "correct": "March twenty ninth", "foil": "Mar twenty ninth"}
+{"quantum": "abbr.month", "target": "Mar. 16", "carrier": "The festival starts on {} this year.", "correct": "March sixteenth", "foil": "Mar sixteenth"}
+{"quantum": "abbr.month", "target": "Mar. 31", "carrier": "Her flight leaves on {} at dawn.", "correct": "March thirty first", "foil": "Mar thirty first"}
+{"quantum": "abbr.month", "target": "Sept. 1", "carrier": "The museum reopens on {} after repairs.", "correct": "September first", "foil": "Sept first"}
+{"quantum": "abbr.month", "target": "Sept. 6", "carrier": "We signed the contract on {} last year.", "correct": "September sixth", "foil": "Sept sixth"}
+{"quantum": "abbr.month", "target": "Sept. 11", "carrier": "The results will be posted on {} online.", "correct": "September eleventh", "foil": "Sept eleventh"}
+{"quantum": "abbr.month", "target": "Sept. 20", "carrier": "His birthday falls on {} again.", "correct": "September twentieth", "foil": "Sept twentieth"}
+{"quantum": "abbr.month", "target": "Sept. 24", "carrier": "The deadline was moved up to {} without warning.", "correct": "September twenty fourth", "foil": "Sept twenty fourth"}
+{"quantum": "abbr.month", "target": "Sept. 9", "carrier": "Classes resume on {} after the break.", "correct": "September ninth", "foil": "Sept ninth"}
+{"quantum": "abbr.month", "target": "Sept. 26", "carrier": "The festival starts on {} this year.", "correct": "September twenty sixth", "foil": "Sept twenty sixth"}
+{"quantum": "abbr.month", "target": "Sept. 14", "carrier": "Her flight leaves on {} at dawn.", "correct": "September fourteenth", "foil": "Sept fourteenth"}
+{"quantum": "abbr.month", "target": "Sept. 30", "carrier": "Rent is due on {} as usual.", "correct": "September thirtieth", "foil": "Sept thirtieth"}
+{"quantum": "abbr.month", "target": "Nov. 2", "carrier": "We signed the contract on {} last year.", "correct": "November second", "foil": "Nov second"}
+{"quantum": "abbr.month", "target": "Nov. 7", "carrier": "The results will be posted on {} online.", "correct": "November seventh", "foil": "Nov seventh"}
+{"quantum": "abbr.month", "target": "Nov. 12", "carrier": "His birthday falls on {} again.", "correct": "November twelfth", "foil": "Nov twelfth"}
+{"quantum": "abbr.month", "target": "Nov. 17", "carrier": "The deadline was moved up to {} without warning.", "correct": "November seventeenth", "foil": "Nov seventeenth"}
+{"quantum": "abbr.month", "target": "Nov. 21", "carrier": "Classes resume on {} after the break.", "correct": "November twenty first", "foil": "Nov twenty first"}
+{"quantum": "abbr.month", "target": "Nov. 5", "carrier": "The festival starts on {} this year.", "correct": "November fifth", "foil": "Nov fifth"}
+{"quantum": "abbr.month", "target": "Nov. 28", "carrier": "Her flight leaves on {} at dawn.", "correct": "November twenty eighth", "foil": "Nov twenty eighth"}
+{"quantum": "abbr.month", "target": "Nov. 19", "carrier": "Rent is due on {} as usual.", "correct": "November nineteenth", "foil": "Nov nineteenth"}
+{"quantum": "abbr.month", "target": "Nov. 25", "carrier": "The museum reopens on {} after repairs.", "correct": "November twenty fifth", "foil": "Nov twenty fifth"}
+{"quantum": "abbr.month", "target": "Dec. 3", "carrier": "The results will be posted on {} online.", "correct": "December third", "foil": "Deck third"}
+{"quantum": "abbr.month", "target": "Dec. 8", "carrier": "His birthday falls on {} again.", "correct": "December eighth", "foil": "Deck eighth"}
+{"quantum": "abbr.month", "target": "Dec. 13", "carrier": "The deadline was moved up to {} without warning.", "correct": "December thirteenth", "foil": "Deck thirteenth"}
+{"quantum": "abbr.month", "target": "Dec. 18", "carrier": "Classes resume on {} after the break.", "correct": "December eighteenth", "foil": "Deck eighteenth"}
+{"quantum": "abbr.month", "target": "Dec. 22", "carrier": "The festival starts on {} this year.", "correct": "December twenty second", "foil": "Deck twenty second"}
+{"quantum": "abbr.month", "target": "Dec. 10", "carrier": "Her flight leaves on {} at dawn.", "correct": "December tenth", "foil": "Deck tenth"}
+{"quantum": "abbr.month", "target": "Dec. 27", "carrier": "Rent is due on {} as usual.", "correct": "December twenty seventh", "foil": "Deck twenty seventh"}
+{"quantum": "abbr.month", "target": "Dec. 15", "carrier": "The museum reopens on {} after repairs.", "correct": "December fifteenth", "foil": "Deck fifteenth"}
+{"quantum": "abbr.month", "target": "Dec. 31", "carrier": "We signed the contract on {} last year.", "correct": "December thirty first", "foil": "Deck thirty first"}
+{"quantum": "abbr.month", "target": "Sat.", "carrier": "The pharmacy closes early on {}", "correct": "Saturday", "foil": "Sat"}
+{"quantum": "abbr.month", "target": "Sat.", "carrier": "Our book club meets every {}", "correct": "Saturday", "foil": "Sat"}
+{"quantum": "abbr.month", "target": "Sat.", "carrier": "The new schedule starts this {}", "correct": "Saturday", "foil": "Sat"}
+{"quantum": "abbr.month", "target": "Sat.", "carrier": "Trash pickup was moved to {}", "correct": "Saturday", "foil": "Sat"}
+{"quantum": "abbr.month", "target": "Sat.", "carrier": "The pool is closed until {}", "correct": "Saturday", "foil": "Sat"}
+{"quantum": "abbr.month", "target": "Sat.", "carrier": "She works a double shift on {}", "correct": "Saturday", "foil": "Sat"}
+{"quantum": "abbr.month", "target": "Sat.", "carrier": "The farmers market opens next {}", "correct": "Saturday", "foil": "Sat"}
+{"quantum": "abbr.month", "target": "Sat.", "carrier": "His last lesson is on {}", "correct": "Saturday", "foil": "Sat"}
+{"quantum": "abbr.month", "target": "Sun.", "carrier": "The pharmacy closes early on {}", "correct": "Sunday", "foil": "Sun"}
+{"quantum": "abbr.month", "target": "Sun.", "carrier": "Our book club meets every {}", "correct": "Sunday", "foil": "Sun"}
+{"quantum": "abbr.month", "target": "Sun.", "carrier": "The new schedule starts this {}", "correct": "Sunday", "foil": "Sun"}
+{"quantum": "abbr.month", "target": "Sun.", "carrier": "Trash pickup was moved to {}", "correct": "Sunday", "foil": "Sun"}
+{"quantum": "abbr.month", "target": "Sun.", "carrier": "The pool is closed until {}", "correct": "Sunday", "foil": "Sun"}
+{"quantum": "abbr.month", "target": "Sun.", "carrier": "She works a double shift on {}", "correct": "Sunday", "foil": "Sun"}
+{"quantum": "abbr.month", "target": "Sun.", "carrier": "The farmers market opens next {}", "correct": "Sunday", "foil": "Sun"}
+{"quantum": "abbr.month", "target": "Sun.", "carrier": "His last lesson is on {}", "correct": "Sunday", "foil": "Sun"}
+{"quantum": "abbr.month", "target": "Wed.", "carrier": "The pharmacy closes early on {}", "correct": "Wednesday", "foil": "Wed"}
+{"quantum": "abbr.month", "target": "Wed.", "carrier": "Our book club meets every {}", "correct": "Wednesday", "foil": "Wed"}
+{"quantum": "abbr.month", "target": "Wed.", "carrier": "The new schedule starts this {}", "correct": "Wednesday", "foil": "Wed"}
+{"quantum": "abbr.month", "target": "Wed.", "carrier": "Trash pickup was moved to {}", "correct": "Wednesday", "foil": "Wed"}
+{"quantum": "abbr.month", "target": "Wed.", "carrier": "The pool is closed until {}", "correct": "Wednesday", "foil": "Wed"}
+{"quantum": "abbr.month", "target": "Wed.", "carrier": "She works a double shift on {}", "correct": "Wednesday", "foil": "Wed"}
+{"quantum": "abbr.month", "target": "Wed.", "carrier": "The farmers market opens next {}", "correct": "Wednesday", "foil": "Wed"}
+{"quantum": "abbr.month", "target": "Wed.", "carrier": "His last lesson is on {}", "correct": "Wednesday", "foil": "Wed"}
+{"quantum": "abbr.month", "target": "Fri.", "carrier": "The pharmacy closes early on {}", "correct": "Friday", "foil": "Fry"}
+{"quantum": "abbr.month", "target": "Fri.", "carrier": "Our book club meets every {}", "correct": "Friday", "foil": "Fry"}
+{"quantum": "abbr.month", "target": "Fri.", "carrier": "The new schedule starts this {}", "correct": "Friday", "foil": "Fry"}
+{"quantum": "abbr.month", "target": "Fri.", "carrier": "Trash pickup was moved to {}", "correct": "Friday", "foil": "Fry"}
+{"quantum": "abbr.month", "target": "Fri.", "carrier": "The pool is closed until {}", "correct": "Friday", "foil": "Fry"}
+{"quantum": "abbr.month", "target": "Fri.", "carrier": "She works a double shift on {}", "correct": "Friday", "foil": "Fry"}
+{"quantum": "abbr.month", "target": "Fri.", "carrier": "The farmers market opens next {}", "correct": "Friday", "foil": "Fry"}
+{"quantum": "abbr.month", "target": "Fri.", "carrier": "His last lesson is on {}", "correct": "Friday", "foil": "Fry"}
+{"quantum": "abbr.month", "target": "Mon.", "carrier": "The pharmacy closes early on {}", "correct": "Monday", "foil": "Mon"}
+{"quantum": "abbr.month", "target": "Mon.", "carrier": "Our book club meets every {}", "correct": "Monday", "foil": "Mon"}
+{"quantum": "abbr.month", "target": "Mon.", "carrier": "The new schedule starts this {}", "correct": "Monday", "foil": "Mon"}
+{"quantum": "abbr.month", "target": "Mon.", "carrier": "Trash pickup was moved to {}", "correct": "Monday", "foil": "Mon"}
+{"quantum": "abbr.month", "target": "Mon.", "carrier": "The pool is closed until {}", "correct": "Monday", "foil": "Mon"}
+{"quantum": "abbr.month", "target": "Mon.", "carrier": "She works a double shift on {}", "correct": "Monday", "foil": "Mon"}
+{"quantum": "abbr.month", "target": "Mon.", "carrier": "The farmers market opens next {}", "correct": "Monday", "foil": "Mon"}
+{"quantum": "abbr.month", "target": "Mon.", "carrier": "His last lesson is on {}", "correct": "Monday", "foil": "Mon"}
+{"quantum": "abbr.symbol", "target": "R&D", "carrier": "The company spends heavily on {} every year.", "correct": "R and D", "foil": "R D"}
+{"quantum": "abbr.symbol", "target": "R&D", "carrier": "She leads the {} team in Boston.", "correct": "R and D", "foil": "R D"}
+{"quantum": "abbr.symbol", "target": "B&B", "carrier": "We stayed at a small {} near the lake.", "correct": "B and B", "foil": "B B"}
+{"quantum": "abbr.symbol", "target": "B&B", "carrier": "Their {} is booked all summer.", "correct": "B and B", "foil": "B B"}
+{"quantum": "abbr.symbol", "target": "P&G", "carrier": "He worked in marketing at {} for a decade.", "correct": "P and G", "foil": "P G"}
+{"quantum": "abbr.symbol", "target": "P&G", "carrier": "Shares of {} rose on Tuesday.", "correct": "P and G", "foil": "P G"}
+{"quantum": "abbr.symbol", "target": "H&M", "carrier": "She bought the jacket at {} last week.", "correct": "H and M", "foil": "H M"}
+{"quantum": "abbr.symbol", "target": "H&M", "carrier": "The new {} store opens downtown.", "correct": "H and M", "foil": "H M"}
+{"quantum": "abbr.symbol", "target": "S&P", "carrier": "The {} index closed higher today.", "correct": "S and P", "foil": "S P"}
+{"quantum": "abbr.symbol", "target": "S&P", "carrier": "Analysts at {} cut the rating.", "correct": "S and P", "foil": "S P"}
+{"quantum": "abbr.symbol", "target": "R&B", "carrier": "He loves old {} records.", "correct": "R and B", "foil": "R B"}
+{"quantum": "abbr.symbol", "target": "R&B", "carrier": "The station plays {} all night.", "correct": "R and B", "foil": "R B"}
+{"quantum": "abbr.symbol", "target": "P&L", "carrier": "The {} statement looked better this quarter.", "correct": "P and L", "foil": "P L"}
+{"quantum": "abbr.symbol", "target": "P&L", "carrier": "Check the {} before the meeting.", "correct": "P and L", "foil": "P L"}
+{"quantum": "abbr.symbol", "target": "Johnson & Johnson", "carrier": "The vaccine was made by {}.", "correct": "Johnson and Johnson", "foil": "Johnson Johnson"}
+{"quantum": "abbr.symbol", "target": "Barnes & Noble", "carrier": "We met at the {} on the corner.", "correct": "Barnes and Noble", "foil": "Barnes Noble"}
+{"quantum": "abbr.symbol", "target": "Procter & Gamble", "carrier": "Her father worked at {} for years.", "correct": "Procter and Gamble", "foil": "Procter Gamble"}
+{"quantum": "abbr.symbol", "target": "Simon & Schuster", "carrier": "The novel was published by {}.", "correct": "Simon and Schuster", "foil": "Simon Schuster"}
+{"quantum": "abbr.symbol", "target": "rock & roll", "carrier": "He played {} in his garage every night.", "correct": "rock and roll", "foil": "rock roll"}
+{"quantum": "abbr.symbol", "target": "salt & pepper", "carrier": "Season the soup with {} to taste.", "correct": "salt and pepper", "foil": "salt pepper"}
+{"quantum": "abbr.symbol", "target": "black & white", "carrier": "The film was shot in {}.", "correct": "black and white", "foil": "black white"}
+{"quantum": "abbr.symbol", "target": "Marks & Spencer", "carrier": "She bought a sandwich at {}.", "correct": "Marks and Spencer", "foil": "Marks Spencer"}
+{"quantum": "abbr.symbol", "target": "Abercrombie & Fitch", "carrier": "His shirt came from {}.", "correct": "Abercrombie and Fitch", "foil": "Abercrombie Fitch"}
+{"quantum": "abbr.symbol", "target": "Tom & Jerry", "carrier": "The kids watched {} all morning.", "correct": "Tom and Jerry", "foil": "Tom Jerry"}
+{"quantum": "abbr.symbol", "target": "Crate & Barrel", "carrier": "They ordered plates from {}.", "correct": "Crate and Barrel", "foil": "Crate Barrel"}
+{"quantum": "abbr.symbol", "target": "Arm & Hammer", "carrier": "The box of baking soda said {}.", "correct": "Arm and Hammer", "foil": "Arm Hammer"}
+{"quantum": "abbr.symbol", "target": "Smith & Wesson", "carrier": "The old revolver was made by {}.", "correct": "Smith and Wesson", "foil": "Smith Wesson"}
+{"quantum": "abbr.symbol", "target": "Ernst & Young", "carrier": "She works as an auditor at {}.", "correct": "Ernst and Young", "foil": "Ernst Young"}
+{"quantum": "abbr.symbol", "target": "Simon & Garfunkel", "carrier": "Her parents loved {}.", "correct": "Simon and Garfunkel", "foil": "Simon Garfunkel"}
+{"quantum": "abbr.symbol", "target": "Hall & Oates", "carrier": "The radio played {} on the drive home.", "correct": "Hall and Oates", "foil": "Hall Oates"}
+{"quantum": "abbr.symbol", "target": "Law & Order", "carrier": "He watched reruns of {} all weekend.", "correct": "Law and Order", "foil": "Law Order"}
+{"quantum": "abbr.symbol", "target": "Lewis & Clark", "carrier": "The students read about {} in class.", "correct": "Lewis and Clark", "foil": "Lewis Clark"}
+{"quantum": "abbr.symbol", "target": "Romeo & Juliet", "carrier": "The school staged {} last spring.", "correct": "Romeo and Juliet", "foil": "Romeo Juliet"}
+{"quantum": "abbr.symbol", "target": "Dungeons & Dragons", "carrier": "They played {} every Friday.", "correct": "Dungeons and Dragons", "foil": "Dungeons Dragons"}
+{"quantum": "abbr.symbol", "target": "Bath & Body Works", "carrier": "She bought candles at {}.", "correct": "Bath and Body Works", "foil": "Bath Body Works"}
+{"quantum": "abbr.symbol", "target": "Mumford & Sons", "carrier": "We saw {} play last summer.", "correct": "Mumford and Sons", "foil": "Mumford Sons"}
+{"quantum": "abbr.symbol", "target": "5%", "carrier": "Prices rose {} last year.", "correct": "five percent", "foil": "five"}
+{"quantum": "abbr.symbol", "target": "8%", "carrier": "About {} of voters stayed home.", "correct": "eight percent", "foil": "eight"}
+{"quantum": "abbr.symbol", "target": "12%", "carrier": "The store took {} off every coat.", "correct": "twelve percent", "foil": "twelve"}
+{"quantum": "abbr.symbol", "target": "15%", "carrier": "Only {} of the seats were filled.", "correct": "fifteen percent", "foil": "fifteen"}
+{"quantum": "abbr.symbol", "target": "18%", "carrier": "The battery was at {} this morning.", "correct": "eighteen percent", "foil": "eighteen"}
+{"quantum": "abbr.symbol", "target": "20%", "carrier": "Sales fell {} after the storm.", "correct": "twenty percent", "foil": "twenty"}
+{"quantum": "abbr.symbol", "target": "25%", "carrier": "Nearly {} of the class passed.", "correct": "twenty five percent", "foil": "twenty five"}
+{"quantum": "abbr.symbol", "target": "30%", "carrier": "The bank raised its rate by {}.", "correct": "thirty percent", "foil": "thirty"}
+{"quantum": "abbr.symbol", "target": "35%", "carrier": "Prices rose {} last year.", "correct": "thirty five percent", "foil": "thirty five"}
+{"quantum": "abbr.symbol", "target": "40%", "carrier": "About {} of voters stayed home.", "correct": "forty percent", "foil": "forty"}
+{"quantum": "abbr.symbol", "target": "45%", "carrier": "The store took {} off every coat.", "correct": "forty five percent", "foil": "forty five"}
+{"quantum": "abbr.symbol", "target": "50%", "carrier": "Only {} of the seats were filled.", "correct": "fifty percent", "foil": "fifty"}
+{"quantum": "abbr.symbol", "target": "60%", "carrier": "The battery was at {} this morning.", "correct": "sixty percent", "foil": "sixty"}
+{"quantum": "abbr.symbol", "target": "64%", "carrier": "Sales fell {} after the storm.", "correct": "sixty four percent", "foil": "sixty four"}
+{"quantum": "abbr.symbol", "target": "70%", "carrier": "Nearly {} of the class passed.", "correct": "seventy percent", "foil": "seventy"}
+{"quantum": "abbr.symbol", "target": "75%", "carrier": "The bank raised its rate by {}.", "correct": "seventy five percent", "foil": "seventy five"}
+{"quantum": "abbr.symbol", "target": "80%", "carrier": "Prices rose {} last year.", "correct": "eighty percent", "foil": "eighty"}
+{"quantum": "abbr.symbol", "target": "85%", "carrier": "About {} of voters stayed home.", "correct": "eighty five percent", "foil": "eighty five"}
+{"quantum": "abbr.symbol", "target": "90%", "carrier": "The store took {} off every coat.", "correct": "ninety percent", "foil": "ninety"}
+{"quantum": "abbr.symbol", "target": "95%", "carrier": "Only {} of the seats were filled.", "correct": "ninety five percent", "foil": "ninety five"}
+{"quantum": "abbr.symbol", "target": "3%", "carrier": "The battery was at {} this morning.", "correct": "three percent", "foil": "three"}
+{"quantum": "abbr.symbol", "target": "7%", "carrier": "Sales fell {} after the storm.", "correct": "seven percent", "foil": "seven"}
+{"quantum": "abbr.symbol", "target": "11%", "carrier": "Nearly {} of the class passed.", "correct": "eleven percent", "foil": "eleven"}
+{"quantum": "abbr.symbol", "target": "13%", "carrier": "The bank raised its rate by {}.", "correct": "thirteen percent", "foil": "thirteen"}
+{"quantum": "abbr.symbol", "target": "16%", "carrier": "Prices rose {} last year.", "correct": "sixteen percent", "foil": "sixteen"}
+{"quantum": "abbr.symbol", "target": "22%", "carrier": "About {} of voters stayed home.", "correct": "twenty two percent", "foil": "twenty two"}
+{"quantum": "abbr.symbol", "target": "28%", "carrier": "The store took {} off every coat.", "correct": "twenty eight percent", "foil": "twenty eight"}
+{"quantum": "abbr.symbol", "target": "33%", "carrier": "Only {} of the seats were filled.", "correct": "thirty three percent", "foil": "thirty three"}
+{"quantum": "abbr.symbol", "target": "47%", "carrier": "The battery was at {} this morning.", "correct": "forty seven percent", "foil": "forty seven"}
+{"quantum": "abbr.symbol", "target": "58%", "carrier": "Sales fell {} after the storm.", "correct": "fifty eight percent", "foil": "fifty eight"}
+{"quantum": "abbr.symbol", "target": "36%", "carrier": "Nearly {} of the class passed.", "correct": "thirty six percent", "foil": "thirty six"}
+{"quantum": "abbr.symbol", "target": "54%", "carrier": "The bank raised its rate by {}.", "correct": "fifty four percent", "foil": "fifty four"}
+{"quantum": "abbr.symbol", "target": "#1", "carrier": "The song reached {} on the charts.", "correct": "number one", "foil": "one"}
+{"quantum": "abbr.symbol", "target": "#1", "carrier": "She is ranked {} in the world.", "correct": "number one", "foil": "one"}
+{"quantum": "abbr.symbol", "target": "#2", "carrier": "She is ranked {} in the world.", "correct": "number two", "foil": "two"}
+{"quantum": "abbr.symbol", "target": "#2", "carrier": "The team picked him {} in the draft.", "correct": "number two", "foil": "two"}
+{"quantum": "abbr.symbol", "target": "#7", "carrier": "The team picked him {} in the draft.", "correct": "number seven", "foil": "seven"}
+{"quantum": "abbr.symbol", "target": "#7", "carrier": "That book spent a month at {} on the list.", "correct": "number seven", "foil": "seven"}
+{"quantum": "abbr.symbol", "target": "#10", "carrier": "That book spent a month at {} on the list.", "correct": "number ten", "foil": "ten"}
+{"quantum": "abbr.symbol", "target": "#10", "carrier": "The song reached {} on the charts.", "correct": "number ten", "foil": "ten"}
+{"quantum": "abbr.symbol", "target": "#13", "carrier": "The song reached {} on the charts.", "correct": "number thirteen", "foil": "thirteen"}
+{"quantum": "abbr.symbol", "target": "#13", "carrier": "She is ranked {} in the world.", "correct": "number thirteen", "foil": "thirteen"}
+{"quantum": "abbr.symbol", "target": "#16", "carrier": "She is ranked {} in the world.", "correct": "number sixteen", "foil": "sixteen"}
+{"quantum": "abbr.symbol", "target": "#16", "carrier": "The team picked him {} in the draft.", "correct": "number sixteen", "foil": "sixteen"}
+{"quantum": "abbr.symbol", "target": "#18", "carrier": "The team picked him {} in the draft.", "correct": "number eighteen", "foil": "eighteen"}
+{"quantum": "abbr.symbol", "target": "#18", "carrier": "That book spent a month at {} on the list.", "correct": "number eighteen", "foil": "eighteen"}
+{"quantum": "abbr.symbol", "target": "#20", "carrier": "That book spent a month at {} on the list.", "correct": "number twenty", "foil": "twenty"}
+{"quantum": "abbr.symbol", "target": "#20", "carrier": "The song reached {} on the charts.", "correct": "number twenty", "foil": "twenty"}
+{"quantum": "abbr.symbol", "target": "#24", "carrier": "The song reached {} on the charts.", "correct": "number twenty four", "foil": "twenty four"}
+{"quantum": "abbr.symbol", "target": "#24", "carrier": "She is ranked {} in the world.", "correct": "number twenty four", "foil": "twenty four"}
+{"quantum": "abbr.symbol", "target": "#25", "carrier": "She is ranked {} in the world.", "correct": "number twenty five", "foil": "twenty five"}
+{"quantum": "abbr.symbol", "target": "#25", "carrier": "The team picked him {} in the draft.", "correct": "number twenty five", "foil": "twenty five"}

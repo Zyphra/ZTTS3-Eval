@@ -1,0 +1,100 @@
+{"lang": "de", "class": "measure", "carrier": "Laut Rezept beträgt der Wert für diese Zutat {} pro Portion.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte tragen Sie {} als Angabe in die Küchenliste ein.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Koch hat {} für die heutige Vorbereitung notiert.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Steht auf dem Etikett wirklich {} für diese Lieferung?", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Unser Lieferant hat uns {} für den Vorrat gemeldet.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie bitte {} auf dem Bestellzettel vermerken?", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Kontrolle der Kühlung ergab heute Morgen {} laut Protokoll.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Für das Menü am Abend brauchen wir {} von der Hauptzutat.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Im Hygieneprotokoll steht für gestern {} als Messwert.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Speisekarte ist die Angabe {} für dieses Gericht korrekt.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Würden Sie bitte {} für den Getränkevorrat bestätigen?", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Waage in der Küche zeigt gerade {} an.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Für die Torte benötigt die Konditorei {} laut Plan.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Wert {} wurde beim letzten Wareneingang gemessen.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Notieren Sie bitte {} im Lagerbuch der Küche.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Hat der Lieferschein tatsächlich {} als Angabe ausgewiesen?", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bei der Abnahme der Bestellung wurden {} festgestellt.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Unser Küchenchef möchte {} für die Suppe vorbereitet haben.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Messung am Buffet ergab vorhin {} für die Speisen.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte prüfen Sie, ob {} mit der Bestellung übereinstimmt.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Ihr Gepäck darf laut Tarif höchstens {} betragen.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Buchung liegt das Hotel {} vom Bahnhof entfernt.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Strecke bis zum Ferienhaus beträgt laut Routenplaner {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Für Ihr Handgepäck gilt eine Grenze von {} pro Person.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Wettervorhersage für Ihr Reiseziel meldet {} am Nachmittag.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie bestätigen, dass Ihr Koffer {} wiegt?", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Fahrplan ist der Wanderweg zum Gipfel {} lang.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte geben Sie {} als Gewicht Ihres Sportgepäcks an.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Strand liegt laut Beschreibung nur {} von der Unterkunft.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Unsere Airline erlaubt im Aufgabegepäck bis zu {} ohne Aufpreis.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Haben Sie {} als Angabe für das Übergepäck notiert?", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Mietwagenfirma nennt {} als Reichweite des Fahrzeugs.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Am Zielort werden morgen {} erwartet, schreibt der Reiseveranstalter.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Abstand zwischen Hotel und Altstadt beträgt {} laut Karte.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte beachten Sie, dass Flüssigkeiten über {} nicht erlaubt sind.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Ihre Tour führt laut Programm über {} durch die Berge.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Wurde beim Check-in {} für Ihr Gepäckstück gemessen?", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Reiseunterlagen hat die Fährstrecke eine Länge von {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Shuttle fährt Sie die letzten {} bis zum Eingang.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Für Ihr Fahrrad im Zug gilt laut Bestimmung {} als Höchstwert.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bei Ihrer letzten Untersuchung wurde {} gemessen.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte bringen Sie zum Termin {} der verordneten Lösung mit.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Ihrer Akte lag der Messwert bei {} im Frühjahr.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Ärztin hat {} als Tagesdosis für Sie notiert.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Haben Sie heute Morgen {} bei sich gemessen?", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Im Befund steht {} als Ergebnis der Messung.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Ihre Körpergröße wurde beim Aufnahmegespräch mit {} erfasst.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Vor der Blutabnahme sollten Sie mindestens {} Wasser trinken.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Praxis hat {} als Wert in Ihre Karteikarte eingetragen.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Pflegeprotokoll ergab die Messung gestern Abend {}.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie mir sagen, ob {} bei Ihnen gemessen wurde?", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Arzt möchte, dass Sie täglich {} einnehmen.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bei der Vorsorge wurde Ihr Wert mit {} dokumentiert.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Ihr Kind hatte laut Notiz der Kinderärztin {} bei der Messung.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte melden Sie sich, wenn Ihr Wert {} übersteigt.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Für die Behandlung verordnet die Praxis {} der Salbe.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Wundgröße wurde bei der Kontrolle auf {} geschätzt.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Laborbericht beträgt die Probe {} nach der Aufbereitung.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Ihre Gewichtsabnahme seit dem letzten Termin beträgt {} laut Waage.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Notieren Sie bitte {} in Ihrem Gesundheitstagebuch.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Messprotokoll beträgt der Wert an Ihrem Anschluss {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Techniker hat am Heizkessel {} abgelesen.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Leitung zu Ihrem Haus ist laut Plan {} lang.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte bestätigen Sie, dass Ihr Zähler {} anzeigt.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bei der letzten Wartung wurde {} im Warmwasserspeicher gemessen.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Unsere Stadtwerke empfehlen {} als Einstellung für die Heizung.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Auftrag muss das Kabel um {} verlängert werden.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Haben Sie {} am Thermostat im Wohnzimmer eingestellt?", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Abstand zwischen Zähler und Hausanschluss beträgt {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Probe aus Ihrem Wasserhahn hatte bei der Entnahme {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Ihre Mülltonne fasst laut Vertrag {} pro Leerung.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Für die Verlegung der Rohre sind {} vorgesehen.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie mir sagen, ob {} auf dem Display steht?", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Graben für den Anschluss wird laut Planung {} tief.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Ablesung lag der Rücklauf gestern bei {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte stellen Sie die Vorlauftemperatur nicht über {} ein.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Baufirma hat für die Hausleitung {} veranschlagt.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "In Ihrem Keller wurde laut Bericht {} gemessen.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Unser Monteur bringt morgen {} vom Ersatzmaterial mit.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Messwert {} liegt laut Netzbetreiber im Normbereich.", "domain": "utilities", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Das Paket wiegt laut unserer Versandwaage {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Produktbeschreibung beträgt die Länge des Artikels {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Möchten Sie {} von diesem Stoff zugeschnitten bekommen?", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Auf der Verpackung steht {} als Füllmenge.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte geben Sie {} als Maß für die Gardine an.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Kühlschrank hält laut Datenblatt konstant {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Unsere Kundin hat {} vom Gartenschlauch bestellt.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Haben Sie wirklich {} als Breite des Regals angegeben?", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Etikett enthält die Flasche {} Inhalt.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Lieferung umfasst {} vom Bodenbelag laut Rechnung.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie mir bitte {} von dem Kabel abmessen?", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Das Sofa ist laut Katalog {} breit.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Für den Versand gilt bei diesem Artikel ein Höchstwert von {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Packung Kaffee hat laut Aufdruck {} Inhalt.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Hersteller verträgt das Gerät bis zu {} im Betrieb.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Wir haben {} als Maß für Ihren Zuschnitt notiert.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Die Reklamation betrifft {} fehlende Ware laut Lieferschein.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Bitte bestätigen Sie, dass {} für die Bestellung stimmt.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Der Teppich misst laut Etikett {} an der langen Seite.", "domain": "retail", "author": "measure_1"}
+{"lang": "de", "class": "measure", "carrier": "Laut Kassenbon haben Sie {} vom Aufschnitt gekauft.", "domain": "retail", "author": "measure_1"}

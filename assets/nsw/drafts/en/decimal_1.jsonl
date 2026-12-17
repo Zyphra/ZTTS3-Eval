@@ -1,0 +1,100 @@
+{"lang": "en", "class": "decimal", "carrier": "The interest rate shown on your savings statement is {} this quarter.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your loan calculator returned a factor of {} for the new term.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Could you confirm that the exchange ratio is {} today?", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The branch manager quoted {} as the adjusted yield.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please enter {} in the field labelled multiplier.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Our records show an annual growth index of {} for your portfolio.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Is {} the correct conversion factor for this transfer?", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The credit score model gave your application a weight of {} overall.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "We applied a ratio of {} when we recalculated your balance.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "According to the statement, the fund returned {} last period.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Type {} into the rate box and press continue.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The analyst noted that the risk index stood at {} this morning.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your mortgage adjustment coefficient is now {} after the review.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Can you read me the value {} from the bottom of the form?", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The teller entered {} as the agreed factor for the deposit.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Our savings tool estimates a multiplier of {} over the full term.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please verify that {} appears on your printed receipt.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "I was told the debt ratio on my account is {} now.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The online banking page lists {} as the current index value.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Remember that the bonus factor of {} applies only to new accounts.", "domain": "banking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The pharmacist wrote {} on the label next to the dosage line.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please confirm that the concentration listed is {} before mixing.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your prescription shows a strength factor of {} for this cream.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Is {} the value the doctor gave for the daily dose?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The lab result came back at {} according to the chart.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Measure out {} with the syringe provided in the box.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The dosing table recommends {} for patients of your weight.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "We noted {} as your latest blood sugar reading.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Can you tell me whether {} is the correct strength for children?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Our system flagged {} as the adjusted dosage for your refill.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The nurse recorded a reading of {} during your visit.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please write {} on the bottle so the caregiver can see it.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The new formulation has a ratio of {} compared with the previous formula.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "According to the leaflet, take {} with food each morning.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your insulin factor has been updated to {} in our records.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The technician said {} is within the normal range.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Check that the scale displays {} before you seal the packet.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Ask the pharmacist why the strength changed to {} this month.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The pediatric chart suggests {} for a child of that age.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "We have entered {} as the dilution factor for your solution.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The booking site gave this hotel a guest rating of {} overall.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your fare class multiplier is {} on this itinerary.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please note the seat map shows a comfort score of {} for that row.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Is {} really the average review score for this resort?", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The airline lists {} as the loyalty earning rate for economy.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Our agent confirmed a rating of {} for the beach villa.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Travelers gave the guided tour an average of {} last season.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Could you check whether {} is the conversion factor for my points?", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The cruise line quoted {} as the cabin upgrade factor.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "According to the app, the hostel scores {} for cleanliness.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The rental desk applied a surcharge factor of {} to the booking.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "We found a guesthouse rated {} near the old town.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please confirm that the points ratio of {} applies to my flight.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The travel portal shows {} as the punctuality score for this route.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Reviewers rated the airport shuttle {} on average.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your status bonus multiplier will rise to {} next year.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Can you explain why the rating dropped to {} this week?", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The comparison tool ranks this lodge at {} among nearby options.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "I booked the inn because guests rated it {} for breakfast.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The itinerary summary lists a carbon factor of {} for this trip.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your premium was calculated with a risk factor of {} this year.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The adjuster assigned a damage index of {} to the claim.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Is {} the loss ratio mentioned in the renewal letter?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please confirm that the deductible factor is {} on your policy.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Our model gives your driving profile a score of {} at present.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The underwriter noted a hazard rating of {} for the property.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "According to the quote, the regional multiplier is {} for your area.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "We recalculated your claim using a factor of {} after inspection.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Can you tell me why my risk score is now {} instead of lower?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The policy summary shows {} as the coverage adjustment factor.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Enter {} where the form asks for the health index.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The broker said a factor of {} is typical for older homes.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your safe driver discount applies a multiplier of {} going forward.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The appraisal report lists {} as the depreciation coefficient.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "We have recorded {} as the flood zone weight for this address.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Is it true that {} is the lowest rating the insurer gives?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The renewal notice states an inflation factor of {} for contents.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please make sure {} matches the factor on your previous policy.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Our actuaries set the claims trend at {} for this period.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The online quote tool used {} as your vehicle risk index.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The speed test reported a latency ratio of {} on your line.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your signal quality score dropped to {} during the outage.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Is {} the current version of the router firmware?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The technician measured a noise margin of {} at the cabinet.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please confirm that the app shows {} as your data multiplier.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Our network report lists {} as the average jitter for your area.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The engineer said a reading of {} means the cable is fine.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Can you read me the value {} shown on the modem screen?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "We applied a roaming factor of {} to your recent usage.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "According to our logs, the packet loss index was {} yesterday.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Your plan includes a bonus multiplier of {} on weekends.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The support agent asked me to enter {} as the channel setting.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Customers rated our new service {} in the latest survey.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Please update the app to version {} before restarting the phone.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The coverage map gives your street a signal score of {} now.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Why does my usage summary show a factor of {} this month?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The fiber test returned an attenuation value of {} for your home.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "We have recorded {} as the line stability score for your account.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "Make sure the settings page displays {} after the update.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "en", "class": "decimal", "carrier": "The billing system applied a usage ratio of {} to the shared plan.", "domain": "telecom", "author": "decimal_1"}

@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "decimal", "carrier": "Объёмный вес вашей посылки по нашим расчётам составил {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Коэффициент тарифа для этого направления сейчас равен {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, почему в накладной указан расчётный вес {}?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, проверьте, что в поле габаритов стоит значение {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Наш сканер зафиксировал показатель {} при приёме отправления.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Значение {} в квитанции означает фактический вес коробки.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Укажите в заявке объявленный вес {}, как на этикетке.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "По данным склада, итоговый коэффициент доставки составляет {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Курьер передал, что весы показали {} при взвешивании.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Можно ли исправить расчётный вес {} на фактический?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Система рассчитала значение {} для вашего негабаритного груза.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Внесите, пожалуйста, показатель {} в графу объёма.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Почему коэффициент надбавки вырос до {} в этом сезоне?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Для международной отправки применяется поправочный коэффициент {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Сотрудник пункта выдачи подтвердил вес посылки {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Проверьте, пожалуйста, совпадает ли значение {} с вашими данными.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "В трекинге видно, что объём груза равен {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Ваше отправление весит {} по данным сортировочного центра.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Расчётный показатель {} учитывает упаковку и наполнитель.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Уточните, откуда в акте приёмки взялось значение {}?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Рейтинг этого отеля по отзывам гостей составляет {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Средняя оценка номера на нашем сайте равна {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Почему у гостиницы на карте указан рейтинг {}?", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Туроператор применил сезонный коэффициент {} к стоимости путёвки.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Обратите внимание, что оценка за чистоту здесь {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Наш сервис показывает показатель {} для этого направления.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Гости оценили завтраки в этом отеле на {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Расстояние до пляжа по карте составляет {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Подскажите, откуда взялся коэффициент {} в моём бронировании?", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Запишите, пожалуйста, рейтинг {} в сравнительную таблицу.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Этот хостел получил общую оценку {} от путешественников.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Повышающий коэффициент {} действует на праздничные даты.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Значение {} в анкете отражает вашу оценку перелёта.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Апартаменты у моря имеют рейтинг {} по последним отзывам.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, рейтинг {} считается хорошим для такого курорта?", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Наш алгоритм присвоил вашему маршруту индекс {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "В выдаче поиска гостиница стоит с оценкой {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Средний балл авиакомпании за пунктуальность сейчас {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Вы указали оценку {} за трансфер, всё верно?", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Скидочный коэффициент {} уже учтён в итоговой цене тура.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Показания вашего счётчика воды на сегодня составляют {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, передайте показание {} до конца расчётного периода.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Норматив потребления для вашей квартиры равен {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Почему в квитанции указан коэффициент {} за отопление?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Электросчётчик зафиксировал расход {} за прошлый период.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Внесите значение {} в личном кабинете в поле горячей воды.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Повышающий коэффициент {} применяется при отсутствии прибора учёта.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Наш инспектор записал показание {} при последней проверке.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Средний расход газа по вашему адресу составил {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Уточните, пожалуйста, верно ли передано показание {}?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Тарифный коэффициент {} установлен для ночной зоны.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "По данным управляющей компании, площадь квартиры составляет {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Значение {} на дисплее счётчика нужно сфотографировать и отправить.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Мы пересчитали начисления с учётом показания {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Объём потреблённого тепла в этом периоде составил {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Можно ли заменить ошибочное показание {} на правильное?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Система автоматически подставила среднее значение {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Коэффициент сезонности {} уже учтён в вашем счёте.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Проверьте, что прибор учёта показывает {} на последнем фото.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Диспетчер подтвердил, что давление в системе равно {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Рейтинг нашего ресторана на картах сейчас составляет {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Гости поставили этому блюду среднюю оценку {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Крепость этого коктейля по рецептуре составляет {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Почему у кафе в приложении рейтинг всего {}?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Порция пасты в меню весит {}, включая соус.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Шеф просил записать в техкарту значение {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Средний балл за обслуживание в этом месяце равен {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, оценка {} для такого заведения нормальная?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Калорийность этого десерта по нашей таблице составляет {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Наша доставка еды получила оценку {} от клиентов.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, укажите в отзыве оценку {} за кухню.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Вес стейка после прожарки составил {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Технолог утвердил коэффициент выхода {} для этого рецепта.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Новое меню получило от критиков средний балл {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Объём бокала вина в карте указан как {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Уточните, откуда взялось значение {} в накладной поставщика?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Кислотность соуса по замеру повара составила {}.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Наш бар получил итоговую оценку {} по версии гида.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Внесите в журнал температуру {} для холодильной камеры.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Средний чек по залу за смену вырос в {} раза.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Скорость вашего интернета по последнему замеру составила {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Средний пинг до нашего сервера сейчас равен {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Почему в детализации указан расход трафика {}?", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Уровень сигнала в вашем районе по замеру составляет {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Наш тест показал скорость загрузки {} на вашей линии.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, сообщите значение {} из окна диагностики роутера.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Объём использованного трафика в этом периоде равен {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Мастер зафиксировал затухание на линии {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, скорость {} соответствует моему тарифу?", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Оценка качества связи в приложении сейчас составляет {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Ваш модем передаёт показатель {} в отчёте о соединении.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Средняя скорость отдачи за неделю составила {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Внесите значение {} в заявку на проверку линии.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Абоненты оценили нашу поддержку средним баллом {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Потери пакетов на вашем подключении достигли {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Уточните, пожалуйста, откуда взялось значение {} в отчёте?", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Версия прошивки вашего роутера сейчас {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Коэффициент загрузки базовой станции вырос до {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Индикатор показывает уровень шума {} на вашем канале.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ru", "class": "decimal", "carrier": "Прогноз скорости после обновления оборудования составляет {}.", "domain": "telecom", "author": "decimal_2"}

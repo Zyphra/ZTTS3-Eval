@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "characters", "carrier": "Votre code de rendez-vous est {}, gardez-le pour l'accueil.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous me confirmer le code {} inscrit sur votre convocation ?", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le dossier patient {} est bien enregistré chez nous.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Présentez le code {} à la borne de la clinique.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre identifiant de téléconsultation est {}.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} vous permet d'accéder aux résultats d'analyse en ligne.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Merci d'indiquer la référence {} lors de votre prochain appel.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Est-ce que la référence {} correspond bien à votre ordonnance ?", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pour annuler votre consultation, saisissez le code {} sur notre site.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre numéro de dossier médical commence par {}, n'est-ce pas ?", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le cabinet du docteur Martin vous attribue le code {}.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Conservez précieusement le code {} pour votre suivi.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le laboratoire a enregistré vos prélèvements sous la référence {}.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Indiquez le code {} à la secrétaire médicale en arrivant.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre demande de rendez-vous porte la référence {}.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Avec le code {}, vous pouvez déplacer votre consultation.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "La clinique vous a envoyé le code d'accès {} par courriel.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Je vous lis votre code patient : {}.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Veuillez épeler le code {} pour que je vérifie votre dossier.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le compte rendu de radiologie est disponible avec la clé {}.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre référence de réservation est {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous me rappeler votre code de dossier, c'est bien {} ?", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le numéro de confirmation {} figure sur votre billet électronique.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Saisissez le code {} pour enregistrer vos bagages en ligne.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre réservation d'hôtel est confirmée sous le code {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le dossier {} regroupe vos vols aller et retour.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Merci de présenter le code {} au comptoir d'embarquement.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre location de voiture porte la référence {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pour modifier votre trajet, indiquez le code {} à notre conseiller.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code promotionnel {} est valable jusqu'à dimanche.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Est-ce que la référence {} concerne votre séjour à Lisbonne ?", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre bon d'échange porte le code {}, imprimez-le avant le départ.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "L'agence vous a transmis le code {} par message.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Notez bien le code de réservation {} pour le train de nuit.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Avec la référence {}, vous retrouvez votre voyage dans l'application.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code de votre carte d'embarquement est {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Je confirme le dossier {} au nom de madame Leroy.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre demande de remboursement suit la référence {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code d'accès au salon est {} pour ce voyage.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Veuillez vérifier que le code {} apparaît sur votre confirmation.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre réservation de table est enregistrée sous le code {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Montrez le code {} à l'entrée du restaurant, s'il vous plaît.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code de votre commande à emporter est {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous me donner le code {} affiché sur votre reçu ?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre bon cadeau porte la référence {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} vous donne droit au dessert offert ce soir.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pour récupérer votre commande, annoncez simplement le code {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le mot de passe du réseau sans fil est {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Notre traiteur a enregistré votre devis sous la référence {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Est-ce bien le code {} qui figure sur votre ticket ?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre livraison de repas suit la référence {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Indiquez le code {} au serveur pour régler l'addition.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "La réservation pour le banquet porte le code {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code de fidélité {} est maintenant lié à votre compte.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Je vous confirme la commande {} pour ce midi.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Saisissez le code {} sur la borne pour retirer votre plateau.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre table en terrasse est réservée avec le code {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code de réduction {} s'applique au menu du jour.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Merci de conserver le code {} jusqu'à la fin du service.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le chef a noté votre allergie dans la fiche {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre numéro de contrat est {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le dossier de sinistre {} est en cours de traitement.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous me confirmer la référence {} de votre police ?", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Rappelez le code {} dans toute correspondance avec nous.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre attestation d'assurance porte le code {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code adhérent {} vous permet de suivre vos remboursements.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Est-ce que le dossier {} concerne votre véhicule ?", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre déclaration a été enregistrée sous la référence {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pour joindre l'expert, indiquez simplement la référence {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} vous donne accès à votre espace assuré.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Nous avons rattaché la facture au sinistre {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Merci de reporter le code {} sur le formulaire de résiliation.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre devis d'assurance habitation porte la référence {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "La garantie assistance est activée avec le code {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Je relis votre identifiant client : {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} figure en haut de votre avis d'échéance.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Veuillez saisir le code {} pour signer votre avenant.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre carte de tiers payant affiche le code {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le constat amiable est classé sous le code {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous épeler le code {} lettre par lettre ?", "domain": "insurance", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre numéro de suivi est {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le colis {} est arrivé au point relais.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Pouvez-vous me donner le code de retrait {} ?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Présentez le code {} au livreur pour recevoir votre paquet.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code {} permet d'ouvrir votre casier automatique.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Est-ce que le colis {} contient des produits fragiles ?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre envoi porte la référence {}, suivez-le sur notre site.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le transporteur a enregistré le retour sous le code {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Saisissez le code {} pour reprogrammer la livraison.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le paquet {} est en cours d'acheminement vers votre domicile.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Merci d'inscrire la référence {} sur l'étiquette de retour.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre réclamation concernant le colis {} est ouverte.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le code de sécurité {} vous sera demandé à la livraison.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Nous avons bien reçu le colis {} dans notre entrepôt.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Indiquez le code {} au guichet de la poste.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "La lettre recommandée {} attend votre signature.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Le bordereau {} accompagne votre envoi international.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Votre colis {} sera livré demain matin.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Je vérifie le suivi du colis {} pour vous.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "fr", "class": "characters", "carrier": "Notez le code {} avant de vous rendre au relais.", "domain": "parcel delivery", "author": "characters_1"}

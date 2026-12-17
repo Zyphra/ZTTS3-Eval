@@ -1,0 +1,100 @@
+{"lang": "de", "class": "characters", "carrier": "Ihre Sendungsnummer lautet {}, bitte halten Sie diese bereit.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Können Sie mir die Sendungsnummer {} noch einmal bestätigen?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Das Paket mit der Kennung {} liegt in der Filiale zur Abholung bereit.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte geben Sie beim Zusteller den Abholcode {} an.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Unter der Kennung {} finden Sie den aktuellen Status Ihrer Lieferung.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Der Abholschein trägt den Code {}, bitte bringen Sie ihn mit.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} die richtige Sendungsnummer für Ihre Rücksendung?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Retourenetikett wurde unter der Kennung {} erstellt.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie sich bitte den Code {} für die Packstation.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Wir haben Ihre Reklamation unter {} aufgenommen.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Lieferung mit der Referenz {} wurde heute zugestellt.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Code {} können Sie Ihr Paket am Automaten öffnen.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Leider konnte die Sendung {} nicht zugestellt werden.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte nennen Sie uns die Kennung {} bei jeder Rückfrage zur Lieferung.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Für die Umleitung Ihres Pakets benötigen wir die Nummer {} von Ihnen.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Haben Sie die Sendung mit der Kennung {} bereits erhalten?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Der Kurier hat die Abholung unter {} bestätigt.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Zollformular ist mit dem Code {} verknüpft.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Schreiben Sie bitte {} gut lesbar auf den Karton.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Wir suchen gerade nach der Sendung {} in unserem Lager.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Vorgangsnummer für die Überweisung lautet {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte geben Sie den Bestätigungscode {} in der App ein.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} der Code, den Sie per Nachricht erhalten haben?", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Der Kartenantrag wurde unter der Referenz {} gespeichert.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Für die Freigabe benötigen wir noch die Kennung {} von Ihnen.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihr vorläufiges Kennwort lautet {}, bitte ändern Sie es danach.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Lastschrift mit der Referenz {} wurde zurückgebucht.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Nennen Sie bitte die Mandatsreferenz {} bei Ihrer Anfrage.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Unter dem Aktenzeichen {} bearbeiten wir Ihren Kreditantrag.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte tragen Sie {} als Verwendungszweck ein.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Kundenkennung {} finden Sie oben rechts auf dem Kontoauszug.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Wurde der Auftrag {} bereits von Ihnen freigegeben?", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Der Sicherheitscode {} ist nur kurze Zeit gültig.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Wir haben die Kartensperre unter der Kennung {} vermerkt.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Depotanfrage läuft bei uns unter {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Können Sie mir den Code {} bitte noch einmal vorlesen?", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte bewahren Sie den Freischaltcode {} sicher auf.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Beschwerde wurde mit der Referenz {} an die Fachabteilung weitergeleitet.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Für das Onlinebanking lautet Ihre Anmeldekennung {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Laut unserem System gehört {} zu Ihrem Girokonto.", "domain": "banking", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Kundennummer bei uns lautet {}.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte geben Sie den Aktivierungscode {} auf Ihrem Gerät ein.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} die Kennung, die auf Ihrer Rechnung steht?", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Der Störungsfall wurde unter {} erfasst.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihr neues Passwort für das Kundenportal lautet {}.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Code {} können Sie die Rufnummernmitnahme bestätigen.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Der Techniker kommt zum Auftrag {} vorbei.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte nennen Sie die Vertragskennung {} bei jedem Anruf.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre neue Karte ist mit der Kennung {} registriert.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Haben Sie den Entsperrcode {} schon ausprobiert?", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Das Netzwerkkennwort Ihres Routers lautet {}.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Kündigung haben wir unter der Referenz {} bestätigt.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie sich bitte {} als Ticketnummer.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Für den Tarifwechsel brauchen wir noch den Code {} von Ihnen.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Rechnung mit der Kennung {} ist bereits bezahlt.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Unter {} können Sie den Bearbeitungsstand online abfragen.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte bestätigen Sie den Vorgang mit dem Code {}.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Wurde Ihnen die Kennung {} per Nachricht zugeschickt?", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Das Gerät mit der Seriennummer {} ist bei uns hinterlegt.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Anschluss wird unter der Auftragsnummer {} freigeschaltet.", "domain": "telecom", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Abholcode für das Rezept lautet {}.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte zeigen Sie den Code {} an der Kasse vor.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Das Medikament ist unter der Bestellkennung {} reserviert.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} der Code auf Ihrem elektronischen Rezept?", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Vorbestellung {} liegt ab morgen zur Abholung bereit.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie bitte {} für Ihre Kundenkarte.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Unter der Kennung {} haben wir Ihre Allergien vermerkt.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Packung mit der Chargennummer {} wurde zurückgerufen.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Können Sie die Kennung {} auf der Verpackung finden?", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Botenlieferung läuft unter der Referenz {}.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte geben Sie {} im Bestellformular der Apotheke ein.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Wir haben das Rezept mit dem Code {} eingelöst.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Medikationsplan ist unter {} gespeichert.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Für die Nachbestellung brauchen wir die Kennung {} von Ihnen.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Das Hilfsmittel wurde unter dem Vorgang {} bei der Kasse beantragt.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Haben Sie den Abholcode {} schon erhalten?", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Pharmazentralnummer lautet {}, bitte prüfen Sie das.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte bringen Sie den Beleg mit dem Code {} mit.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Erstattung wird unter der Kennung {} bearbeitet.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Laut Kassenbeleg gehört {} zu Ihrer letzten Bestellung.", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Zählerkennung lautet {}, bitte prüfen Sie den Eintrag.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte geben Sie die Vertragskennung {} bei der Ablesung an.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} die Kennung auf Ihrem Stromzähler?", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Abschlagsänderung wurde unter {} gespeichert.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Der Netzbetreiber führt Ihren Anschluss unter der Kennung {}.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie sich bitte {} für den Ablesetermin.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Störung in Ihrer Straße wurde unter {} gemeldet.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Code {} können Sie sich im Kundenportal anmelden.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Jahresabrechnung trägt die Referenz {}.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Können Sie mir die Zählernummer {} noch einmal bestätigen?", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Der Umzugsauftrag läuft bei uns unter {}.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte tragen Sie {} auf der Ablesekarte ein.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Unter der Kennung {} haben wir Ihren Tarifwechsel erfasst.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Wurde der Gaszähler {} schon ausgetauscht?", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Lastschrift für Ihren Abschlag hat die Referenz {}.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Für die Ummeldung benötigen wir die Kennung {} von Ihnen.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Wasserzähler ist unter {} registriert.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Die Mahnung mit der Kennung {} können Sie als erledigt betrachten.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Bitte nennen Sie {} bei Fragen zu Ihrer Abrechnung.", "domain": "utilities", "author": "characters_1"}
+{"lang": "de", "class": "characters", "carrier": "Laut unserem System gehört der Zähler {} zu Ihrer Wohnung.", "domain": "utilities", "author": "characters_1"}

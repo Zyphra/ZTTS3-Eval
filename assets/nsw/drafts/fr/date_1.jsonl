@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "date", "carrier": "Votre forfait mobile sera renouvelé le {} sans action de votre part.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La prochaine facture de votre box internet sera émise le {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Pouvez-vous confirmer que la portabilité de votre numéro aura lieu le {} ?", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le technicien passera installer la fibre chez vous le {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre engagement prend fin le {}, vous pourrez alors changer d'offre.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Depuis le {}, votre ligne fixe est suspendue pour impayé.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Nous avons bien reçu votre demande de résiliation datée du {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le prélèvement de votre abonnement est prévu le {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre nouvelle carte SIM est active depuis le {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La maintenance du réseau dans votre quartier est programmée le {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Merci de rapporter votre décodeur avant le {} pour éviter des frais.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre option internationale reste valable jusqu'au {} inclus.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le changement de tarif s'appliquera à partir du {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Notre conseiller vous rappellera le {} au sujet de votre réclamation.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre téléphone a été mis en réparation le {}, nous vous tiendrons informé.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Est-ce bien le {} que votre ligne a cessé de fonctionner ?", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le geste commercial apparaîtra sur votre facture du {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Veuillez noter que votre contrat a été signé le {} en boutique.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La migration vers la nouvelle offre est confirmée pour le {}.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Indiquez-nous si le {} vous convient pour le rendez-vous d'installation.", "domain": "telecom", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre vol aller est confirmé pour le {} au départ de Lyon.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Souhaitez-vous partir le {} ou préférez-vous décaler votre séjour ?", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "L'arrivée à l'hôtel est prévue le {} à partir de l'après-midi.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre réservation de train pour le {} est bien enregistrée.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le retour est fixé au {}, pensez à imprimer votre billet.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Merci de régler le solde du voyage avant le {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre passeport doit rester valide au-delà du {} pour ce séjour.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Nous avons modifié votre départ au {} comme vous l'aviez demandé.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "L'annulation gratuite reste possible jusqu'au {} seulement.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La croisière quitte le port de Marseille le {} au matin.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Pouvez-vous me confirmer votre date de naissance, le {} ?", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La location de voiture commence le {} à l'aéroport.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre chambre est réservée du {} jusqu'à la fin de la semaine.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le circuit organisé débutera le {} avec l'accueil des voyageurs à la gare.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Attention, la ligne de bus sera interrompue le {} en raison de travaux.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre demande de remboursement du {} est en cours de traitement.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le guide vous attendra le {} devant l'entrée du musée.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Préférez-vous partir le {} pour profiter de tarifs plus bas ?", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre visa doit être déposé au consulat avant le {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le check-in en ligne ouvre le {} pour votre vol de retour.", "domain": "travel booking", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Les soldes d'été commencent le {} dans tous nos magasins.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre ticket de caisse est daté du {}, la garantie est donc valable.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le retour de cet article est accepté jusqu'au {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre commande en magasin sera prête le {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La garantie de votre lave-linge expire le {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Notre boutique fermera exceptionnellement le {} pour inventaire.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Ce bon d'achat est utilisable jusqu'au {} dans toutes nos enseignes.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Pouvez-vous passer récupérer votre retouche le {} ?", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre carte de fidélité a été créée le {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La nouvelle collection arrive en rayon le {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Avez-vous effectué cet achat le {} ou plus tard ?", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "L'offre de reprise de votre ancien appareil se termine le {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le canapé que vous avez choisi sera livré le {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Nous rouvrirons nos portes le {} après les travaux de rénovation.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre réservation pour le lancement du produit est notée pour le {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Les points de fidélité cumulés avant le {} seront perdus.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le remboursement a été effectué sur votre carte le {}.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Rendez-vous le {} pour notre grande vente privée.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La vente flash débutera le {} sur notre site et en boutique.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre facture porte bien la date du {}, nous pouvons donc l'échanger.", "domain": "retail", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre table en terrasse est réservée le {} au soir.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le restaurant sera fermé le {} pour congés annuels.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Souhaitez-vous réserver pour le {} ou pour la semaine suivante ?", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Notre nouveau menu de saison sera servi dès le {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La soirée dégustation aura lieu le {} dans notre salle privée.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Nous avons bien noté votre réservation de groupe pour le {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Pouvez-vous confirmer votre venue le {} avant demain midi ?", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le traiteur livrera le buffet le {} directement sur place.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre bon cadeau gastronomique est valable jusqu'au {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le chef propose son dîner spécial le {} pour la fête de la musique.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Malheureusement, nous sommes complets le {}, voulez-vous choisir d'autres dates ?", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre acompte pour le banquet doit être versé avant le {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La terrasse ouvrira de nouveau le {} si la météo le permet.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Nous vous attendons le {} pour fêter votre anniversaire.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La réservation du {} a été annulée à votre demande.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Notre brunch dominical reprendra le {} après la pause estivale.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le contrôle d'hygiène a été réalisé le {} avec succès.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre allergie est notée dans votre fiche pour le dîner du {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Les inscriptions à l'atelier cuisine ferment le {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Merci de nous prévenir avant le {} si le nombre de convives change.", "domain": "restaurant", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre colis sera livré le {} entre le matin et le début d'après-midi.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le paquet a été expédié de notre entrepôt le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre envoi restera disponible au point relais jusqu'au {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le livreur a tenté de vous livrer le {} sans succès.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Souhaitez-vous reprogrammer la livraison au {} ?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre colis est bloqué en douane depuis le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La livraison prévue le {} est retardée en raison des intempéries.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Merci de retirer votre lettre recommandée avant le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le retour de votre colis a été enregistré le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Nous confirmons la remise en main propre du colis le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre déclaration de perte doit être faite avant le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le transporteur prévoit d'enlever votre colis le {} à votre domicile.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre commande a quitté le centre de tri le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Pouvez-vous être présent le {} pour signer le bon de livraison ?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le colis sera renvoyé à l'expéditeur s'il n'est pas retiré avant le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "La livraison du meuble est planifiée pour le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre réclamation concernant le colis abîmé du {} a été transmise.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Le suivi indique que la livraison a été effectuée le {}, est-ce exact ?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "En raison du jour férié, aucune tournée n'aura lieu le {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "fr", "class": "date", "carrier": "Votre abonnement de livraison illimitée se termine le {}.", "domain": "parcel delivery", "author": "date_1"}

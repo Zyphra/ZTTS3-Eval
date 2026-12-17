@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "telephone", "carrier": "快递员到达后会拨打{}与您联系。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请问收件人的联系电话是{}吗？", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "包裹派送前，司机会先打{}确认地址。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您的寄件人留下的电话是{}。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如果包裹延误，请拨打{}查询物流进度。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "麻烦把收件电话改成{}，谢谢！", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "驿站取件通知会发送到{}这个号码。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请确认运单上的手机号码{}是否正确。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "派件员说他会用{}给您打电话。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "我们拨打了{}，但暂时无人接听。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "需要预约上门取件的话，请致电{}。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，请问{}是本次收件人的电话吗？", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "包裹签收异常时，客服会通过{}联系您。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请把这个号码{}留给快递员。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "我刚才用{}打给您，您没有接到。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如需修改派送时间，请拨打{}。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "物流系统显示的联系电话是{}，请核对。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "收件人临时换了号码，新的是{}。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "快递柜的取件码已经发送至{}。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "有任何派送问题，欢迎拨打网点电话{}。", "domain": "parcel delivery", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "药房的咨询电话是{}，欢迎来电。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您的处方药到货后，我们会打{}通知您。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请问您登记的联系电话是{}吗？", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如对用药有疑问，请拨打药师热线{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "会员卡绑定的手机号码是{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "取药提醒短信将发送到{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "夜间急需买药，可以拨打{}联系值班药师。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请您留下电话{}，方便我们回访用药情况。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "我们已经拨打{}告知您药品已备好。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "麻烦把联系人电话更新为{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，医保登记的电话还是{}吗？", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "药品有任何不良反应，请立即拨打{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "送药上门前，配送员会先拨打{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请记住我们药店的订药电话{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如果找不到这款药，可以打{}问问总店。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "这张处方上留的联系方式是{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "预订的疫苗到了，护士会打{}通知您。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请拨打{}预约药师的用药指导。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您留下的号码{}暂时无法接通。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "有关退换药品的问题，请致电{}。", "domain": "pharmacy", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "订座请拨打餐厅电话{}。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请问您预订时留的电话是{}吗？", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "外卖骑手到楼下后会打{}给您。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如需包场，请提前致电{}与经理沟通。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "我们会通过{}提醒您排号的进度。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，订餐电话{}今天可以正常接听。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请把您的手机号码{}告诉服务员。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "餐厅换了新的预订热线，现在是{}。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "取餐通知已经发送到{}。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "对菜品有意见的话，欢迎拨打{}反馈。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "我刚才打了{}，想确认今晚的座位。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "宴会预订请联系{}，我们会尽快回复。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您的外卖订单留的电话是{}，对吗？", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "麻烦把联系电话改为{}，谢谢！", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "会员积分查询请拨打客服电话{}。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如果迟到，请打{}告诉我们保留座位。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "排队叫号时，系统会呼叫{}。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请问{}是您本人的号码吗？", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "想订生日蛋糕，可以直接致电{}。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "送餐员拨打了{}，但是无人接听。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "门店的售后服务电话是{}。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请问您的会员账号绑定的是{}吗？", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "商品到货后，我们会打{}通知您来取。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如需退换货，请拨打客服热线{}。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您的购物小票上印着门店电话{}。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "麻烦把收货电话更新为{}。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "积分兑换的验证码已发送至{}。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请您留下号码{}，以便安排上门安装。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "导购员会通过{}联系您确认尺码。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "对服务不满意，可以拨打投诉电话{}。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您登记的手机号{}已经成功注册会员。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请拨打{}预约私人购物顾问。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "我们刚才打了{}，提醒您订购的商品已到店。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "这张优惠券需要用{}这个号码领取。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，请确认订单联系电话{}是否有效。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "家电配送前，师傅会先打{}确认时间。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "想查询库存的话，可以致电{}。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您的预订信息已关联到{}。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如果收不到发票，请打{}联系财务。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "商场服务台的电话是{}，欢迎咨询。", "domain": "retail", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "停水通知会通过短信发送到{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如遇燃气泄漏，请立即拨打抢修电话{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请问您户头登记的联系电话是{}吗？", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "缴费提醒已经发送至{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "供电公司的报修热线是{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "麻烦把账户的联系电话改成{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "抄表员上门前会先拨打{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如对账单有疑问，请致电{}咨询。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "维修师傅会用{}和您约定上门时间。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，宽带安装预约请拨打{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "我们已向{}发送了欠费提醒。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请保存好物业服务电话{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "暖气不热的话，可以打{}报修。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "您留下的电话{}目前处于关机状态。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请确认{}是否为户主本人的号码。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "停电期间的咨询，请拨打{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "自来水公司刚才打了{}，通知您更换水表。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "请记下燃气公司的客服电话{}。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "如需办理过户，请先致电{}预约。", "domain": "utilities", "author": "telephone_2"}
+{"lang": "zh", "class": "telephone", "carrier": "新的联系号码{}已经绑定到您的缴费账户。", "domain": "utilities", "author": "telephone_2"}

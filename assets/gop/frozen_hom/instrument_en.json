@@ -1,0 +1,27 @@
+{
+  "homograph_winner": "ctc",
+  "stress_only_exc": true,
+  "names_exc": true,
+  "exc_config": "assets/gop/exc_config_en.json",
+  "exc_bank": "assets/gop/exc_bank_en.npz",
+  "exc_bank_sha256": "237cfd230e2e9e80ef662088bd61711c5289b23fc06f39b3f5f156574c3d2038",
+  "evidence": {
+    "exc_minus_ctc_delta": 0.0156,
+    "delta_ci": [
+      -0.02,
+      0.0512
+    ],
+    "stress_only_acc": 0.8678,
+    "stress_only_ci": [
+      0.8161,
+      0.9195
+    ],
+    "stress_only_n": 174,
+    "n_names_with_usable_class": 41,
+    "n_names_nc_class": 44,
+    "encoder": "hubert_large",
+    "layer": 18
+  },
+  "rule": "homograph_winner=exc iff 2.5th pct of (acc_EXC - acc_CTC) on WHD test > 0; stress_only_exc iff the stress-only accuracy CI lower bound > 0.5",
+  "date": "2026-10-26"
+}

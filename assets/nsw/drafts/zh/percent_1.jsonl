@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "percent", "carrier": "这款理财产品的预期年化收益率约为{}。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问您现在的贷款利率是{}吗？", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "本行定期存款利率已调整为{}，请您知悉。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您的信用卡分期手续费率为{}，按期收取。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "目前购房贷款的自筹资金比例最低可以做到{}。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "提前还款需支付剩余本金的{}作为违约金。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请确认，您希望将工资的{}自动转入储蓄账户。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这笔贷款的逾期罚息按{}计算。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "基金经理表示今年该产品的收益达到了{}。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您的账户本月消费较上月增长了{}。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "根据新规，跨行转账手续费下调了{}。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您的信用额度使用率已经超过{}，请注意按时还款。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问外汇兑换的手续费是不是{}？", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "{}的利率适用于存期较长的大额存单。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "我们可以为您申请{}的利率优惠，您看可以吗？", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这只债券的票面利率为{}，每年付息。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您的房贷利率将下浮{}，自下个还款日起生效。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请把可用余额的{}转到我的活期账户。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "该卡的年费减免条件是消费达到额度的{}以上。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "系统显示您的还款完成度为{}，请继续保持。", "domain": "banking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这款消毒液的酒精浓度为{}，请勿内服。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这支药膏的有效成分含量是{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问这种生理盐水的浓度是{}吗？", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "本月购买处方药可享受{}的医保报销。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "会员购买维生素类产品可以优惠{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这瓶过氧化氢溶液的浓度为{}，只能外用。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "医生说这种药的吸收率大约是{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请注意，该药品的含糖量达到{}，糖尿病患者慎用。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这款防晒霜的氧化锌含量为{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您的医保账户本次可报销药费的{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这种碘伏溶液的有效碘含量是{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问这款洗手液的抑菌率真的能达到{}吗？", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "药师提醒，这种眼药水的成分浓度为{}，开封后尽快使用。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "由于原料涨价，这类中成药价格上调了{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您选的这款乳膏含有{}的尿素，适合干燥皮肤。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "慢病会员购药可减免{}的费用，结账时自动扣除。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这批口罩的过滤效率不低于{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问自费部分占总药费的{}吗？", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这种漱口水的氯己定含量为{}，儿童请勿使用。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "根据说明书，该药物的不良反应发生率约为{}。", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "现在预订这家酒店可以享受{}的早鸟优惠。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "如果提前取消，需要支付房费的{}作为手续费。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问往返机票现在能便宜{}吗？", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这趟航班目前的上座率已经达到{}。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "退票将按照票面价格收取{}的退改费用。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "本次旅行团的定金比例为{}，余款出发前付清。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "会员积分兑换可以抵扣订单金额的{}。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这条航线的准点率只有{}，建议您改签其他航班。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "节假日期间，房价会上涨大约{}。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您使用的优惠券可减免{}的住宿费。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请注意，境外刷卡会收取{}的货币转换费。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "本酒店的服务费按房费的{}另行收取。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "根据统计，该景区周末的门票售出率为{}。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "我想确认一下，学生票是不是优惠{}？", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "改签到明天的航班需加收原票价的{}。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这家民宿上个月的好评率高达{}。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "套餐价格比单独预订机票加酒店便宜了{}。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "若行程变更，退款将扣除总价的{}。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "温馨提示，邮轮舱位已售出{}，请尽快下单。", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问{}的取消费用是按哪天的房价计算的？", "domain": "travel booking", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "本周末全场商品均优惠{}，欢迎选购。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问这件外套的羊毛含量是{}吗？", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这件衬衫的棉含量为{}，可以机洗。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "会员生日当天购物可享受{}的返现。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "结账时请出示会员卡，可额外再减{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "新品上市期间，所有配件优惠{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这款果汁的原汁含量只有{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "店长说清仓商品最高可以降价{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您本次消费的积分返还比例是{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这款巧克力的可可含量高达{}，口感偏苦。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "线上订单本月销量同比增长了{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问这批货的退货率是不是超过了{}？", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "使用指定信用卡支付可立减{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "本店承诺，如价格高于别家，可退还差价的{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这款牛奶的乳脂含量为{}，适合全家饮用。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "{}的顾客表示对本次购物体验非常满意。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "节日促销期间，部分家电直降{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请您留意，以旧换新最多可抵扣新机价格的{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这件真丝连衣裙的桑蚕丝含量达到{}。", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "购物满额后，运费可以减免{}吗？", "domain": "retail", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您的车险续保可以享受{}的保费折扣。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "根据条款，住院费用的报销比例为{}。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "本次理赔将按照损失金额的{}进行赔付。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问这份重疾险的免赔比例是不是{}？", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "由于去年没有出险，您的保费下调了{}。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这款年金险的保证收益率为{}。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "意外医疗部分的自付比例是{}，其余由保险公司承担。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "如果您在犹豫期后退保，只能退还现金价值的{}。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "家庭财产险的保额通常为房屋估值的{}。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "您的保单分红今年达到了{}，高于预期。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请您确认，受益人的分配比例是否为{}？", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "门诊费用超过起付线后可报销{}。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "这款产品的理赔通过率高达{}，请放心投保。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "续保时如有出险记录，保费将上浮{}。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请注意，进口药品只能按{}的比例报销。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "宠物医疗险的赔付比例为{}，每年设有上限。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "根据体检结果，您的附加保费上调{}。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "我们的客户续保率连续保持在{}以上。", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "请问团体险能为员工报销{}的牙科费用吗？", "domain": "insurance", "author": "percent_1"}
+{"lang": "zh", "class": "percent", "carrier": "若您选择年缴方式，可节省{}的保费。", "domain": "insurance", "author": "percent_1"}

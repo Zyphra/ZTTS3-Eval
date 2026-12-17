@@ -1,0 +1,40 @@
+{
+  "bench": "whd_probe_exc_vs_ctc",
+  "encoder": "hubert_large",
+  "layer": 18,
+  "n_test_utts": 1193,
+  "n_covered": 1193,
+  "coverage": 1.0,
+  "acc_exc": 0.912,
+  "acc_exc_ci": [
+    0.8969,
+    0.9279
+  ],
+  "acc_ctc": 0.8114,
+  "acc_ctc_ci": [
+    0.7904,
+    0.8324
+  ],
+  "delta": 0.1006,
+  "delta_ci": [
+    0.0754,
+    0.1257
+  ],
+  "exc_beats_ctc": true,
+  "stress_only": {
+    "n": 174,
+    "acc": 0.908,
+    "ci": [
+      0.8621,
+      0.9483
+    ],
+    "n_total": 174,
+    "homographs": [
+      "insult",
+      "overthrow",
+      "transport",
+      "upset"
+    ]
+  },
+  "labels": "llm-authored (WHD probe, frozen 2026-09)"
+}

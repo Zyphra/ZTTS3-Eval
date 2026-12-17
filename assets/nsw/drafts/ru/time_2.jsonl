@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "time", "carrier": "Ваш приём у терапевта назначен на {}, пожалуйста, не опаздывайте.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Можно перенести мой визит к стоматологу на {}?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Регистратура открывается в {}, приходите заранее.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Анализы крови сдают натощак строго до {} утром.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Доктор Смирнова сможет принять вас в {} в четверг.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Напоминаем, что ваша консультация начнётся в {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Подойдите, пожалуйста, к кабинету УЗИ к {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Есть ли свободное окно у хирурга в {} завтра?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Мы записали вас на прививку в {}, возьмите паспорт.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Процедурный кабинет закрывается в {}, успейте до закрытия.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "В {} вас будет ждать медсестра у стойки регистрации.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Скажите, пожалуйста, врач действительно принимает в {}?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ваш повторный осмотр перенесён на {} по просьбе врача.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Лаборатория выдаёт результаты анализов после {} ежедневно.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Приходите на физиотерапию к {} в удобной одежде.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Онлайн-консультация с педиатром запланирована на {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Подтвердите, пожалуйста, что придёте на приём в {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Рентген-кабинет сегодня работает только до {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Запишите меня к окулисту на {}, если это возможно.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ожидайте звонка из клиники примерно в {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ваш страховой агент перезвонит вам в {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Офис страховой компании принимает клиентов с {} по будним дням.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Осмотр автомобиля эксперт назначил на {} у вашего дома.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Полис вступает в силу сегодня в {} по местному времени.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли договориться о встрече с менеджером на {}?", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Заявление о страховом случае было зарегистрировано в {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Горячая линия по урегулированию убытков работает до {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, укажите, что авария произошла примерно в {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Консультация по страхованию жизни начнётся в {} в нашем офисе.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Онлайн-оформление полиса будет недоступно после {} из-за обновления.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Сотрудник приедет фиксировать повреждения квартиры в {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Подскажите, пожалуйста, до {} ещё можно продлить договор?", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Видеозвонок с аджастером назначен на {}, проверьте камеру.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Документы по выплате нужно передать курьеру к {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "По данным протокола, пожар в доме начался в {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ваш договор страхования истекает завтра в {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Отдел выплат сегодня закрывается раньше обычного, в {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Наш специалист свяжется с вами не позднее {}.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Пришлите фотографии повреждений до {}, пожалуйста.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Встреча по поводу компенсации перенесена на {} пятницы.", "domain": "insurance", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Курьер привезёт вашу посылку в {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Пункт выдачи заказов открывается в {} ежедневно.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли доставить заказ после {}, когда я буду дома?", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ваша посылка была передана курьеру в {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Отделение почты сегодня работает до {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Водитель прибудет к вашему подъезду примерно в {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, будьте дома в {}, курьер позвонит заранее.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Последняя попытка доставки была в {}, но дверь никто не открыл.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Отправления, сданные до {}, уходят в тот же день.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ваш груз прибыл на сортировочный склад в {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Постамат на вокзале будет доступен с {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Скажите, пожалуйста, курьер точно приедет в {}?", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Заберите посылку из ячейки до {} завтрашнего дня.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Машина с вашим заказом выезжает со склада в {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Приём международных отправлений заканчивается в {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Мы перенесли доставку на {} по вашей просьбе.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Посылка была вручена соседу в {}, проверьте у него.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Оформите возврат через терминал до {}, пожалуйста.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Курьерская служба принимает заявки на вывоз с {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "По трекингу посылка покинула таможню в {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Наш магазин открывается в {}, ждём вас.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Распродажа в торговом центре стартует в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Скажите, пожалуйста, до {} ещё можно оформить возврат?", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Касса самообслуживания закрывается в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ваш заказ будет готов к выдаче в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Свежая выпечка появляется на полках в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Примерочные работают только до {}, поторопитесь.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Чек показывает, что покупка была совершена в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Поставка новой коллекции ожидается в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Отложите, пожалуйста, эту куртку для меня до {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Скидки на молочные продукты действуют после {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Консультант освободится и подойдёт к вам в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Сервисный центр магазина принимает технику с {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Интернет-заказы, оформленные до {}, собираются сегодня.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Мастер-класс по сервировке стола начнётся в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Вход для покупателей через главный подъезд закрывается в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли забрать заказ в {} на кассе выдачи?", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Охранник сказал, что парковка торгового центра открывается в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ювелирный отдел сегодня закроется раньше, в {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Подарочную упаковку можно получить на стойке до {}.", "domain": "retail", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Аптека на углу работает до {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Принимайте это лекарство каждый вечер в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ваш заказ лекарств можно забрать после {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Дежурный фармацевт будет на месте с {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Скажите, пожалуйста, аптека открывается в {}?", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Препарат по рецепту привезут со склада к {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Напоминание: примите таблетку от давления в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Доставка лекарств на дом возможна в {} сегодня.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Последний приём антибиотика должен быть в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Провизор проконсультирует вас по телефону в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Бронь на лекарство сохраняется до {} завтрашнего дня.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ночное окошко аптеки открывается в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Сделайте укол инсулина в {}, перед ужином.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Аптечный пункт в поликлинике закрывается в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Можно ли измерить давление в аптеке в {}?", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Курьер с вашим рецептурным заказом выедет в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Пожалуйста, капайте глазные капли в {} и перед сном.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Поставка вакцин ожидается в аптеке в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Ваш электронный рецепт был выписан в {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ru", "class": "time", "carrier": "Справочная служба аптечной сети работает до {}.", "domain": "pharmacy", "author": "time_2"}

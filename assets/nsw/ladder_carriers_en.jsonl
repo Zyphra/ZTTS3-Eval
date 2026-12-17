@@ -1,0 +1,258 @@
+{"family": "nsw_units", "domain": "baking", "fits": ["g", "oz"], "carrier": "For the bread dough, weigh out {} of flour before you add the water."}
+{"family": "nsw_units", "domain": "baking", "fits": ["g", "oz"], "carrier": "The cake recipe asks for {} of butter, softened on the counter overnight."}
+{"family": "nsw_units", "domain": "baking", "fits": ["g", "oz"], "carrier": "Grandma always stirred {} of brown sugar into her apple crumble topping."}
+{"family": "nsw_units", "domain": "baking", "fits": ["g", "oz"], "carrier": "Toss the warm pasta with {} of grated cheese just before serving it."}
+{"family": "nsw_units", "domain": "baking", "fits": ["g", "oz"], "carrier": "The chef rubbed {} of sea salt into the pork shoulder last night."}
+{"family": "nsw_units", "domain": "post office", "fits": ["g", "oz"], "carrier": "The letter came back to us because it weighed {} and lacked enough stamps."}
+{"family": "nsw_units", "domain": "post office", "fits": ["g", "oz"], "carrier": "The clerk said the small envelope weighs {} on the counter scale."}
+{"family": "nsw_units", "domain": "nutrition", "fits": ["g"], "carrier": "Each bowl of this lentil soup contains {} of protein, according to the label."}
+{"family": "nsw_units", "domain": "nutrition", "fits": ["g"], "carrier": "The nutrition panel lists {} of sugar in every small bottle of juice."}
+{"family": "nsw_units", "domain": "nutrition", "fits": ["kcal"], "carrier": "The label on the wrapper says this granola bar delivers {} of energy."}
+{"family": "nsw_units", "domain": "nutrition", "fits": ["kcal"], "carrier": "Her training plan allows roughly {} at lunch and a lighter dinner."}
+{"family": "nsw_units", "domain": "nutrition", "fits": ["kcal"], "carrier": "A slice of that chocolate cake packs {} according to the bakery menu."}
+{"family": "nsw_units", "domain": "nutrition", "fits": ["kcal"], "carrier": "The fitness tracker estimated that the long hike burned {} in total."}
+{"family": "nsw_units", "domain": "nutrition", "fits": ["kcal"], "carrier": "The dietitian suggested aiming for about {} each day during the cutting phase."}
+{"family": "nsw_units", "domain": "pharmacy", "fits": ["mg"], "carrier": "Each tablet in this blister pack contains {} of the active ingredient."}
+{"family": "nsw_units", "domain": "pharmacy", "fits": ["mg"], "carrier": "The doctor raised her daily vitamin supplement to {} for the winter months."}
+{"family": "nsw_units", "domain": "pharmacy", "fits": ["mg"], "carrier": "The label warns against taking more than {} of this painkiller in a day."}
+{"family": "nsw_units", "domain": "pharmacy", "fits": ["mg"], "carrier": "The pharmacist explained that the usual adult dose is {} taken with food."}
+{"family": "nsw_units", "domain": "pharmacy", "fits": ["ml"], "carrier": "Give the child {} of the syrup after breakfast and again at bedtime."}
+{"family": "nsw_units", "domain": "pharmacy", "fits": ["ml"], "carrier": "Draw {} of the vaccine into the syringe before you call the patient in."}
+{"family": "nsw_units", "domain": "pharmacy", "fits": ["ml"], "carrier": "The nurse flushed the line with {} of saline before the infusion started."}
+{"family": "nsw_units", "domain": "kitchen", "fits": ["ml"], "carrier": "Pour {} of warm milk into the batter and whisk until it is smooth."}
+{"family": "nsw_units", "domain": "kitchen", "fits": ["ml"], "carrier": "The soup recipe calls for {} of vegetable stock and a pinch of pepper."}
+{"family": "nsw_units", "domain": "kitchen", "fits": ["ml"], "carrier": "Add {} of olive oil to the pan before the onions go in."}
+{"family": "nsw_units", "domain": "wholesale", "fits": ["kg", "lb"], "carrier": "The restaurant ordered {} of potatoes from the wholesale market."}
+{"family": "nsw_units", "domain": "wholesale", "fits": ["kg", "lb"], "carrier": "Volunteers sorted {} of donated rice at the food bank on Saturday."}
+{"family": "nsw_units", "domain": "fuel and water", "fits": ["l", "gal"], "carrier": "At the last station we put {} of diesel into the camper van."}
+{"family": "nsw_units", "domain": "fuel and water", "fits": ["l", "gal"], "carrier": "The old pickup truck holds about {} in its fuel tank when full."}
+{"family": "nsw_units", "domain": "fuel and water", "fits": ["l", "gal"], "carrier": "The farmer ordered {} of heating oil ahead of the cold snap."}
+{"family": "nsw_units", "domain": "fuel and water", "fits": ["l", "gal"], "carrier": "Fill the aquarium with {} of treated water before adding the fish."}
+{"family": "nsw_units", "domain": "fuel and water", "fits": ["l", "gal"], "carrier": "The leaking tank lost nearly {} of water over the long weekend."}
+{"family": "nsw_units", "domain": "fuel and water", "fits": ["l", "gal"], "carrier": "For the garden party the host mixed {} of lemonade in a big tub."}
+{"family": "nsw_units", "domain": "shipping", "fits": ["kg", "lb"], "carrier": "Your checked suitcase came in at {} at the airline counter this morning."}
+{"family": "nsw_units", "domain": "shipping", "fits": ["kg", "lb"], "carrier": "The airline allows {} of cabin baggage on this route without a fee."}
+{"family": "nsw_units", "domain": "shipping", "fits": ["kg", "lb"], "carrier": "Each crate of apples shipped from the orchard weighs about {} when full."}
+{"family": "nsw_units", "domain": "shipping", "fits": ["kg", "lb"], "carrier": "The vet said the puppy now weighs {} and is growing quickly."}
+{"family": "nsw_units", "domain": "shipping", "fits": ["kg", "lb"], "carrier": "The fishermen hauled in a tuna that weighed {} on the dock scale."}
+{"family": "nsw_units", "domain": "shipping", "fits": ["kg", "lb"], "carrier": "The courier weighed the parcel at {} before printing the shipping label."}
+{"family": "nsw_units", "domain": "travel", "fits": ["km", "mi"], "carrier": "The drive from the coast to the mountain cabin is roughly {} each way."}
+{"family": "nsw_units", "domain": "travel", "fits": ["km", "mi"], "carrier": "Our hotel is {} from the airport, so we booked a taxi in advance."}
+{"family": "nsw_units", "domain": "travel", "fits": ["km", "mi"], "carrier": "The cyclists covered {} on the final stage of the race yesterday."}
+{"family": "nsw_units", "domain": "travel", "fits": ["km", "mi"], "carrier": "The new rail line will stretch {} across the northern plains."}
+{"family": "nsw_units", "domain": "travel", "fits": ["km", "mi"], "carrier": "After the detour, the navigation app said we still had {} left to go."}
+{"family": "nsw_units", "domain": "sports", "fits": ["m"], "carrier": "She won the gold medal in the {} freestyle at the national championships."}
+{"family": "nsw_units", "domain": "sports", "fits": ["m"], "carrier": "The sprinter set a personal best over {} at the indoor meet."}
+{"family": "nsw_units", "domain": "sports", "fits": ["yd", "m"], "carrier": "The quarterback threw the ball {} down the field for the winning touchdown."}
+{"family": "nsw_units", "domain": "sports", "fits": ["yd", "m"], "carrier": "The golfer's drive landed {} from the pin on the final hole."}
+{"family": "nsw_units", "domain": "sports", "fits": ["yd"], "carrier": "The running back gained {} on the opening drive of the game."}
+{"family": "nsw_units", "domain": "building", "fits": ["m", "ft"], "carrier": "Our swimming pool at the club is {} long and quite deep at the end."}
+{"family": "nsw_units", "domain": "building", "fits": ["m", "ft"], "carrier": "The ceiling in the loft is only {} high, so mind your head."}
+{"family": "nsw_units", "domain": "building", "fits": ["m", "ft"], "carrier": "The mountain peak rises {} above the valley floor below the village."}
+{"family": "nsw_units", "domain": "building", "fits": ["m", "ft"], "carrier": "The plane climbed to {} before the captain switched off the seatbelt sign."}
+{"family": "nsw_units", "domain": "building", "fits": ["m", "ft", "yd"], "carrier": "The new garden fence will run {} along the back of the property."}
+{"family": "nsw_units", "domain": "building", "fits": ["m", "ft", "yd"], "carrier": "The builders dug the trench {} long to lay the new water pipe."}
+{"family": "nsw_units", "domain": "carpentry", "fits": ["cm", "mm", "in"], "carrier": "The carpenter cut the oak plank to exactly {} for the new shelf."}
+{"family": "nsw_units", "domain": "carpentry", "fits": ["cm", "mm", "in"], "carrier": "Measure the window frame again, because I think it is {} wide."}
+{"family": "nsw_units", "domain": "carpentry", "fits": ["cm", "mm", "in"], "carrier": "The screws in this kit are {} long and come with matching washers."}
+{"family": "nsw_units", "domain": "carpentry", "fits": ["mm", "in"], "carrier": "Use a drill bit of {} for these wall plugs and keep it straight."}
+{"family": "nsw_units", "domain": "weather", "fits": ["mm", "cm", "in"], "carrier": "The rainfall gauge recorded {} after the storm passed through town."}
+{"family": "nsw_units", "domain": "weather", "fits": ["mm", "cm", "in"], "carrier": "Snow piled up {} against the cabin door during the blizzard."}
+{"family": "nsw_units", "domain": "health", "fits": ["cm", "in"], "carrier": "Her daughter has grown {} since the last checkup at the clinic."}
+{"family": "nsw_units", "domain": "health", "fits": ["cm", "in"], "carrier": "The television screen in the living room measures {} across the diagonal."}
+{"family": "nsw_units", "domain": "sewing", "fits": ["yd", "m", "cm"], "carrier": "The seamstress bought {} of linen to make the summer curtains."}
+{"family": "nsw_units", "domain": "sewing", "fits": ["yd", "m", "cm"], "carrier": "For the quilt border you will need {} of cotton ribbon in blue."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "Tomorrow afternoon the thermometer is expected to read {} along the coast."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "Overnight the temperature in the valley dropped to {} under clear skies."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "The weather station on the ridge recorded {} just after sunrise."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "The forecast says the city will see {} by the end of the weekend."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "At the ski resort, the morning lift report listed {} at the top station."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "The freezer display showed {} once the power came back on."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "Climbers were warned that the summit would be around {} at dawn."}
+{"family": "nsw_units", "domain": "roads", "fits": ["km/h", "mph"], "carrier": "The speed limit on this stretch of the motorway is {} at all times."}
+{"family": "nsw_units", "domain": "roads", "fits": ["km/h", "mph"], "carrier": "The police clocked the sports car at {} in a residential street."}
+{"family": "nsw_units", "domain": "roads", "fits": ["km/h", "mph"], "carrier": "The new trains will cruise at {} between the capital and the coast."}
+{"family": "nsw_units", "domain": "roads", "fits": ["km/h", "mph"], "carrier": "Slow down to {} when you pass the school during the morning rush."}
+{"family": "nsw_units", "domain": "wind", "fits": ["km/h", "mph", "m/s"], "carrier": "Gusts reached {} as the storm crossed the harbor last night."}
+{"family": "nsw_units", "domain": "wind", "fits": ["km/h", "mph", "m/s"], "carrier": "The cyclist averaged {} over the flat section of the course."}
+{"family": "nsw_units", "domain": "wind", "fits": ["km/h", "mph", "m/s"], "carrier": "The wind turbine shuts down automatically when the wind exceeds {}."}
+{"family": "nsw_units", "domain": "physics", "fits": ["m/s"], "carrier": "In the lab, the trolley rolled down the ramp at {} on average."}
+{"family": "nsw_units", "domain": "physics", "fits": ["m/s"], "carrier": "The drone can hover in crosswinds of up to {} without drifting."}
+{"family": "nsw_units", "domain": "housing", "fits": ["m²", "sq ft"], "carrier": "The apartment we viewed on Saturday has {} of living space."}
+{"family": "nsw_units", "domain": "housing", "fits": ["m²", "sq ft"], "carrier": "The new office offers {} of open floor for the whole team."}
+{"family": "nsw_units", "domain": "housing", "fits": ["m²", "sq ft"], "carrier": "The warehouse they leased last spring covers {} near the port."}
+{"family": "nsw_units", "domain": "housing", "fits": ["m²", "sq ft"], "carrier": "Our studio flat is only {} but the light in it is lovely."}
+{"family": "nsw_units", "domain": "geography", "fits": ["km²"], "carrier": "The national park protects {} of old forest and wetlands."}
+{"family": "nsw_units", "domain": "geography", "fits": ["km²"], "carrier": "Wildfires have already burned {} of grassland this summer."}
+{"family": "nsw_units", "domain": "geography", "fits": ["km²"], "carrier": "The island nation covers just {} but has a busy capital."}
+{"family": "nsw_units", "domain": "geography", "fits": ["km²"], "carrier": "The lake has a surface area of {} and freezes most winters."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kWh"], "carrier": "Last month our household used {} according to the electricity bill."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kWh"], "carrier": "The electric car's battery stores {} when it is fully charged."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kWh"], "carrier": "The heat pump consumed {} during the coldest week of the winter."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kW"], "carrier": "The solar panels on the roof can deliver up to {} on a sunny day."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kW"], "carrier": "The new kettle is rated at {} and boils water very quickly."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kW"], "carrier": "The backup generator produces {} which is enough for the whole clinic."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kW"], "carrier": "The fast charger at the service area supplies {} to each car."}
+{"family": "nsw_units", "domain": "computing", "fits": ["GB", "TB"], "carrier": "The new phone comes with {} of storage in the basic model."}
+{"family": "nsw_units", "domain": "computing", "fits": ["GB", "TB"], "carrier": "The backup drive in the server room holds {} of archived records."}
+{"family": "nsw_units", "domain": "computing", "fits": ["GB", "TB"], "carrier": "The research team collected {} of sensor data during the expedition."}
+{"family": "nsw_units", "domain": "computing", "fits": ["MB", "GB"], "carrier": "The video file you sent me is {} so it will not fit in an email."}
+{"family": "nsw_units", "domain": "computing", "fits": ["MB", "GB"], "carrier": "Our mobile plan includes {} of data each month at no extra cost."}
+{"family": "nsw_units", "domain": "computing", "fits": ["MB"], "carrier": "This photo app update is about {} and will download over wifi."}
+{"family": "nsw_units", "domain": "computing", "fits": ["MB"], "carrier": "The attachment limit on the school portal is {} for each upload."}
+{"family": "nsw_units", "domain": "computing", "fits": ["GB"], "carrier": "The laptop ships with {} of memory, which is plenty for photo editing."}
+{"family": "nsw_units", "domain": "acoustics", "fits": ["Hz", "kHz"], "carrier": "The subwoofer handles sounds down to {} without any distortion."}
+{"family": "nsw_units", "domain": "acoustics", "fits": ["Hz", "kHz"], "carrier": "The hearing test played a tone at {} in each ear."}
+{"family": "nsw_units", "domain": "acoustics", "fits": ["Hz"], "carrier": "The tuning fork vibrates at {} when you strike it gently."}
+{"family": "nsw_units", "domain": "acoustics", "fits": ["Hz"], "carrier": "The power grid in this country runs at {} like most of the continent."}
+{"family": "nsw_units", "domain": "radio", "fits": ["kHz"], "carrier": "Tune the old radio to {} to hear the local farming station."}
+{"family": "nsw_units", "domain": "radio", "fits": ["kHz"], "carrier": "The audio for the archive was sampled at {} on the studio recorder."}
+{"family": "nsw_units", "domain": "computing", "fits": ["GHz"], "carrier": "The new processor runs at {} even under heavy load."}
+{"family": "nsw_units", "domain": "computing", "fits": ["GHz"], "carrier": "The router broadcasts on {} to avoid interference from the neighbors."}
+{"family": "nsw_units", "domain": "lab results", "fits": ["mg/dL", "mmol/L"], "carrier": "Her fasting blood sugar came back at {} on the latest test."}
+{"family": "nsw_units", "domain": "lab results", "fits": ["mg/dL", "mmol/L"], "carrier": "The lab report shows a cholesterol level of {} this time."}
+{"family": "nsw_units", "domain": "lab results", "fits": ["mg/dL", "mmol/L"], "carrier": "The nurse noted a glucose reading of {} before lunch."}
+{"family": "nsw_units", "domain": "lab results", "fits": ["mg/dL"], "carrier": "The doctor wants his creatinine below {} before the next appointment."}
+{"family": "nsw_units", "domain": "water quality", "fits": ["mg/L"], "carrier": "Tap water in the district contained {} of nitrate in the spring survey."}
+{"family": "nsw_units", "domain": "water quality", "fits": ["mg/L"], "carrier": "The pool water should keep chlorine at about {} for safe swimming."}
+{"family": "nsw_units", "domain": "water quality", "fits": ["mg/L"], "carrier": "The river samples showed dissolved oxygen of {} downstream of the plant."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The summer concert series drew {} fans despite the heavy rain."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The marathon organizers expect {} spectators along the route on Sunday."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The city library system now lends out {} books every year."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The island has {} residents and a ferry that runs at dawn."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "The online petition collected {} signatures in its opening week."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "The museum welcomed {} visitors during the summer holidays."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "The charity drive raised enough to plant {} trees along the river."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "The local paper reports that {} households lost power in the storm."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "Fans bought {} tickets within an hour of the sale opening."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The country is home to roughly {} people according to the census."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The national rail network handled {} passenger journeys last year."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "Officials counted {} ballots after the polls closed on election night."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The streaming service now claims {} paying subscribers around the world."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The bridge is crossed by {} vehicles every year, according to the agency."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["million", "billion"], "carrier": "The music video passed {} views by the end of its launch week."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["million", "billion"], "carrier": "The app has been downloaded {} times since it was released."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "Demographers estimate that {} people have ever lived on the planet."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "The search engine processes {} queries on a busy day."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "Astronomers estimate the galaxy holds {} stars, give or take."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "The chip in this phone packs {} transistors onto a tiny die."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "The researchers simulated {} years of cosmic history on the cluster."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "The human brain contains {} neurons, each linked to many others."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["billion", "trillion"], "carrier": "The language model was trained on {} tokens of public text."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["billion", "trillion"], "carrier": "Each year, the global network moves {} emails between mail servers."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["billion", "trillion"], "carrier": "The telescope survey catalogued {} data points over its long mission."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "Biologists estimate the adult human body is made of {} cells."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "The gut of a healthy adult hosts {} bacteria, researchers say."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "The new supercomputer can perform {} calculations in the blink of an eye."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "The oceans are thought to contain {} plastic fragments of various sizes."}
+{"family": "nsw_money", "domain": "bills", "fits": ["under_1k", "thousands"], "carrier": "The electricity bill for last month came to {} after the discount."}
+{"family": "nsw_money", "domain": "bills", "fits": ["under_1k", "thousands"], "carrier": "The annual membership at the climbing gym is now {} for students."}
+{"family": "nsw_money", "domain": "bills", "fits": ["under_1k", "thousands"], "carrier": "She paid {} for a used bicycle she found online last week."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "A pair of running shoes at that outlet costs {} this week."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "The repair shop charged me {} to replace the cracked phone screen."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "Dinner for the whole family came to {} including the tip."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "My new headphones were on sale for {} at the airport shop."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "The hotel added a cleaning fee of {} to the final invoice."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The monthly rent for the flat near the park is {} before utilities."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "Tuition for the autumn term has risen to {} for overseas students."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The mechanic quoted {} to rebuild the gearbox on my old van."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "Her starting salary at the design studio is {} a month."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The couple spent {} on their wedding reception at the vineyard."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "A used car in good condition sells for around {} these days."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["thousands", "millions"], "carrier": "The insurance company finally paid out {} for the flood damage."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["thousands", "millions"], "carrier": "Investigators traced {} in missing funds to an offshore account."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The developer bought the waterfront warehouse for {} last autumn."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The penthouse on the top floor is listed at {} by the agency."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The museum paid {} for the painting at the auction in the spring."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The city council approved {} for the new public library."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The footballer signed a contract worth {} with his new club."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The startup raised {} in its latest funding round led by a venture firm."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "Analysts value the small software company at {} after the deal."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The film earned {} at the box office over its opening weekend."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The government set aside {} for flood defenses along the coast."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The merger is expected to save the airline {} over several years."}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "At the farmers market, the cherries are selling for {} this week.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "The corner shop has started charging {} for loose coffee beans.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "The butcher marked the lamb chops down to {} for the holiday weekend.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "Organic tomatoes at the supermarket went up to {} last week.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "The deli sells its smoked salmon at {} on weekdays only.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "The farm stand by the road offers fresh honey at {} this season.", "per": ["lb", "oz", "kg", "l"]}
+{"family": "nsw_money", "domain": "fuel and drinks", "fits": ["unit_price"], "carrier": "Diesel at the station by the motorway now costs {} after the latest rise.", "per": ["l", "gal"]}
+{"family": "nsw_money", "domain": "fuel and drinks", "fits": ["unit_price"], "carrier": "The dairy sells raw milk straight from the farm at {} on weekends.", "per": ["l", "gal"]}
+{"family": "nsw_money", "domain": "fuel and drinks", "fits": ["unit_price"], "carrier": "Heating oil delivered to the village now costs {} this winter.", "per": ["l", "gal"]}
+{"family": "nsw_money", "domain": "fuel and drinks", "fits": ["unit_price"], "carrier": "Premium fuel at the harbor marina sells for {} during the summer.", "per": ["l", "gal"]}
+{"family": "nsw_money", "domain": "fuel and drinks", "fits": ["unit_price"], "carrier": "The cider press down the lane sells fresh apple juice at {} this autumn.", "per": ["l", "gal"]}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The county fair sold {} entry passes over the long weekend."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "Volunteers handed out {} free meals at shelters across the city this winter."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The new stadium welcomed {} spectators in its opening season."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The harvest festival attracted {} guests from all over the region."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The bakery chain sold {} loaves of bread before the holidays."}
+{"family": "nsw_magnitude", "domain": "events", "fits": ["thousand"], "carrier": "The school district served {} lunches during the spring term."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "The city recorded {} new library cards after the reading campaign."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "The hospital vaccinated {} patients during the autumn campaign."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "The recall affected {} cars sold across the country."}
+{"family": "nsw_magnitude", "domain": "public", "fits": ["thousand", "million"], "carrier": "Rescue teams distributed {} bottles of water after the flood."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The continent welcomed {} tourists during the peak travel season."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The subway system carries {} riders in an ordinary year."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The national survey reached {} homes through the postal service."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The novel has sold {} copies since it hit the shelves."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The registry recorded {} births over the decades covered by the report."}
+{"family": "nsw_magnitude", "domain": "population", "fits": ["million"], "carrier": "The orchard cooperative harvested {} apples during the autumn picking."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["million", "billion"], "carrier": "The video platform reported {} hours watched during the holiday weekend."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["million", "billion"], "carrier": "Our servers blocked {} spam messages in the course of the year."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["million", "billion"], "carrier": "The photo service now stores {} images uploaded by its users."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "Researchers sequenced {} base pairs of plant DNA for the study."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "The coral reef supports {} tiny organisms in its shallow waters."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "The national mint has struck {} coins since the redesign."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "The network routed {} text messages during the festive season."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["billion"], "carrier": "Satellites have mapped {} trees across the tropical forests."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "Physicists estimate that {} neutrinos pass through your body as you read this."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "Microbiologists counted {} microbes living in a handful of garden soil."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "The archive now indexes {} web pages collected over decades."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "Engineers say the sensor network logged {} readings since it went live."}
+{"family": "nsw_magnitude", "domain": "science", "fits": ["trillion"], "carrier": "The simulation tracked {} particles through the virtual galaxy."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["billion", "trillion"], "carrier": "The payment network settled {} transactions over the past decade."}
+{"family": "nsw_magnitude", "domain": "online", "fits": ["billion", "trillion"], "carrier": "The global grid of weather sensors produced {} measurements last year."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "The concert tickets for the balcony seats cost {} with fees included."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "Our weekly grocery run came to {} at the checkout on Friday."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "The vet charged {} for the vaccination and the checkup."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "A taxi from the station to the hotel will cost you about {} at night."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "The plumber asked for {} to fix the dripping kitchen tap."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "The bookstore sold the signed early edition for {} on the spot."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "Parking at the stadium now costs {} for the whole evening."}
+{"family": "nsw_money", "domain": "shopping", "fits": ["under_1k"], "carrier": "The fine for returning the library laptop late came to {} this time."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The family put down a deposit of {} on the house by the lake."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The new roof for the barn will cost {} including materials."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "Our annual premium for the business insurance is {} after renewal."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The scholarship covers {} of tuition for each successful applicant."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The hospital bill for the surgery came to {} before insurance."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The bank approved a personal loan of {} for the kitchen renovation."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "He sold his vintage guitar to a collector for {} on Tuesday."}
+{"family": "nsw_money", "domain": "housing and wages", "fits": ["thousands"], "carrier": "The company paid a bonus of {} to every engineer on the team."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The hospital received a donation of {} for its new cancer ward."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The ferry operator ordered a new vessel for {} from the shipyard."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The town settled the lawsuit for {} after years of hearings."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The lottery winner from the coastal town took home {} on Saturday."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The university spent {} on the renovation of its main library."}
+{"family": "nsw_money", "domain": "large deals", "fits": ["millions"], "carrier": "The estate by the river sold for {} to an overseas buyer."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The charity pledged {} to rebuild schools damaged by the earthquake."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The streaming service paid {} for the rights to the drama series."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The airport expansion will cost taxpayers {} according to the auditors."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The fintech company reported revenue of {} for the past season."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "Investors poured {} into the clean energy fund this year."}
+{"family": "nsw_money", "domain": "budgets", "fits": ["millions", "abbrev"], "carrier": "The studio spent {} on special effects for the sequel."}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "The cheese counter is selling aged cheddar at {} until Sunday.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "Fresh shrimp at the harbor market cost {} this morning.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "The bulk store sells rolled oats at {} if you bring a jar.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "The greengrocer priced the early strawberries of the season at {} today.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "The store lowered its price for ground beef to {} this weekend.", "per": ["lb", "oz", "kg"]}
+{"family": "nsw_money", "domain": "groceries", "fits": ["unit_price"], "carrier": "Olive oil from the local press now sells for {} at the shop.", "per": ["l", "gal"]}
+{"family": "nsw_units", "domain": "computing", "fits": ["GHz"], "carrier": "Her gaming desktop was overclocked to {} for the weekend tournament."}
+{"family": "nsw_units", "domain": "computing", "fits": ["GHz"], "carrier": "The wireless camera streams video on {} to the base station."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kWh"], "carrier": "The washing machine uses {} for a hot wash, according to its label."}
+{"family": "nsw_units", "domain": "electricity", "fits": ["kWh"], "carrier": "The utility credited us for the {} our panels fed back into the grid."}
+{"family": "nsw_units", "domain": "computing", "fits": ["TB"], "carrier": "The film studio archived {} of raw footage after the shoot wrapped."}
+{"family": "nsw_units", "domain": "lab results", "fits": ["mmol/L", "mg/dL"], "carrier": "His glucose monitor beeped when the level fell to {} after the run."}
+{"family": "nsw_units", "domain": "water quality", "fits": ["mg/L"], "carrier": "The aquarium test kit showed ammonia at {} after the water change."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "The cold front will push the afternoon high down to {} on Monday."}
+{"family": "nsw_units", "domain": "weather", "fits": ["°C", "°F"], "carrier": "Inside the old greenhouse the gardener measured {} this morning."}

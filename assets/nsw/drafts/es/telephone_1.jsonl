@@ -1,0 +1,100 @@
+{"lang": "es", "class": "telephone", "carrier": "Para consultar la disponibilidad de su receta, llame al {} en horario comercial.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La farmacia de guardia de esta semana atiende en el {} durante toda la noche.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Me confirma si el teléfono de contacto sigue siendo el {}?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Le avisaremos por mensaje al {} cuando llegue su medicamento.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si nota algún efecto secundario, comuníquese con nuestro farmacéutico en el {} cuanto antes.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El laboratorio pide que las reclamaciones se hagan llamando al {} directamente.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Anote el {} para pedir la reposición de su tratamiento habitual.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Podría dejarnos el {} por si hubiera cambios en su pedido?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El servicio de entrega a domicilio de la farmacia responde en el {} todos los días.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Hemos registrado el {} como teléfono del paciente en la ficha.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para dudas sobre la dosis, su médico recomienda llamar al {} sin esperar.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Su encargo está listo; si no puede venir hoy, avise al {} por favor.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El {} es la línea directa de información toxicológica que debe tener siempre a mano.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Es correcto que debemos llamarle al {} para confirmar la recogida?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Las consultas sobre productos de parafarmacia se atienden en el {} por las mañanas.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Guarde el {} por si necesita renovar la receta electrónica.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Le llamaremos desde el {} cuando el pedido esté preparado.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para anular la reserva del medicamento, marque el {} y siga las indicaciones.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La farmacia del barrio ha cambiado de teléfono y ahora atiende en el {} desde esta semana.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Por favor, indique en el formulario el {} como contacto de urgencia.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para pedir cita con su médico de familia, llame al {} por las mañanas.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Desea que le recordemos la cita mediante mensaje al {}?", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si no puede acudir a la consulta, avise con antelación llamando al {} por favor.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La unidad de traumatología atiende las dudas de los pacientes en el {} de lunes a viernes.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Hemos anotado el {} como teléfono de contacto para su próxima revisión.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El resultado de los análisis se lo comunicaremos por teléfono al {} esta semana.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Me repite el {} para confirmar su cita con la dermatóloga?", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Puede cambiar la fecha de su consulta llamando al {} o desde la aplicación.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La enfermera le devolverá la llamada al {} antes del mediodía.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para urgencias fuera del horario de la clínica, marque el {} sin demora.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Nuestro centro de salud ha habilitado el {} solo para citas de vacunación.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Le hemos enviado la confirmación de la cita al {} ahora mismo.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si el paciente es menor, deje también el {} del padre o la madre.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El {} es el teléfono de la consulta de fisioterapia donde le esperan mañana.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Prefiere que le llamemos al {} o al fijo de su casa?", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Las cancelaciones de última hora deben comunicarse al {} directamente.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La recepción de la clínica dental contesta en el {} durante toda la jornada.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Anotamos el {} para avisarle si queda libre algún hueco antes.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para solicitar el informe médico, llame al {} y facilite su número de historia.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Confirme su asistencia a la consulta respondiendo al mensaje enviado desde el {} por favor.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para modificar su reserva de hotel, llame al {} en cualquier momento.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Qué teléfono dejamos en la reserva, el {} o el de su acompañante?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La compañía aérea atiende las reclamaciones de equipaje en el {} todos los días.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Le enviaremos la tarjeta de embarque por mensaje al {} antes del vuelo.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si su tren se retrasa, consulte las alternativas llamando al {} por favor.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El guía del circuito estará disponible en el {} durante todo el viaje.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Hemos registrado el {} como contacto principal del grupo.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para recoger el coche de alquiler fuera de horario, avise al {} con antelación.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Puede confirmarme que el {} es el móvil del titular de la reserva?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La recepción del hotel le atenderá en el {} si llega más tarde de lo previsto.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Ante cualquier cancelación del crucero, le llamaremos al {} inmediatamente.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Guarde el {} como teléfono de asistencia en viaje mientras esté fuera.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El traslado desde el aeropuerto se coordina con el conductor en el {} directamente.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para cambiar el nombre del pasajero, comuníquese con la agencia en el {} sin cargo adicional.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Le parece bien que le confirmemos el billete por mensaje al {}?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Nuestra oficina de reservas responde en el {} de lunes a sábado.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si pierde el enlace, la aerolínea le pide llamar al {} desde la terminal.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El apartamento turístico facilita el código de acceso a través del {} el día de llegada.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Por favor, compruebe que el {} aparece correctamente en su localizador.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La agencia ha cambiado su teléfono de atención, que ahora es el {} para todos los clientes.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para comunicar averías en el suministro eléctrico, llame al {} a cualquier hora.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Me confirma que el teléfono asociado al contrato de gas es el {}?", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Le avisaremos de los cortes de agua programados mediante mensaje al {} con antelación.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El servicio de atención al cliente de la compañía eléctrica responde en el {} todos los días laborables.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si huele a gas en su vivienda, salga y llame inmediatamente al {} por favor.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Hemos actualizado el {} como teléfono de contacto de su suministro.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para enviar la lectura del contador, marque el {} y siga las instrucciones.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Desea recibir las facturas y avisos de pago en el {}?", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El técnico le llamará al {} antes de pasar por su domicilio.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Puede solicitar el cambio de titular del contrato llamando al {} o en nuestra oficina.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Las incidencias del alumbrado público se comunican al ayuntamiento en el {} directamente.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Guarde el {} por si necesita contactar con el servicio de urgencias del agua.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La distribuidora le enviará el código de verificación al {} en breve.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Es el {} el teléfono donde prefiere que le contactemos por la instalación?", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para dudas sobre su tarifa, nuestro equipo comercial atiende en el {} por las tardes.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si la factura le parece incorrecta, reclame llamando al {} dentro del plazo indicado.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El {} es la línea gratuita para averías de la red de calefacción del barrio.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Anotamos el {} para confirmarle la cita de revisión de la caldera.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La empresa de recogida de residuos voluminosos atiende en el {} para programar la retirada.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Por favor, deje el {} en el aviso para que el operario pueda localizarle.", "domain": "utilities", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para declarar el siniestro, llame al {} en cuanto le sea posible.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Me confirma que el teléfono del tomador de la póliza es el {}?", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La asistencia en carretera de su seguro está disponible en el {} a cualquier hora.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Le enviaremos el enlace para firmar la póliza mediante mensaje al {} hoy mismo.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si necesita la grúa, comuníquese con el {} e indique su ubicación exacta.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El perito le llamará al {} para concertar la visita a su vivienda.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Hemos registrado el {} como contacto para la renovación de su seguro.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para solicitar autorización de pruebas médicas, llame al {} con su tarjeta a mano.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Prefiere que el agente le devuelva la llamada al {} esta tarde?", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La aseguradora atiende las reclamaciones de hogar en el {} de lunes a viernes.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Guarde el {} en su móvil por si sufre algún percance durante el viaje.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si cambia de vehículo, avísenos llamando al {} para actualizar la póliza.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "El {} es el teléfono de la mediadora que lleva su expediente.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Le recordamos el vencimiento del recibo con mensaje al {} antes del cargo.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Para dar de alta a sus hijos en el seguro de salud, contacte con el {} por favor.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "¿Es correcto el {} que figura en la declaración del accidente?", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Nuestro servicio de atención al asegurado responde en el {} por las mañanas.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Si no está conforme con la indemnización, puede reclamar en el {} dentro del plazo.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "Anotamos el {} para que el reparador le llame y fije la cita.", "domain": "insurance", "author": "telephone_1"}
+{"lang": "es", "class": "telephone", "carrier": "La compañía ha habilitado el {} para consultas sobre coberturas dentales.", "domain": "insurance", "author": "telephone_1"}

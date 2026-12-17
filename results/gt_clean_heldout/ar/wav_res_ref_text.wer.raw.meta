@@ -1,0 +1,26 @@
+{
+ "benchmark_version": "1",
+ "asr": "whisper openai/whisper-large-v3@06f233fe06e710322aca913c1bc4249a0d71fce1",
+ "n_expected": 701,
+ "n_transcribed": 701,
+ "n_imputed": 0,
+ "n_rows": 701,
+ "impute_policy": true,
+ "n_prefiltered": 0,
+ "prefilter": {
+  "rule": "obvious-runaway-v1",
+  "min_s": 60.0,
+  "ratio": 4.0,
+  "reference_s_per_text_unit": null,
+  "n_reference": 0,
+  "abstained": "not a plain generation leaf"
+ },
+ "asr_request": {
+  "backend": "whisper",
+  "model": "openai/whisper-large-v3",
+  "seed": 0,
+  "language": "ar"
+ },
+ "edge_pad": null,
+ "unscored": []
+}

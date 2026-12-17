@@ -1,0 +1,100 @@
+{"lang": "es", "class": "digits", "carrier": "Su cita queda registrada con el código {} en recepción.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para confirmar la consulta, introduzca {} en el portal del paciente.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Podría repetirme el código {} que aparece en su tarjeta sanitaria?", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El volante de derivación lleva la referencia {} en la parte superior.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Indique {} al llegar al mostrador de admisión, por favor.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su historia clínica figura en nuestro archivo con el número {} desde hoy.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La doctora le espera; muestre el código {} en la pantalla de turnos.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Tiene a mano el localizador {} de la cita con el dermatólogo?", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para cancelar la visita, responda al mensaje con {} y la palabra baja.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El resultado del análisis se consulta con la clave {} en nuestra web.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Anote {} como referencia de su próxima revisión.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su número de afiliado es {} según nuestros registros.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Cuando le llamen por megafonía dirán {} en lugar de su nombre.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Me confirma que su expediente es el {} antes de continuar?", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La petición de la resonancia quedó guardada como {} en el sistema.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para cambiar la fecha, el centro le pedirá el código {} por teléfono.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Escriba {} en el formulario de reclamación de la clínica.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El justificante de asistencia incluye el número {} al pie de página.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Hemos enviado {} a su móvil para validar la videoconsulta.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Le recuerdo que su código de paciente es {} y no debe compartirlo.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su contrato de luz tiene el número {} en la esquina de la factura.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para comunicar la lectura del contador, marque {} cuando se lo pidan.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Puede leerme el código {} que aparece junto al contador del gas?", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La avería quedó registrada con la referencia {} en nuestro servicio técnico.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Introduzca {} para acceder a su área de cliente del agua.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El técnico llevará la orden de trabajo {} cuando visite su domicilio.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su suministro está asociado al código {} en la compañía eléctrica.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Le enviamos {} por mensaje para confirmar el cambio de tarifa.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Indique {} en el asunto de su correo sobre la factura.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Me confirma que el punto de suministro termina en {} antes de seguir?", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La solicitud de alta del gas figura como {} en nuestro sistema.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Guarde el número {} por si necesita reclamar la lectura estimada.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El contador instalado en su vivienda lleva grabado {} en la tapa.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para domiciliar los recibos, escriba {} en el formulario.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su incidencia de corte de agua tiene asignado el número {} hoy.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Comunique {} al operador y le pasarán con el departamento correcto.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La clave de acceso provisional es {} y caduca esta noche.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El certificado de instalación incluye la referencia {} en el encabezado.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Al llamar, el sistema automático le pedirá que diga {} en voz alta.", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Ha recibido ya la carta con el código {} para la revisión obligatoria?", "domain": "utilities", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su clave de verificación para la transferencia es {} y no la comparta.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Introduzca {} en el cajero para completar la retirada sin tarjeta.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La operación quedó registrada con la referencia {} en su banca en línea.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Puede confirmarme que su número de cliente es {} antes de continuar?", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El préstamo figura en nuestro sistema con el expediente {} desde ayer.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para activar la tarjeta nueva, marque {} cuando oiga la señal.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Anote {} como justificante del ingreso en ventanilla.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su cuenta de ahorro está vinculada al contrato {} en la oficina.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Hemos enviado el código {} a su móvil para firmar la operación.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La reclamación por el cargo duplicado tiene el número {} asignado.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El gestor le pedirá {} para identificarle por teléfono.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Escriba {} en el concepto para que identifiquemos su pago.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Recuerda el código {} que le dimos al abrir la cuenta?", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La firma electrónica se confirma introduciendo {} en la aplicación.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su recibo devuelto aparece con la referencia {} en el extracto.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El bloqueo de la tarjeta quedó registrado como {} esta mañana.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Indique {} al empleado de la sucursal para recoger la chequera.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La hipoteca está identificada con el número {} en todos los documentos.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para desbloquear el acceso, la aplicación le solicitará {} de nuevo.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Confirme {} y procederemos a emitir el certificado de titularidad.", "domain": "banking", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su paquete viaja con el número de seguimiento {} desde el almacén.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para recoger el envío en el punto de entrega, muestre {} al empleado.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Me puede dictar el código {} que figura en el aviso de llegada?", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El repartidor le pedirá {} antes de entregarle la caja.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Introduzca {} en nuestra web para ver dónde está su pedido.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La devolución se ha tramitado con la referencia {} esta tarde.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El taquillero automático se abre al teclear {} en la pantalla.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su envío urgente figura como {} en el centro de reparto.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Anote {} por si necesita reclamar la entrega fallida.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La etiqueta del bulto lleva impreso {} bajo el código de barras.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Hemos generado {} para que programe una nueva entrega.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Ha recibido el mensaje con {} para autorizar a un vecino?", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El cliente debe indicar {} en el formulario de incidencias de transporte.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su pedido internacional quedó retenido en aduanas con el expediente {} pendiente.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Por favor, facilite {} al servicio de atención para localizar el paquete.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La recogida en su domicilio está confirmada con el código {} para mañana.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Escriba {} en el asunto si nos envía fotos del embalaje dañado.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El albarán de entrega incluye el número {} en la parte inferior.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para cambiar la dirección de entrega, tenga a mano {} cuando llame.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Nuestro sistema localiza el envío {} en la furgoneta de reparto.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su receta electrónica tiene el código {} en el sistema de la farmacia.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para retirar el medicamento, muestre {} al farmacéutico.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Me podría leer el número {} que aparece en la tarjeta sanitaria?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El pedido del jarabe quedó reservado con la referencia {} hasta el viernes.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Anote {} para recoger la fórmula magistral la semana próxima.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La caja del medicamento lleva el lote {} impreso en el lateral.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Introduzca {} en la máquina dispensadora para obtener su pedido.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su tratamiento crónico figura con el número {} en la receta.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Hemos enviado {} a su correo para confirmar la reserva.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Indique {} si llama para consultar el estado de su encargo.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El aviso de retirada afecta al lote {} de este antibiótico.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "¿Tiene a mano el código {} del visado de inspección?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "La factura de la farmacia incluye el número {} para su seguro.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Escriba {} en el formulario de devolución del producto.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El farmacéutico registró la dispensación con el código {} esta mañana.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Su tarjeta de fidelidad está asociada al número {} en nuestra base.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Para pedir la reposición, diga {} al asistente telefónico.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "El certificado del producto sanitario muestra {} junto a la marca.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Guarde {} para solicitar el reembolso de la compra.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "es", "class": "digits", "carrier": "Confirme {} y le prepararemos el pedido en el mostrador.", "domain": "pharmacy", "author": "digits_1"}

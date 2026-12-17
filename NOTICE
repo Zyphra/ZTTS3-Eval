@@ -1,0 +1,153 @@
+ZTTS3-Eval
+Copyright 2025 Zyphra
+
+This product includes software and references models/datasets developed by third
+parties. Their copyrights and licenses are acknowledged below. This NOTICE file is
+provided in accordance with section 4(d) of the Apache License, Version 2.0.
+
+------------------------------------------------------------------------------
+Vendored / adapted code
+------------------------------------------------------------------------------
+
+Kaldi — utils/parse_options.sh
+  Copyright 2012 Johns Hopkins University (Daniel Povey), Arnab Ghoshal, Karel Vesely
+  License: Apache-2.0
+  https://github.com/kaldi-asr/kaldi
+
+------------------------------------------------------------------------------
+Scoring models & libraries (fetched at runtime, not redistributed here)
+------------------------------------------------------------------------------
+
+Qwen3-ASR (Qwen/Qwen3-ASR-1.7B) — ASR for WER scoring; served via vLLM
+  License: Apache-2.0
+  https://huggingface.co/Qwen/Qwen3-ASR-1.7B
+
+Whisper large-v3 (openai/whisper-large-v3) — ASR for WER scoring of the Whisper-routed languages; served via vLLM
+  License: Apache-2.0
+  https://huggingface.co/openai/whisper-large-v3
+
+MECT / AntSpeaker (Ant Group) — speaker-similarity embeddings
+(utils/mect_embedder.py; fetched by scripts/setup/setup_antspeaker_env.sh)
+  Code: per-file Apache-2.0 headers; repository LICENSE CC-BY-NC-SA-4.0,
+        https://github.com/ant-research/AntSpeaker
+        at commit 976f462d7af33a36b5dc2f0d6d75d6f044220d27
+  Weights: CC-BY-NC-SA-4.0 (non-commercial), https://huggingface.co/AntResearch/AntSpeaker
+        at revision 7384b15a8e7c8bb546a98fa83bdf578a041169c4  (arXiv:2609.24061)
+
+SOTA-MOS (Scicom-intl/SOTA-MOS) — MOS prediction (scripts/score/score_sota_mos.py, own venv
+built by scripts/setup/setup_sotamos_env.sh)
+  License: see https://github.com/Scicom-AI-Enterprise-Organization/SOTA-MOS
+  https://huggingface.co/Scicom-intl/SOTA-MOS
+        at revision cef719f2f43870fce75d50bce80a934928505bbc
+
+Omnilingual ASR (Meta, omniASR_LLM_Unlimited_7B_v2) — ASR for WER scoring of the
+omniASR-routed languages (scripts/score/serve_omniasr.py, own venv)
+  License: Apache-2.0
+  https://github.com/facebookresearch/omnilingual-asr
+
+fluid-speech-pro (FluidVoice-Labs, a fine-tune of NVIDIA Parakeet-TDT 0.6B v3) — ASR for
+WER scoring of English (scripts/score/serve_fluid.py, own venv built by
+scripts/setup/setup_fluid_env.sh)
+  License: CC-BY-4.0
+  https://huggingface.co/FluidVoice-Labs/fluid-speech-pro
+        at revision 46027a3bffc5817ce8f9b29add0a062610134a90
+
+Silero VAD (snakers4/silero-vad) — speech-span trimming for the prosody metrics
+(utils/vad.py); loaded via torch.hub at a pinned revision
+  License: MIT
+  https://github.com/snakers4/silero-vad
+
+SwiftF0 (lars76/swift-f0 0.3.0) — pitch tracker for the stylechan and punctprosody
+scorers and the speaker-rarity pitch features (utils/pitch_track.py; ONNX model
+shipped in the package)
+  Copyright (c) 2025-2026 Lars Nieradzik
+  License: MIT
+  https://github.com/lars76/swift-f0
+
+ReDimNet2 (PalabraAI) — speaker-verification gate of the YODAS3 data build and the
+embedder comparisons in scripts/analysis/; not used for scoring; loaded via torch.hub
+  License: MIT
+  https://github.com/PalabraAI/redimnet2
+
+MMS-1B-all (Meta) — acoustic evidence for provisional §4.2 normalization estimates
+  License: CC-BY-NC-4.0
+  https://huggingface.co/facebook/mms-1b-all
+
+mHuBERT-147 (utter-project/mHuBERT-147) — multilingual speech encoder for the rhythm
+  metric (scripts/prosody/rhythm_dist.py); fetched at a pinned revision
+  License: CC-BY-NC-SA-4.0 (model card)
+  https://huggingface.co/utter-project/mHuBERT-147
+
+num2words — digit-to-word expansion in the WER text prep (utils/text_norm.py)
+  License: LGPL
+  https://github.com/savoirfairelinux/num2words
+
+TTSDS2 (ttsds 2.1.1) — Masked Prosody Model for the MPM span (scripts/prosody/score_mpm_shuffle_floor.py);
+  installed by scripts/setup/setup_ttsds_env.sh
+  License: MIT
+  https://github.com/ttsds/ttsds
+
+MMS-LID (facebook/mms-lid-256) — language-ID gate of the YODAS3 data build
+  (scripts/prep/prepare_yodas3.py); not used for scoring
+  License: CC-BY-NC-4.0
+  https://huggingface.co/facebook/mms-lid-256
+
+Cohere Transcribe 03-2026 (Cohere Labs, CohereLabs/cohere-transcribe-03-2026)
+  — second recogniser for the entity family (served by vLLM, scripts/score/run_wer.py)
+  License: Apache-2.0 (gated download)
+  https://huggingface.co/CohereLabs/cohere-transcribe-03-2026
+
+NVMOS — non-verbal vocalization quality for the nonverbal family
+(scripts/score/score_nvmos.py, own venv built by scripts/setup/setup_nvmos_env.sh)
+  Code: MIT, https://github.com/yongaifadian1/NVMOS
+        at commit 14c7f03e26b8a17d47fa36f97535b2f3134d099c
+  Weights: Apache-2.0, https://huggingface.co/maimai11/NVMOS
+        at revision 1e2c6ec47894d0cc4ffa9df8f483716ccf7b514b  (arXiv:2606.15888)
+
+SPEAR Large Speech-Audio (marcoyang/spear-large-speech-audio) — NVMOS audio encoder
+  License: none stated on the model card
+  https://huggingface.co/marcoyang/spear-large-speech-audio
+        at revision b840d9a5bd4b3cfda4cb7483746d6349c529411d
+
+XLM-RoBERTa large (FacebookAI/xlm-roberta-large) — NVMOS text encoder
+  License: MIT
+  https://huggingface.co/FacebookAI/xlm-roberta-large
+        at revision c23d21b0620b635a76227c604d44e43a9f0ee389
+
+Qwen3-Omni-30B-A3B-Instruct (Qwen/Qwen3-Omni-30B-A3B-Instruct) — yes/no judge that
+confirms nonverbal-family items no listener judged (data selection, not scoring)
+  License: Apache-2.0
+  https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct
+        at revision 26291f793822fb6be9555850f06dfe95f2d7e695
+
+emotion2vec+ large (iic/emotion2vec_plus_large) — emotion classes for the
+emotion and dialogue families (scripts/score/score_emotion.py, own venv)
+  License: see https://modelscope.cn/models/iic/emotion2vec_plus_large
+
+audEERING wav2vec2-large-robust-12-ft-emotion-msp-dim — arousal / dominance /
+valence for the dialogue families (scripts/score/score_avd.py)
+  License: CC-BY-NC-SA-4.0 (research use only)
+  https://huggingface.co/audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim
+        at revision 6eba34a2485ea31cb03600241787c3a5edab8626
+
+LAION whisper-tiny-base-emotion-voice-burst (base checkpoint) — 192 emotion,
+delivery and quality scores for the dialogue families (scripts/score/score_laion_ev.py)
+  License: CC-BY-4.0 (weights and release code; Whisper components MIT)
+  https://huggingface.co/laion/whisper-tiny-base-emotion-voice-burst
+        at revision e4e20c29eb3f989fc0772e7c6b76dbb8860b0d67
+
+OpenAI Whisper large-v3 (openai-whisper) — transcripts of the CoT-TTS history and
+reference audio, which the release does not include (scripts/prep/transcribe_cottts.py)
+  License: MIT
+  https://github.com/openai/whisper
+
+------------------------------------------------------------------------------
+Datasets
+------------------------------------------------------------------------------
+
+See DATA_LICENSE.md for the benchmark data (FLEURS-R: CC-BY-4.0; YODAS3: CC-BY-3.0;
+family sets and vendored corpora under their own, partly non-commercial, terms).
+
+Additional vendored / runtime components:
+- `third_party/VibeVoice-1.5B/`: vendored inference code (MIT; `dpm_solver.py` Apache-2.0; see `third_party/VibeVoice-1.5B/PROVENANCE.md`).
+- `soxr`: LGPL-2.1-or-later (used for high-quality resampling in `scripts/score/score_stutter.py`).

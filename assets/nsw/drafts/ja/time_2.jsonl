@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "time", "carrier": "ご予約の便は{}に出発いたします。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ホテルのチェックインは{}からご利用いただけます。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "空港行きのバスは{}に駅前を出発します。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "お乗りになる新幹線は{}発の便でございます。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "現地には{}頃に到着する予定です。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "搭乗手続きは{}までにお済ませください。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "チェックアウトは{}までとなっておりますので、ご注意ください。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "送迎車は{}にホテルの玄関前でお待ちしております。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "フェリーの乗船受付は{}に締め切られます。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "夕食のご予約は{}で承っております。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "{}発の夜行バスにまだ空席はございますか？", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "朝食会場は{}から営業を開始いたします。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "乗り継ぎ便の出発は{}に変更になりました。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "観光ツアーの集合は{}にロビーでお願いします。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "レンタカーの返却は{}までにお願いいたします。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "お客様の便は{}に羽田空港へ到着いたします。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "列車の到着は{}を過ぎる見込みです。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "予約確認のお電話を{}頃に差し上げてもよろしいでしょうか？", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "温泉の大浴場は{}まで入浴いただけます。", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "帰りの便を{}発に変更していただけますか？", "domain": "travel booking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "次回の診察は{}からでございます。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ご予約は{}で承りました。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "受付は{}に終了いたしますので、お早めにお越しください。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "検査の前日は{}以降、何も召し上がらないでください。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "昼休み明けの診療は{}から始まります。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "先生の診察は{}頃になる見込みです。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "健康診断の受付開始は{}です。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "{}までに保険証をお持ちのうえ、受付へお越しください。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "予防接種の予約を{}に入れていただけますか？", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "お子様の検診は{}からの枠が空いております。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "歯科のご予約を{}に変更いたしました。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "採血は{}までに済ませておいてください。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "リハビリは毎週{}から行います。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "面会は{}までとさせていただいております。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "本日の診療は{}で終了となります。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "診察券をお持ちの方は{}から受付できます。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "お薬の説明は{}頃にいたしますので、お待ちください。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "明日は{}に来院していただけますか？", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "検査室には{}までにお入りください。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "夜間外来は{}から受け付けております。", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "窓口の営業は{}までとなっております。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "本日のお振込は{}までに手続きいただければ当日扱いになります。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ATMのご利用は{}から可能です。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ご相談のご予約は{}で承りました。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "{}以降のお振込は翌営業日の扱いとなります。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "住宅ローンのご相談は{}からいかがでしょうか？", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "システムメンテナンスは{}に終了する予定です。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "担当者より{}頃にお電話いたします。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "口座開設の受付は{}で締め切らせていただきます。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "両替のお手続きは{}までにお越しください。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ネットバンキングは{}から再びご利用いただけます。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "貸金庫のご利用は{}までとなっております。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "カードの利用停止は{}に完了いたしました。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "本日のご来店予約は{}でよろしいでしょうか？", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "振替の処理は毎朝{}に行われます。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "コンビニのATMでは{}以降、手数料がかかります。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "相続のご相談窓口は{}に開きます。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "融資担当の面談を{}に設定いたしました。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ご入金の確認は{}頃になる見込みです。", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "明日の{}に支店へお越しいただけますか？", "domain": "banking", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "お薬のご用意は{}頃にできあがります。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "当薬局は{}まで営業しております。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "処方箋の受付は{}で終了いたします。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "こちらのお薬は毎晩{}に服用してください。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ご注文の薬は{}以降に店頭でお受け取りいただけます。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "薬剤師への相談は{}から承っております。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "配達は{}頃にご自宅へお届けする予定です。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "日曜日は{}に閉店いたしますのでご注意ください。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "取り寄せのお薬は明日の{}に入荷します。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "朝のお薬は{}までにお飲みください。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "{}にお薬を取りに伺ってもよろしいですか？", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "夜間の受け取り窓口は{}から開いております。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "オンライン服薬指導は{}からのご予約となります。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "調剤が終わるのは{}頃の見込みです。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "この湿布は毎日{}に貼り替えてください。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "在宅訪問の薬剤師は{}に伺います。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "店舗の改装のため、本日は{}で営業を終了します。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "次回の受け取りは{}でご予約いただけますか？", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "吸入薬は寝る前の{}頃にお使いください。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ドライブスルーの受付は{}から始まります。", "domain": "pharmacy", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "回線の工事は{}から始まる予定です。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "作業員が{}頃にご自宅へ伺います。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "通信障害は{}に復旧いたしました。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "カスタマーセンターの受付は{}までとなっております。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ご契約の変更は{}以降に反映されます。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "新しい端末の受け取りは{}からご予約いただけます。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "{}に折り返しのお電話をお願いできますか？", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "定期メンテナンスは{}に完了する予定です。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "店舗での機種変更の受付は{}で締め切ります。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "光回線の開通確認は{}に実施いたします。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "データ通信の速度制限は{}に解除されます。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "サポート窓口の混雑は{}以降に落ち着く見込みです。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "お問い合わせは{}から承っております。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ルーターの再起動を{}に予約いたしました。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "担当者からのご連絡は{}頃になります。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "ショップの来店予約は{}でお取りしました。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "解約のお手続きは本日の{}までに完了させてください。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "携帯電話の利用再開は{}以降となります。", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "修理品のお渡しは{}からでよろしいでしょうか？", "domain": "telecom", "author": "time_2"}
+{"lang": "ja", "class": "time", "carrier": "夜間の工事は{}に終わる見込みです。", "domain": "telecom", "author": "time_2"}

@@ -1,0 +1,100 @@
+{"lang": "de", "class": "address", "carrier": "Unser neues Restaurant finden Sie ab sofort unter der Adresse {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Können Sie das Essen bitte an die Adresse {} liefern?", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Reservierung gilt für unsere Filiale an der Adresse {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihre Bestellung wird gerade zur Adresse {} gebracht.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte bestätigen Sie, dass die Lieferadresse {} korrekt ist.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ist die Pizzeria unter der Anschrift {} heute Abend geöffnet?", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Das Catering für Ihre Feier liefern wir zur Anschrift {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Laut Ihrer Bestellung lautet die Lieferanschrift {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Unsere Küche hat die Anschrift {} als Zieladresse gespeichert.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Wir haben einen Tisch für Sie im Lokal mit der Adresse {} reserviert.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Sagen Sie dem Fahrer bitte, die Lieferanschrift ist {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Möchten Sie die Speisen zur Abholung oder zur Adresse {} liefern lassen?", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Gutscheine gelten nur in unserem Bistro, Adresse {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Kurier steht mit Ihrer Bestellung bereits vor der Adresse {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Hat jemand die Lieferadresse {} angegeben, obwohl dort niemand öffnet?", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Für die Weihnachtsfeier haben wir den Saal mit der Anschrift {} vorgesehen.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihre gespeicherte Standardadresse für Lieferungen lautet {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte ändern Sie die Lieferadresse auf {}, falls das noch möglich ist.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Das Café zieht nächsten Monat um, die neue Adresse ist {}.", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Wohin genau soll das Menü geliefert werden, an die Adresse {}?", "domain": "restaurant", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihr Hotel befindet sich unter der Adresse {} in der Altstadt.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte geben Sie dem Taxifahrer die Adresse {} an.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Ferienwohnung hat die Anschrift {}, der Schlüssel liegt im Briefkasten.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Laut Buchungsbestätigung lautet die Adresse Ihrer Unterkunft {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ist die Pension unter der Anschrift {} barrierefrei erreichbar?", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Shuttlebus holt Sie morgen früh an der Adresse {} ab.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Unser Reisebüro finden Sie unter der Anschrift {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Rechnung für Ihre Reise schicken wir an die Adresse {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Können Sie mir bestätigen, dass das Hotel die Adresse {} hat?", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Treffpunkt für die Stadtführung ist die Adresse {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihr Mietwagen steht zur Abholung an der Anschrift {} bereit.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte tragen Sie als Rechnungsadresse {} in das Formular ein.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Gastgeberin erwartet Sie ab dem frühen Abend unter der Adresse {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Wurde die Anschrift {} als Heimatadresse in Ihrem Profil hinterlegt?", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Reiseunterlagen werden per Post an die Anschrift {} versandt.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihre Unterkunft für die Anreisenacht liegt an der Adresse {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Das Ausflugsboot legt in der Nähe der Adresse {} ab.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte melden Sie sich zum Einchecken an der Rezeption, Adresse {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Hat sich die Adresse {} für Ihre Rückreise geändert?", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Navigation führt Sie direkt zur Anschrift {}, dort können Sie parken.", "domain": "travel booking", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihr Paket wird heute an die Adresse {} zugestellt.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Sendung konnte unter der Anschrift {} leider nicht zugestellt werden.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte holen Sie Ihr Paket in der Filiale mit der Adresse {} ab.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ist die Empfängeradresse {} vollständig und korrekt?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Zusteller hat das Paket beim Nachbarn unter der Adresse {} abgegeben.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Laut Sendungsverfolgung geht die Lieferung an die Anschrift {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Können Sie die Zustellung auf die Adresse {} umleiten?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Absenderadresse auf dem Etikett lautet {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte schicken Sie die Rücksendung an unser Lager, Adresse {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihre neue Packstation befindet sich an der Anschrift {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Wir haben die Lieferadresse in unserem System auf {} geändert.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Soll das Paket wirklich an die Anschrift {} gehen?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Fahrer sucht gerade die Adresse {} und kann den Eingang nicht finden.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Abholung Ihrer Retoure erfolgt morgen an der Adresse {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Für die Zustellung an die Adresse {} ist eine Unterschrift erforderlich.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihre Sendung liegt zur Abholung im Paketshop mit der Anschrift {} bereit.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Haben Sie als Zieladresse {} angegeben oder eine andere Anschrift?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Adresse {} ist in unserem Zustellgebiet und wird morgen beliefert.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte bringen Sie einen Ausweis mit, wenn Sie das Paket an der Adresse {} abholen.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Leider ist die Hausnummer unter der Adresse {} am Briefkasten nicht zu finden.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Stromzähler für die Adresse {} wird nächste Woche abgelesen.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihr Gasvertrag läuft auf die Verbrauchsstelle mit der Anschrift {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte bestätigen Sie die Lieferanschrift {} für Ihren neuen Stromtarif.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Wegen Bauarbeiten ist die Wasserversorgung an der Adresse {} kurz unterbrochen.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Jahresabrechnung wird an die Anschrift {} geschickt.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ist der Wohnsitz {} auch Ihre Rechnungsadresse?", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Unser Techniker kommt morgen Vormittag zur Adresse {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Für Ihren Umzug benötigen wir die neue Adresse, also {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Abmeldung des Zählers an der Adresse {} wurde bestätigt.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Können Sie mir sagen, ob die Adresse {} an das Fernwärmenetz angeschlossen ist?", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Laut unseren Unterlagen versorgen wir die Wohnung unter der Anschrift {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Müllabfuhr leert die Tonnen an der Adresse {} künftig dienstags.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte tragen Sie {} als Verbrauchsadresse in den Antrag ein.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ein Rohrbruch wurde in der Nähe der Anschrift {} gemeldet.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihr Abschlag für die Wohnung an der Adresse {} wurde angepasst.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Netzbetreiber hat für die Adresse {} eine Störung registriert.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Seit wann wohnen Sie unter der Anschrift {}?", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Schornsteinfegerin hat einen Termin für die Adresse {} vorgeschlagen.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte senden Sie den Zählerstand für die Anschrift {} bis Monatsende.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihre Kundenakte führt als Hauptwohnsitz die Adresse {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihr Glasfaseranschluss an der Adresse {} wird nächste Woche freigeschaltet.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Router wird an die Anschrift {} geschickt.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte prüfen Sie, ob Internet mit hoher Bandbreite an der Adresse {} verfügbar ist.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Unser Servicetechniker kommt am Montag zur Anschrift {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ist die Installationsadresse {} identisch mit Ihrer Rechnungsadresse?", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Störung an der Adresse {} wurde soeben behoben.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihren Handyvertrag haben wir auf die neue Anschrift {} umgestellt.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die nächste Filiale unseres Mobilfunkanbieters liegt an der Adresse {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Laut Verfügbarkeitsprüfung ist an der Anschrift {} Kabelanschluss möglich.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Können Sie den Umzug Ihres Anschlusses zur Adresse {} bestätigen?", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die neue SIM-Karte wird per Einschreiben an die Adresse {} versandt.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Wir haben für den Anschluss mit der Anschrift {} einen Techniktermin angelegt.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Bitte geben Sie als Standort des Anschlusses {} an.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Der Netzausbau erreicht die Adresse {} voraussichtlich im Frühjahr.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Für die Adresse {} liegt uns bereits ein Vertrag vor.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Sind Sie unter der Anschrift {} der Inhaber des Festnetzanschlusses?", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Ihr Rückgabegerät können Sie im Shop mit der Adresse {} abgeben.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Die Kündigungsbestätigung geht an die hinterlegte Anschrift {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Hat der Techniker an der Adresse {} niemanden angetroffen?", "domain": "telecom", "author": "address_2"}
+{"lang": "de", "class": "address", "carrier": "Das Mobilfunksignal an der Adresse {} soll mit dem neuen Mast besser werden.", "domain": "telecom", "author": "address_2"}

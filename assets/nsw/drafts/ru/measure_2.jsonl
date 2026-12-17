@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "measure", "carrier": "Допустимый вес багажа по вашему тарифу составляет {}.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пожалуйста, разрешено ли взять в салон {} жидкости?", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Расстояние от отеля до пляжа указано как {}.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Подтвердите, что ваша ручная кладь не превышает {}.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "По нашим данным, до аэропорта ровно {} пути.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Температура воды у побережья сейчас около {}.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Ограничение для чемодана на этом рейсе — {}, не больше.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Гостиница находится в {} от центральной площади.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Проверьте, пожалуйста, указано ли в бронировании {} для доплаты.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Экскурсионный маршрут вокруг озера занимает {}.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Можно ли перевезти спортивное снаряжение весом {} без доплаты?", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "В номере есть бассейн глубиной {}, детям нужен присмотр.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Согласно правилам перевозчика, лимит составляет {} на пассажира.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Прогноз на день вашего прилёта обещает {}.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Сколько стоит перевес, если сумка весит {}?", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Высота входа в автобус для багажа — {}, учтите это при сборах.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Укажите в заявке {} как общий вес снаряжения.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Пешеходная тропа от станции до кемпинга длиной {}.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Мы зафиксировали в системе {} для вашего багажа.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Перед вылетом взвесьте вещи: норма для эконома — {}.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Расход воды за прошедший период составил {}.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Пожалуйста, сообщите, если температура в батареях ниже {}.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Наш мастер проложит кабель длиной {} до вашего щитка.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Горячая вода должна подаваться с температурой не ниже {}.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Сколько стоит вывоз мусора, если пакет весит {}?", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "В квитанции указан объём {} по счётчику газа.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Траншея для трубы будет глубиной {}, предупредите соседей.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Замер показал {} в контрольной точке.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Уточните, пожалуйста, длину трубы: у нас записано {}.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Бригада заменит участок водопровода протяжённостью {}.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Контейнер для отходов принимает до {} за раз.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "По стандарту в квартире зимой должно быть не меньше {}.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Для заказа укажите диаметр отверстия, например {}.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Ваш бойлер нагревает воду до {}, это нормально.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Мы зарегистрировали {} на вашем лицевом счёте.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Средний расход по дому за сутки — {}.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Подскажите, можно ли выставить на улицу контейнер весом {}?", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Новая линия электропередачи пройдёт в {} от вашего забора.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Сосед жалуется, что из крана течёт всего {} за сутки.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Отметьте в заявке {} как требуемую длину шланга.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Перед приёмом измерьте температуру: утром у вас было {}?", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Врач записал в карту ваш вес — {}.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Рост пациента в анкете указан как {}.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Пожалуйста, выпейте {} воды за час до процедуры.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Анализ требует не менее {} образца.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Если температура поднимется выше {}, позвоните нам.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Ребёнок за месяц прибавил {}, педиатр доволен.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Наша клиника находится в {} от станции метро.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Дозировка сиропа на приём — {}, не превышайте её.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Медсестра отметила в карточке {} в графе окружности талии.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пожалуйста, сколько вы весите сейчас: {}?", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Размер образования на снимке — {}, нужен контроль.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Для исследования принесите {} мочи в стерильном контейнере.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "При последнем визите ваш вес был {}.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Капельница рассчитана на {} раствора.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Окружность головы малыша сегодня — {}.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Запишите в дневник {} как вечерний показатель.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Хирург рекомендует проходить не меньше {} в день.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Ночью у вас держалась температура {}?", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Порция препарата для взрослого составляет {}.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "В заявлении указано, что груз весил {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Полис покрывает перевозку багажа весом до {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Эксперт измерил трещину на стекле: её длина {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Подтвердите, пожалуйста, что расстояние до водоёма больше {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Согласно акту, вода поднялась на {} от пола.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Страховка действует, если груз не тяжелее {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "В отчёте оценщика записано {} как площадь повреждения по длине.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Мы получили фото: вмятина на двери примерно {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пожалуйста, на какой высоте находится ваша квартира: {}?", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Тормозной путь по протоколу составил {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Объём протечки, по оценке мастера, — {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Внесите в форму {} как пробег после аварии.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Температура в морозильнике упала до {}, продукты испортились.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Наш агент зафиксировал {} в описании ущерба.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Посылка весом {} застрахована по базовому тарифу.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Ваш дом расположен в {} от реки, поэтому тариф выше.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Длина забора, повреждённого бурей, — {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Уточните, пожалуйста, вес похищенного оборудования: {}?", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "По условиям договора лимит по весу — {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Сотрудник записал {} в графе расстояния до пожарной части.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Наша вышка находится в {} от вашего дома.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Монтажник проложит кабель длиной {} от подъезда.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Роутер стабильно работает при температуре до {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пожалуйста, какой длины нужен провод: {}?", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Посылка с модемом весит {}, курьер доставит её завтра.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Зона покрытия заканчивается примерно в {} от трассы.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Мы выдадим вам патч-корд длиной {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Оборудование нельзя устанавливать, если в помещении ниже {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Укажите в заявке {} как расстояние до ближайшей опоры.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Антенну нужно поднять на высоту {}, иначе сигнал слабый.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "В акте подключения записано {} оптического кабеля.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Приставка вместе с упаковкой весит {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Техник измерил {} от щитка до квартиры.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, вы находитесь в {} от базовой станции?", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Длина антенного удлинителя в комплекте — {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Наш сервис доставит терминал массой {} бесплатно.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Сервер в стойке перегрелся до {}, мы уже работаем над этим.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Пожалуйста, подтвердите {} как длину кабеля в заказе.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Радиус действия нового усилителя — {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ru", "class": "measure", "carrier": "Монтаж мачты возможен, если её масса не превышает {}.", "domain": "telecom", "author": "measure_2"}

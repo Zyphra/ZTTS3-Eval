@@ -1,0 +1,100 @@
+{"lang": "it", "class": "address", "carrier": "La farmacia di turno questa notte si trova in {}, accanto alla banca.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il suo farmaco è pronto per il ritiro nella nostra sede di {} da domani mattina.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Può passare a prendere la ricetta in {} quando le fa comodo?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Le ricordiamo che la nostra farmacia si è trasferita in {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Per i preparati galenici deve rivolgersi al laboratorio in {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Abbiamo spedito il suo ordine di integratori all'indirizzo {} indicato nel profilo.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La farmacia più vicina con il vaccino disponibile è in {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Mi conferma che la consegna a domicilio va fatta in {}?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il punto di raccolta dei farmaci scaduti è stato spostato in {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Troverà il nuovo dispensario comunale in {}, aperto anche la domenica.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Per il misuratore di pressione in prestito, si presenti in {} con la tessera sanitaria.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Ci risulta che il suo indirizzo di fatturazione sia {}, è corretto?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il magazziniere porterà le scorte direttamente in {} entro sera.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La parafarmacia convenzionata si trova in {}, di fronte alla fermata del tram.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Gentile cliente, il suo pacco di medicinali la aspetta in {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Ha chiesto di aggiornare il recapito a {} per le prossime consegne?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La farmacista dice che il prodotto è disponibile solo nella filiale di {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Per misurare la glicemia gratuitamente può recarsi in {} il sabato mattina.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Le ricette elettroniche vengono evase anche nello sportello di {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Abbiamo registrato {} come indirizzo per il ritiro dei presidi sanitari.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il contatore del gas da sostituire risulta installato in {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Ci comunichi se la lettura del contatore si riferisce all'immobile di {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "L'interruzione dell'acqua di domani riguarderà anche {} e le zone vicine.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il nuovo contratto della luce sarà intestato all'abitazione in {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Abbiamo inviato un tecnico in {} per verificare il guasto segnalato.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La bolletta verrà recapitata in {} a partire dal prossimo ciclo.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Può confermare che la fornitura da attivare è quella di {}?", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Lo sportello clienti per i reclami è stato trasferito in {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Risulta una perdita sulla rete idrica in {}, la squadra è già sul posto.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La voltura del contratto per {} è stata completata con successo.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Per la raccolta degli ingombranti, lasci il materiale davanti a {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La centralina guasta che ha causato il blackout si trova in {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Quale lettura ha rilevato sul contatore installato in {}?", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "I lavori di scavo per la fibra inizieranno in {} lunedì mattina.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La invitiamo a lasciare libero l'accesso al locale caldaia in {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il recapito per le comunicazioni ufficiali è ora {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La nuova isola ecologica del quartiere è stata aperta in {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Per la disdetta dell'utenza in {} serve una copia del documento d'identità.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il nostro operatore arriverà in {} nella fascia del pomeriggio.", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Ci conferma l'indirizzo di fornitura {} per il preventivo?", "domain": "utilities", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La sua visita cardiologica si terrà presso l'ambulatorio di {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il prelievo del sangue si effettua nel centro analisi in {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Si ricordi di presentarsi in {} con la richiesta del medico.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il dottor Bianchi riceve ora nel nuovo studio di {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Può confermare la prenotazione della risonanza nella sede di {}?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La radiologia convenzionata più vicina a lei si trova in {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Abbiamo spostato il suo controllo oculistico nella clinica di {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il consultorio familiare ha cambiato sede e ora è in {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Le invieremo il referto per posta all'indirizzo {} che ci ha indicato.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Per la fisioterapia deve recarsi presso il poliambulatorio in {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La sede di {} offre anche visite pediatriche senza appuntamento.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Ci risulta che lei sia domiciliato in {}, è ancora così?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il centro vaccinale è stato allestito temporaneamente in {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "L'ingresso per i pazienti in carrozzina è sul retro di {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Preferisce fare l'ecografia nella sede di {} oppure in ospedale?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il medico di base sostituto visita in {} il martedì e il giovedì.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Gli esami del sangue a digiuno si fanno solo nel laboratorio di {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Mi scusi, la clinica dermatologica si trova davvero in {}?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il trasporto sanitario passerà a prenderla in {} prima della visita.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Abbiamo aggiornato il suo indirizzo di residenza in {} nella cartella clinica.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il suo pacco verrà consegnato in {} entro la fine della giornata.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il corriere non ha trovato nessuno in {} e ha lasciato un avviso.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Desidera cambiare l'indirizzo di consegna in {}?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La spedizione è in giacenza presso il nostro deposito di {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Può ritirare la raccomandata all'ufficio postale di {} con un documento.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il mittente ha indicato {} come indirizzo di destinazione.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il locker automatico più vicino si trova in {}, vicino al supermercato.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Abbiamo tentato la consegna in {} ma il citofono non funzionava.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Ci conferma che il destinatario abita in {}?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il reso deve essere spedito al magazzino di {} entro le prossime settimane.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il pacco è stato lasciato al vicino che abita in {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Per le spedizioni ingombranti utilizzi il punto di raccolta in {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il furgone con la sua merce è appena partito da {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "L'etichetta riporta {} ma il codice postale sembra sbagliato.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Può indicarci un riferimento per trovare il civico in {}?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il punto di ritiro convenzionato si è trasferito in {} da questa settimana.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La consegna per {} è stata riprogrammata a domani pomeriggio.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Abbiamo registrato {} come nuovo indirizzo di fatturazione.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il ritiro a domicilio del suo reso avverrà in {} in mattinata.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il corriere chiede se può lasciare il collo al portiere in {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il suo albergo si trova in {}, a pochi passi dalla stazione.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il transfer dall'aeroporto la porterà direttamente in {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "L'appartamento prenotato è in {}, al piano terra.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il punto d'incontro per la visita guidata è davanti a {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Può confermare che il check-in si fa nella reception di {}?", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "L'agenzia di viaggi ha spostato i suoi uffici in {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il noleggio auto ha una filiale in {} aperta fino a sera.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il pullman turistico partirà da {} domattina presto.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Le chiavi del bed and breakfast si ritirano in {} presso il bar.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Ci indica l'indirizzo esatto, è {} oppure un altro?", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il ristorante incluso nel pacchetto si trova in {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Per il ritiro dei biglietti cartacei si rechi allo sportello di {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La sua camera è nella dependance in {}, non nell'edificio principale.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il taxi la aspetterà in {} per il trasferimento al porto.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Abbiamo inviato i documenti di viaggio all'indirizzo {} indicato in fase di prenotazione.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La guida turistica vi incontrerà sotto i portici di {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Preferisce l'ostello in {} oppure quello vicino al lungomare?", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "L'ufficio informazioni turistiche si è trasferito in {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "La navetta gratuita per la spiaggia ferma anche in {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "it", "class": "address", "carrier": "Il parcheggio convenzionato con l'hotel è in {}, sul lato sinistro.", "domain": "travel booking", "author": "address_2"}

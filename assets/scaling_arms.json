@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "description": "Same-recipe scaling arms and controlled ablation trajectories for ZTTS3-Eval, read by scripts/results_doc/build_scaling.py. Arms with status='measured' are joined automatically against the capability_index, results_snapshot, frequency, reliability, voice_rarity, families and likelihood payloads.",
+  "arms": [
+    {
+      "id": "zonos3_final_train_steps",
+      "label": "ZONOS3 final run training steps (zonos3-large, 61.4B / 4.1B active)",
+      "recipe": "ZONOS3-Large pretraining run (61.4B MoE / 4.1B active): d2560 48L gdn3_global1 + block AttnRes, 256-expert top-8 latent MoE, chat_format v1, refcomp references; raw training checkpoints",
+      "axis": "compute",
+      "axis_label": "Training step",
+      "x_key": "step",
+      "status": "planned",
+      "codec_floor": "codec_opus_dual_15hz",
+      "notes": "ZONOS3 runtime on one GPU (zonos3.convert artifact: experts int8 symmetric per-output-row RTN, dense bf16): generation with zonos3.Engine, likelihood with the engine's LM prefill kernels (scripts/gen/zonos3_nll_server.py). From the retired training-forward runtime (legacy training-forward runtime, same int8 scheme): step 48400 entirely and step 53900 likelihood. Generation on the coreset panels + en families (entityx: 1,500-item stratified subset entityx_clean_sub1500) + the hard tiers nsw_hard / repetition_hard / norm_hard; the full clean/en and in-the-wild/en sets only at step 48400. The eval is en-only outside the panels, so the all-language ITW metrics (WER, SPK, MOS, frequency, reliability, voice rarity) are absent. SOTA-MOS is left out of this arm (exclude_metrics): from step 22000 the checkpoints' MOS is above the human recordings' own (in-the-wild mini 2.69 vs 2.65, clean mini 3.04 vs 2.94), so it cannot show progress. Likelihood on clean_en / in-the-wild_en / homograph_en. Scored by training checkpoint eval pipeline; tokens_b = step \u00d7 12,058,624.",
+      "exclude_metrics": [
+        "itw_mos",
+        "clean_mini_en_mos",
+        "itw_mini_en_mos"
+      ],
+      "points": [
+        {
+          "system": "zonos3-final-step006600_reference",
+          "label": "6.6k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 79.59,
+          "compute_flops": null,
+          "step": 6600
+        },
+        {
+          "system": "zonos3-final-step011000_reference",
+          "label": "11k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 132.64,
+          "compute_flops": null,
+          "step": 11000
+        },
+        {
+          "system": "zonos3-final-step022000_reference",
+          "label": "22k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 265.29,
+          "compute_flops": null,
+          "step": 22000
+        },
+        {
+          "system": "zonos3-final-step026400_reference",
+          "label": "26.4k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 318.35,
+          "compute_flops": null,
+          "step": 26400
+        },
+        {
+          "system": "zonos3-final-step031900_reference",
+          "label": "31.9k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 384.67,
+          "compute_flops": null,
+          "step": 31900
+        },
+        {
+          "system": "zonos3-final-step042900_reference",
+          "label": "42.9k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 517.31,
+          "compute_flops": null,
+          "step": 42900
+        },
+        {
+          "system": "zonos3-final-step048400_reference",
+          "label": "48.4k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 583.64,
+          "compute_flops": null,
+          "step": 48400
+        },
+        {
+          "system": "zonos3-final-step053900_reference",
+          "label": "53.9k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 649.96,
+          "compute_flops": null,
+          "step": 53900
+        },
+        {
+          "system": "zonos3-final-step064900_reference",
+          "label": "64.9k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 782.6,
+          "compute_flops": null,
+          "step": 64900
+        },
+        {
+          "system": "zonos3-final-step067100_reference",
+          "label": "67.1k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 809.13,
+          "compute_flops": null,
+          "step": 67100
+        },
+        {
+          "system": "zonos3-final-step074800_reference",
+          "label": "74.8k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 901.99,
+          "compute_flops": null,
+          "step": 74800
+        },
+        {
+          "system": "zonos3-final-step085800_reference",
+          "label": "85.8k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1034.63,
+          "compute_flops": null,
+          "step": 85800
+        },
+        {
+          "system": "zonos3-final-step096800_reference",
+          "label": "96.8k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1167.27,
+          "compute_flops": null,
+          "step": 96800
+        },
+        {
+          "system": "zonos3-final-step107800_reference",
+          "label": "107.8k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1299.92,
+          "compute_flops": null,
+          "step": 107800
+        },
+        {
+          "system": "zonos3-final-step118800_reference",
+          "label": "118.8k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1432.56,
+          "compute_flops": null,
+          "step": 118800
+        },
+        {
+          "system": "zonos3-final-step128700_reference",
+          "label": "128.7k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1551.94,
+          "compute_flops": null,
+          "step": 128700
+        },
+        {
+          "system": "zonos3-final-step134200_reference",
+          "label": "134.2k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1618.27,
+          "compute_flops": null,
+          "step": 134200
+        },
+        {
+          "system": "zonos3-final-step139700_reference",
+          "label": "139.7k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1684.59,
+          "compute_flops": null,
+          "step": 139700
+        },
+        {
+          "system": "zonos3-final-step150700_reference",
+          "label": "150.7k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1817.23,
+          "compute_flops": null,
+          "step": 150700
+        },
+        {
+          "system": "zonos3-final-step161700_reference",
+          "label": "161.7k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 1949.88,
+          "compute_flops": null,
+          "step": 161700
+        },
+        {
+          "system": "zonos3-final-step172700_reference",
+          "label": "172.7k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2082.52,
+          "compute_flops": null,
+          "step": 172700
+        },
+        {
+          "system": "zonos3-final-step182600_reference",
+          "label": "182.6k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2201.9,
+          "compute_flops": null,
+          "step": 182600
+        },
+        {
+          "system": "zonos3-final-step193600_reference",
+          "label": "193.6k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2334.55,
+          "compute_flops": null,
+          "step": 193600
+        },
+        {
+          "system": "zonos3-final-step204600_reference",
+          "label": "204.6k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2467.19,
+          "compute_flops": null,
+          "step": 204600
+        },
+        {
+          "system": "zonos3-final-step206800_reference",
+          "label": "206.8k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2493.72,
+          "compute_flops": null,
+          "step": 206800
+        },
+        {
+          "system": "zonos3-final-step215206_reference",
+          "label": "215.2k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2595.09,
+          "compute_flops": null,
+          "step": 215206
+        },
+        {
+          "system": "zonos3-final-step215600_reference",
+          "label": "215.6k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2599.84,
+          "compute_flops": null,
+          "step": 215600
+        },
+        {
+          "system": "zonos3-final-step225500_reference",
+          "label": "225.5k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2719.22,
+          "compute_flops": null,
+          "step": 225500
+        },
+        {
+          "system": "zonos3-final-step236500_reference",
+          "label": "236.5k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2851.86,
+          "compute_flops": null,
+          "step": 236500
+        },
+        {
+          "system": "zonos3-final-step246400_reference",
+          "label": "246.4k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2971.24,
+          "compute_flops": null,
+          "step": 246400
+        },
+        {
+          "system": "zonos3-final-step247500_reference",
+          "label": "247.5k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 2984.51,
+          "compute_flops": null,
+          "step": 247500
+        },
+        {
+          "system": "zonos3-final-step258500_reference",
+          "label": "258.5k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 3117.15,
+          "compute_flops": null,
+          "step": 258500
+        },
+        {
+          "system": "zonos3-final-step269007_reference",
+          "label": "269k",
+          "params_b": 61.378,
+          "active_params_b": 4.086,
+          "tokens_b": 3243.85,
+          "compute_flops": null,
+          "step": 269007
+        }
+      ]
+    }
+  ]
+}

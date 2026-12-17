@@ -1,0 +1,100 @@
+{"lang": "en", "class": "time", "carrier": "Your flight to Denver now departs at {} from gate B.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Could you confirm that the shuttle leaves the hotel at {}?", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Check-in for your cruise closes at {} sharp.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The train to Edinburgh is scheduled to arrive at {} on the east platform.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please be at the airport counter no later than {}.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Is it possible to move my pickup to {} instead?", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "We have rebooked you on the connecting flight leaving at {}.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Boarding for your rescheduled flight begins at {} today.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "At {} the rental desk closes, so please collect your car before then.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your late checkout has been approved until {}.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Would you like us to arrange a taxi for {} tomorrow?", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The ferry crossing you selected sails at {} from the north pier.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Breakfast for your package is served from {} in the lobby restaurant.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our records show your bus to the coast leaves at {}.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Can you tell me whether the guided tour still starts at {}?", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The airline has changed your departure to {}, and your seat is unchanged.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please arrive by {} so the guide can collect your tickets.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your hotel room will be ready for early access at {}.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The overnight sleeper train pulls out of the station at {}.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Remember that your visa appointment at the consulate is set for {}.", "domain": "travel booking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our store opens at {} on weekdays.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your order will be ready for collection after {} today.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The clearance sale starts at {} sharp, so come early.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Could you hold this jacket for me until {}?", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Customer service is available until {} every evening.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Deliveries to your area usually arrive around {}.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please return the rented equipment before {} to avoid a late fee.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "At {} the fitting rooms close for cleaning.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Is the click and collect desk still open at {}?", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your furniture delivery window begins at {} on Saturday.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "We will text you at {} when the courier is on the way.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The outlet mall closes its doors at {} during the holidays.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Is a personal styling session available for {} on Friday?", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The bakery counter restocks fresh bread at {}.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our electronics repair desk takes walk-ins until {}.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Members get early access to the sale from {} tomorrow.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please pick up your engraved watch any time after {}.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The last gift wrapping request is accepted at {}.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Would {} work for the installation of your new washer?", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The garden center stops loading bulk orders at {}.", "domain": "retail", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your appointment with Doctor Patel is confirmed for {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please arrive by {} to complete the intake forms.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Could we move my blood test to {} on Thursday?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The clinic reopens after lunch at {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your physiotherapy session has been rescheduled to {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Remember not to eat anything after {} the night before your procedure.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The walk-in service stops accepting patients at {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Is there anything available at {} with the dermatologist?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "We have booked your follow-up visit for {} next Tuesday.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "At {} the nurse will call you to discuss your results.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The vaccination clinic runs until {} on Wednesdays.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please check in at reception at {} for your scan.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your dental cleaning is set for {} with our hygienist.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Would {} suit you for the video consultation?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The specialist can see you at {} if you can make it.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Visits to the ward must end by {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your child's checkup has been moved to {} on Monday.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The lab closes at {}, so please bring your sample before then.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "We will send a reminder message at {} the day before.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our physiotherapist has an opening at {} this Friday.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your prescription will be ready for pickup at {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Take the next dose of your antibiotic at {} with food.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The pharmacy counter closes at {} on Sundays.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Could you have my refill ready by {} today?", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our pharmacist is available for consultations until {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please take this tablet at {} and avoid alcohol.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The drive-through window opens at {} on weekends.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Is the flu shot clinic still running at {}?", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "We will call you at {} once the compounded cream is ready.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "At {} our courier leaves with today's home deliveries.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your insulin order is expected to arrive at {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Set an alarm for {} so you do not miss your evening dose.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The late-night pharmacy across town stays open until {}.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Would it be fine to collect my inhaler at {} on the way home?", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Orders placed before {} are delivered the same day.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Remember to apply the patch at {} and remove it tomorrow.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The blood pressure screening starts at {} near the entrance.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "We have reserved your medication until {} this evening.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Would you prefer a reminder call at {} for your refill?", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our vaccination nurse arrives at {} on Thursdays.", "domain": "pharmacy", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our branch opens at {} on Saturdays.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Transfers made after {} are processed the next business day.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your meeting with the mortgage advisor is booked for {}.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Could we speak with a loan officer at {} tomorrow?", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The online banking service will be down for maintenance from {}.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Payments received before {} are credited the same day.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our phone support is available until {} on weekdays.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "At {} the drive-up teller window closes.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please visit the branch before {} to sign the documents.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your card was used at {} at a store in Chicago.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Is the safe deposit area still accessible at {}?", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "We have scheduled your callback for {} this afternoon.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The wire transfer cutoff for international payments is {}.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Would {} be convenient for opening your new account?", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The fraud team tried to reach you at {} yesterday.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Your direct deposit usually arrives around {} on payday.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Our financial planner has a slot at {} next week.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Cheques deposited after {} will be cleared tomorrow.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "The branch lobby closes at {}, but the cash machine stays open.", "domain": "banking", "author": "time_2"}
+{"lang": "en", "class": "time", "carrier": "Please confirm that you authorized the withdrawal made at {}.", "domain": "banking", "author": "time_2"}

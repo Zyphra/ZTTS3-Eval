@@ -1,0 +1,100 @@
+{"lang": "de", "class": "ordinal", "carrier": "Das ist bereits die {} Packung dieses Medikaments, die Sie bei uns abholen.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das wirklich schon die {} Verordnung für dieses Präparat?", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte beachten Sie, dass die {} Einnahme mit etwas Wasser erfolgen sollte.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut Kundenkarte ist das Ihre {} Bestellung in unserer Apotheke.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Dosis darf nur nach Rücksprache mit dem Arzt eingenommen werden.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Rezept liegt im Regal als {} Vorgang von links.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Sie sind heute die {} Person mit diesem Wunsch.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Lieferung des Großhändlers kommt voraussichtlich am Nachmittag.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Könnten Sie mir sagen, ob das die {} Impfung in Ihrem Pass ist?", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Der {} Eintrag im Medikationsplan wurde vom Hausarzt geändert.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte nehmen Sie Platz, Sie sind der {} Kunde in der Warteschlange.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das {} Fach im Kühlschrank ist für Ihre Insulinpens reserviert.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir haben die {} Charge dieses Sirups leider zurückrufen müssen.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Steht das gesuchte Präparat wirklich in der {} Reihe des Lagers?", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Nachfüllung Ihres Inhalators ist ab morgen abholbereit.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Bonuskarte ist mit dem {} Stempel nun vollständig.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Lesen Sie bitte die {} Zeile des Beipackzettels besonders aufmerksam.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist die {} Rückfrage zu dieser Verordnung heute.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Fragen Sie bitte nach der {} Kundenberatung am Schalter hinten rechts.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Botendienst ist heute die {} Fahrt unseres Fahrers.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Tisch steht in der {} Reihe direkt am Fenster.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Herzlichen Glückwunsch, Sie sind heute der {} Gast!", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Darf ich Ihnen den {} Gang jetzt schon servieren?", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist bereits die {} Reservierung für heute Abend.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Restaurant feiert diese Woche sein {} Jubiläum.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir sitzen an der {} Stelle der Warteliste, oder?", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte nehmen Sie den Aufzug in den {} Stock zur Dachterrasse.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Bestellung an diesem Tisch kommt gleich aus der Küche.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das schon die {} Flasche Wein, die wir öffnen?", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Auf der Karte finden Sie das Gericht als {} Position unter Hauptspeisen.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut Kassensystem ist das Ihr {} Besuch bei uns.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Stempelkarte bekommt mit diesem Essen den {} Stempel.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Der {} Platz an der Theke ist noch frei.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Koch kocht heute zum {} Mal bei diesem Wettbewerb.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Möchten Sie die {} Runde Getränke auf eine gemeinsame Rechnung?", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Gruppe ist die {} Gesellschaft im Festsaal.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Stammkundin dieses Monats erhält ein Dessert gratis.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Wo genau sitzt der {} Gast unserer Reservierungsliste?", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte folgen Sie mir, Ihr Tisch ist der {} in diesem Raum.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das Lokal belegt den {} Rang im aktuellen Gastroführer.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Sie finden die Ware im {} Gang auf der linken Seite.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Herzlichen Glückwunsch, Sie sind unser {} Kunde heute!", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das wirklich schon der {} Umtausch dieses Artikels?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die Damenmode befindet sich im {} Stock unseres Kaufhauses.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte gehen Sie zur {} Kasse, dort ist gerade frei.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Lieferung der neuen Kollektion kommt nächste Woche.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Artikel liegt im {} Regal neben den Schuhen.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Unsere Filiale feiert morgen ihren {} Geburtstag mit Rabatten.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist schon Ihre {} Reklamation zu diesem Gerät.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Mit dem {} Einkauf erhalten Sie einen Gutschein.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Der gewünschte Fernseher steht auf dem {} Platz der Bestsellerliste.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Könnten Sie mir zeigen, wo die {} Umkleidekabine ist?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte stellen Sie sich an die {} Station für Rückgaben.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Kundenkarte zeigt die {} Bestellung in diesem Jahr.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das Sonderangebot gilt nur bis zum {} Tag der Aktion.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir räumen gerade die {} Etage für den Ausverkauf um.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist der Mantel das {} Modell in der Auslage?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Mahnung zu Ihrer Ratenzahlung wurde verschickt.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Laden ist die {} Filiale der Kette in dieser Stadt.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Paket steht in der Abholstation im {} Fach von oben.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Termin ist der {} Termin auf der heutigen Liste.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte melden Sie sich im {} Stock an der Anmeldung.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das schon Ihre {} Kontrolluntersuchung bei uns?", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Behandlung der Serie ist für nächste Woche geplant.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das Wartezimmer befindet sich hinter der {} Tür rechts.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Sie sind der {} Patient für die Blutabnahme heute Morgen.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir müssen leider Ihre {} Sitzung verschieben.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte bringen Sie zur {} Sitzung Ihre Versichertenkarte mit.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die Ärztin sieht Sie in ihrer {} Sprechstunde am Freitag.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut Akte ist das die {} Überweisung in diesem Quartal.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Könnten Sie mir sagen, ob das wirklich die {} Auffrischung ist?", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Physiotherapie endet mit der {} Anwendung.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Gehen Sie bitte ins {} Behandlungszimmer am Ende des Flurs.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Sie stehen an {} Stelle der Warteliste für eine Operation.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Ultraschallkontrolle findet in der Frauenklinik statt.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Für die {} Impfung brauchen wir Ihren Impfausweis.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte erscheinen Sie zum {} Nachsorgetermin nüchtern.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Labor bestätigt die {} Probe als ausreichend.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist schon die {} Absage für diesen Nachmittag.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Krankmeldung ist die {} Bescheinigung, die wir ausstellen.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist bereits der {} Zustellversuch für Ihre Sendung.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Paket liegt im {} Fach der Packstation.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Fahrer hält bei Ihnen als {} Station seiner Tour.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte beachten Sie, dass der {} Versuch kostenpflichtig ist.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das wirklich schon die {} Benachrichtigungskarte in Ihrem Briefkasten?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die Sendung wurde im {} Stock bei Ihrer Nachbarin abgegeben.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Lieferung ist der {} Stopp auf der heutigen Route.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das {} Paket Ihrer Sammelbestellung ist unterwegs.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir haben die {} Reklamation zu dieser Sendung erhalten.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut Sendungsverfolgung ist das die {} Umleitung dieses Pakets.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte holen Sie Ihr Paket am {} Schalter der Filiale ab.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Der {} Karton der Lieferung fehlt leider noch.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Rücksendung ist die {} Retoure in diesem Monat.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Könnten Sie mir sagen, wann die {} Zustellung erfolgt?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Erinnerung zur Abholung wurde per Post verschickt.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Das Lager hat Ihre Sendung im {} Regal einsortiert.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Kurier kommt bei der {} Runde am Nachmittag vorbei.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Adresse steht als {} Empfänger auf der Liste.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Ablieferung an diese Adresse ist leider gescheitert.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte klingeln Sie bei der {} Tür im Hinterhaus.", "domain": "parcel delivery", "author": "ordinal_2"}

@@ -1,0 +1,58 @@
+{
+ "encoder": "whisper_large_v3",
+ "layer": 28,
+ "K": 4,
+ "dev_grid": {
+  "hubert_large:12": {
+   "acc": 0.8096,
+   "n": 2821,
+   "n_words": 27
+  },
+  "hubert_large:18": {
+   "acc": 0.799,
+   "n": 2821,
+   "n_words": 27
+  },
+  "hubert_large:24": {
+   "acc": 0.7777,
+   "n": 2821,
+   "n_words": 27
+  },
+  "whisper_large_v3:16": {
+   "acc": 0.7841,
+   "n": 2821,
+   "n_words": 27
+  },
+  "whisper_large_v3:24": {
+   "acc": 0.8327,
+   "n": 2821,
+   "n_words": 27
+  },
+  "whisper_large_v3:32": {
+   "acc": 0.8625,
+   "n": 2821,
+   "n_words": 27
+  },
+  "mhubert_147:6": {
+   "acc": 0.8135,
+   "n": 2821,
+   "n_words": 27
+  },
+  "mhubert_147:9": {
+   "acc": 0.8079,
+   "n": 2821,
+   "n_words": 27
+  },
+  "mhubert_147:12": {
+   "acc": 0.7979,
+   "n": 2821,
+   "n_words": 27
+  }
+ },
+ "selected_on": "2026-12-11, by the benchmark owner: the encoder layer that best answers the reading actually spoken on the forced-reading Kokoro control (dev words), under the whitened-centroid rule; see `encoder_change` in assets/gop/instrument_zh.json. `dev_grid` is the earlier selection on human speech under typicality.",
+ "selected_before_2026_12_11": {
+  "encoder": "whisper_large_v3",
+  "layer": 32,
+  "how": "zh dev heteronyms (even index of sorted words): held-out-speaker EXC accuracy on the mined, labelled clips"
+ }
+}

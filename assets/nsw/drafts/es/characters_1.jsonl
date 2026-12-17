@@ -1,0 +1,100 @@
+{"lang": "es", "class": "characters", "carrier": "Su número de póliza es {} y ya está activo.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Por favor indique la referencia {} al llamar a la aseguradora.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Podría confirmarme si su expediente es {}?", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El parte del siniestro quedó registrado con el código {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Anote la clave {} para consultar su cobertura en línea.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La renovación de su seguro de hogar aparece como {} en nuestro sistema.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Me repite el localizador {} para revisar su reclamación?", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Le enviamos por correo el certificado con referencia {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Con el identificador {} podrá descargar su tarjeta sanitaria.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su perito tiene asignado el caso {} desde esta mañana.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Indique {} en el asunto del mensaje, por favor.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El suplemento de su póliza de coche lleva la referencia {}.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Tiene a mano el código de cliente {}?", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Hemos abierto la incidencia {} para gestionar el reembolso.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Para cambiar el beneficiario, mencione la clave {} al agente.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La compañía nos facilitó el número de autorización {} ayer.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Escriba {} en el formulario de alta y pulse continuar.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su seguro de viaje figura con el código {} en la plataforma.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Recuerde que la gestión {} sigue pendiente de documentación.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La factura del taller debe incluir la referencia {} para su abono.", "domain": "insurance", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su código de verificación es {} y caduca pronto.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca la clave {} para autorizar la transferencia.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Puede confirmar la referencia {} de la operación?", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La orden de pago quedó registrada como {} en su cuenta.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El código del cajero para retirar efectivo es {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Anote {} como concepto del ingreso, por favor.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su tarjeta nueva se envió con el número de seguimiento {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Hemos bloqueado el acceso; use el código de desbloqueo {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El identificador de su préstamo es {} según el contrato.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Le ha llegado el mensaje con la clave {} al móvil?", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Indique la referencia {} si llama por el recibo devuelto.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El código del banco corresponsal es {} para envíos internacionales.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su reclamación por el cargo duplicado tiene la referencia {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Para activar la banca en línea, teclee {} en la aplicación.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La domiciliación de la luz aparece con el mandato {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Hemos generado la contraseña provisional {} para su usuario.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El justificante de la transferencia lleva el código {} abajo.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Me deletrea el usuario {} para comprobar su ficha?", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Por seguridad, nunca comparta la clave {} con nadie.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su cita en la sucursal quedó reservada con el código {}.", "domain": "banking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su reserva para cenar está confirmada con el código {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Muestre {} en la entrada y le acompañaremos a su mesa.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Podría darme el localizador {} de la reserva?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El pedido para llevar sale a nombre del código {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Use el cupón {} y tendrá el postre gratis.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La contraseña del wifi del restaurante es {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su pedido a domicilio tiene la referencia {} en la aplicación.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El menú del grupo quedó registrado como {} en cocina.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Me confirma si el código de su vale regalo es {}?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Al recoger la comida, diga {} en la barra, por favor.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su factura del almuerzo lleva el número {} en la esquina.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Hemos anotado la reserva de la terraza bajo la clave {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca el código promocional {} al pagar en la web.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El proveedor de pescado envió el albarán {} esta mañana.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La mesa del cumpleaños figura con la referencia {} en el sistema.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Tiene usted el número de pedido {} a mano?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su valoración del servicio se registró con el código {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Para cancelar la reserva, responda con {} al mensaje.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El vale de comida de empresa lleva impreso {} al dorso.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Le esperamos esta noche; su código de reserva es {}.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su paquete viaja con el número de seguimiento {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca {} en nuestra web para ver dónde está su envío.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Puede leerme el código {} de la etiqueta del bulto?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El repartidor le pedirá el código de entrega {} en la puerta.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su devolución quedó registrada con la referencia {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Recoja el paquete en el punto de entrega mostrando {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La taquilla se abre con el código {} hasta el viernes.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Hemos abierto la incidencia {} por el paquete dañado.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El envío urgente a Valencia lleva el localizador {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Me confirma que el seguimiento de su pedido es {}?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Anote {} y llámenos si el paquete no llega hoy.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La aduana retiene el bulto con referencia {} por falta de factura.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su cambio de dirección se aplicó al envío {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El albarán de recogida tiene el número {} arriba a la derecha.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Para reprogramar la entrega, indique la clave {} al operador.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La etiqueta de devolución impresa muestra el código {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su paquete internacional figura en el sistema como {}.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Escriba {} en el campo de búsqueda y pulse enviar.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El mensajero dejó aviso con la referencia {} en su buzón.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Podría deletrear despacio el código {}, por favor?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su localizador de vuelo es {} y ya puede facturar.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Me puede indicar el código de reserva {} otra vez?", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La habitación del hotel está confirmada con la referencia {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca {} en la web de la aerolínea para elegir asiento.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El alquiler del coche figura con el código {} en el mostrador.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su billete de tren tiene el localizador {} impreso arriba.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Para cambiar la fecha del viaje, mencione la clave {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Hemos emitido el bono de hotel con la referencia {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Su número de viajero frecuente es {}?", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El traslado al aeropuerto está reservado bajo el código {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Muestre {} en recepción al llegar al hotel.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La agencia nos envió el expediente del viaje como {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su reclamación por la maleta perdida tiene la referencia {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El código del paquete vacacional es {} según el contrato.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Anote {} para consultar el estado de su reembolso.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "La excursión a Toledo quedó reservada con el localizador {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "¿Ha recibido el correo con el código {} de su crucero?", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Indique {} en el control de embarque si se lo piden.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "Su visado electrónico se tramitó con la solicitud {}.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "es", "class": "characters", "carrier": "El seguro de cancelación del viaje lleva el código {}.", "domain": "travel booking", "author": "characters_1"}

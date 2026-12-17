@@ -1,0 +1,100 @@
+{"lang": "it", "class": "measure", "carrier": "Il perito ha annotato {} nel verbale del sinistro.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Nella denuncia del danno risulta indicato {} come misura principale.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Può confermarci che il valore rilevato era {}?", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Dalla perizia risulta che la grandine ha lasciato chicchi di {} sul cofano.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo registrato {} nella scheda tecnica allegata alla polizza.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La sua pratica riporta {} accanto alla voce del bene assicurato.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Indichi nel modulo il dato esatto, cioè {}, senza arrotondamenti.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il tecnico ha misurato {} durante il sopralluogo di ieri.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Per la copertura del trasporto dichiariamo {} come limite massimo.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Ci risulta {} nel rapporto dell'ispettore: è corretto?", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il valore di {} compare nella documentazione inviata dall'officina.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La preghiamo di verificare {} prima di firmare la denuncia.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Nel preventivo assicurativo abbiamo considerato {} per il calcolo del premio.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il nostro perito dice che l'allagamento in cantina ha raggiunto {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Confermo che nella sua polizza è riportato {} come parametro tecnico.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il liquidatore chiede se il dato {} sia stato misurato da lei.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo ricevuto la foto dello strumento che segna {} al momento del guasto.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Nella clausola speciale troverà indicato {} come soglia di riferimento.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il referto della carrozzeria segnala {} per la parte danneggiata.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Le chiediamo di riportare {} nel campo dedicato del modulo online.", "domain": "insurance", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La bilancia del magazzino indica che il suo pacco è di {}.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La spedizione dichiarata è di {}, giusto?", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il corriere ha registrato {} al momento del ritiro.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Per questa tariffa il limite consentito è {} per collo.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo misurato {} in fase di accettazione della spedizione.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Nella lettera di vettura è indicato {} come dato del collo.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il magazzino segnala {} per il suo ordine in partenza.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Può confermare che il contenuto dichiarato corrisponde a {}?", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il furgone refrigerato mantiene {} durante tutto il tragitto.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Al nostro sistema risulta che la busta misura {} sul lato lungo.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Ci risulta {} invece del dato riportato sull'etichetta.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La consegna è stata registrata con {} nel nostro archivio.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il punto di ritiro accetta pacchi fino a {} senza supplemento.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il destinatario deve sapere che il collo pesa {} in totale.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo ricalcolato la tariffa usando {} come dato corretto.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Durante il controllo doganale è stato rilevato {} per il pacco.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Le ricordiamo che il nostro limite massimo è di {} per spedizione.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il sensore del container ha indicato {} all'arrivo nel deposito.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Per favore inserisca {} nel modulo di prenotazione del ritiro.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il tracciamento mostra {} come dato registrato alla partenza.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Per questa ricetta lo chef utilizza {} di farina.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La porzione di carne servita al tavolo è di {}.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il forno deve restare a {} per tutta la cottura.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Ogni bottiglia della nostra acqua contiene {}.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Lo chef consiglia {} di pasta fresca a persona.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il nostro frigorifero è impostato a {} come prevede la norma.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La fiorentina di oggi pesa {} ed è ideale da condividere.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Ci servono {} di panna per il dolce di stasera.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il cocktail della casa contiene {} di succo fresco.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Può dirmi se la bistecca è davvero di {}?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Per il brodo abbiamo usato {} di verdure di stagione.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La focaccia della casa arriva in tavola lunga {}.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il menù degustazione prevede {} di vino per ogni portata.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Nel magazzino della cucina sono rimasti {} di riso.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il cuoco imposta la friggitrice a {} prima del servizio.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Per il catering abbiamo ordinato {} di formaggio stagionato.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La caraffa della casa contiene {} di vino rosso.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il fornitore ha consegnato {} di pesce questa mattina.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il tavolo all'aperto dista {} dall'ingresso del locale.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Mi conferma che l'impasto riposa a {} durante la notte?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il caveau della filiale è mantenuto a {} tutto l'anno.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il lingotto custodito nella sua cassetta pesa {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La cassetta di sicurezza che ha richiesto è profonda {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il nostro sportello automatico si trova a {} dalla stazione.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Nella perizia del mutuo l'immobile risulta distare {} dal centro.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il prestito agricolo copre un terreno di {} di confine.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il perito afferma che il gioiello depositato in garanzia pesa {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La consulente segnala {} come dato tecnico nella pratica.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Può confermare che la moneta d'oro pesa {}?", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il sistema di sicurezza attiva l'allarme sopra {} nel caveau.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Nella stima dell'immobile compare {} per la facciata principale.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La filiale più vicina si trova a {} dal suo indirizzo.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo annotato {} nella scheda del bene dato in pegno.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il perito della banca ha rilevato {} sul confine del lotto.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La valigetta del trasporto valori contiene {} di monete.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Ci risulta {} nella documentazione del finanziamento agricolo.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il deposito delle monete raccolte nella giornata ammonta a {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Le ricordiamo che la cassetta accetta oggetti fino a {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il nostro archivio climatizzato resta a {} per proteggere i documenti.", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il vaglia d'oro dichiarato nella pratica pesa {}, corretto?", "domain": "banking", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Stando alla scheda, il prodotto che ha scelto pesa {}.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La confezione famiglia contiene {} di detersivo.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il tessuto in offerta viene venduto a tagli di {}.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Questo flacone di shampoo contiene {}, giusto?", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il tappeto del catalogo misura {} sul lato corto.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La vetrina frigo del negozio è impostata a {}.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Ogni sacco di terriccio contiene {} di prodotto.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Mi può confermare che la valigia pesa {}?", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il cavo di prolunga in vendita è lungo {}.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La bilancia della cassa ha registrato {} per la sua frutta.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il nostro magazzino si trova a {} dal punto vendita.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La bottiglia di olio in promozione contiene {}.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il televisore che ha ordinato pesa {} con l'imballo.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Sull'etichetta del barattolo è riportato {} come contenuto netto.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il produttore dichiara che il forno elettrico raggiunge {}.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Abbiamo tagliato {} di corda come da sua richiesta.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "La tenda su misura arriverà lunga {}, come indicato nell'ordine.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il cesto regalo contiene {} di cioccolato fondente.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il sacco di croccantini per cani pesa {} in tutto.", "domain": "retail", "author": "measure_2"}
+{"lang": "it", "class": "measure", "carrier": "Il cliente chiede {} di nastro per il pacchetto regalo.", "domain": "retail", "author": "measure_2"}

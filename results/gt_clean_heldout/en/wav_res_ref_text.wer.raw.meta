@@ -1,0 +1,31 @@
+{
+ "benchmark_version": "1",
+ "asr": "fluid FluidVoice-Labs/fluid-speech-pro@46027a3bffc5817ce8f9b29add0a062610134a90",
+ "n_expected": 345,
+ "n_transcribed": 345,
+ "n_imputed": 0,
+ "n_rows": 345,
+ "impute_policy": true,
+ "n_prefiltered": 0,
+ "prefilter": {
+  "rule": "obvious-runaway-v1",
+  "min_s": 60.0,
+  "ratio": 4.0,
+  "reference_s_per_text_unit": null,
+  "n_reference": 0,
+  "abstained": "not a plain generation leaf"
+ },
+ "asr_request": {
+  "backend": "fluid",
+  "model": "FluidVoice-Labs/fluid-speech-pro",
+  "seed": 0,
+  "language": null
+ },
+ "edge_pad": {
+  "pad_s": 0.2,
+  "min_share": 0.5,
+  "n": 0,
+  "items": {}
+ },
+ "unscored": []
+}

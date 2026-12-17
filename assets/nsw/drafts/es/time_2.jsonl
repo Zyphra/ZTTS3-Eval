@@ -1,0 +1,100 @@
+{"lang": "es", "class": "time", "carrier": "El técnico de la compañía eléctrica llegará a su domicilio a las {} para revisar el contador.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Podría confirmarme si el corte de agua empieza a las {}?", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La visita para instalar el contador de gas está prevista a las {} del jueves.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El suministro eléctrico se restablecerá aproximadamente a las {}, según nuestros técnicos.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Nuestra oficina de atención al cliente abre a las {} de lunes a viernes.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Por favor, esté en casa a las {} para la lectura del contador.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Los trabajos de mantenimiento en la red terminarán a las {} de esta noche.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Le viene bien que el instalador de fibra pase a las {}?", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "A las {} recibirá usted la llamada del departamento de facturación.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Le recordamos que la tarifa nocturna comienza a las {} cada día.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El servicio de averías nos ha confirmado la visita para las {} de mañana.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Hemos programado la interrupción del suministro desde las {} hasta nuevo aviso.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Su solicitud de alta quedó registrada en nuestro sistema a las {} de ayer.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Desea cambiar la cita del revisor de calefacción a las {}?", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La línea de emergencias de gas recibió su aviso a las {} exactamente.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Anote que el operario llamará al timbre a las {} en punto.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Desde las {} podrá consultar su consumo actualizado en la aplicación.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El contador inteligente envió la última lectura a las {} de hoy.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Rogamos deje libre el acceso a la sala de contadores a las {}.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La reconexión del servicio se completará antes de las {}, se lo garantizo.", "domain": "utilities", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La tienda del centro comercial cierra hoy a las {} por inventario.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿A qué momento exacto abren mañana? Abrimos a las {}.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Puede recoger su encargo en caja a partir de las {}.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Las rebajas comienzan el sábado a las {} en todas nuestras tiendas.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Su compra en línea se confirmó a las {}, según el justificante.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Le hemos reservado el probador para las {} de esta tarde.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Seguirá abierta la sección de electrónica a las {}?", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El personal de reposición empieza a trabajar a las {} cada mañana.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Recuerde que la devolución debe hacerse antes de las {} de hoy.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "A las {} anunciaremos por megafonía las ofertas del día.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El cliente pidió que le avisáramos a las {} cuando llegara la talla.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Nuestro servicio de compra rápida funciona hasta las {} los domingos.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El ticket indica que usted pagó en caja a las {} del viernes.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Pase por el mostrador de atención al cliente a las {}, por favor.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La demostración del nuevo robot de cocina empieza a las {} en planta baja.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Me puede apartar estos zapatos hasta las {}?", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La entrega del sofá en tienda está programada a las {} del martes.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Desde las {} los socios del club tienen acceso anticipado a la colección.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El encargado revisará las cajas registradoras a las {} antes de cerrar.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Hoy cerramos excepcionalmente a las {} por la festividad local.", "domain": "retail", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Tenemos mesa libre para su grupo a las {} en la terraza.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Puedo reservar para cenar a las {} este sábado?", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La cocina deja de servir comidas a las {} entre semana.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Su pedido para llevar estará listo a las {} en el mostrador.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Les esperamos a las {} para la cena de empresa.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El menú del mediodía se sirve desde las {} en el comedor principal.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Sería posible adelantar nuestra reserva a las {}?", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "A las {} empieza el turno de cenas, así que no se retrase.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La reserva del grupo quedó confirmada para las {} de mañana.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El repartidor saldrá con su pedido a las {} aproximadamente.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Servimos desayunos todos los días hasta las {} sin excepción.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Por favor, llegue a las {} para que podamos preparar la mesa.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La degustación de vinos tendrá lugar a las {} en el salón privado.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Hemos anotado su reserva a las {} a nombre de la señora García.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Hasta qué momento se puede pedir? La cocina acepta pedidos hasta las {}.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El chef ofrecerá la clase de cocina a las {} del domingo.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Su mesa estará disponible a las {}, le avisaremos por mensaje.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Los viernes el restaurante abre sus puertas a las {} para los almuerzos.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Recuerde que la promoción de tapas termina a las {} cada noche.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Llamaron para cancelar la reserva de las {} de esta noche.", "domain": "restaurant", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La sucursal atiende al público hasta las {} de lunes a jueves.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Su transferencia fue enviada a las {} y llegará en breve.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Puede atenderme el gestor a las {} para hablar de la hipoteca?", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La operación con su tarjeta se registró a las {} en un comercio extranjero.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Las transferencias ordenadas después de las {} se procesan al día siguiente.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Tiene cita con su asesor financiero a las {} en nuestra oficina.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El cajero automático estará fuera de servicio desde las {} por mantenimiento.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "A las {} le enviaremos el código de verificación por mensaje.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Hemos detectado un acceso a su banca en línea a las {} de hoy.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Confirma usted que realizó el pago a las {}?", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La notaría nos espera a las {} para firmar el préstamo.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El ingreso en efectivo quedó anotado en su cuenta a las {} del lunes.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Por favor, acuda a la ventanilla a las {} con su documento de identidad.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La aplicación del banco no estará disponible entre las {} y el amanecer.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Su tarjeta fue bloqueada a las {} tras varios intentos fallidos.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El servicio de atención telefónica funciona hasta las {} los sábados.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Le llamaremos a las {} para revisar las condiciones del depósito.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El recibo de la luz se cargó en su cuenta a las {} de esta mañana.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Necesitamos su firma antes de las {} para tramitar la solicitud.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El extracto indica que retiró dinero del cajero a las {} del domingo.", "domain": "banking", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El repartidor pasará por su domicilio a las {} aproximadamente.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Su paquete fue entregado a las {} y lo recogió el portero.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Puede estar en casa a las {} para recibir el envío?", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El punto de recogida abre a las {} y cierra a mediodía.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Intentamos entregar su pedido a las {}, pero no había nadie.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Los envíos urgentes salen del almacén a las {} cada mañana.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Su paquete llegó al centro de distribución a las {} de ayer.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "A las {} recibirá usted el aviso con el enlace de seguimiento.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Si hace el pedido antes de las {}, lo enviamos hoy mismo.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El conductor confirmó la recogida en su oficina a las {} del martes.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Prefiero que traigan la caja a las {}, cuando ya esté en casa.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La franja de entrega empieza a las {} según el correo de confirmación.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Por favor, deje el paquete en conserjería si llega después de las {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "¿Podrían recoger la devolución en mi domicilio a las {}?", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El escáner del almacén registró su envío a las {} de esta madrugada.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Las taquillas automáticas del barrio permiten recoger paquetes desde las {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Hemos reprogramado la entrega para las {} de mañana.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "El mensajero dejó el aviso de llegada en su buzón a las {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "La oficina de correos atiende envíos internacionales hasta las {}.", "domain": "parcel delivery", "author": "time_2"}
+{"lang": "es", "class": "time", "carrier": "Según el seguimiento, el camión salió de la nave a las {} de hoy.", "domain": "parcel delivery", "author": "time_2"}

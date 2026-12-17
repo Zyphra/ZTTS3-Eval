@@ -1,0 +1,81 @@
+{
+ "set": "ja-modern",
+ "model": "XiaomiMiMo/MiMo-V2.5-Pro@unpinned",
+ "prompt_version": "ja-v3",
+ "temperature": 0,
+ "n": 137,
+ "n_homographs": 7,
+ "acc": 0.9197,
+ "ci": [
+  0.8686,
+  0.9635
+ ],
+ "unparsed_first_pass": 0,
+ "unparsed": 0,
+ "bar": 0.975,
+ "passes_bar": false,
+ "provider": "zyphra",
+ "thinking": true,
+ "reasoning_effort": "provider default",
+ "dev": {
+  "n": 78,
+  "acc": 0.9359,
+  "ci": [
+   0.8846,
+   0.9872
+  ]
+ },
+ "test": {
+  "n": 59,
+  "acc": 0.8983,
+  "ci": [
+   0.8136,
+   0.9661
+  ]
+ },
+ "by_type": {
+  "JSUT uttered kana": {
+   "n": 34,
+   "acc": 0.9412
+  },
+  "KWDLC hand-corrected": {
+   "n": 29,
+   "acc": 0.931
+  },
+  "tatoeba editor reading": {
+   "n": 74,
+   "acc": 0.9054
+  }
+ },
+ "by_homograph": {
+  "何時": {
+   "n": 20,
+   "acc": 0.8
+  },
+  "博士": {
+   "n": 14,
+   "acc": 0.7143
+  },
+  "市場": {
+   "n": 20,
+   "acc": 0.95
+  },
+  "米": {
+   "n": 20,
+   "acc": 0.95
+  },
+  "表": {
+   "n": 20,
+   "acc": 1.0
+  },
+  "角": {
+   "n": 25,
+   "acc": 0.96
+  },
+  "骨": {
+   "n": 18,
+   "acc": 1.0
+  }
+ },
+ "labels": "human (dataset annotation)"
+}

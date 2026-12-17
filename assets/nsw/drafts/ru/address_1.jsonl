@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "address", "carrier": "Счётчик воды по адресу {} будет заменён на этой неделе.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Подскажите, когда включат горячую воду по адресу {}?", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Плановое отключение электричества затронет дома по адресу {}.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Укажите адрес {} в заявлении на подключение газа.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Квитанция за отопление отправлена по адресу {}.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Аварийная бригада уже выехала по адресу {}.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "По адресу {} зарегистрирована утечка, просим соблюдать осторожность.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Адрес объекта: {}, договор на вывоз мусора продлён.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Проверьте, пожалуйста, правильно ли записан адрес {} в лицевом счёте.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Мастер по замене счётчиков придёт по адресу {} завтра утром.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Мы получили показания счётчика с адреса {}, спасибо.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Будет ли отключение воды сегодня по адресу {}?", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Новый договор на электроснабжение оформлен на адрес {}.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "По адресу {} задолженность за коммунальные услуги отсутствует.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, перенесите лицевой счёт на новый адрес {}.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Заявка на ремонт трубы по адресу {} принята в работу.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ваш адрес {} включён в график промывки отопительной системы.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Сантехник сообщил, что по адресу {} давление в сети в норме.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Можно ли подать показания за квартиру по адресу {} онлайн?", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Инспектор проверит газовое оборудование по адресу {} в среду.", "domain": "utilities", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Новая карта будет доставлена курьером по адресу {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, подтвердите ваш адрес проживания: {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ближайшее отделение банка находится по адресу {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Можно ли изменить адрес регистрации на {} через приложение?", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Банкомат по адресу {} временно не принимает наличные.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Выписку по счёту мы отправили по почтовому адресу {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "В анкете указан адрес {}, это верно?", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Офис по адресу {} работает и в выходные дни.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Для оформления ипотеки нам нужна оценка квартиры по адресу {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ваш адрес {} успешно сохранён в профиле клиента.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Подскажите, где удобнее получить карту, по адресу {} или в другом офисе?", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Залоговая квартира расположена по адресу {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Сотрудник банка встретит вас по адресу {} в назначенное время.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Обновите, пожалуйста, адрес доставки документов на {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Отделение по адресу {} закрывается на ремонт с понедельника.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Письмо с новым ПИН-кодом придёт по адресу {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Вы можете снять наличные в терминале по адресу {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Мы зафиксировали смену адреса на {} в вашей анкете.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Сейфовые ячейки доступны только в отделении по адресу {}.", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Уточните, пожалуйста, вы по-прежнему живёте по адресу {}?", "domain": "banking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Наш ресторан переехал, теперь мы ждём вас по адресу {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Доставка ужина оформлена на адрес {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Курьер уже везёт ваш заказ по адресу {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Есть ли у вас свободный столик в кафе по адресу {} сегодня вечером?", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Банкет пройдёт в нашем зале по адресу {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, проверьте адрес доставки: {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Новая пиццерия открылась по адресу {} и приглашает гостей.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Заказ на адрес {} задерживается из-за пробок.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Можно ли забрать заказ самовывозом по адресу {}?", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Летняя веранда работает только в заведении по адресу {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ваш столик забронирован в ресторане по адресу {} на вечер.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Адрес нашей кофейни: {}, вход со двора.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Мы не доставляем еду по адресу {}, он вне зоны обслуживания.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Повар проводит мастер-класс в филиале по адресу {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Я хотел бы оформить доставку обеда на адрес {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Подскажите, есть ли парковка возле ресторана по адресу {}?", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Курьер не смог найти подъезд по адресу {}, перезвоните ему.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Сегодня кухня по адресу {} работает до полуночи.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ваш праздничный торт привезут по адресу {} к обеду.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Укажите адрес {} в комментарии к заказу, пожалуйста.", "domain": "restaurant", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ваш заказ можно забрать в аптеке по адресу {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Лекарство есть в наличии в аптеке по адресу {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ближайшая круглосуточная аптека находится по адресу {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Доставим препараты по адресу {} сегодня вечером.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Подскажите, работает ли аптека по адресу {} в праздники?", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Рецептурный препарат зарезервирован в пункте выдачи по адресу {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Провизор по адресу {} проконсультирует вас бесплатно.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, подтвердите адрес доставки лекарств: {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Аптека по адресу {} временно закрыта на инвентаризацию.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Мне удобнее получить заказ по адресу {}, это рядом с работой.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Курьер аптеки привезёт инсулин по адресу {} утром.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Можно ли изменить пункт выдачи на аптеку по адресу {}?", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Новая аптека открылась по адресу {} и предлагает скидки пенсионерам.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ваши витамины отправлены по адресу {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Измерить давление можно в аптеке по адресу {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Уточните, по адресу {} принимают электронные рецепты?", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Заказ ожидает вас в аптечном пункте по адресу {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Для самовывоза выберите аптеку по адресу {}.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Аптека по адресу {} получила новую партию вакцин.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Адрес аптеки: {}, вход рядом с остановкой.", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ваша гостиница расположена по адресу {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Трансфер заберёт вас по адресу {} рано утром.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Апартаменты по адресу {} забронированы на ваше имя.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Подскажите, как добраться от вокзала до отеля по адресу {}?", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ключи от квартиры можно получить по адресу {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Хостел переехал, новый адрес: {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Встреча группы с гидом состоится по адресу {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, укажите адрес {} в бланке для визы.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Такси будет ждать вас у входа по адресу {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Номер в гостинице по адресу {} подтверждён.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Билеты на экскурсию продаются в турагентстве по адресу {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Можно ли оставить багаж в отеле по адресу {} до вечера?", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Офис прокатной компании находится по адресу {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Ваш гостевой дом по адресу {} ждёт вас после обеда.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Мы отправили ваучер с адресом {} на электронную почту.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Есть ли свободные номера в отеле по адресу {} на выходные?", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Автобус до аэропорта отправляется от гостиницы по адресу {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Хозяйка квартиры встретит вас по адресу {} у подъезда.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Проверьте, пожалуйста, адрес заселения: {}.", "domain": "travel booking", "author": "address_1"}
+{"lang": "ru", "class": "address", "carrier": "Туристический информационный центр работает по адресу {}.", "domain": "travel booking", "author": "address_1"}

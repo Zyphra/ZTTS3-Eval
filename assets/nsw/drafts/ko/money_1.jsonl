@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "money", "carrier": "고객님, 오늘 구매하신 상품의 결제 금액은 {} 입니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "장바구니에 담긴 상품의 총액은 {} 입니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "{} 이상 구매하시면 무료 선물 포장을 받으실 수 있어요.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "환불 요청하신 {} 은 카드사로 취소 처리되었습니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "이번 할인 행사로 고객님께서 절약하신 금액은 {} 입니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "적립금 {} 을 지금 바로 사용하시겠어요?", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "영수증에 찍힌 금액이 {} 맞으신가요?", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "교환 차액 {} 은 매장에서 현금으로 돌려드립니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "멤버십 회원 가격은 {} 으로 적용됩니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "선물 포장을 추가하시면 결제 금액이 {} 으로 바뀝니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "해당 상품은 정가에서 할인되어 {} 에 판매 중입니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "기프트카드 잔액은 현재 {} 남아 있습니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "계산대에서 {} 결제를 진행해 주세요.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "고객님의 지난 분기 구매 실적은 {} 로 집계되었습니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "포인트로 결제하실 {} 을 확인해 주시겠어요?", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "주문하신 의류 대금 {} 은 정상적으로 승인되었습니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "무이자 할부로 결제하시면 매달 {} 씩 청구됩니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "매장 쿠폰을 적용한 최종 금액은 {} 입니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "반품 배송비 {} 은 환불 금액에서 차감됩니다.", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "온라인몰 가격과 동일하게 {} 으로 맞춰 드릴까요?", "domain": "retail", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "처방전 조제 비용은 {} 입니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "본인 부담금 {} 을 수납 창구에서 결제해 주세요.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "이번에 받으신 연고 가격은 {} 이에요.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "영양제를 정기 구매하시면 {} 할인이 적용됩니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "약값 {} 은 카드로 하시겠어요, 현금으로 하시겠어요?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "비급여 의약품이라서 {} 전액을 본인이 부담하셔야 합니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "감기약과 진통제를 합친 금액은 {} 입니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "약국 영수증에 표시된 금액을 다시 보니 {} 이네요.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "처방 약을 택배로 받으시면 배송비로 {} 을 더 내셔야 합니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "{} 결제가 완료되었으니 약 봉투를 받아 가세요.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "복용 기간이 늘어나서 약제비가 {} 으로 올랐습니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "건강보험 적용 후 내실 금액은 {} 입니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "마스크 대량 구매 금액은 {} 로 계산되었습니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "혹시 {} 결제하실 때 현금영수증 발행해 드릴까요?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "지난번 조제 때 더 받은 {} 을 오늘 돌려드리겠습니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "파스 묶음 상품은 {} 에 판매하고 있어요.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "처방전 없이 구매하신 소화제 가격은 얼마였죠? {} 입니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "약국 포인트는 {} 만큼 적립해 드렸습니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "오늘 조제료를 포함해서 총 {} 내시면 됩니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "어르신, 이번 달 약값은 {} 나왔습니다.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "착불 택배 요금 {} 을 기사님께 직접 결제해 주세요.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "해외 배송 관세는 {} 으로 부과되었습니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "제주 지역 추가 운임은 {} 입니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "고객님 택배 물품의 신고가액은 {} 으로 등록되어 있습니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "파손 보상금 {} 은 다음 주 중에 입금될 예정입니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "대형 화물 접수 비용은 {} 로 책정되었습니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "반송 요금 {} 을 결제하시면 바로 회수 접수됩니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "빠른 배송 옵션을 선택하시면 {} 을 추가로 청구합니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "편의점에서 택배를 보내실 때 요금은 {} 입니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "배송 지연 보상으로 {} 상당의 쿠폰을 드립니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "통관 수수료 {} 을 납부하셔야 물품이 출고됩니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "무게가 초과되어 운임이 {} 으로 다시 계산되었습니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "정기 배송을 신청하시면 매달 {} 씩 결제됩니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "분실 물품에 대한 배상액은 {} 으로 확정되었습니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "냉장 포장 비용 {} 은 운임에 포함되어 있습니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "택배 기사님께 전달하실 착불 금액은 {} 입니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "오늘 접수하신 택배 묶음의 총 운임은 {} 입니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "수입 물품의 부가세 {} 은 받는 분이 부담하십니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "퀵 서비스 요금 {} 을 미리 결제하시겠어요?", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "배송비가 부족해서 {} 을 추가로 결제해 주셔야 합니다.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "고객님의 이번 달 보험료는 {} 입니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "청구하신 실손 보험금 {} 에 대해 지급이 승인되었습니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "자동차 보험 갱신 보험료는 {} 으로 산정되었습니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "지금 해지하시면 환급금은 {} 입니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "입원 일당으로 {} 을 지급해 드릴 예정입니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "미납된 보험료 {} 을 이번 주까지 납부해 주세요.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "사고 처리 자기부담금은 {} 이니 참고해 주세요.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "보장 금액을 {} 으로 늘리시겠습니까?", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "연금 보험 적립금이 {} 까지 쌓였습니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "다음 납입일에 {} 을 자동이체로 출금합니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "수술비 보험금 {} 은 등록하신 계좌로 입금됩니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "고객님께서 지금까지 납입하신 총액은 {} 입니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "특약을 추가하시면 월 보험료가 {} 으로 조정됩니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "여행자 보험 가입 비용이 궁금하셨죠? {} 입니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "화재 보험으로 받으실 수 있는 최대 보상액은 {} 입니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "청구하신 {} 중 일부가 먼저 지급되었습니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "계약 대출 가능 금액은 {} 으로 조회됩니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "할인 특약 적용으로 보험료가 {} 줄었습니다.", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "치아 보험 보장액 {} 을 확인하셨나요?", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "혹시 {} 환급 신청을 진행해 드릴까요?", "domain": "insurance", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "오늘 진료비는 {} 입니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "건강검진에 추가하신 항목은 모두 합쳐 {} 나옵니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "당일 예약을 취소하시면 수수료 {} 을 부과할 수 있습니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "다음 진료 때 {} 을 미리 결제하시면 접수가 빨라집니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "도수 치료는 회차당 {} 씩 청구됩니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "예약금 {} 은 진료 당일 진료비에서 차감됩니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "비급여 검사 비용이 {} 으로 안내되었습니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "진료비 영수증에 찍힌 본인 부담액은 {} 입니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "초진 상담료는 {} 이고 재진부터는 할인됩니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "치과 스케일링 비용 {} 을 접수처에서 수납해 주세요.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "예방접종 비용은 {} 이며 예약 시 결제하시면 됩니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "아직 수납되지 않은 진료비 {} 을 확인 부탁드립니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "엑스레이를 찍으시면 {} 추가됩니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "다음 주 예약하신 시술의 예상 비용은 얼마인가요? {} 입니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "진단서 발급 수수료 {} 을 함께 결제하시겠어요?", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "물리치료 비용 {} 은 실손 보험 청구가 가능합니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "지난번 과오납된 {} 을 환불해 드렸습니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "진료 예약 변경으로 {} 을 추가 결제하셔야 합니다.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "영양 수액은 {} 이고, 바로 맞으실 수 있어요.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ko", "class": "money", "carrier": "검사 결과 상담 비용으로 오늘 {} 을 청구했습니다.", "domain": "clinic appointments", "author": "money_1"}

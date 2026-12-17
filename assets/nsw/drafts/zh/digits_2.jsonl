@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "digits", "carrier": "您的会员卡号是{}，请妥善保管。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请在收银台报出取货码{}，店员会为您取货。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "本次退货的凭证编号为{}，请保留小票。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "麻烦您核对一下，订单尾号是不是{}？", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请输入短信里的验证码{}完成支付。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您好，您预留的商品货号是{}，现在可以到柜台领取。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请问积分账户{}是您本人的吗？", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的电子发票编号为{}，可在小程序里下载。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "门店系统显示您的提货号为{}。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请记下售后工单号{}，方便后续跟进。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "结账时请出示优惠券编码{}。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您申请的换货单号是{}，请耐心等待审核。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "商品条码{}对应的这款外套目前有货。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请告诉店员您的储值卡号{}，即可查询余额。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您下单的取件密码是{}，请勿泄露给他人。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "收银员请扫描或手动输入编码{}。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的礼品卡激活码为{}，请尽快使用。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "如需开具发票，请提供交易流水号{}。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请确认您的会员编号{}后再办理积分兑换。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "这件商品的库存编号是{}，请帮我再查查。", "domain": "retail", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的机票预订确认号为{}，请在值机时出示。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请问预订编号{}对应的是哪位旅客？", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "酒店前台会根据确认码{}为您办理入住。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您好，您的订单号是{}，行程已经确认。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请凭取票码{}到车站自助机取票。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的改签申请编号为{}，请留意短信通知。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "登机前请再核对一下预订号{}。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "租车公司提供的合同编号是{}。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请把验证码{}告诉客服，以便核实身份。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的旅行保险保单号是{}，出发前请保存好。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "我们已为您保留房间，预订号{}，请按时到达。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请问您的常旅客卡号是{}吗？", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "签证中心给您的受理编号为{}。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "退款流水号{}已经生成，款项将原路退回。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请在官网输入预订代码{}查看行程详情。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "景区门票的核销码是{}，入园时请出示。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的候补订单编号为{}，有票时会自动通知您。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "导游会用团号{}在集合点为大家点名。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请记好您的取车码{}，到店后报给工作人员即可。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您办理的行李托运单号是{}。", "domain": "travel booking", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的快递单号是{}，可以随时查询物流状态。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请凭取件码{}到驿站领取包裹。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "快递柜开箱密码为{}，请尽快取件。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请问运单号{}的包裹现在到哪儿了？", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "配送员已出发，您的派送编号为{}。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "寄件成功，系统生成的单号是{}。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请把取件码{}发给代收的家人。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您申请的退件单号为{}，请贴在箱子上。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "签收时请向快递员报出验证码{}。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "包裹因地址不详暂存网点，查询号码为{}。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您好，尾号{}的包裹已放在前台。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请在小程序里输入单号{}办理改址。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "理赔申请已受理，案件编号是{}。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "物流客服请您提供运单号码{}以便核查。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的同城急送订单编号为{}，骑手正在取货。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请核对一下，您要查询的是不是单号{}？", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "国际包裹的清关编号为{}，请留意海关通知。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "驿站提醒您，取件码{}的包裹即将超期。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请记下预约上门取件的编号{}。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您投诉的工单号是{}，我们会尽快处理。", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的挂号序号是{}，请在候诊区等待叫号。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请凭就诊卡号{}到窗口缴费。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您预约的复诊编号为{}，请提前到达。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请问病历号{}是您本人的吗？", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "取报告时请输入条码{}。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您好，您的预约确认码是{}，请按时就诊。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "药房会根据处方编号{}为您配药。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请向护士报出您的排队号码{}。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "体检中心为您生成的登记号为{}。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "如需取消预约，请提供预约单号{}。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的医保备案编号是{}，报销时会用到。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请在自助机上输入身份核验码{}。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "检验科的标本编号为{}，请勿撕掉标签。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的住院登记号是{}，请交给病区护士。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "医生已开具检查单，申请编号为{}。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "诊所前台会根据会员号{}查询您的记录。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请留意屏幕，叫到{}时请进入诊室。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您好，请确认您的就诊编号是不是{}？", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "线上问诊的订单号为{}，可在应用里查看。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "疫苗接种的预约码是{}，请携带证件前来。", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的取餐号是{}，请留意屏幕提示。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请问订位编号{}是您预订的吗？", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "外卖订单号为{}，骑手正在配送途中。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您好，您的排队号码是{}，请稍候入座。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请凭取餐码{}到前台取餐。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您预订的包间确认码为{}，请按时到店。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "结账时请报出会员卡号{}累计积分。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "厨房已收到订单{}，正在为您准备。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请在点餐机上输入优惠码{}。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的外卖退款单号是{}，款项会尽快退回。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "服务员会叫号{}，请注意听。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "我们为您保留了座位，订位号是{}。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请把核销码{}出示给收银员。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的蛋糕预订编号为{}，取货时请出示。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "打包的饭菜已备好，请凭号码{}领取。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "餐厅客服请您提供订单号{}以便处理投诉。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您好，请确认您的预约编号是{}吗？", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "团购券的验证码为{}，请在有效期内使用。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "您的发票申请编号是{}，可稍后下载。", "domain": "restaurant", "author": "digits_2"}
+{"lang": "zh", "class": "digits", "carrier": "请把桌号{}告诉服务员，我们马上为您上菜。", "domain": "restaurant", "author": "digits_2"}

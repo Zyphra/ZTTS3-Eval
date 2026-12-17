@@ -1,0 +1,100 @@
+{"lang": "en", "class": "address", "carrier": "Your new debit card will be mailed to {} within the coming days.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Can you confirm that your billing address is still {} before we continue?", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We have updated the mailing address on your checking account to {}.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please visit our branch at {} to sign the loan documents.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Is {} the address printed on your monthly statements?", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The bank records show {} as your home address.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your replacement checkbook is being sent to {} today.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please bring photo identification to our office at {} tomorrow morning.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "For security reasons, we need to verify that you live at {}.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The mortgage paperwork lists the property as {}.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our nearest cash machine is located outside the pharmacy at {}.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Would you like your account statements delivered to {} from now on?", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "A letter about your savings account was returned from {} as undeliverable.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We noticed a recent login from a device registered near {}.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your credit card application lists {} as your current residence.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The safe deposit boxes are kept at our branch on {} only.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please update your profile if you no longer live at {}.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We sent the account opening packet to {} last week.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The wire transfer form must include the beneficiary address, which is {}.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our financial advisor can meet you at {} on weekday afternoons.", "domain": "banking", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your parcel is out for delivery to {} this afternoon.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The courier tried to deliver your package at {} but nobody answered.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Should we leave the box with a neighbor at {} instead?", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your shipment has been redirected to {} as you requested.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We could not find {} on the driver's route today.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The package was signed for at {} this morning.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please confirm that {} is the correct delivery address.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "You can pick up your parcel from our depot at {} after noon.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The return label shows {} as the sender address.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our driver will arrive at {} between lunch and late afternoon.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Is there a safe spot at {} where we can leave the parcel?", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your order is now waiting at the pickup point on {}.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The delivery to {} was delayed because of bad weather.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We have scheduled a new delivery attempt at {} tomorrow.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please make sure someone is home at {} to sign for the package.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The tracking page lists {} as the final destination.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "A large item is headed to {}, so please clear the entrance.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Could you spell out the address again, is it {}?", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The parcel addressed to {} is too heavy for a mailbox.", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our records show that {} has a locked gate, is that right?", "domain": "parcel delivery", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The insured property is listed as {} on your policy.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please confirm the address of the damaged house, is it {}?", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "An adjuster will visit {} to inspect the roof damage.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your home insurance covers the building at {} against fire and flood.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The accident report states that the collision happened in front of {}.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We will mail your renewal documents to {} next month.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Is the vehicle usually parked overnight at {}?", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your premium was calculated for a house located at {}.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The claim form lists {} as the location of the burglary.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please tell us when you moved out of {} so we can update the policy.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our local agent works from an office at {}.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The renters policy only applies to the apartment at {}.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We have received your request to add {} to your coverage.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The water leak at {} has been registered as a new claim.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Can you confirm that nobody else lives with you at {}?", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The inspector found no fire alarm installed at {}.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please send the repair invoices for {} to our claims team.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your policyholder address has been changed to {} as of today.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The storm damage reported at {} is covered under your plan.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We need photos of the property at {} before approving the claim.", "domain": "insurance", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our restaurant is located at {}, right next to the bakery.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your dinner order will be delivered to {} shortly.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Is {} the address where you would like the food sent?", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The new location at {} opens for breakfast this weekend.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please enter the side door when you arrive at {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We are sorry, but {} is outside our delivery area.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The catering order for the office party goes to {} on Friday.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Guests can find free parking behind the building at {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our larger kitchen at {} handles all big group bookings.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your table is reserved at our branch on {} this evening.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The rider is currently heading to {} with your pizza.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Can you check again whether the delivery address is {}?", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We moved the bistro to {} because the old space was too small.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The lunch platters will be dropped off at {} before noon.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our food truck is parked at {} every weekend this summer.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please ask the driver to ring the bell at {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The cooking class is held in our studio at {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Pickup orders are ready at the counter at {}.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your feedback about the visit to {} has been passed to the manager.", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Would you like us to save {} for your future orders?", "domain": "restaurant", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "A technician will install your fiber connection at {} tomorrow.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Is broadband service available at {}?", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your new router has been shipped to {}.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We detected a network outage affecting customers near {}.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The service address on your contract is {}.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please confirm that your internet should be moved to {}.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our store at {} can replace your damaged phone today.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The signal problems you reported at {} are being investigated.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your monthly bill is mailed to {}.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We can upgrade the line at {} to faster speeds this week.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Has the account holder moved away from {}?", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The cable box for {} will be activated remotely.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "A new mobile tower near {} should improve your coverage.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Your SIM card was delivered to {} on Monday.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The landline at {} has been disconnected as requested.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Please return the old modem to our shop at {}.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Our engineers need access to the basement at {} for the repair.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "The installation at {} was rescheduled because of rain.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "We have registered {} as the location for emergency calls.", "domain": "telecom", "author": "address_1"}
+{"lang": "en", "class": "address", "carrier": "Do you want the welcome kit sent to {} or to your office?", "domain": "telecom", "author": "address_1"}

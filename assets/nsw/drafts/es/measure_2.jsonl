@@ -1,0 +1,100 @@
+{"lang": "es", "class": "measure", "carrier": "En la consulta de hoy registramos {} en su ficha clínica.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Puede confirmar que la enfermera anotó {} durante la revisión?", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La báscula de la clínica marcó {} al comienzo de la cita.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Por favor, indique {} en el formulario antes de entrar a consulta.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Según el informe de su última visita, el valor medido fue {}.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La doctora quiere comparar {} con la lectura de la próxima cita.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Anotamos {} como referencia para el control del mes que viene.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Recuerda si en la farmacia le midieron {} la semana pasada?", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El parte de enfermería indica {} tras la toma de esta mañana.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Le recordamos que el especialista registró {} en la revisión anterior.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Traiga a la cita la nota donde aparece {} junto a su nombre.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "En recepción nos han dicho que la medición fue {} y está correcta.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El aparato de la sala de espera mostró {} esta mañana.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Desea que anotemos {} en su historial antes de la consulta?", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Su pediatra apuntó {} en la cartilla del niño.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La auxiliar repitió la toma y obtuvo {} otra vez.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Hemos actualizado su expediente con la medición de {} de hoy.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Si la lectura supera {} avise enseguida al centro de salud.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El resultado de la prueba de esfuerzo refleja {} al final del ejercicio.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Confirme por teléfono si la medición en casa sigue en {} estos días.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El técnico ha medido {} entre el router y la toma de fibra.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Sabe cuánto cable necesita? Nuestro sistema calcula {} para su vivienda.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La antena más cercana a su domicilio está a {} según nuestro mapa.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Para la instalación hemos reservado {} de cableado en el pedido.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El informe de cobertura indica {} desde su casa hasta la central.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Según el técnico, la caja de conexiones quedó a {} de la ventana.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Puede confirmar {} como distancia entre la fachada y el poste?", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La sonda del armario de equipos registró {} durante la revisión.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Nuestro operador anotó {} en la orden de trabajo de su instalación.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Le enviaremos el kit con {} de cable incluido sin coste adicional.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El repetidor funciona bien hasta {} desde el punto de acceso.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "En la ficha técnica del terminal aparece {} como dato de referencia.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La avería se localizó a {} del nodo principal de su barrio.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Por favor, revise que la etiqueta del rollo indique {} antes de firmar.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El paquete que recibió con el módem pesaba {} según el albarán.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Hemos detectado {} en el sensor del equipo instalado en su azotea.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La tienda le recomienda {} de cable para llegar hasta el salón.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Le parece bien que el técnico deje {} de margen junto al router?", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Su vivienda queda a {} de la zona con cobertura de fibra.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Tras la visita, el parte de servicio recoge {} como medida final.", "domain": "telecom", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "En el parte del siniestro figura {} como dato del perito.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El perito midió {} en la zona dañada de su vivienda.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Puede confirmar que el vehículo recorrió {} tras el accidente?", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Su póliza cubre daños cuando el registro supera {} según las condiciones.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La aseguradora ha anotado {} en el expediente de su reclamación.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Según el informe de la grúa, el coche quedó a {} del arcén.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El tasador indicó {} en su valoración del daño por agua.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Para tramitar la reclamación necesitamos confirmar {} en el formulario.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La declaración del cliente recoge {} como medida aproximada.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Nuestro sistema registra {} en la inspección del inmueble asegurado.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El informe meteorológico del día del siniestro marcaba {} en su zona.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Recuerda si el mueble dañado medía {} de largo?", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El equipaje extraviado pesaba {} según la etiqueta de facturación.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Hemos recibido la foto del medidor, que muestra {} claramente.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La cobertura de asistencia en carretera incluye el remolque hasta {} de distancia.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Por favor, anote {} en la casilla de observaciones del parte.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El agua alcanzó {} en el sótano, según el perito.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La revisión del aparato asegurado indicó {} en el momento de la avería.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Su agente ha confirmado {} como dato del informe pericial.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Si el valor medido es {}, la reparación queda dentro de su cobertura.", "domain": "insurance", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La etiqueta del producto indica {} en la parte trasera del envase.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Busca algo de {} exactamente? Tenemos varias opciones en tienda.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Este artículo pesa {} según la ficha del catálogo.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El cliente pidió {} de tela para cortar en la sección de mercería.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Nuestra balanza marcó {} al pesar la fruta que ha elegido.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "En la caja nos indican {} para la bolsa de café molido.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La botella de aceite de esta oferta contiene {} en total.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Le cortamos {} de cuerda o prefiere el rollo completo?", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Le informamos de que la alfombra del escaparate mide {} de largo.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El frigorífico de la tienda mantiene {} durante todo el día.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Según el ticket, la compra de hoy incluía {} de queso curado.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Por favor, compruebe que el envase marca {} antes de pagar.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La sección de jardinería vende la manguera de {} con descuento.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El mostrador de charcutería ha preparado {} de jamón para usted.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Nuestra web indica {} como medida del sofá que ha reservado.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El tarro de miel que busca viene en formato de {} esta temporada.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Puede confirmar que necesita {} de rodapié para su salón?", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La dependienta anotó {} en el pedido de cortinas a medida.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Este champú se vende en envases de {} en todas nuestras tiendas.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "En el probador encontrará la cinta con la que medimos {} esta mañana.", "domain": "retail", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Su paquete pesa {} según el registro de la oficina de envío.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El repartidor se encuentra a {} de su domicilio en este momento.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Puede confirmar que la caja pesa {} antes de imprimir la etiqueta?", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La furgoneta de reparto ha recorrido {} desde el almacén central.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Nuestro sistema registra {} para este envío internacional.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El envío refrigerado debe mantenerse a {} durante todo el trayecto.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Escriba {} junto al código de barras de la hoja de envío.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El punto de recogida más cercano está a {} de su dirección.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La báscula del almacén marcó {} al recibir su bulto.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Según el albarán, el bulto mide {} de largo.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El termómetro del camión que lleva su pedido señala {} ahora mismo.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Si el bulto supera {} se aplicará la tarifa de envío especial.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El conductor ha anotado {} en la hoja de ruta de hoy.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "¿Sabía que su pedido viajó {} hasta llegar a nuestra oficina?", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "La etiqueta del paquete indica {} y coincide con la factura.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Le avisaremos cuando el repartidor esté a {} de su casa.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El tubo de planos que envía mide {} según nuestro registro.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "Para este servicio aceptamos bultos de hasta {} por envío.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El contenedor de la tienda quedó registrado con {} en la entrada.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "es", "class": "measure", "carrier": "El seguimiento muestra {} recorridos desde la última actualización.", "domain": "parcel delivery", "author": "measure_2"}

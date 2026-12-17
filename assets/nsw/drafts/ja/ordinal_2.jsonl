@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "ordinal", "carrier": "搭乗手続きは{}ターミナルでお願いいたします。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}希望のホテルで予約が確定しました。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "今回のツアーは{}回の記念企画として実施されます。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご搭乗は{}グループからのご案内となります。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "空港の{}駐車場をご利用いただけます。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "キャンセル待ちの{}候補としてお受けしました。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "予約規約の{}条をご確認ください。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "クルーズ船の{}デッキにお部屋をご用意しました。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "添乗員は{}班の皆様をご案内いたします。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "返金については約款{}項に記載がございます。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}便の出発時刻が変更になりましたのでお知らせします。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お客様は{}陣の出発グループでございます。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "団体予約の{}次募集は来週締め切りです。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "この旅行プランは{}弾のキャンペーン対象ですか？", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "宿泊先は{}期工事が終わったばかりの新館です。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご予約は{}区画のキャンプサイトで承りました。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "レンタカーは{}営業所でお受け取りください。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "観光バスは{}乗り場から出発いたします。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ツアーの説明会は{}会場で開催されます。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "抽選の結果、お客様のお部屋は{}候補となりました。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "今回の請求は{}期分の使用料となります。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "点検作業は{}地区から順に実施いたします。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご契約は供給約款{}条に基づいております。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "検針票の{}欄に使用量が記載されています。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "工事は{}工区で行われる予定です。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "下水道の工事説明会は{}回を迎えました。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お住まいの区域は{}配水区に属しております。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}次計画停電のお知らせは届いておりますか？", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "料金表の{}段階の単価が適用されています。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ガスメーターの交換は{}班が担当いたします。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "水道局の{}営業所までお問い合わせください。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "電気料金は{}区分の料金で計算されます。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "申込書の{}項目にご署名をお願いします。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お客様のマンションは{}系統の配管につながっています。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "停電のお知らせは{}報として配信されました。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "督促状は{}号様式でお送りしております。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "説明資料の{}章に節電の方法がございます。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "新しい料金制度は{}フェーズまで導入が進んでおります。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "漏水調査は{}ブロックから開始いたします。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "引っ越しに伴う開栓は{}受付窓口で承りますか？", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "保険金の支払条件は約款{}条をご覧ください。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "該当する補償内容は{}項に定められております。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "この特約は{}種に分類されています。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご契約者は{}号被保険者として登録されています。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "審査は{}段階まで進んでおります。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "保険料の{}回払込分が未納となっております。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "診断書の{}欄にご記入をお願いします。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "事故の報告は{}報までお受けしております。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "支払明細の{}表に内訳が載っております。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "保険証券の{}ページに受取人の記載があります。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご加入のプランは{}グループの料率が適用されます。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "障害等級は{}級に認定されました。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "免責事由は{}章にまとめて記載しております。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "次回の更新は{}期の契約として扱われます。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご相談は{}窓口にてお伺いいたします。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "申請書は{}号書式をご利用いただけますか？", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "保険会社の{}審査部門が確認を担当いたします。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "告知事項は{}問までご回答ください。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お客様のケースは{}類型に該当すると判断されました。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "団体保険の{}次募集にお申し込みいただけます。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お荷物は{}配送センターから発送されました。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "再配達は{}便でのお届けとなります。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お届け先は{}倉庫の受付でございます。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お荷物は{}仕分けラインで処理中です。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "集荷は{}ルートのドライバーが伺います。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "宅配ロッカーの{}ボックスに保管しております。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}便の受付はすでに締め切られましたか？", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お荷物は{}営業所にて保管しております。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "配送状況は{}区の担当者が確認いたします。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "この荷物は{}次配送の対象となっております。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "置き配の場所は{}駐輪場の横でよろしいですか？", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "大型荷物は{}搬入口からお運びいたします。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "不在票は{}号棟の集合ポストに入れました。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お荷物の積み込みは{}レーンで行われています。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "返品の荷物は{}物流センターに到着しました。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "配送料金は約款{}条に従って計算されます。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "本日の配達は{}エリアから順番に回ります。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お届け予定の荷物は{}コンテナに積まれています。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "転送のお手続きは{}窓口で承ります。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "追跡番号は{}出荷分に含まれていますか？", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご契約のプランは{}世代の通信方式に対応しています。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "料金の変更は利用規約{}条に基づきます。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "回線工事は{}工程まで完了しております。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "基地局の{}期整備が進められております。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お問い合わせは{}サポート窓口へおつなぎします。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "お客様の端末は{}世代の通信には対応しておりません。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "解約金の規定は{}項をご参照ください。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "光回線の申し込みは{}次受付で承りました。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "通信障害についての{}報をホームページに掲載しました。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご利用明細の{}ページに通話料が記載されています。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "割引キャンペーンは{}弾の内容に更新されました。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "工事担当者は{}班から派遣されます。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "店舗では{}受付カウンターへお越しください。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "通信速度の制限は{}段階に入っております。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "番号ポータビリティの申請は{}ステップで確認待ちです。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "契約書の{}章にオプションの説明がございます。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "新しい料金プランは{}期のキャンペーンとして始まりました。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "修理の受付は{}サービスセンターで行っております。", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご質問の内容は{}項目に該当しますか？", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "ja", "class": "ordinal", "carrier": "中継局は{}地区に設置される予定です。", "domain": "telecom", "author": "ordinal_2"}

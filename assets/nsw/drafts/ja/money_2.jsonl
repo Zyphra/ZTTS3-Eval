@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "money", "carrier": "こちらの商品のお会計は{}になります。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "本日のお買い上げ合計は{}でございます。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ポイントを使うと、お支払いは{}になりますがよろしいですか？", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "このジャケットはセール価格で{}です。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "{}以上お買い上げのお客様には、送料を無料にしております。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お預かりした金額から、おつりは{}になります。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "レシートに記載された返金額は{}です。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "店頭価格は{}ですが、会員様はさらに割引があります。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "こちらの靴は税込みで{}となっております。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ギフトカードの残高は{}でございます。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お取り置きの商品の代金は{}ですので、受け取り時にお支払いください。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "修理の見積もりは{}になりますが、進めてよろしいでしょうか？", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "このセットを購入すると{}もお得になります！", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お客様の今月のご購入額は{}に達しました。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "返品の場合は{}をカードに返金いたします。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "こちらの家電は分割で、毎月{}のお支払いになります。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "レジでのお支払い金額は{}と表示されています。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "配送料として{}を別途いただいております。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "クーポン適用後の価格は{}です。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご注文の合計金額{}を確認のうえ、決済へお進みください。", "domain": "retail", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご予約いただいたホテルの宿泊料金は{}です。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "往復の航空券は、諸税込みで{}となります。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "キャンセル料として{}が発生いたしますが、よろしいですか？", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "このツアーの旅行代金は、大人料金で{}です。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "空港までの送迎サービスは{}で追加できます。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "座席のアップグレードには{}の追加料金がかかります。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご予約金として{}を事前にお支払いください。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "レンタカーの料金は保険込みで{}になります。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "変更手数料{}をお支払いいただければ、日程を変更できます。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "今回のご旅行の総額は{}と確定しました。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お預けの手荷物超過料金は{}でございます。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "早期割引により、料金が{}に下がりました！", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "このプランの朝食付き料金は{}ですが、いかがなさいますか？", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お客様のマイル残高を使うと、差額は{}になります。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご返金予定額は{}で、ご指定の口座に振り込まれます。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "現地でお支払いいただく宿泊税は{}です。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "新幹線の指定席は{}で予約が完了しています。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お部屋をオーシャンビューに変更すると、{}が追加されます。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご予約の確認メールには、請求額が{}と記載されています。", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "旅行保険の保険料は{}になりますが、ご加入されますか？", "domain": "travel booking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "普通預金口座の残高は{}でございます。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "本日のお振込み金額は{}でお間違いないですか？", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "今月のローン返済額は{}となっております。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お引き出し可能な金額の上限は{}です。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "振込手数料として{}を差し引かせていただきます。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "定期預金の満期時のお受取額は{}になります。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お客様の口座に{}が入金されました。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "カードのご利用額は、現在{}となっています。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "住宅ローンの借入額を{}でお申し込みいただけますか？", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "今回の外貨のご両替で、お受け取りになる金額は{}です。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "自動引き落としで{}が口座から引かれる予定です。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "利息を含めた返済総額は{}になります。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "窓口でのお預け入れ額は{}で承りました。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "システムには前回のお振込みが{}と登録されています。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "未払いの残高{}について、ご確認をお願いいたします。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご融資の承認額は{}となりましたので、ご連絡いたします。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "年会費の{}は、翌月のご請求に含まれます。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お客様の記録では、先月の積立額は{}となっております。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "送金の上限を{}に変更してもよろしいですか？", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ATMでのお引き出しは{}で処理されました。", "domain": "banking", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "本日のお会計は、お連れ様の分も合わせて{}です。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "こちらのコース料理は{}となっております。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ランチセットはドリンク付きで{}です。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お席のチャージ料として{}を頂戴しております。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご予約のデポジット{}は、当日のお会計から差し引きます。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お持ち帰りのご注文は、合計{}になります。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "本日のおすすめワインはグラスで{}です。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "テーブル会計で{}をお預かりいたします。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "宴会プランの料金は飲み放題込みで{}です。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "デリバリーの最低注文金額は{}となっております。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お子様メニューはどれも{}でご用意しています。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "サービス料を含めたお支払いは{}になります。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "割り勘にすると、各自の負担は{}ですね。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "このお店の食べ放題は大人{}だそうです。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "誕生日ケーキの追加は{}でお受けできますが、いかがですか？", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご注文の品を追加すると、お会計は{}になります。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "当店のディナーは平均して{}ほどです。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お釣りの{}をお返しいたします。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "貸し切りのご利用は{}からとなっております。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "キャンセルの場合、{}のキャンセル料をいただきます。", "domain": "restaurant", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "今月の電気料金は{}となっております。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ガス料金のご請求額は{}です。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "水道料金は検針の結果、{}になりました。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お客様の未納料金は{}でございます。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "次回の引き落とし額は{}を予定しております。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "インターネット回線の工事費は{}になります。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "新しい料金プランにすると、毎月{}節約できます。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "基本料金として{}が毎月かかります。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "延滞金として{}が加算されていますので、ご注意ください。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "先月分のご請求{}は、まだお支払いが確認できておりません。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お引っ越しに伴う精算額は{}です。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "太陽光の売電収入は、今回{}となりました！", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "ご契約の解約手数料は{}になりますが、よろしいですか？", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "検針票には請求額{}と記載されています。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "口座振替のお手続き後、{}が自動で引き落とされます。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "今年度のご利用料金の合計は{}になります。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "お問い合わせの返金額{}は、来月の請求から差し引かれます。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "保証金として{}をお預かりしております。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "冬季の暖房費は、平均で{}ほど増える見込みです。", "domain": "utilities", "author": "money_2"}
+{"lang": "ja", "class": "money", "carrier": "コンビニでのお支払いは{}でお願いいたします。", "domain": "utilities", "author": "money_2"}

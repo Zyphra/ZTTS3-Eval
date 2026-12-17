@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "address", "carrier": "ご予約のクリニックは{}にございます。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "受診される医院の所在地は{}です。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "診察の当日は{}の分院へお越しください。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "患者様のご住所は{}でお間違いないでしょうか？", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "保険証に記載のご住所は{}となっております。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "{}にある検査センターで採血を行います。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "紹介状の宛先は{}の総合病院になります。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "新しい診療所は{}へ移転いたしました。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お手数ですが、{}の受付窓口までお越しください。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "予約票は{}のご自宅へ郵送いたします。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "本日の健診会場は{}の公民館です。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "カルテには{}と登録されていますが、変更はございますか？", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "歯科の予約は{}の院でお取りしました。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "往診先のご住所を{}と承りました。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "リハビリ施設は{}に新しく開設されました。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "診断書の送付先は{}でよろしいですか？", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お近くの提携医院は{}にございます。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "再診のご予約は{}の本院でお受けしております。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "予防接種の会場が{}に変更となりました。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お呼び出しの際は{}の待合室でお待ちください。", "domain": "clinic appointments", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "当店の住所は{}です。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ご予約いただいた店舗は{}にございます。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お料理のお届け先は{}でよろしいでしょうか？", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "{}の新店舗が来週オープンいたします。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "宴会会場は{}の別館となっております。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "デリバリーのご住所を{}と承りました。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お客様のお届け先は{}で登録されています。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ランチ営業は{}の店でのみ行っております。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "テイクアウトのお受け取りは{}の店舗でお願いします。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "恐れ入りますが、{}までお越しいただけますか？", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ケータリングのお届け先は{}ですね。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "系列店は{}にもございますので、ぜひご利用ください。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お誕生日のケーキは{}のご自宅へお届けします。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "会食のお店は{}に決まりました。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "当店は{}へ移転して営業を再開しました。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "領収書の宛先住所は{}でよろしいですか？", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "本日のご予約は{}の店舗でお取りしております。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "配達員がまもなく{}に到着いたします。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お弁当の配達先を{}に変更いたしました。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お問い合わせの店舗は{}にございます。", "domain": "restaurant", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お薬は{}の薬局でお受け取りいただけます。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "処方箋の送付先は{}でよろしいでしょうか？", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "最寄りの調剤薬局は{}にございます。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お薬の配送先を{}と承りました。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "{}の店舗では夜間も調剤を行っております。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ご登録のお届け先が{}のままですが、よろしいですか？", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "在庫のある店舗は{}の薬局です。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お薬手帳に記載のご住所は{}ですね。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "次回のお薬は{}のご自宅へお届けします。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "かかりつけ薬局は{}でお間違いないですか？", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "市販薬のお取り置きは{}の店舗で承っております。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "当薬局は{}へ移転いたしました。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お薬の郵送先を{}に変更してもよろしいですか？", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ご指定の店舗は{}にございます。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "薬剤師の訪問先は{}となっております。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "{}の店舗で服薬相談を受け付けております。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お手数ですが、{}の薬局までお越しください。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ワクチンの在庫がある店舗は{}です。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "配送伝票には{}と記載されております。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "処方薬の受け取り場所は{}の店舗に変更されました。", "domain": "pharmacy", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ガスの使用開始は{}のお住まいでよろしいですか？", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "電気のご契約住所は{}となっております。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "水道の開栓先は{}で承りました。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お客様の供給地点は{}と登録されています。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "{}で漏水の点検を行う予定です。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "請求書の送付先は{}でお間違いないでしょうか？", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お引っ越し先の住所は{}ですね。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "検針員が明日{}へお伺いいたします。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "停電の対象地域には{}が含まれております。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ガス機器の点検先を{}と確認いたしました。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "恐れ入りますが、{}のお住まいで立ち会いをお願いします。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "電力会社の営業所は{}にございます。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "新しいご契約住所を{}に変更いたしました。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "{}での工事は来週の予定です。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お支払い窓口は{}の営業所となります。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ご解約のお住まいは{}でよろしいですか？", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "水道局の窓口は{}に移転しました。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "作業員が{}の現場へ向かっております。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "使用量のお知らせは{}へお送りしております。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お問い合わせの物件は{}で登録されています。", "domain": "utilities", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "回線の設置先は{}でよろしいでしょうか？", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ご契約のご住所は{}となっております。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "光回線の工事は{}のお住まいで行います。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お近くのショップは{}にございます。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "新しい端末は{}のご自宅へお届けします。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "請求書の送付先を{}に変更いたしました。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "{}は現在、高速回線の提供エリアです。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ルーターの返送先は{}の受付センターです。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "修理のお預かりは{}の店舗で承っております。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お客様のご住所は{}で登録されていますか？", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "技術スタッフが{}へお伺いいたします。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "ご来店予約は{}のショップでお取りしました。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "契約書類は{}へ郵送いたします。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "{}で電波の調査を実施いたします。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お引っ越し先の住所を{}と承りました。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "カードの再発行は{}のショップで受け付けております。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "お問い合わせの基地局は{}に設置されています。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "本人確認書類のご住所は{}でお間違いないですか？", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "新しいショップが{}にオープンしました。", "domain": "telecom", "author": "address_1"}
+{"lang": "ja", "class": "address", "carrier": "モバイルルーターは{}の営業所から発送されます。", "domain": "telecom", "author": "address_1"}

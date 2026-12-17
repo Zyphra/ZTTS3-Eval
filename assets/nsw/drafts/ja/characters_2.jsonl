@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "characters", "carrier": "診察券の番号は{}です。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "予約確認コードとして{}をお伝えください。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "受付で{}とお申し出いただければ大丈夫です。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "患者様の予約番号は{}でお間違いないですか？", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "次回のご予約は{}という番号で承っております。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "問診票の右上に{}とご記入ください。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "オンライン診療の会議コードは{}になります。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お薬手帳に記載された処方番号は{}ですね？", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "検査結果の照会には{}を入力してください。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "保険証の記号欄に{}と書かれていますか？", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "予約変更の際は{}をお手元にご用意ください。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "受診票に印字されている{}をご確認いただけますか？", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "紹介状の管理番号は{}と記載されています。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お呼び出しの際には{}という受付番号を使います。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "会員登録の認証コードは{}でございます。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "検体ラベルの識別番号を{}と読み上げてください。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "診療明細書の発行番号は{}です。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ウェブ予約のパスワードは{}に設定されました。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "再診の手続きでは{}を窓口にお伝えください。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "カルテの患者識別子は{}となっております。", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ご予約の確認番号は{}です。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "航空券の予約記録は{}となっております。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "搭乗手続きには{}を入力してください。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ホテルの予約コードは{}でお間違いないでしょうか？", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "レンタカーの契約番号は{}と記載されています。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お客様の旅程番号は{}でございます。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "チェックインの際に{}とお伝えください。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "クーポンコード{}を入力すると割引が適用されます。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ツアーの申込番号として{}が発行されました。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "マイレージ会員番号は{}で登録されています。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "変更手続きには予約番号{}が必要です。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "乗車券の照会コードは{}ですね？", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "宿泊プランの管理番号は{}になります。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ご搭乗の方は{}をカウンターでご提示ください。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "キャンセル受付番号は{}となります。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お問い合わせの際は{}という番号をお知らせください。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "旅行保険の証券番号は{}と記されています。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "電子チケットの発券コードは{}です。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "手荷物の預かり番号を{}とメモしておいてください。", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "予約サイトのログイン名は{}で合っていますか？", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お客様番号は{}となっております。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "検針票に記載された契約番号は{}です。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ガスのお申込み番号は{}でございます。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "電気の供給地点特定番号は{}と表示されています。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "水道料金の照会には{}を入力してください。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "引っ越しの手続きでは{}をお伝えください。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "メーターの識別番号は{}で間違いありませんか？", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お支払い番号として{}が発行されました。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "マイページのユーザー名は{}に変更されました。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "作業の受付番号は{}になります。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "請求書の右上にある{}をご確認ください。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "停電のお問い合わせ番号は{}です。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "口座振替の申込番号は{}と記録されています。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "点検のご予約は{}という番号で承りました。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "使用量の確認には{}というコードが必要です。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "解約の際には{}を窓口でお知らせください。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "新しい契約の認証コードは{}でございます。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "料金プランの変更番号は{}となります。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "オンラインでのお手続きには{}をご入力ください。", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お客様の設備番号は{}で登録されていますか？", "domain": "utilities", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お客様の契約番号は{}です。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "機種変更の受付番号は{}となっております。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "新しい端末の認証コードは{}でございます。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "無線ルーターのパスワードは{}に設定されています。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "番号移行の予約番号は{}で間違いないですか？", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "回線の識別コードは{}と表示されます。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ご注文の確認番号として{}をお控えください。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "店頭では{}とお伝えいただければ結構です。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "故障受付の管理番号は{}になります。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ログイン用の暗証コードは{}です。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "プロモーションコード{}を入力すると特典が受けられます。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お客様の端末識別番号は{}と登録されています。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "修理の伝票番号は{}ですね？", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "光回線の工事番号は{}でございます。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "アカウントの確認には{}をご入力ください。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ネットワーク名は{}になっていますか？", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "本人確認のため{}を読み上げていただけますか？", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "解約申請の受付番号は{}として記録されました。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "アクティベーションコードは{}となります。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お問い合わせの際は管理番号{}をお知らせください。", "domain": "telecom", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お振込みの受付番号は{}です。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ネットバンキングの利用者番号は{}となっております。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "送金の照会番号は{}でございます。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "取引の確認コードとして{}をご入力ください。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "支店の識別コードは{}と記載されています。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "融資の申込番号は{}でお間違いないですか？", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "本人確認には{}というコードを使います。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ワンタイムパスワードは{}になります。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "キャッシュカードの再発行番号は{}です。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "国際送金の銀行識別コードは{}ですね？", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "窓口では{}とお伝えいただけますか？", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "口座開設の申込番号は{}として受け付けました。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お客様の取引番号は{}と登録されています。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "ログインの際には{}を入力してください。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "住宅ローンの契約番号は{}となります。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "不正利用の調査番号は{}でございます。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "投資信託の注文番号を{}とお控えください。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "両替の予約番号は{}でよろしいでしょうか？", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "アプリの連携コードは{}に設定されました。", "domain": "banking", "author": "characters_2"}
+{"lang": "ja", "class": "characters", "carrier": "お問い合わせの際は{}をご用意ください。", "domain": "banking", "author": "characters_2"}

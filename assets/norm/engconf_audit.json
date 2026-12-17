@@ -1,0 +1,32 @@
+{
+  "source": "vendor/nemo_tn/EngConf.txt",
+  "source_sha256": "ce191cff1832b896336e3621aee2622caf435cf856bd618982047d1f6e23b1d9",
+  "audited": "2026-10-30",
+  "scope": "the 120 sentences in data/norm_*/en (builder seed 0); every one was read against its ~~1 / ~~0 readings",
+  "policy": "Applied by scripts/prep/build_eval_sets.py when it builds `norm`. `exclude`: the gold cannot grade the sentence; the item stays in the set (its text and audio are frozen) but carries `gold_excluded` and utils/norm_eval.py leaves it out of every gold-based metric. `drop_accepted`: a ~~1 reading that says a different value. `add_accepted`: a correct reading EngConf does not list. Nothing here is derived from any system's output.",
+  "entries": [
+    {"raw": "Kottawa Kiriwaththuduwa (Route NO 128), Kottawa Malabe (Route NO 336), Rukmalagama Pettah (Route No 138/3), Athurugiriya Pettah (Route No 136,138/4) bus routes operate through this junction.",
+     "action": "exclude",
+     "reason": "route numbers 138/3 and 136,138/4 are read as fractions ('one hundred thirty eight thirds', 'one hundred thirty six thousand one hundred thirty eight quarters')"},
+    {"raw": "Compare the parallel teaching in Micah 6:6-8.",
+     "action": "exclude",
+     "reason": "every ~~1 reading keeps the written colon ('six:six to eight', 'six: from six to eight'); none is a spoken form"},
+    {"raw": "Exceptions are odd electron molecules such as nitric oxide, NO, nitrogen dioxide, NO 2, some chlorine oxides and the hydroxyl radical.",
+     "action": "exclude",
+     "reason": "'NO 2' (nitrogen dioxide) is read 'nitrogen monoxide two'"},
+    {"raw": "Journal of Reliability Engineering Association of Japan Accession number; 02 A 0509168, ISSN 0919-2697, VOL. 24; NO. 4; PAGE 276 - 283 (2002) \"A. Albertsen, Electrolytic Capacitor Lifetime Estimation\" (PDF).",
+     "action": "exclude",
+     "reason": "readings contain the Kestrel token 'sil' and 'number point four', and read the ISSN hyphen as a range ('nineteen to twenty six ninety seven')"},
+    {"raw": "dr Tofallis, Kypros, A History of Cyprus, p .98 (2002) Morton, Michael Quentin (December 2011).",
+     "action": "exclude",
+     "reason": "'p .98' (page 98) is read as the decimal 'point nine eight'"},
+    {"raw": "Select and play only christian rock from 1990 upwards",
+     "action": "drop_accepted",
+     "reading": "Select and play only christian rock from one thousand nine hundred ninety nine upwards",
+     "reason": "says 1999, not 1990"},
+    {"raw": "ST S adds ST on sunroof and 16\" alloy wheels.",
+     "action": "add_accepted",
+     "reading": "ST S adds ST on sunroof and sixteen inch alloy wheels.",
+     "reason": "the attributive 'sixteen inch' is the usual reading; EngConf lists only 'sixteen inches'"}
+  ]
+}

@@ -1,0 +1,24 @@
+system,results_dir,family,preset,role,n_langs_scored,mean_leaf_coverage,min_leaf_coverage,low_coverage_langs,n_imputed,imputed_langs
+zonos2_accurate,zonos2_accurate,zonos2,0,system,48,1.0000,1.0000,,27,bn:2 fa:2 gu:4 ko:1 lt:4 mr:5 ne:1 pa:3 sw:1 ta:2 te:1 vi:1
+qwen3-tts-1.7b,omni_qwen3-tts-1.7b,qwen3,0,system,48,1.0000,1.0000,,80,fa:26 hi:13 ko:3 th:9 vi:29
+qwen3-tts-0.6b,omni_qwen3-tts-0.6b,qwen3,0,system,48,1.0000,1.0000,,457,fa:5 hi:7 pa:433 th:6 vi:5 zh:1
+voxcpm2,omni_voxcpm2,voxcpm,0,system,47,0.8532,0.0053,bn gu kn pa si ta te,1455,ko:1 mr:1453 vi:1
+fish-s2-pro,omni_fish-s2-pro,fish,0,system,48,1.0000,1.0000,,110,am:1 bn:9 fa:6 gu:6 hi:2 kn:7 lt:3 lv:5 ml:14 mr:6 ne:1 pa:13 si:3 sw:9 ta:9 te:9 uz:1 vi:6
+higgs-audio-v3,omni_higgs-audio-v3,higgs,0,system,48,1.0000,1.0000,,11794,am:77 fa:8 gu:751 hi:4 kn:1416 lt:590 lv:768 ml:1480 mr:1430 ne:145 pa:1306 si:178 sw:527 ta:1462 te:1463 th:1 uz:188
+omnivoice-reftext,omni_omnivoice-reftext,omnivoice,0,system,48,1.0000,1.0000,,1,ko:1
+moss-tts,moss-tts,moss,0,system,48,1.0000,1.0000,,3050,fa:3 hi:1 ko:1 lv:342 pa:1139 ta:267 te:1294 th:2 vi:1
+cosyvoice3,cosyvoice3,cosyvoice3,0,system,48,0.9996,0.9960,,98,fa:24 hi:2 th:13 vi:59
+voxtral-tts,omni_voxtral-tts,voxtral,1,system,48,1.0000,1.0000,,2805,fa:46 ko:479 lv:479 ne:14 si:334 th:978 uz:188 vi:190 zh:97
+qwen3-tts-1.7b-reftext,omni_qwen3-tts-1.7b-reftext,qwen3,0,partial,0,,,,0,
+qwen3-tts-0.6b-reftext,omni_qwen3-tts-0.6b-reftext,qwen3,0,partial,0,,,,0,
+voxcpm2-reftext,omni_voxcpm2-reftext,voxcpm,0,partial,0,,,,0,
+omnivoice,omni_omnivoice,omnivoice,0,partial,0,,,,0,
+moss-tts-v1.5,moss-tts-v1.5,moss,0,partial,0,,,,0,
+moss-tts-local-v1.5,moss-tts-local-v1.5,moss,0,partial,0,,,,0,
+glm-tts,omni_glm-tts,glm,0,partial,0,,,,0,
+kokoro,kokoro,kokoro,1,partial,0,,,,0,
+neutts-2e,neutts-2e,neutts,1,partial,0,,,,0,
+vibevoice-rt-0.5b,vibevoice-rt-0.5b,vibevoice,1,partial,0,,,,0,
+indextts2,omni_indextts2,indextts,0,partial,0,,,,0,
+GT,gt_in-the-wild,reference,0,reference,48,1.0000,1.0000,,16,fa:7 hi:4 ko:5
+GT-whisper,whisper_in-the-wild,reference,0,reference,0,,,,0,

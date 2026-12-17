@@ -1,0 +1,100 @@
+{"lang": "en", "class": "characters", "carrier": "Your parcel tracking code is {} and it should arrive tomorrow.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Could you read me the code {} printed on the delivery slip?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The courier left a note with the reference {} on your door.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please enter {} on our website to reschedule the delivery.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the code shown on the label of your package?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "We located your shipment under the reference {} this morning.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Give the driver the pickup code {} when he arrives.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The locker code {} will open the compartment holding your parcel.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your return label carries the code {} at the top.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please quote {} if you need to contact our delivery team.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "I have the tracking reference {} but the status has not changed.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The missing box was logged under {} by our warehouse staff.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Write {} on the outside of the package before dropping it off.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Can you confirm that the shipment code is {} before we redirect it?", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your redelivery request was saved as {} in our system.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Show the code {} at the counter to collect your parcel.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The damaged item claim has been opened under {} today.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "We sent a text with the access code {} for the parcel locker.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Our records show the consignment reference {} as delivered.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please keep {} handy until your package reaches you.", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your table reservation code is {} for this evening.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please show {} to the host when you arrive.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your takeaway order has the pickup code {} on the receipt.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Could you give me the booking code {} again, please?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The voucher code {} gives you a free dessert tonight.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "We have saved your reservation under {} in our book.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Use the code {} at checkout to apply your loyalty discount.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the order code shown in your confirmation email?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The guest wifi password for the dining room is {} today.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your private event booking is confirmed with the reference {} now.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please read out the code {} to the cashier when you collect your food.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Our kitchen has your catering order filed as {} already.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The gift card you bought has the code {} printed on the back.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Enter {} in the app to see the status of your delivery order.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your waitlist ticket shows {} on the screen near the entrance.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Mention {} when you call to change your dinner reservation.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The promotional code {} is valid only for weekend brunch.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "We found your lost jacket and tagged it with {} at the coat check.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Could you check whether {} matches the code on your table card?", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your feedback was recorded under the reference {} with thanks.", "domain": "restaurant", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your appointment confirmation code is {} for next week.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please bring the referral code {} to the reception desk.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The patient portal will ask you for the code {} when you log in.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the reference on the letter we mailed to you?", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your lab results are filed under {} in the clinic system.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Give the nurse the code {} when you check in tomorrow.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "We rescheduled your visit and the new reference is {} now.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your prescription request was logged as {} this afternoon.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please quote {} if you need to cancel your appointment.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The intake form you completed has the code {} at the bottom.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Could you spell out the code {} printed on your insurance card?", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your telehealth session can be joined with the access code {} only.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The doctor asked us to store your scan under {} for review.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Enter {} at the kiosk to print your visit summary.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "We have the reference {} for your follow-up booking.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your vaccination record is linked to the code {} in our files.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please confirm that {} is the code from your reminder message.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The specialist referral was approved under {} yesterday.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Use the code {} to download your medical records online.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Our receptionist created the waiting list entry {} for you.", "domain": "clinic appointments", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your order confirmation code is {} and it is ready for pickup.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please show {} at the service desk to collect your purchase.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The discount code {} works on all shoes this week.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the code printed on the bottom of your receipt?", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your refund was processed under the reference {} today.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Enter {} at checkout to redeem your store credit.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The product you asked about has the item code {} on the shelf tag.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "We reserved the jacket for you under {} at the front counter.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Could you read me the serial code {} from the back of the device?", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your warranty claim is open under the reference {} now.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The exchange slip shows {} as your transaction code.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please keep the code {} until your online order is delivered.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your membership card number is linked to the code {} in our system.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Mention {} if you call about your missing item.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The gift receipt carries the code {} for easy returns.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Scan the code {} at the self checkout to apply the coupon.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Our stock system lists the blender under {} in the warehouse.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Can you confirm that your click and collect code is {} before we fetch it?", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The price match request was saved as {} by our manager.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your layaway plan is filed under the reference {} at this store.", "domain": "retail", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your flight booking reference is {} and the seats are confirmed.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please show {} at the check-in desk with your passport.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The hotel has your reservation under the code {} tonight.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Is {} the booking code on your e-ticket?", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your car rental is confirmed with the reference {} at the airport.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Enter {} on the airline website to manage your trip.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The train ticket collection code is {} for the station machine.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "We changed your itinerary and the new reference is {} now.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Could you read me the confirmation code {} from your email?", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your travel insurance policy is linked to the code {} in our files.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Please quote {} when you call about your lost luggage.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The baggage tag on your suitcase shows the code {} near the barcode.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your cruise cabin is booked under the reference {} on the upper deck.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Use the code {} to upgrade your seat online.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The tour operator sent the voucher code {} for your excursion.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your refund for the cancelled flight was issued under {} yesterday.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Mention {} at the front desk to pick up your room key.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Can you confirm that {} is the reference for your ferry crossing?", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "The visa application you submitted carries the code {} at the top.", "domain": "travel booking", "author": "characters_1"}
+{"lang": "en", "class": "characters", "carrier": "Your package holiday is saved as {} in our booking system.", "domain": "travel booking", "author": "characters_1"}

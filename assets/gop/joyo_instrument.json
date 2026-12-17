@@ -1,0 +1,324 @@
+{
+ "instrument": "sbintuitions/kana-whisper@88ecb3d via the Joyo toolkit (span: map_marked_span, cer_wo_punctuations)",
+ "asr_backend": "vllm-0.25.1+cu129",
+ "human_jsut": {
+  "n_sentences": 5000,
+  "sent_kana_cer": 0.0108,
+  "sent_kana_cer_ci": [
+   0.0102,
+   0.0114
+  ],
+  "sentences_exact": 0.741,
+  "n_heteronym_spans": 326,
+  "span_kana_cer": 0.0146,
+  "span_kana_cer_ci": [
+   0.0046,
+   0.0268
+  ],
+  "span_false_error_rate": 0.0245,
+  "span_false_error_ci": [
+   0.0092,
+   0.0429
+  ],
+  "span_errors": [
+   {
+    "key": "BASIC5000_0750",
+    "heteronym": "表",
+    "reading": "ひょう",
+    "kana_cer": 1.0,
+    "heard": "アラワ",
+    "text": "御尊父の死に、謹んで哀悼の意を表します。"
+   },
+   {
+    "key": "BASIC5000_0812",
+    "heteronym": "表",
+    "reading": "ひょう",
+    "kana_cer": 1.0,
+    "heard": "アラワ",
+    "text": "ご尊父のご逝去に対し、謹んで哀悼の意を表します。"
+   },
+   {
+    "key": "BASIC5000_1899",
+    "heteronym": "市場",
+    "reading": "しじょう",
+    "kana_cer": 1.0,
+    "heard": "イチバ",
+    "text": "金利が低下したことが、自動車の市場を刺激した。"
+   },
+   {
+    "key": "BASIC5000_3070",
+    "heteronym": "遺言",
+    "reading": "ゆいごん",
+    "kana_cer": 0.25,
+    "heard": "ユリゴン",
+    "text": "夫人に頼まれ、遺言状を作成する。"
+   },
+   {
+    "key": "BASIC5000_3135",
+    "heteronym": "足跡",
+    "reading": "あしあと",
+    "kana_cer": 0.25,
+    "heard": "アシアウト",
+    "text": "そこは小道と花壇の間で、どちらに足を踏み外してもくっきりと足跡が残ってしまう場所だった。"
+   },
+   {
+    "key": "BASIC5000_3142",
+    "heteronym": "一行",
+    "reading": "いっこう",
+    "kana_cer": 0.25,
+    "heard": "イチコー",
+    "text": "銀一行と遭遇して捕らわれるが、銀の温情で助命される。"
+   },
+   {
+    "key": "BASIC5000_4437",
+    "heteronym": "骨",
+    "reading": "こつ",
+    "kana_cer": 0.5,
+    "heard": "コト",
+    "text": "骨髄抑制、間質性肺炎、皮膚潰瘍など。"
+   },
+   {
+    "key": "BASIC5000_4661",
+    "heteronym": "角",
+    "reading": "つの",
+    "kana_cer": 0.5,
+    "heard": "ツナ",
+    "text": "角を矯めて、牛を殺す。"
+   }
+  ],
+  "note": "both sides katakana as uttered (JSUT kana_level2 already writes long vowels as ー), particle ヲ as オ"
+ },
+ "probe_qwen3_tts": {
+  "n_control": 400,
+  "n_wrong": 400,
+  "n_expected_per_arm": 400,
+  "control_kana_cer": 0.2067,
+  "control_exact": 0.9125,
+  "control_exact_ci": [
+   0.885,
+   0.94
+  ],
+  "wrong_kana_cer": 1.7142,
+  "wrong_flagged": 0.9875,
+  "wrong_flagged_ci": [
+   0.975,
+   0.9975
+  ],
+  "pairs_separated": 0.95,
+  "n_pairs": 400,
+  "control_flagged_examples": [
+   {
+    "key": "下_ゲ_1",
+    "spoken": "ゲ",
+    "gold": "ゲ",
+    "heard": "ケークルマ",
+    "kana_cer": 5.0
+   },
+   {
+    "key": "一_イツ_0",
+    "spoken": "イツ",
+    "gold": "イツ",
+    "heard": "ノエツ",
+    "kana_cer": 1.0
+   },
+   {
+    "key": "丁_テイ_1",
+    "spoken": "テイ",
+    "gold": "テイ",
+    "heard": "オトゥペンテイノヘンニイ",
+    "kana_cer": 5.5
+   },
+   {
+    "key": "今_キン_0",
+    "spoken": "キン",
+    "gold": "キン",
+    "heard": "エーキンウエ",
+    "kana_cer": 2.0
+   },
+   {
+    "key": "体_テイ_2",
+    "spoken": "テイ",
+    "gold": "テイ",
+    "heard": "テイサワ",
+    "kana_cer": 1.5
+   },
+   {
+    "key": "依_エ_0",
+    "spoken": "エ",
+    "gold": "エ",
+    "heard": "トーニカイエー",
+    "kana_cer": 6.0
+   },
+   {
+    "key": "兵_ヘイ_0",
+    "spoken": "ヘイ",
+    "gold": "ヘイ",
+    "heard": "ヘイユクラ",
+    "kana_cer": 2.0
+   },
+   {
+    "key": "子_シ_1",
+    "spoken": "シ",
+    "gold": "シ",
+    "heard": "、オンナジ",
+    "kana_cer": 4.0
+   },
+   {
+    "key": "定_テイ_0",
+    "spoken": "テイ",
+    "gold": "テイ",
+    "heard": "ヤステイシテイル",
+    "kana_cer": 3.5
+   },
+   {
+    "key": "平_ヘイ_1",
+    "spoken": "ヘイ",
+    "gold": "ヘイ",
+    "heard": "エイ",
+    "kana_cer": 1.0
+   },
+   {
+    "key": "恵_エ_1",
+    "spoken": "エ",
+    "gold": "エ",
+    "heard": "シエー",
+    "kana_cer": 2.0
+   },
+   {
+    "key": "弟_テイ_2",
+    "spoken": "テイ",
+    "gold": "テイ",
+    "heard": "コテイ",
+    "kana_cer": 1.0
+   },
+   {
+    "key": "日_ニチ_0",
+    "spoken": "ニチ",
+    "gold": "ニチ",
+    "heard": "、ナニニチマ",
+    "kana_cer": 1.5
+   },
+   {
+    "key": "曽_ゾ_1",
+    "spoken": "ゾ",
+    "gold": "ゾ",
+    "heard": "イマゾユー",
+    "kana_cer": 4.0
+   },
+   {
+    "key": "武_ブ_1",
+    "spoken": "ブ",
+    "gold": "ブ",
+    "heard": "ブチカラ",
+    "kana_cer": 3.0
+   },
+   {
+    "key": "法_ホッ_0",
+    "spoken": "ホッ",
+    "gold": "ホッ",
+    "heard": "ホシヌワ",
+    "kana_cer": 1.5
+   },
+   {
+    "key": "漁_リョウ_2",
+    "spoken": "リョウ",
+    "gold": "リョウ",
+    "heard": "リヨー",
+    "kana_cer": 0.3333333333333333
+   },
+   {
+    "key": "流_ル_0",
+    "spoken": "ル",
+    "gold": "ル",
+    "heard": "イルムノ",
+    "kana_cer": 3.0
+   },
+   {
+    "key": "牙_ガ_1",
+    "spoken": "ガ",
+    "gold": "ガ",
+    "heard": "ハハ",
+    "kana_cer": 2.0
+   },
+   {
+    "key": "由_ユイ_0",
+    "spoken": "ユイ",
+    "gold": "ユイ",
+    "heard": "ユーイ",
+    "kana_cer": 0.5
+   },
+   {
+    "key": "留_ル_2",
+    "spoken": "ル",
+    "gold": "ル",
+    "heard": "アルマモダ",
+    "kana_cer": 4.0
+   },
+   {
+    "key": "白_ハク_0",
+    "spoken": "ハク",
+    "gold": "ハク",
+    "heard": "、アキワク",
+    "kana_cer": 1.5
+   },
+   {
+    "key": "糧_リョウ_1",
+    "spoken": "リョウ",
+    "gold": "リョウ",
+    "heard": "リリョー",
+    "kana_cer": 0.3333333333333333
+   },
+   {
+    "key": "納_ナッ_2",
+    "spoken": "ナッ",
+    "gold": "ナッ",
+    "heard": "ナマメ",
+    "kana_cer": 1.0
+   },
+   {
+    "key": "納_ノウ_1",
+    "spoken": "ノウ",
+    "gold": "ノウ",
+    "heard": "ノウスズ",
+    "kana_cer": 1.5
+   }
+  ],
+  "wrong_missed_examples": [
+   {
+    "key": "化_カ_2",
+    "spoken": "ケ",
+    "gold": "カ",
+    "heard": "カ",
+    "kana_cer": 0.0
+   },
+   {
+    "key": "嫌_ゲン_2",
+    "spoken": "ケン",
+    "gold": "ゲン",
+    "heard": "ゲン",
+    "kana_cer": 0.0
+   },
+   {
+    "key": "客_カク_1",
+    "spoken": "キャク",
+    "gold": "カク",
+    "heard": "カク",
+    "kana_cer": 0.0
+   },
+   {
+    "key": "由_ユウ_0",
+    "spoken": "ユイ",
+    "gold": "ユウ",
+    "heard": "ユー",
+    "kana_cer": 0.0
+   },
+   {
+    "key": "質_チ_1",
+    "spoken": "シチ",
+    "gold": "チ",
+    "heard": "チ",
+    "kana_cer": 0.0
+   }
+  ]
+ }
+}

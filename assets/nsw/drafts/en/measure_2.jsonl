@@ -1,0 +1,100 @@
+{"lang": "en", "class": "measure", "carrier": "The claim form lists {} as the measured amount.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our adjuster recorded {} during the site inspection.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Can you confirm that the reported figure was {} on the day of the incident?", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please enter {} in the field marked measured value.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The policy file shows {} for the damaged item.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "According to the surveyor, the reading came to {} at the property.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Is {} the amount you noted on the inspection sheet?", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "We need proof that the recorded value was {} before we approve the claim.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The underwriter accepted {} as the declared figure.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Your renewal notice states {} next to the coverage details.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Was the reading really {} when the water damage was found?", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Kindly attach a photo showing {} on the gauge.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The assessor wrote down {} for the flooded basement.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our records show {} for the cargo listed on your policy.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Before closing the case, we checked that {} matches the original report.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please tell us whether {} is correct for the shipment you insured.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "{} was entered as the measured figure in your claim.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The loss report notes {} beside the description of the damage.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Could you explain why the estimate says {} instead of the earlier figure?", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "We will reimburse you based on {} as stated in the appraisal.", "domain": "insurance", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Your checked bag allowance on this route is {} per passenger.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The hotel says the shuttle ride to the airport covers {} along the coast.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please keep your carry-on under {} to avoid extra fees.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Is it true that the hiking trail on this tour is {} long?", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The booking notes mention a forecast of {} for your arrival day.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our records show the drive from the station to the resort is {} in total.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Excess luggage above {} will be charged at the counter.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Could you confirm that the ferry crossing is about {} each way?", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The guide estimates {} for the walking part of the excursion.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Your rental car itinerary covers {} on the scenic route.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Guests should expect {} on the mountain pass during the trip.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The cabin bag limit for this airline is {} at the gate.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Did the agent tell you the beach is only {} from the hotel?", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "We have noted {} as the weight of your sports equipment.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The pool at the villa is heated to {} all season.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please be aware that the cycling tour runs for {} through the valley.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "{} is the maximum allowed for your checked suitcase.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The itinerary lists {} as the distance between the stops.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Would you like a transfer, since the venue is {} from your lodge?", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The overnight low at the campsite is usually {} at this time of year.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "This package of rice contains {} according to the label.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The tape measure near the tools extends to {} when fully open.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Can you check whether the box really holds {} of detergent?", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our bestselling water bottle holds {} and keeps drinks cold.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The fabric roll you ordered is {} long.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please note that the sofa cushion foam is {} thick.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The scale at the checkout showed {} for your apples.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Is {} the correct size for the curtain you want?", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Delivery is free for parcels lighter than {} in our store.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The bag of dog food on the top shelf weighs {} exactly.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "This freezer keeps food at {} even on warm days.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "We can cut the garden hose to {} if you prefer.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The paint tin in your basket holds {} of colour.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Could you tell me if the rug is {} across?", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "{} is printed on the side of the flour sack.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our coffee beans come in bags of {} for regular customers.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The cable you picked up is {} from end to end.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Shoppers often ask whether the jug really holds {} of juice.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please weigh the bananas again, since the receipt says {} only.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The cooler bag keeps contents at {} for most of the afternoon.", "domain": "retail", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our steak special today is a cut of {} served with salad.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The soup bowl holds {} and comes with fresh bread.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please keep the cold room at {} at all times.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Is it true that the sharing pizza is {} wide?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The chef asked for {} of cream for tonight's dessert.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our carafe of house lemonade holds {} for the table.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Delivery is available to anyone within {} of the restaurant.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Could you confirm that the fish weighed {} before cooking?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The oven should reach {} before the bread goes in.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Each portion of pasta is {} before it is boiled.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The supplier delivered {} of potatoes this morning.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "We serve the house wine in glasses of {} on the terrace.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please note that the walk-in freezer showed {} during the check.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our signature burger patty is {} of ground beef.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "{} of flour is needed for the pastry dough tonight.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The milkshake comes in a cup holding {} with extra toppings.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Would you prefer the smaller jug of {} instead?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The health inspector recorded {} in the dessert fridge.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our long table on the patio measures {} from end to end.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The kitchen ordered {} of cheese for the weekend menu.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Your prescription bottle contains {} of the oral solution.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please store this medicine below {} and away from sunlight.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The pharmacist measured {} of syrup for your child.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Is {} the dose the doctor wrote on your note?", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "This tube of ointment holds {} and should last a while.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Your weight was recorded as {} at today's visit.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Keep the insulin pens at {} until you open them.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The bandage roll on the counter is {} long.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Could you confirm that your child weighs {} for the dosage chart?", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The nasal spray bottle contains {} of saline.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "{} is the amount of liquid you should mix with the powder.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Your thermometer reading of {} suggests a mild fever.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Please take {} of the suspension after meals.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "We noted {} as your body weight on the record.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The compression sock fits a calf of up to {} around.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The vaccine fridge must stay at {} during the night.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Ask the pharmacist if {} is too much for an elderly patient.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "The cough mixture bottle holds {} in total.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Our delivery van carries orders within {} of the pharmacy.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "en", "class": "measure", "carrier": "Did your nurse say {} was your temperature this morning?", "domain": "pharmacy", "author": "measure_2"}

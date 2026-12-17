@@ -1,0 +1,100 @@
+{"lang": "de", "class": "money", "carrier": "Ihr Einkauf kostet insgesamt {}.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Können Sie mir bitte {} in bar zurückgeben?", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Pullover ist heute auf {} reduziert.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte zahlen Sie {} an der Kasse.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Wir erstatten Ihnen {} auf Ihre Karte zurück.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr Gutschein hat noch ein Restguthaben von {}.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für diese Jacke berechnen wir {} inklusive Änderung.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Haben Sie wirklich {} für die Schuhe bezahlt?", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Rücksendung wird Ihnen mit {} gutgeschrieben.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Laut Kassenbon haben Sie {} ausgegeben.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ab einem Einkaufswert von {} entfällt die Versandgebühr.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Fernseher kostet im Angebot nur noch {}.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte bestätigen Sie die Zahlung über {} mit Ihrer PIN.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihre Bonuspunkte entsprechen einem Wert von {}.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Kostet das Sofa wirklich {} mit Lieferung?", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Das Geschenkset bekommen Sie heute für {}.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Sie bekommen {} Wechselgeld zurück.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihre Ratenzahlung beträgt monatlich {}.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Mit Ihrer Kundenkarte sparen Sie heute {}.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Legen Sie bitte noch {} drauf, dann passt es.", "domain": "retail", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr Flug nach Lissabon kostet {} pro Person.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für die Sitzplatzreservierung fallen zusätzlich {} an.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Das Hotelzimmer kostet {} pro Nacht inklusive Frühstück.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte überweisen Sie die Anzahlung von {} bis Freitag.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Stornogebühr für Ihre Buchung beträgt {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ist der Preis von {} schon mit Steuern berechnet?", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Mietwagen kostet für die gesamte Woche {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für das Zusatzgepäck berechnen wir {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihre Pauschalreise nach Mallorca kostet insgesamt {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Wir haben Ihnen {} für den ausgefallenen Flug erstattet.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Kurtaxe von {} zahlen Sie direkt im Hotel.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Können Sie mir ein Zimmer unter {} pro Nacht empfehlen?", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Aufpreis für die Kabine mit Meerblick liegt bei {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Bahnfahrkarte nach Wien kostet mit Rabatt {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte halten Sie {} als Kaution für den Wagen bereit.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihre Reiseversicherung schlägt mit {} zu Buche.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für die Umbuchung verlangen wir eine Gebühr von {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Restbetrag von {} ist vor Reiseantritt fällig.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Möchten Sie das Upgrade für {} hinzubuchen?", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr Reisegutschein über {} ist noch bis Jahresende gültig.", "domain": "travel booking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Auf Ihrem Girokonto ist ein Guthaben von {} verfügbar.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Wir haben gestern {} von Ihrem Konto abgebucht.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Möchten Sie {} auf Ihr Sparkonto überweisen?", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr Dispositionsrahmen liegt derzeit bei {}.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Kontoführungsgebühr beträgt monatlich {}.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Am Automaten können Sie täglich bis zu {} abheben.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Eine Gutschrift über {} ist heute eingegangen.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte bestätigen Sie die Überweisung von {} an Herrn Weber.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihre Kreditkartenabrechnung weist {} aus.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die monatliche Kreditrate beläuft sich auf {}.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für die Auslandsüberweisung fallen {} an Gebühren an.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Haben Sie eine Lastschrift über {} veranlasst?", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr Depot hat diesen Monat {} an Wert gewonnen.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Wir haben eine verdächtige Zahlung von {} gesperrt.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Sparplan sieht eine Rate von {} vor.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr aktueller Kontostand beträgt {}.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Zinsen für dieses Jahr belaufen sich auf {}.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte zahlen Sie {} am Schalter ein.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Das Darlehen über {} wurde soeben bewilligt.", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Können Sie mir sagen, warum {} belastet wurden?", "domain": "banking", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr neuer monatlicher Abschlag für Strom beträgt {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Jahresabrechnung ergibt eine Nachzahlung von {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Wir erstatten Ihnen {} aus der Gasabrechnung.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Grundpreis für Ihren Wassertarif liegt bei {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte überweisen Sie {} bis zum Monatsende.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Warum ist meine Heizkostenabrechnung mit {} so hoch?", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Mit dem neuen Tarif sparen Sie jährlich etwa {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für die Zählerablesung vor Ort berechnen wir {} extra.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr Guthaben von {} wird mit dem nächsten Abschlag verrechnet.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Anschlussgebühr für den Hausanschluss beträgt {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihre Müllgebühren für das Quartal betragen {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Laut Abrechnung schulden Sie uns noch {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Können Sie meinen Abschlag auf {} senken?", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Mahngebühr für die verspätete Zahlung beträgt {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ab sofort buchen wir monatlich {} für Fernwärme ab.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Bonusgutschrift von {} erscheint auf Ihrer Schlussrechnung.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte bestätigen Sie, dass Sie {} per Lastschrift zahlen möchten.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr Abwasserentgelt beläuft sich auf {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Kaution für den neuen Zähler beträgt {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Wir haben die offene Forderung von {} an das Inkasso übergeben.", "domain": "utilities", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Nachnahmegebühr für Ihr Paket beträgt {}.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte halten Sie {} für den Zusteller bereit.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Zoll verlangt für Ihre Sendung {}.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der Versand ins Ausland kostet {}.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihr Paket ist bis zu einem Wert von {} versichert.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für die Expresszustellung berechnen wir {}.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Haben Sie die Einfuhrumsatzsteuer von {} schon bezahlt?", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Abholung an der Packstation kostet zusätzlich {}.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Wir erstatten Ihnen {} für die beschädigte Lieferung.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Der angegebene Warenwert von {} wurde geprüft.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Ihre Sendung wird nach Eingang von {} sofort ausgeliefert.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Das Porto für diesen Brief beträgt {}.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Kann ich {} auch mit Karte beim Boten bezahlen?", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Lagergebühr für Ihr Paket liegt inzwischen bei {}.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für die Wunschzustellung am Samstag fallen {} an.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Haftung ist auf {} pro Sendung begrenzt.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Bitte begleichen Sie die Zollgebühr von {} online.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Für Ihre Rücksendung erstatten wir {} Versandkosten.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Eine Sperrgutsendung kostet bei uns {}.", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "de", "class": "money", "carrier": "Die Gebühr von {} wird beim Empfänger kassiert.", "domain": "parcel delivery", "author": "money_1"}

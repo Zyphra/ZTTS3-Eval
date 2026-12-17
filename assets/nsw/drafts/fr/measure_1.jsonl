@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "measure", "carrier": "La fiche technique de votre coffre indique {} comme valeur de référence.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pour l'assurance de votre coffre, la mesure déclarée est de {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous confirmer que la valeur notée dans le contrat est bien {} ?", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le conseiller a inscrit {} dans le dossier de garantie du coffre.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Notre agence a relevé {} lors de l'inspection de la salle des coffres.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La mesure retenue pour l'expertise de votre bien est {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Merci de vérifier la valeur de {} indiquée sur votre attestation.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Selon le rapport de l'expert mandaté par la banque, on obtient {} pour ce lot.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le rapport de contrôle de la chambre forte mentionne actuellement {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Veuillez noter {} dans le formulaire de déclaration du dépôt.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La banque a enregistré {} comme mesure officielle de votre lingot.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Est-ce que la valeur de {} figure bien sur le certificat du dépôt ?", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le relevé transmis par la succursale mentionne {} pour cet objet.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Nous avons consigné {} dans votre dossier de prêt immobilier.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "D'après le diagnostic joint au prêt, la mesure s'établit à {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pour finaliser l'estimation, notre expert a noté {} ce matin.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Indiquez {} dans la case prévue à cet effet, s'il vous plaît.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le dossier de financement retient {} comme mesure de référence.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre conseillère confirme {} pour la valeur inscrite au contrat.", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Avez-vous bien reçu le document qui mentionne {} ?", "domain": "banking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le relevé de votre compteur indique {} pour cette période.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Notre technicien a mesuré {} lors de son passage chez vous.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La valeur relevée sur votre installation est de {} aujourd'hui.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous nous confirmer que votre appareil affiche {} ?", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le boîtier de la chaudière signale {} depuis ce matin.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre facture mentionne {} comme mesure de consommation relevée.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Selon notre dernier contrôle, le réseau présente {} à cet endroit.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Merci d'indiquer {} dans votre espace client avant vendredi.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le service d'entretien a noté {} sur le rapport d'intervention.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Est-il normal que l'écran de contrôle indique {} en ce moment ?", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Nous avons enregistré {} lors de la visite de contrôle.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La mesure transmise par votre compteur connecté est {}.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le technicien recommande de ne pas dépasser {} sur cette installation.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre déclaration indique {}, ce qui correspond à nos relevés.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Après réparation, l'appareil affiche désormais {} sans problème.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La valeur de {} a été relevée sur la conduite principale.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Signalez-nous tout écart par rapport à {} sur votre relevé.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le diagnostic énergétique de votre logement retient {} pour ce poste.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Notre agent a noté {} près du point de raccordement.", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Souhaitez-vous que nous enregistrions {} comme nouvelle valeur ?", "domain": "utilities", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La compagnie autorise {} pour ce type de réservation.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre billet mentionne {} comme limite pour le bagage en soute.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le carnet de voyage annonce {} pour cette étape, pensez à vous équiper.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La brochure de l'hôtel mentionne {} pour l'équipement demandé.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pour ce vol, la limite indiquée sur votre réservation est {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le guide précise la valeur de {} pour cette activité.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous confirmer que votre valise ne dépasse pas {} ?", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Selon votre itinéraire, la valeur prévue pour la prochaine étape est {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Les informations de votre séjour indiquent {} en moyenne.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La croisière autorise {} par passager dans les cabines standard.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Notre agence a noté {} dans les détails de votre circuit.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre résidence de vacances a communiqué {} pour cet équipement.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Attention, le transporteur limite les bagages à main à {}.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La fiche de la randonnée réservée indique {} environ.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre loueur indique {} pour la limite prévue au contrat.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Est-ce que {} vous convient pour l'excursion de demain ?", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La fiche du séjour mentionne {} pour l'activité choisie.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le comptoir d'enregistrement a mesuré {} pour votre bagage.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le formulaire de la navette vers l'aéroport demande {} pour votre équipement.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "D'après la fiche de l'hébergement, on relève {} pour cet espace.", "domain": "travel booking", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre colis mesure {} selon notre dernier contrôle en entrepôt.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le livreur a relevé {} lors de la prise en charge.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous confirmer la mesure de {} indiquée sur l'étiquette ?", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Notre centre de tri a enregistré {} pour cet envoi.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La limite pour ce tarif d'expédition est fixée à {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le point relais a enregistré {} à la réception de votre envoi.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Selon le bordereau, votre paquet présente {} au contrôle.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le carnet de bord du camion indique {} pour vos produits.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Merci d'indiquer {} dans le champ prévu du formulaire d'envoi.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le transporteur a noté {} sur le bon de livraison.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre envoi dépasse {}, des frais supplémentaires s'appliquent.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le scanner de l'entrepôt affiche {} pour ce carton.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Est-ce que {} correspond bien à ce que vous avez déclaré ?", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le chauffeur a signalé {} lors du dernier contrôle.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Nous avons mesuré {} lors de la vérification du colis.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pour les produits frais, le contrôle à quai relève {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le suivi en ligne mentionne {} pour votre expédition.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre déclaration indique {}, mais notre contrôle diffère.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Ce format de boîte accepte jusqu'à {} au maximum.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Signalez-nous si l'étiquette indique autre chose que {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le produit que vous avez choisi affiche {} sur son emballage.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous me dire si {} correspond à vos besoins ?", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La fiche du produit mentionne {} pour cet article.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Ce modèle existe aussi en version {} dans notre catalogue.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Notre vendeur a vérifié {} sur l'étiquette du rayon.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "L'article commandé indique {} dans sa description.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Nous vous conseillons plutôt le format {} pour votre usage.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Selon le fabricant, cet appareil supporte jusqu'à {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La promotion de la semaine concerne les formats de {} seulement.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le panneau du rayon affiche {} pour ce produit.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Avez-vous remarqué que l'étiquette indique {} ?", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le conditionnement standard de ce produit est de {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Votre commande en ligne précise {} pour cet article.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La caisse a enregistré {} pour vos achats du jour.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Pour un retour, indiquez {} dans le formulaire du service client.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Le magasin le plus proche nous a transmis {} pour cet article.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Cet article est vendu en {} et ne se fractionne pas.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "La notice précise de ne pas dépasser {} lors de l'utilisation.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Nos clients préfèrent généralement le format de {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "fr", "class": "measure", "carrier": "Souhaitez-vous que nous réservions le modèle de {} pour vous ?", "domain": "retail", "author": "measure_1"}

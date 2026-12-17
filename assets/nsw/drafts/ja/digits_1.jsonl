@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "digits", "carrier": "お荷物の追跡番号は{}です。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "伝票番号{}のお荷物は、明日の午前中にお届け予定です。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "不在票に記載された{}をお手元にご用意ください。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "再配達のご依頼は、お問い合わせ番号{}でお受けしております。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お届け先の確認のため、受付番号{}を読み上げてください。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "こちらの荷物の追跡番号、{}で合っていますか？", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "配達員が持参する控えには{}と印字されています。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "宅配ボックスの暗証番号は{}に設定されました。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "集荷のご予約番号は{}となりますので、お控えください。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お問い合わせの際は、伝票右上の{}をお伝えください。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "{}のお荷物は、現在配送センターで保管しております。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "返品の際は、返送用の受付番号{}を箱に記入してください。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "コンビニ受け取りの認証番号は{}です。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お客様のお荷物の管理番号を確認すると、{}でした。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "差出人様から伝えられた番号{}で検索してみてください。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "受取時にはロッカーの画面に{}を入力してください。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "配送状況は、追跡番号{}でいつでもご確認いただけます。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "申し訳ございませんが、{}の荷物はまだ発送されておりません。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ご指定の営業所留めのお荷物は、照会番号{}で承っております。", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "念のため、追跡番号をもう一度お願いします、{}でよろしいですか？", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お客様の口座番号は{}です。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "振込先の口座番号として{}をご入力ください。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "本人確認のため、お客様番号{}を確認させていただきます。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ワンタイムパスワードは{}ですので、画面に入力してください。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お振込みの受付番号は{}となっております。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "キャッシュカードの再発行は、受付番号{}で手続き中です。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ご登録の口座番号、{}で間違いございませんか？", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お取引の照会番号{}を窓口でお伝えください。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "新しい暗証番号は{}に変更されました。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "送金の際は、受取人の口座番号{}をよくご確認ください。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "届いた認証コードは{}でしたか？", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "こちらの明細の取引番号は{}と記載されています。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ローンのお申込み番号{}について、審査が完了しました。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ネットバンキングのログインには、契約者番号{}をお使いください。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "{}の口座から公共料金が引き落とされます。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "店頭の番号札は{}ですので、お呼びするまでお待ちください。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お問い合わせ番号{}の件で、担当者からお電話いたします。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "定期預金の証書番号は{}となっております。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "確認コードとして{}をSMSでお送りしました。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "口座開設の受付番号{}を必ずお控えください。", "domain": "banking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ご予約番号は{}でございます。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お客様の整理番号{}をお呼びいたしました。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "モバイルオーダーの受取番号は{}です。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お会計の際は、伝票番号{}をレジでお伝えください。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "テイクアウトのご注文番号{}のお客様、カウンターまでお越しください。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ご予約の確認番号、{}でお間違いないでしょうか？", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "店内のWiFiのパスワードは{}となっております。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ポイントカードの会員番号{}でポイントをお付けしました。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お持ち帰りのご注文は、番号{}でお呼びします。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "クーポンをご利用の方は、画面のコード{}を店員にお見せください。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "順番待ちの受付番号は{}ですので、しばらくお待ちください。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "デリバリーの注文番号{}の料理は、ただいま調理中です。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "レシートに印字された{}がお客様の注文番号です。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ご予約の際にお伝えした{}を、受付でおっしゃってください。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お店のアプリに会員番号{}を登録してください。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お客様の番号札は{}ですね、お料理ができ次第お持ちします。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "宴会のご予約は、確認番号{}で承りました。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ギフト券の裏面に記載された{}を入力してください。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お呼び出しいたします、番号{}のお客様はいらっしゃいますか？", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お忘れ物の管理番号{}で、お問い合わせください。", "domain": "restaurant", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お客様の予約番号は{}です。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "航空券の確認番号{}を、チェックインの際にご提示ください。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ホテルのご予約は、予約番号{}で確定しております。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "会員番号{}にマイルを加算いたしました。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "新幹線の予約番号、{}でお間違いありませんか？", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "レンタカーの受付番号は{}となっておりますので、お控えください。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ツアーのお申込み番号{}について、日程のご案内をお送りしました。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お問い合わせの際は、予約確認番号{}をお伝えください。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "キャンセルの手続きは、予約番号{}で完了しております。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お部屋の金庫の暗証番号は{}に設定してください。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "{}のご予約に、朝食を追加いたしました。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "変更後の予約番号は{}となりますので、ご注意ください。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "空港のカウンターでは、搭乗券の番号{}を確認いたします。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "旅行保険の証券番号は{}と記載されています。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "こちらのバウチャーにある{}を、フロントでお伝えください。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お預かりした手荷物の引換番号は{}です。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "フェリーの乗船予約は、受付番号{}で承りました。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "払い戻しの申請番号{}について、ご返金が完了しました。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お手元のメールに記載された{}を入力していただけますか？", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "高速バスの予約番号{}で、座席の変更が可能です。", "domain": "travel booking", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お客様の診察券番号は{}です。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ご予約の受付番号{}で、本日の診察を承っております。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "受付でお渡しした番号札は{}ですので、お呼びするまでお待ちください。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "患者番号{}の方、診察室へお入りください。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "オンライン予約の確認番号は{}となっております。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お薬手帳には、処方番号{}が記載されています。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "検査結果のお問い合わせは、検査番号{}でお願いいたします。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "保険証の記号番号として{}を登録いたしました。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ご予約の変更は、予約番号{}でお電話ください。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "診察券番号、{}でお間違いないですか？", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "次回のご予約は、受付番号{}で承りました。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "会計窓口では、番号{}が表示されたらお越しください。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "{}の患者様のカルテを、ただいま準備しております。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "健康診断の受診番号は{}と記載されています。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "紹介状には、紹介元の患者番号{}が書かれています。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "予約システムのログインには、診察券番号{}をお使いください。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "お薬の引換番号は{}ですので、薬局でお伝えください。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "ワクチン接種の予約番号{}について、日時を確認させてください。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "受付票の右上にある{}が、本日のお客様の番号です。", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "ja", "class": "digits", "carrier": "オンライン診療の待合室には、認証コード{}で入室できます。", "domain": "clinic appointments", "author": "digits_1"}

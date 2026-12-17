@@ -1,0 +1,100 @@
+{"lang": "en", "class": "time", "carrier": "Your claims adjuster will call you at {} tomorrow.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Can we schedule the vehicle inspection for {} on Thursday?", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The policy change takes effect at {} on the renewal date.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Please be at the assessment center by {} for your appraisal.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our phone line for urgent claims closes at {} on weekdays.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The accident report says the collision happened at {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Would {} work for a callback about your home policy?", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your coverage begins at {} on the start date shown in your contract.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The surveyor plans to arrive at your property around {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "We logged your claim notification at {} yesterday.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Is it possible to move the medical exam to {} instead?", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Coverage for the rental car ends at {} on the return day.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Please upload the photos of the damage before {} today.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our agent can meet you at the branch at {} if that suits you.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The water leak was noticed at {}, according to your statement.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Remember that the grace period expires at {} on Friday.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your video consultation with the underwriter starts at {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "According to the police report, the theft occurred at {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Should we expect your signed documents by {} this afternoon?", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The roadside assistance truck was dispatched at {} and is on its way.", "domain": "insurance", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "We have a table for you at {} on Saturday.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Could you book us a table for {} this evening?", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The kitchen stops taking orders at {} tonight.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your takeaway order will be ready for pickup at {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Brunch is served every Sunday until {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Is there still availability at {} for a large party?", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our evening drinks special starts at {} and runs until closing.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Please arrive by {} so we can seat your group together.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The chef's tasting menu begins promptly at {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "We can hold your reservation until {}, but not later.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Would you prefer {} or a later seating?", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your courier picked up the food at {} and is heading your way.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Lunch service on weekdays ends at {}.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The private dining room is booked from {} for your celebration.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Can the cake be brought out at {} during dinner?", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our terrace opens to guests at {} when the weather allows.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "We received your online booking at {} today.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Last call at the bar is {} on Fridays.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The wine tasting event kicks off at {} in the cellar.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Please confirm whether {} is still good for your table.", "domain": "restaurant", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your parcel is scheduled to arrive at {} today.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The driver attempted delivery at {} but nobody answered.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Packages dropped off before {} ship the same day.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our depot closes for collections at {} on weekdays.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Can the courier come by at {} instead?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your shipment was scanned at the sorting hub at {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The locker will hold your package until {} on Monday.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Expect a text message from the driver shortly before {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Please leave the parcel at reception if it arrives after {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The returns counter opens at {} each morning.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "We recorded the signature for your delivery at {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Is {} a convenient slot for the furniture delivery?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your parcel left our warehouse at {} and is in transit.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The pickup window ends at {}, so please have the box ready.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our van will be in your neighborhood around {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The customs office released your package at {} this morning.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Could you deliver the order no earlier than {}, please?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Drop off your return at the post office before {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The tracking page shows a delivery estimate of {} for your order.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "We will try again tomorrow at {} if you are not home.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The technician will read your meter at {} on Wednesday.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Power will be restored by {} according to our crews.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The planned water outage starts at {} and affects your street.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Can our engineer visit you at {} to check the boiler?", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Off-peak electricity rates apply from {} every night.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your gas supply was reconnected at {} today.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The outage was reported to us at {} by several neighbors.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our customer service desk is open until {} on weekdays.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Please make sure someone is home at {} for the smart meter installation.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Would {} suit you for the inspection of your heating system?", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Maintenance work on the pipeline will finish around {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Peak pricing ends at {}, so you may want to run appliances later.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The street lights in your area switch on at {} in winter.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "We noticed unusual water usage at {} last night.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our crew is expected to arrive on site at {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Is it alright if the meter reader comes at {} instead?", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your solar panel inspection is booked for {} next week.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Service in your area was interrupted at {} because of the storm.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Payments made before {} are processed the same day.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The emergency team confirmed the leak was fixed at {}.", "domain": "utilities", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your new router will be installed at {} on Tuesday.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Network maintenance is planned to begin at {} tonight.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Can the technician come at {} to fix the fiber connection?", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your free calling period starts at {} each evening.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The outage in your area began at {} and is being investigated.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "We registered your number transfer request at {} today.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our store opens at {}, so you can collect your phone then.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Would {} be a good moment for our support team to call you back?", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your data plan renews automatically at {} on the billing day.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The service was restored at {}, so please restart your modem.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our live chat agents are available until {} every day.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Please keep your line free at {} for the activation call.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Your SIM card was activated at {} this morning.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The billing system logged an international call at {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Is {} still convenient for the installation appointment?", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "The upgrade window closes at {}, after which prices change.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Expect a brief interruption to your internet at {} tonight.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Our engineer checked the line remotely at {} and found no fault.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Please visit the shop before {} to swap your handset.", "domain": "telecom", "author": "time_1"}
+{"lang": "en", "class": "time", "carrier": "Unlimited weekend data kicks in at {} on Friday.", "domain": "telecom", "author": "time_1"}

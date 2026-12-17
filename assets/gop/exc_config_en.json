@@ -1,0 +1,43 @@
+{
+ "encoder": "whisper_large_v3",
+ "layer": 28,
+ "K": 4,
+ "dev_grid": {
+  "hubert_large:12": {
+   "acc": 0.877,
+   "n": 1236,
+   "undefined": 0
+  },
+  "hubert_large:18": {
+   "acc": 0.9183,
+   "n": 1236,
+   "undefined": 0
+  },
+  "hubert_large:24": {
+   "acc": 0.9013,
+   "n": 1236,
+   "undefined": 0
+  },
+  "whisper_large_v3:16": {
+   "acc": 0.7985,
+   "n": 1236,
+   "undefined": 0
+  },
+  "whisper_large_v3:24": {
+   "acc": 0.8665,
+   "n": 1236,
+   "undefined": 0
+  },
+  "whisper_large_v3:32": {
+   "acc": 0.9159,
+   "n": 1236,
+   "undefined": 0
+  }
+ },
+ "selected_on": "2026-12-11, by the benchmark owner: the encoder layer that best answers the reading actually spoken on the forced-reading Kokoro control (dev words), under the whitened-centroid rule; see `encoder_change` in assets/gop/instrument_en.json. `dev_grid` is the earlier selection on human speech under typicality.",
+ "selected_before_2026_12_11": {
+  "encoder": "hubert_large",
+  "layer": 18,
+  "how": "WHD probe dev homographs, EXC sense accuracy"
+ }
+}

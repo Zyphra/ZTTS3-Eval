@@ -1,0 +1,100 @@
+{"lang": "en", "class": "money", "carrier": "Your prescription co-pay comes to {} at this pharmacy.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The total for your refill today is {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Could you confirm that {} was charged for the allergy medication?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Without insurance, this inhaler would cost {} per box.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your pharmacy savings card took {} off the bill.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The balance owed for last week's pickup is {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Please bring {} when you collect the compounded cream.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Is {} the price you were quoted for the eye drops?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your flexible spending account was billed {} for these vitamins.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The generic version of this tablet is only {} at our counter.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We refunded {} to your card for the returned bandages.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Our records show an outstanding pharmacy balance of {} on your profile.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The pharmacist says the vaccine will cost you {} out of pocket.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Did you know that {} is the discounted price with our loyalty program?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Please pay {} at the drive-through window when you arrive.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your monthly supply of insulin pens totals {} after coverage.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The delivery charge for your medication order was waived, so you owe {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We can match the competitor's price of {} for this antibiotic.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your receipt shows {} for the blood pressure monitor.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Kindly note that {} will be charged when the specialty medicine ships.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your electricity bill for this period is {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The water company has applied a credit of {} to your account.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Please pay {} by the due date to avoid a late fee.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Was {} the amount you expected for heating this winter?", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your gas account currently shows an unpaid balance of {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Autopay will withdraw {} from your checking account next week.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The new connection deposit for your apartment is {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We estimate your average bill will be {} under the budget plan.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "A reconnection charge of {} applies to restore service.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your solar panels earned you a credit of {} this cycle.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The sewer surcharge added {} to this statement.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Could you tell me why my internet bill went up to {}?", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your rebate check for the efficient furnace will be {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The final bill for your old address came to {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Please note that {} has been received toward your trash collection service.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your projected annual savings from the smart thermostat is {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We have set up a payment arrangement starting with {} next Friday.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The meter reading puts your current charges at {} so far.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your landlord forwarded a utility share of {} for the shared hallway lights.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "After the storm credit, your remaining balance is {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your available balance is {} as of this morning.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We have recorded a deposit of {} into your savings account.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Please confirm the transfer of {} to your landlord.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your overdraft limit has been raised to {}.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "A card payment of {} was declined at the grocery store.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Would you like to withdraw {} from the teller?", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your minimum credit card payment this month is {}.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The wire transfer of {} has cleared successfully.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Interest earned on your account this quarter came to {}.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Did you authorize a purchase of {} at the hardware store?", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your loan repayment of {} is scheduled for tomorrow.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We noticed an unusual charge of {} on your debit card.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The cashier's check you requested is for {}.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your daily withdrawal limit at our machines is {}.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Please deposit at least {} to open the account.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The mobile check deposit of {} is pending review.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your statement closing balance was {} last period.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We reversed the fee and credited {} back to your account.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Can you send {} to your sister using instant transfer?", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your mortgage escrow shortage is {} this year.", "domain": "banking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your monthly premium for auto coverage is {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The insurer approved your claim and will pay {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your deductible for this policy is {} per incident.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Could you explain why my renewal quote rose to {}?", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The adjuster estimated the roof damage at {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "You will receive a reimbursement of {} for the rental car.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your health plan covered the visit, leaving you with {} to pay.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Please pay {} to reinstate your lapsed policy.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The safe driver discount saves you {} on this term.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your out-of-pocket maximum for the year is {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We have issued a refund of {} after you cancelled the travel policy.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Is {} enough coverage for your jewelry rider?", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The settlement offer for your water damage claim is {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your pet insurance plan reimbursed {} for the vet visit.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Adding a teenage driver will raise your premium by {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The policy pays {} for each night you spend in the hospital.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Kindly remit {} before the grace period ends.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your renters policy covers personal property up to {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The dental plan's annual benefit limit is {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We have received your payment of {} for the life insurance policy.", "domain": "insurance", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your round-trip ticket to Lisbon comes to {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The hotel requires a deposit of {} at check-in.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Would you like to upgrade your seat for {}?", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The total for your cruise booking is {} including taxes.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "A change fee of {} applies to this reservation.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your rental car for the week will cost {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "We refunded {} after the airline cancelled your flight.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Checked baggage on this route is {} per bag.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Is {} within your budget for the beach resort?", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The travel agency is holding your package at {} until tomorrow.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your loyalty points covered all but {} of the fare.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The airport shuttle costs {} per person.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Please pay the remaining balance of {} before departure.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The guided tour of the old town is {} for adults.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your train pass for the summer holidays is {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Early booking saved you {} on this vacation.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "The resort charges a daily amenity fee of {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Could you hold the suite at {} while I check with my partner?", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Your travel credit of {} expires at the end of the year.", "domain": "travel booking", "author": "money_1"}
+{"lang": "en", "class": "money", "carrier": "Breakfast can be added to your stay for {} per night.", "domain": "travel booking", "author": "money_1"}

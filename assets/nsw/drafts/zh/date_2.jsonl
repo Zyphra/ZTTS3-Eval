@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "date", "carrier": "您的套餐将于{}到期，请及时续费。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问您是在{}办理的宽带业务吗？", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "本期账单的缴费截止时间为{}。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的话费优惠活动从{}起正式生效。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "系统显示，您的手机卡于{}被暂停服务。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "宽带安装师傅会在{}上门，请保持电话畅通。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "{}之后，您的流量包会自动续订。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问能把停机时间改到{}吗？", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您申请的新卡已于{}寄出，请注意查收。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "我们将在{}对您所在小区进行网络升级。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的合约期至{}结束，届时可免费更换套餐。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "根据记录，您上次充值是在{}。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请在{}前完成实名认证，否则将影响正常使用。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "国际漫游服务将从{}开始为您开通。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您好，您的积分将在{}过期，请尽快兑换。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请确认，您是希望在{}办理销户手续吗？", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "新的资费标准自{}起执行。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的发票已于{}开具，可在网上营业厅下载。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "如果您在{}之前升级套餐，可以享受折扣。", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "我们的工程师预约在{}为您检修线路，您方便吗？", "domain": "telecom", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的包裹预计将于{}送达。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问您能在{}在家签收快递吗？", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "这件快递是{}从仓库发出的。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "由于天气原因，派送时间推迟到{}。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的退货申请已于{}受理成功。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "包裹将在驿站保留至{}，逾期将退回寄件人。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "系统显示，该订单在{}已经签收。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请把取件时间改到{}，谢谢。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "快递员会在{}联系您确认地址。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您寄出的文件已于{}到达目的地。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "我们将在{}安排上门取件，请提前打包好物品。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您好，这批货物需要在{}之前清关完毕。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问这个包裹是不是{}寄出的？", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "根据物流信息，您的快件于{}进入派送环节。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "假期结束后，我们会在{}恢复正常派送。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "如果{}还没收到，请联系客服处理。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您预约的大件配送已确认为{}。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "该快件的理赔申请需要在{}前提交。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "麻烦您在{}之后再来取件，届时货物才会到站。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的冷链包裹已于{}完成转运。", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的车险保单将于{}到期，请及时续保。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "本保险合同自{}起生效。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问事故是在{}发生的吗？", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的理赔款已于{}打入您的账户。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请在{}前缴纳续期保费，以免保单失效。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "被保险人的出生时间登记为{}，请您核对。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "我们在{}收到了您提交的理赔材料。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的保单犹豫期截止到{}。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "体检报告的出具时间是{}，请问对吗？", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "根据条款，等待期将在{}结束。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "{}之后发生的保险事故均在保障范围内。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请您确认保单的签署时间为{}。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的退保申请已在{}审核通过。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "理赔专员将在{}前与您联系。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问您希望保单从{}开始生效吗？", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "系统记录显示，您上次变更受益人是在{}。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的健康告知需要在{}之前补充完整。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "家财险的保障期限截至{}。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请提供{}当天的就诊记录。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您好，保单复效申请的最后期限是{}。", "domain": "insurance", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您预约的门诊时间是{}，请提前到达。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问您想改约到{}吗？", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "张医生{}有门诊，可以为您安排。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的复诊时间定在{}。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "检查结果{}之后即可领取。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请在{}之前完成术前检查。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您上次就诊的时间是{}，对吗？", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "体检中心{}还有空位，需要为您预约吗？", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "疫苗的加强针请在{}接种。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的手术已安排在{}进行。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "很抱歉，医生{}停诊，请您改约其他时间。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "处方有效期至{}，请及时取药。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问孩子的出生时间是{}吗？", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "牙科洗牙的预约已确认为{}。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "我们会在{}前通过短信提醒您就诊。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "康复理疗疗程将于{}结束。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的病历复印件{}可以到窗口领取。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "麻烦您确认，末次就诊时间为{}。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "由于专家出差，{}的门诊已经取消。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请于{}携带医保卡到服务台登记。", "domain": "clinic appointments", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "本次促销活动将持续到{}。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您购买的商品保修期至{}。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问您是在{}购买的这件商品吗？", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "会员积分将在{}全部作废。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "新品将于{}正式上市，敬请期待。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的退款已于{}原路退回。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "这张优惠券的有效期截至{}。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "门店将在{}暂停营业进行盘点。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您预订的商品{}可以到店提货。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请问可以把送货时间安排在{}吗？", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "根据小票显示，这笔订单的交易时间是{}。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "{}之后购买的商品不支持无理由退货。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "本店的店庆活动从{}开始。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您的预售订单将在{}发货。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "请在{}之前完成尾款支付。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "换季清仓活动于{}截止，欢迎选购。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您办理的会员卡将在{}到期，是否需要续卡？", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "商品的生产时间为{}，保质期请看包装说明。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "我们会在{}补货，到时候通知您。", "domain": "retail", "author": "date_2"}
+{"lang": "zh", "class": "date", "carrier": "您好，礼品卡的激活时间是{}。", "domain": "retail", "author": "date_2"}

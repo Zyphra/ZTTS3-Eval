@@ -1,0 +1,94 @@
+{
+ "set": "ru-stoliar",
+ "model": "Qwen/Qwen3.8-27B@1d4bf0f",
+ "prompt_version": "wikt-sense-v1",
+ "reasoning": "on, template default effort (xhigh)",
+ "max_tokens": 6000,
+ "sampling": "server default from generation_config.json (temperature 1.0, top_k 20, top_p 0.95)",
+ "subset": "1500 items drawn at random (rng 20261026) from the 3125 test-homograph items",
+ "n": 1500,
+ "bar": 0.975,
+ "per_seed": {
+  "0": {
+   "acc": 0.976,
+   "ci": [
+    0.968,
+    0.9833
+   ],
+   "passes_bar": false,
+   "unparsed_first_pass": 43,
+   "unparsed": 0
+  },
+  "1": {
+   "acc": 0.9773,
+   "ci": [
+    0.9693,
+    0.984
+   ],
+   "passes_bar": false,
+   "unparsed_first_pass": 40,
+   "unparsed": 0
+  },
+  "2": {
+   "acc": 0.9767,
+   "ci": [
+    0.968,
+    0.984
+   ],
+   "passes_bar": false,
+   "unparsed_first_pass": 21,
+   "unparsed": 1
+  },
+  "3": {
+   "acc": 0.972,
+   "ci": [
+    0.9627,
+    0.98
+   ],
+   "passes_bar": false,
+   "unparsed_first_pass": 49,
+   "unparsed": 2
+  },
+  "4": {
+   "acc": 0.9713,
+   "ci": [
+    0.9627,
+    0.9793
+   ],
+   "passes_bar": false,
+   "unparsed_first_pass": 84,
+   "unparsed": 6
+  }
+ },
+ "seed_mean": 0.9747,
+ "seed_range": [
+  0.9713,
+  0.9773
+ ],
+ "plurality_vote": {
+  "acc": 0.9753,
+  "ci": [
+   0.9667,
+   0.9827
+  ],
+  "passes_bar": false
+ },
+ "same_items": {
+  "greedy_reasoning_on": {
+   "acc": 0.972,
+   "ci": [
+    0.9627,
+    0.98
+   ],
+   "passes_bar": false
+  },
+  "greedy_reasoning_off": {
+   "acc": 0.9413,
+   "ci": [
+    0.9293,
+    0.9527
+   ],
+   "passes_bar": false
+  }
+ }
+}

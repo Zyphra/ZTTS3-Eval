@@ -1,0 +1,100 @@
+{"lang": "it", "class": "money", "carrier": "Il conto del suo tavolo ammonta a {} in totale.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Per la cena di stasera avete speso {} tutto compreso.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il menù degustazione costa {} a persona.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Le confermo che il coperto è già incluso nei {} indicati.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Può lasciare {} come caparra per la prenotazione?", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il pranzo di lavoro le è stato addebitato per {} sulla carta.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La torta per la festa viene a costare {} con la consegna.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Ho diviso il conto e ciascuno deve pagare {} alla cassa.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Quanto le avevano detto, {} oppure meno?", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il buono regalo del ristorante vale {} e scade a fine anno.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il servizio di catering per l'evento parte da {} circa.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Mi scusi, sullo scontrino leggo {} ma il prezzo esposto era diverso.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Avete una spesa minima di {} per la consegna a domicilio?", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La bottiglia di vino che ha scelto costa {} al tavolo.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Le restituiamo {} per il piatto arrivato freddo.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il resto che le spetta è di {}, ecco a lei.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Per il brunch della domenica chiediamo {} a testa.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La mancia lasciata dal cliente era di {} questa sera.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Potrebbe confermarmi se il totale corretto è {}?", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Con lo sconto della tessera, il conto scende a {} oggi.", "domain": "restaurant", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il farmaco prescritto costa {} senza ricetta rossa.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La quota a suo carico per questa confezione è di {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Per lo sciroppo deve pagare {} alla cassa della farmacia.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il ticket regionale sulla ricetta è di {} per ogni confezione.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La crema solare in promozione oggi costa {} invece del solito prezzo.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Le ricordo che il generico costa {} ed è equivalente.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il totale degli acquisti in farmacia è {} con lo scontrino parlante.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Ha diritto a una detrazione fiscale su {} di spese mediche.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il test rapido che cerca costa {} a confezione.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Può confermare di aver pagato {} per i fermenti lattici?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La differenza tra il generico e l'originale è di {} in tutto.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La consegna dei farmaci a domicilio costa {} per ordine.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "L'integratore che le ho consigliato ha un prezzo di {} al pezzo.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Abbiamo rimborsato {} sul suo conto per il prodotto difettoso.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il misuratore di pressione costa {} con la garanzia inclusa.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Quanto le è venuto a costare, {} come la scorsa volta?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il suo credito sulla carta fedeltà della farmacia è di {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Per la preparazione galenica chiediamo {} al ritiro.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La spesa per le analisi in farmacia risulta di {} complessivi.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Le restano da saldare {} per l'ordine del mese scorso.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il saldo disponibile sul suo conto corrente è di {}.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Ha effettuato un bonifico di {} verso un conto estero.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La rata mensile del mutuo è pari a {} da questo mese.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il canone del conto le viene addebitato per {} ogni trimestre.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Desidera prelevare {} allo sportello oggi?", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Le confermiamo l'accredito dello stipendio per {} in data odierna.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il limite giornaliero della sua carta è fissato a {} al momento.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Abbiamo bloccato un pagamento sospetto di {} sulla sua carta.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La commissione per il bonifico istantaneo è di {} a operazione.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il prestito personale richiesto ammonta a {} con tasso fisso.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Può confermare l'importo di {} prima che autorizzi l'operazione?", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Sul libretto di risparmio risultano depositati {} a oggi.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La spesa più alta del mese scorso è stata di {} in un negozio online.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il fido concesso sul conto aziendale è di {} fino a nuovo avviso.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Per aprire il deposito vincolato servono almeno {} iniziali.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Ha ricevuto {} da un contatto tramite pagamento istantaneo.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La sua carta prepagata è stata ricaricata con {} stamattina.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Gli interessi maturati nell'anno ammontano a {} lordi.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Ci risulta un addebito diretto di {} per la bolletta della luce.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "L'assegno circolare che ha richiesto è stato emesso per {} ieri.", "domain": "banking", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il prezzo finale della giacca, già scontato, è di {}.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il totale del carrello è {} con la spedizione gratuita.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Questo modello di scarpe costa {} nel nostro negozio.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Le abbiamo emesso un buono reso del valore di {}.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Con i punti accumulati le scaliamo {} dal prossimo acquisto.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La lavatrice in offerta questa settimana costa {} con il ritiro dell'usato.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il rimborso di {} arriverà sulla sua carta entro pochi giorni.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il televisore che ha visto in vetrina ora costa {} soltanto.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Per la spedizione espressa deve aggiungere {} al totale.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Mi conferma che ha pagato {} per questo articolo?", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La gift card che ha ricevuto ha un saldo residuo di {}.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Questo divano lo può avere a rate con {} al mese.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il prezzo di listino era {} prima dei saldi.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Siamo spiacenti, la cassa ha registrato {} per errore.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La borsa in pelle è disponibile a {} anche online.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Con questa promozione risparmia {} sul totale della spesa.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La consegna e il montaggio del mobile costano {} in più.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il suo ordine indicato in fattura ammonta a {} complessivi.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Ogni cliente può spendere fino a {} con il buono aziendale.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il cesto di frutta che ha ordinato costa {} con la consegna.", "domain": "retail", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il premio annuo della sua polizza auto è di {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La franchigia prevista dal contratto ammonta a {} per sinistro.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Le liquideremo {} per i danni subiti dall'abitazione.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La rata semestrale dell'assicurazione questa volta è di {}.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il massimale per la responsabilità civile è fissato a {} per evento.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Ci conferma di aver anticipato {} per la riparazione dell'auto?", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La perizia ha stimato il danno in {} complessivi.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il rimborso delle spese mediche riconosciuto è di {} al netto della franchigia.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Aggiungere la copertura furto le costa {} in più all'anno.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Per la polizza viaggio chiediamo {} a persona.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Abbiamo ricevuto il suo pagamento di {} per il rinnovo.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "L'indennizzo previsto per il bagaglio smarrito arriva fino a {} di valore.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il valore assicurato della sua casa risulta pari a {} nel contratto.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Ha ancora un insoluto di {} sulla polizza vita.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il preventivo per la polizza dello scooter è di {} con la tutela legale.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Desidera aumentare la copertura a {} per gli infortuni?", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Lo sconto per la scatola nera vale {} sul premio annuale.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "La carrozzeria convenzionata ha fatturato {} direttamente a noi.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Il contributo per la polizza sanitaria aziendale è di {} mensili.", "domain": "insurance", "author": "money_1"}
+{"lang": "it", "class": "money", "carrier": "Le abbiamo accreditato {} come risarcimento per il ritardo del volo.", "domain": "insurance", "author": "money_1"}

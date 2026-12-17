@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "address", "carrier": "고객님의 택배는 오늘 오후 {} 주소지로 배송될 예정입니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "배송 기사님이 {} 건물 앞에 도착했습니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "받으실 주소가 {} 맞으신가요?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "반송된 상자는 {} 물류 센터에서 보관 중입니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "주문하신 물건을 {} 쪽으로 보내 드릴까요?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "현재 등록된 배송지는 {} 입니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "경비실에 맡겨 달라고 요청하신 곳은 {} 건물입니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "수령인 주소를 {} 으로 변경해 주세요.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "오늘 배송 경로에 {} 지역이 포함되어 있습니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "택배 기사님께 {} 근처에서 연락드리라고 전달하겠습니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "보내는 분 주소란에 {} 이라고 적혀 있네요.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 방면 배송이 교통 사정으로 조금 늦어지고 있습니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "착불 소포는 {} 영업소에서 찾아가실 수 있습니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "새로 이사하신 주소가 {} 맞습니까?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "반품 물건은 {} 창고로 회수될 예정입니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "기사님이 {} 정문 앞에서 기다리고 계십니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "배송 조회 결과 상자는 {} 집하장에 머물러 있습니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "편의점 택배 보관 장소는 {} 매장입니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "주소 오류로 {} 앞에서 배송이 멈췄습니다.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "혹시 {} 건물 뒤편에 놓아 드려도 괜찮을까요?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "가장 가까운 야간 약국은 {} 에 있습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "처방전을 받으신 병원 주소가 {} 맞으신가요?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "주문하신 약은 {} 지점에서 받으실 수 있습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "저희 약국은 지난달 {} 으로 자리를 옮겼습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "휴일에도 문을 여는 약국이 {} 근처에 있어요.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "약 배달 주소를 {} 으로 등록해 드릴까요?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "처방약 재고는 {} 매장에만 남아 있습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 약국에 미리 전화해 보시는 걸 권해 드립니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "새로 문을 연 약국 위치는 {} 입니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "복용 안내서는 {} 지점 약사님이 직접 설명해 드립니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "혹시 {} 건물 약국으로 찾아오실 수 있나요?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "고객님이 자주 이용하시는 약국은 {} 지점이네요.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "백신 접종은 {} 에 있는 협력 약국에서 가능합니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "약을 받으실 곳으로 {} 지점을 선택하셨습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 건물 지하에도 약국이 있습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "영양제 주문은 {} 본점에서 처리하고 있습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "처방 기록을 {} 약국으로 옮겨 드리겠습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "찾으시는 약은 {} 지점에서 재고를 확인했습니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "약국 주소를 다시 말씀드리면 {} 입니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "오늘 저녁에는 {} 약국만 영업합니다.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "전기 요금 고지서는 {} 주소지로 발송됩니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "수도 검침원이 내일 {} 건물을 방문할 예정입니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "가스 점검 신청 주소가 {} 맞으신가요?", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "현재 {} 일대에 정전이 발생했습니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "단수 공지는 {} 주변 주민에게만 해당됩니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "이사하실 새 주소 {} 으로 명의를 옮겨 드릴까요?", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "고객님의 계량기 위치는 {} 건물 뒤편입니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "도시가스 공급 주소를 {} 으로 등록했습니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 구간에서 수도관 보수 작업을 하고 있습니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "요금 청구지 주소를 {} 으로 바꿔 주시겠어요?", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "인터넷 설치 기사님이 {} 에 도착하셨습니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "전력 복구 작업은 {} 부근부터 시작됩니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "난방 점검은 {} 아파트 단지에서 진행됩니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "사용 중지 신청하신 곳은 {} 사무실이 맞나요?", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "고지서에 적힌 주소는 {} 입니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "누수 신고가 {} 에서 접수되었습니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 건물의 전기 사용량이 지난달보다 늘었습니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "계약자 주소를 {} 으로 확인했습니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "가스 안전 점검 대상지는 {} 입니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "수도 요금 감면은 {} 주택에 적용되었습니다.", "domain": "utilities", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "저희 매장은 {} 에 있습니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "찾으시는 상품은 {} 지점에 재고가 남아 있어요.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "새로 문을 연 매장 주소는 {} 입니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "온라인 주문은 {} 매장에서 직접 받으실 수 있습니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "교환하시려면 {} 지점으로 방문해 주세요.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "할인 행사는 {} 본점에서만 진행됩니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "가장 가까운 매장은 {} 쪽에 있습니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "매장 픽업 장소를 {} 으로 선택하셨네요.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 매장은 이번 주말에 리모델링으로 휴점합니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "혹시 {} 지점 영업시간을 알려 드릴까요?", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "고객님이 지난번에 구매하신 곳은 {} 매장입니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "주차가 편한 곳은 {} 지점이에요.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "설치 기사님이 {} 주소로 방문 예정입니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "가구 배송지를 {} 으로 확정할까요?", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 쇼룸에서 실물을 보실 수 있습니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "멤버십 카드는 {} 매장에서 발급해 드립니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "사은품 수령은 {} 지점 고객센터에서 가능합니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "신상품은 {} 플래그십 매장에 먼저 들어옵니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "반품 접수 주소는 {} 입니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "수선 맡기신 옷은 {} 지점으로 보내 드렸습니다.", "domain": "retail", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "보험 증권은 {} 주소지로 우편 발송됩니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "사고가 발생한 장소가 {} 맞으신가요?", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "가입자 주소를 {} 으로 변경 처리했습니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "보상 상담은 {} 지점에서 받으실 수 있습니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "화재 보험 대상 건물은 {} 에 있습니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "손해 사정인이 {} 현장을 방문할 예정입니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "계약서에 적힌 주소는 {} 입니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "가까운 고객 창구는 {} 쪽에 있어요.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 건물에 대한 보험 갱신 안내를 드립니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "서류 원본은 {} 본사로 보내 주시기 바랍니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "차량 사고 지점을 {} 부근으로 기록했습니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "보험금 청구서에 {} 이라고 적으셨네요.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "피보험 주택의 주소는 {} 맞습니까?", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "현장 조사는 {} 사무실에서 시작합니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "우편물 수령 주소를 {} 으로 다시 확인하겠습니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "{} 에 있는 협력 정비소를 이용하실 수 있습니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "가입 당시 주소는 {} 이었습니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "침수 피해 신고가 {} 일대에서 많이 접수되었습니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "보험 설계사가 {} 근처 카페에서 뵙자고 합니다.", "domain": "insurance", "author": "address_2"}
+{"lang": "ko", "class": "address", "carrier": "상담 예약하신 지점은 {} 입니다.", "domain": "insurance", "author": "address_2"}

@@ -1,0 +1,500 @@
+{"text": "I've booked that for you, and your reference number is U6FY6WAD .", "source": "multiwoz22", "file": "dialogues_013.json", "category": "confirmation", "line_id": "L0000"}
+{"text": "Alright. Just to confirm I am reserving 4 tickets for tomorrow's showing of The Joker at the 3D movie house in the Filmore district. The show is scheduled to start at 7 pm.", "source": "taskmaster2", "file": "data_09.json", "category": "confirmation", "line_id": "L0001"}
+{"text": "Great. I can find a restaurant for you, what are you looking for?", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0002"}
+{"text": "Beholden is considered a western movie and has also received good ratings.", "source": "taskmaster2", "file": "data_04.json", "category": "handoff", "line_id": "L0003"}
+{"text": "The admission prices for adults are $11.00 per person", "source": "taskmaster2", "file": "data_10.json", "category": "greeting_status", "line_id": "L0004"}
+{"text": "Okay, Great. I will search for your hotel. Hold. Just one moment.", "source": "taskmaster2", "file": "hotels.json", "category": "handoff", "line_id": "L0005"}
+{"text": "I am not sure. Would you like to book scary movie tickets for you?", "source": "taskmaster2", "file": "data_03.json", "category": "greeting_status", "line_id": "L0006"}
+{"text": "For Hogan's Hideaway is 2 dollars signs.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0007"}
+{"text": "I am sorry, that is not showing at 4:00pm.", "source": "taskmaster2", "file": "data_06.json", "category": "error_refusal", "line_id": "L0008"}
+{"text": "Alright, I have your taxi booked for you. It will get you to the bistro by 15:30. Your car will be a red Volkswagen. Do you need anything else?", "source": "multiwoz22", "file": "dialogues_013.json", "category": "confirmation", "line_id": "L0009"}
+{"text": "I cannot find a cover for that song.", "source": "taskmaster2", "file": "music.json", "category": "error_refusal", "line_id": "L0010"}
+{"text": "They lastly played yesterday against Utah Jazz and pacers lost the game with a score of 104-84.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0011"}
+{"text": "There are 4 Asian restaurants in the Centre. Do you have a price range in mind?", "source": "multiwoz22", "file": "dialogues_006.json", "category": "greeting_status", "line_id": "L0012"}
+{"text": "ok 3 tickets for 6:25pm, let me see if they have seats for you.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0013"}
+{"text": "It has been my pleasure. Feel free to contact us with any questions that may arise.", "source": "multiwoz22", "file": "dialogues_010.json", "category": "confirmation", "line_id": "L0014"}
+{"text": "The fare is 16.60 pounds. Need a booking?", "source": "multiwoz22", "file": "dialogues_015.json", "category": "greeting_status", "line_id": "L0015"}
+{"text": "ok, at what time would you like to book a table?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0016"}
+{"text": "The showtimes are 4:10pm, 7:30pm and 10:15pm.", "source": "taskmaster2", "file": "data_02.json", "category": "greeting_status", "line_id": "L0017"}
+{"text": "The Indiana Pacers are currently having 19 wins and 18 losses.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0018"}
+{"text": "i'm sorry, im hearing an echo do you have your headphones in?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0019"}
+{"text": "Unfortunately, I cannot find an American restaurant.", "source": "multiwoz22", "file": "dialogues_014.json", "category": "error_refusal", "line_id": "L0020"}
+{"text": "You are booked at Kohinoor. Reference number is ZMZLMLR9 . The table will be reserved for 15 minutes.", "source": "multiwoz22", "file": "dialogues_007.json", "category": "confirmation", "line_id": "L0021"}
+{"text": "ok, i have booked an uberxl to pick you up from 3600 presidential boulevard to 520 west 6th street in austin , your driver will be arriving in 6 minutes and your receipt will be texted to you.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0022"}
+{"text": "I booked 6 tickets for you on TR4967 leaving Broxbourne at 19:32. 85.92 GBP is payable at the station. Reference number is Y8XKP9LU . Will that be all?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "confirmation", "line_id": "L0023"}
+{"text": "Sorry no north indian restaurants in the north.", "source": "multiwoz22", "file": "dialogues_005.json", "category": "error_refusal", "line_id": "L0024"}
+{"text": "Nopalitos has outdoor seating as well.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0025"}
+{"text": "Justice League, Thor Ragnarok and Murder on the Orient Express.", "source": "taskmaster2", "file": "movies.json", "category": "greeting_status", "line_id": "L0026"}
+{"text": "Got it! You are successfully booked for 3 nights starting Monday. Your reference number is KCFVDNDO .", "source": "multiwoz22", "file": "dialogues_001.json", "category": "confirmation", "line_id": "L0027"}
+{"text": "Sorry, it looks like Fat Jacks doesn't offer anchovies as a topping anymore", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0028"}
+{"text": "I forgot to ask. Did you want the car now?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0029"}
+{"text": "Unfortunately, this movie is not available in 3D. It is only playing in the Standard format.", "source": "taskmaster2", "file": "data_18.json", "category": "error_refusal", "line_id": "L0030"}
+{"text": "Your ticket has been confirmed. It will be sent to your phone.", "source": "taskmaster2", "file": "data_12.json", "category": "confirmation", "line_id": "L0031"}
+{"text": "alright! everything is done.", "source": "taskmaster2", "file": "data_12.json", "category": "confirmation", "line_id": "L0032"}
+{"text": "Okay I will just order 2 tickets then.", "source": "taskmaster2", "file": "data_14.json", "category": "greeting_status", "line_id": "L0033"}
+{"text": "And your dessert? They have cinnamon bread twists, a marbled cookie brownie, and chocolate lava cake.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0034"}
+{"text": "Alright. You are all set.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "confirmation", "line_id": "L0035"}
+{"text": "OK, it's done. You should be getting a text on your phone with the tickets.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0036"}
+{"text": "I have booked you on Train TR2819 for 10.10 pounds. Your reference number is 6OWFNCJK .", "source": "multiwoz22", "file": "dialogues_002.json", "category": "confirmation", "line_id": "L0037"}
+{"text": "Zack Steffen is one of their goalkeeper.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0038"}
+{"text": "I'm sorry I don't understand can you please explain more. Yes those are the best that meet your requirements.", "source": "taskmaster2", "file": "hotels.json", "category": "error_refusal", "line_id": "L0039"}
+{"text": "okay let me check the availabity", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0040"}
+{"text": "I'm sorry there doesn't seem to be many options for you to choose from. Would you like me to search another location for you?", "source": "taskmaster2", "file": "data_12.json", "category": "error_refusal", "line_id": "L0041"}
+{"text": "They do have a separate closed off room with tables however those are only reserved for large parties.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0042"}
+{"text": "Your tickets are confirmed and they’ve been sent to your email address. Good day Sir.", "source": "taskmaster2", "file": "data_18.json", "category": "confirmation", "line_id": "L0043"}
+{"text": "There is Not My Problem (comedy) and Family Jewels (romantic comedy)", "source": "taskmaster2", "file": "data_13.json", "category": "greeting_status", "line_id": "L0044"}
+{"text": "One-sweat kebab.", "source": "taskmaster2", "file": "food-ordering.json", "category": "greeting_status", "line_id": "L0045"}
+{"text": "i can look up restaurants for you but i can't book any.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0046"}
+{"text": "And where is the pickup?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0047"}
+{"text": "You're all set, enjoy your day.", "source": "taskmaster2", "file": "movies.json", "category": "confirmation", "line_id": "L0048"}
+{"text": "Thanks for booking Your tickets are confirmed and they’ve been sent to your email address.", "source": "taskmaster2", "file": "data_19.json", "category": "confirmation", "line_id": "L0049"}
+{"text": "OK. Just to confirm. That's two tickets to Tinseltown movies at 6:55pm for Bad boys for life ?", "source": "taskmaster2", "file": "data_02.json", "category": "confirmation", "line_id": "L0050"}
+{"text": "I am now done with the search. The two movies I’d like to recommend to you are “Bad Boys for Life” and “The Gentleman.”", "source": "taskmaster2", "file": "data_03.json", "category": "confirmation", "line_id": "L0051"}
+{"text": "Okay let me go ahead and check that for you.", "source": "taskmaster2", "file": "movies.json", "category": "greeting_status", "line_id": "L0052"}
+{"text": "I can switch that. Shall I confirm the details and order the tickets?", "source": "taskmaster2", "file": "data_15.json", "category": "confirmation", "line_id": "L0053"}
+{"text": "I'm sorry there is no one serving european food in the expensive price range", "source": "multiwoz22", "file": "dialogues_004.json", "category": "error_refusal", "line_id": "L0054"}
+{"text": "Unfortunately that didn't work. Do you want to shorten your trip?", "source": "multiwoz22", "file": "dialogues_012.json", "category": "error_refusal", "line_id": "L0055"}
+{"text": "Great one moment while I book things for you.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0056"}
+{"text": "ok, so indoor booth for 6 people at rich table tomorrow at 6pm shall we confirm the reservation.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0057"}
+{"text": "The tickets have been purchased. You should have gotten a confirmation message.", "source": "taskmaster2", "file": "data_18.json", "category": "confirmation", "line_id": "L0058"}
+{"text": "And that reservation is for a table for 4?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0059"}
+{"text": "ok, i'll add that, one moment.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0060"}
+{"text": "ok. so you want 3 small pizzas, all bbq chicken, all with gluten free crust.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0061"}
+{"text": "Okay, I will look for a low price restaurant for you.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0062"}
+{"text": "Your tickets are booked, an email confirmation was sent to your email address.", "source": "taskmaster2", "file": "data_07.json", "category": "confirmation", "line_id": "L0063"}
+{"text": "Let me see if we have any availability for that time... I couldn't find anything, will you like to try another time?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0064"}
+{"text": "I have confirmed those tickets and we will send your tickets to your email address.", "source": "taskmaster2", "file": "data_08.json", "category": "confirmation", "line_id": "L0065"}
+{"text": "Sorry, US at Malco Wolfchase Cinema Grill is sold out in 3d and regular showings.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0066"}
+{"text": "Sure, just to confirm, 2 tickets for No time to Die, 3 pm showing, today, at Hillview Oregon, Mountain AMC 16?", "source": "taskmaster2", "file": "data_15.json", "category": "confirmation", "line_id": "L0067"}
+{"text": "The first one is Tonya.", "source": "taskmaster2", "file": "movies.json", "category": "greeting_status", "line_id": "L0068"}
+{"text": "I have booked an UberX going from Sierra Cinema to 208 Eagle Drive, your driver will be arriving in 4 minutes and your receipt will be texted to you.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0069"}
+{"text": "Well, they cannot get you in today and if they did you would have to leave the car for the night.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0070"}
+{"text": "I'm sorry, they do not open until 6am. Is this okay?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0071"}
+{"text": "The red sox are ahead by 16 games.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0072"}
+{"text": "Prefer for any star ratings?", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0073"}
+{"text": "I'm sorry, they won't let me seat you in a booth for the reservation. The booths are already booked. They appear quite busy for that night!", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0074"}
+{"text": "All right. Hold for a moment.", "source": "taskmaster2", "file": "data_11.json", "category": "handoff", "line_id": "L0075"}
+{"text": "OK, to confirm, you want 2 tickets for the 6:15 pm showing of Birds of Prey at Galleria in Beckley?", "source": "taskmaster2", "file": "data_00.json", "category": "confirmation", "line_id": "L0076"}
+{"text": "Gertrude's.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0077"}
+{"text": "I am sorry let me change that .I have you for Bad Boys at AMC in Arlington at 2:00 PM in IMAX and just one ticket is that correct?", "source": "taskmaster2", "file": "data_11.json", "category": "error_refusal", "line_id": "L0078"}
+{"text": "Just confirming you want a large pepperoni and mushroom pizza with a hand tossed crust?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0079"}
+{"text": "Hold one moment. This place is authentic they don't have a price on their website.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "handoff", "line_id": "L0080"}
+{"text": "Lyft can take you at that time, let me get the route info for you, it's standard Lyft no other passengers so they can focus on you. I tried Uber as well but nothing is open at that time.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0081"}
+{"text": "Okay, I've booked a black Volkswagen for you.", "source": "multiwoz22", "file": "dialogues_001.json", "category": "confirmation", "line_id": "L0082"}
+{"text": "Okay I booked you into an Indian restaurant that is moderately priced called Prezzo and your reference number is TMT76MHK .", "source": "multiwoz22", "file": "dialogues_003.json", "category": "confirmation", "line_id": "L0083"}
+{"text": "I have your reservation for 2:30 pm at Tricolore Caffe and Pizzeria Restaurant for tomorrow. Is this correct?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0084"}
+{"text": "Hello. Sure thing, what kind though did you want to see tonight?", "source": "taskmaster2", "file": "movies.json", "category": "greeting_status", "line_id": "L0085"}
+{"text": "Unfortunately I cannot find any multiple sports place in the center. Do you want to try museum maybe?", "source": "multiwoz22", "file": "dialogues_015.json", "category": "error_refusal", "line_id": "L0086"}
+{"text": "Your all set and your reference number is 2ITJJMJC . May I help you with anything else today?", "source": "multiwoz22", "file": "dialogues_012.json", "category": "confirmation", "line_id": "L0087"}
+{"text": "Ok hold while I book the tickets.", "source": "taskmaster2", "file": "data_09.json", "category": "handoff", "line_id": "L0088"}
+{"text": "Yes, let me verify your order. Two tickets for Five Ways to Wacky for 6:10pm. Are you ready to book?", "source": "taskmaster2", "file": "data_09.json", "category": "greeting_status", "line_id": "L0089"}
+{"text": "United has a 7:40 p.m. flight leaving Houston arriving in San Francisco at 9:39 p.m. Will this work for you?", "source": "taskmaster2", "file": "flights.json", "category": "greeting_status", "line_id": "L0090"}
+{"text": "Ok, you're all set! Have fun!", "source": "taskmaster2", "file": "data_16.json", "category": "confirmation", "line_id": "L0091"}
+{"text": "Just to confirm you would like to order pulled pork sandwich and half slab of ribs is that correct?", "source": "taskmaster2", "file": "food-ordering.json", "category": "confirmation", "line_id": "L0092"}
+{"text": "Great, you'll recieve updates via mobile. I've scheduled your uber x.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0093"}
+{"text": "Alright, your tickets have been confirmed. They will be sent to your mobile device momentarily.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0094"}
+{"text": "What day would you like to travel and when would you want to leave?", "source": "multiwoz22", "file": "dialogues_009.json", "category": "greeting_status", "line_id": "L0095"}
+{"text": "There are about six restaurants on the hotel grounds.", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0096"}
+{"text": "OKay, I will not book the tickets now.", "source": "taskmaster2", "file": "data_09.json", "category": "greeting_status", "line_id": "L0097"}
+{"text": "OK, by the time you get to the coffee bar, your order should be ready for you. Thank you.", "source": "taskmaster2", "file": "data_01.json", "category": "greeting_status", "line_id": "L0098"}
+{"text": "Of course. How many days will you be staying?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "greeting_status", "line_id": "L0099"}
+{"text": "You got it, I'll send an email confirmation with your movie ticket.", "source": "taskmaster2", "file": "movies.json", "category": "confirmation", "line_id": "L0100"}
+{"text": "Okay I have booked your tickets.", "source": "taskmaster2", "file": "data_15.json", "category": "confirmation", "line_id": "L0101"}
+{"text": "ok sir .it will be done. you have to choose the time for show", "source": "taskmaster2", "file": "data_03.json", "category": "confirmation", "line_id": "L0102"}
+{"text": "Here's Zedd, Liam Payne - Get Low.", "source": "taskmaster2", "file": "music.json", "category": "greeting_status", "line_id": "L0103"}
+{"text": "Confirm this looks right for me and I'll get that to the coffee bar.", "source": "taskmaster2", "file": "data_00.json", "category": "confirmation", "line_id": "L0104"}
+{"text": "How about Jay Sean.", "source": "taskmaster2", "file": "music.json", "category": "greeting_status", "line_id": "L0105"}
+{"text": "Alright. One moment while I pull that up.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0106"}
+{"text": "would you like to buy another ticket for someone else", "source": "taskmaster2", "file": "data_02.json", "category": "handoff", "line_id": "L0107"}
+{"text": "Well, you're all set and thank you for using our services.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0108"}
+{"text": "I'm sorry. There aren't any showings of Frozen 2 around 4 PM at that theater.", "source": "taskmaster2", "file": "data_17.json", "category": "error_refusal", "line_id": "L0109"}
+{"text": "Ok Your tickets are confirmed and they’ve been sent to your email address. Anything else I can help you with?", "source": "taskmaster2", "file": "data_12.json", "category": "confirmation", "line_id": "L0110"}
+{"text": "Would you like another ride type?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0111"}
+{"text": "I'm sorry, but I could not find any three star hotels in the expensive price range.", "source": "multiwoz22", "file": "dialogues_004.json", "category": "error_refusal", "line_id": "L0112"}
+{"text": "Perbacco and Cesario's do.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0113"}
+{"text": "Certainly. The Western is titled, \"Beholden\" and the Suspense thriller is titled, \"Indulgent\".", "source": "taskmaster2", "file": "data_10.json", "category": "handoff", "line_id": "L0114"}
+{"text": "Booking was successful, the total fee is 60.59 GBP payable at the station . Reference number is : 2L1LA91L", "source": "multiwoz22", "file": "dialogues_010.json", "category": "greeting_status", "line_id": "L0115"}
+{"text": "I've booked you a taxi, it is a yellow tesla. You can contact them via 07892026031", "source": "multiwoz22", "file": "dialogues_001.json", "category": "confirmation", "line_id": "L0116"}
+{"text": "Happy to help. Goodbye.", "source": "taskmaster2", "file": "data_12.json", "category": "greeting_status", "line_id": "L0117"}
+{"text": "There are no such options available. Shall we try a different food type perhaps?", "source": "multiwoz22", "file": "dialogues_017.json", "category": "greeting_status", "line_id": "L0118"}
+{"text": "No problem, glad I could assist.", "source": "taskmaster2", "file": "flights.json", "category": "greeting_status", "line_id": "L0119"}
+{"text": "Hold on one second. You can get that from Redbox or Netflix.", "source": "taskmaster2", "file": "movies.json", "category": "handoff", "line_id": "L0120"}
+{"text": "Assuming you have no further criteria, the Galleria is a great restaurant on 33 Bridge Street.", "source": "multiwoz22", "file": "dialogues_005.json", "category": "greeting_status", "line_id": "L0121"}
+{"text": "Okay, how about Vic's Casual Dining on Dix Toledo Road?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0122"}
+{"text": "I have booked the tickets, enjoy the movie.", "source": "taskmaster2", "file": "data_07.json", "category": "confirmation", "line_id": "L0123"}
+{"text": "Hold on just a second. Here is Marina and the Diamonds by Savages. This is pretty interesting. Can you send me another song by them?", "source": "taskmaster2", "file": "music.json", "category": "handoff", "line_id": "L0124"}
+{"text": "Booking completed! Booked car type-yellow lexus Contact number: 07923249169", "source": "multiwoz22", "file": "dialogues_002.json", "category": "confirmation", "line_id": "L0125"}
+{"text": "$5.40 is your total.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0126"}
+{"text": "Yes, Shuttered is a Horror Movie - rated R - Rotten Tomatoes 61% - Sarah Decker moves upstate from her New York City lifestyle to work on her distant cousin’s haunted marijuana farm.", "source": "taskmaster2", "file": "data_02.json", "category": "greeting_status", "line_id": "L0127"}
+{"text": "great, i've booked the table for 2 at 5:30pm. Did you need anything else?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0128"}
+{"text": "Hard To Say I'm Sorry by Chicago.", "source": "taskmaster2", "file": "music.json", "category": "error_refusal", "line_id": "L0129"}
+{"text": "Ok, so a thick medium pizza with beef, sausage mushroom and pineapple.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0130"}
+{"text": "Thank you so much for holding. I have checked all the information and it looks like the movie is available at that time", "source": "taskmaster2", "file": "data_03.json", "category": "handoff", "line_id": "L0131"}
+{"text": "yeah sir sure your ticket confirmation is sent through the email address please check it", "source": "taskmaster2", "file": "data_12.json", "category": "confirmation", "line_id": "L0132"}
+{"text": "Your booking has been successful! The total fee is 25.6 GBP and the reference number is HBB3HCGF . Do you need anything else?", "source": "multiwoz22", "file": "dialogues_013.json", "category": "confirmation", "line_id": "L0133"}
+{"text": "I apologize, looks like the other rep took a break without finishing your request. Your booked. Look for a black lexus, the number is 07168633535. Any other questions?", "source": "multiwoz22", "file": "dialogues_002.json", "category": "confirmation", "line_id": "L0134"}
+{"text": "I'm sorry, it looks like the 7:10 showing is also sold out.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0135"}
+{"text": "Ok. I've booked 4 tickets for 1917 at 9:15 in downtown location.", "source": "taskmaster2", "file": "data_19.json", "category": "confirmation", "line_id": "L0136"}
+{"text": "I have 2 guesthouses, when are you planning your stay, I am sorry", "source": "multiwoz22", "file": "dialogues_012.json", "category": "error_refusal", "line_id": "L0137"}
+{"text": "Swansea City is currently ranked number 13 in the Premier League standings.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0138"}
+{"text": "Unfortunately, whole milk is not available.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0139"}
+{"text": "Unfortunately, there's no showtime available at the time you requested", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0140"}
+{"text": "Your table for 6 is reserved for Monday at 18:15 and they'll hold your table for 15 minutes. Your reference number is T67ZV5US . Can I help you with anything else today?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "handoff", "line_id": "L0141"}
+{"text": "I booked your ticket for the movie", "source": "taskmaster2", "file": "data_03.json", "category": "confirmation", "line_id": "L0142"}
+{"text": "I am sorry but there is nothing matching that request. Would you like to try another price range or area?", "source": "multiwoz22", "file": "dialogues_004.json", "category": "error_refusal", "line_id": "L0143"}
+{"text": "you have booked an uberxl for $33.84 going from world of coca-cola to bones restaurant, is that correct?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0144"}
+{"text": "All booked! Your train ID is TR8177 and the reference number is ZDTM4B8N . You will be arriving at 16:58.", "source": "multiwoz22", "file": "dialogues_008.json", "category": "confirmation", "line_id": "L0145"}
+{"text": "How many adults and how many children are there?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0146"}
+{"text": "Your total is $5.5 and your confirmation number is A11.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0147"}
+{"text": "Okay, I can see if I can find all of those three together. Hold on for a moment please.", "source": "taskmaster2", "file": "flights.json", "category": "handoff", "line_id": "L0148"}
+{"text": "Ok I'll check right now", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0149"}
+{"text": "Hold on. One moment.", "source": "taskmaster2", "file": "hotels.json", "category": "handoff", "line_id": "L0150"}
+{"text": "sure , your coffee will be ready for pickup soon at peet's cafe located at the opera plaza.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0151"}
+{"text": "Great, I've booked your flight and emailed your itinerary to you.", "source": "taskmaster2", "file": "flights.json", "category": "confirmation", "line_id": "L0152"}
+{"text": "Let me check on that for you. Hold on.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "handoff", "line_id": "L0153"}
+{"text": "Unfortunately, Knives Out is not playing at that theater currently.", "source": "taskmaster2", "file": "data_05.json", "category": "error_refusal", "line_id": "L0154"}
+{"text": "I'm sorry, the attractions segment on my computer system seems to be down at the moment. Can I perhaps help with something else?", "source": "multiwoz22", "file": "dialogues_002.json", "category": "error_refusal", "line_id": "L0155"}
+{"text": "I'm sorry, it appears that that showing is also sold out for today. Would you like to try another time or the 6:00 pm showing at Northgate Cinemas 12?", "source": "taskmaster2", "file": "data_05.json", "category": "error_refusal", "line_id": "L0156"}
+{"text": "great, i've scheduled your ride. you are all set. the drivers status will appear on your mobile device around 8:55pm.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0157"}
+{"text": "Okay so I've got four tickets to see Backcountry at 4:10pm at Cinemark Downtown tomorrow. Is that correct?", "source": "taskmaster2", "file": "data_19.json", "category": "greeting_status", "line_id": "L0158"}
+{"text": "I'm sorry there isn't a 1 pm, but there is something at 2 pm? Will that work?", "source": "taskmaster2", "file": "data_07.json", "category": "error_refusal", "line_id": "L0159"}
+{"text": "ok hold on let me call the shop and see what their schedule is", "source": "taskmaster2", "file": "self-dialogs.json", "category": "handoff", "line_id": "L0160"}
+{"text": "I'm sorry. Just Mercy is not available at the IMAX theater. Would you like to purchase 6 tickets for the regular theater at Wabash Landing?", "source": "taskmaster2", "file": "data_13.json", "category": "error_refusal", "line_id": "L0161"}
+{"text": "There are many trains available. Where is your departure and destination?", "source": "multiwoz22", "file": "dialogues_012.json", "category": "greeting_status", "line_id": "L0162"}
+{"text": "No, Indulgent is playing at AMC Holiday but Beholden is playing at AMC Multiplex Gold.", "source": "taskmaster2", "file": "data_00.json", "category": "handoff", "line_id": "L0163"}
+{"text": "3 tickets to Beholden at 5:00pm at the AMC Multiplex Gold for tonight. Is that correct?", "source": "taskmaster2", "file": "data_13.json", "category": "handoff", "line_id": "L0164"}
+{"text": "Would you like light, regular or extra cheese?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0165"}
+{"text": "I have a blue honda with contact number 07255247278.", "source": "multiwoz22", "file": "dialogues_004.json", "category": "greeting_status", "line_id": "L0166"}
+{"text": "Both NO TIME TO DIE and MULAN are scheduled for release in the fall currently.", "source": "taskmaster2", "file": "data_04.json", "category": "confirmation", "line_id": "L0167"}
+{"text": "The only comedy options I can find are Jojo Rabbit, and Birds of Prey.", "source": "taskmaster2", "file": "data_16.json", "category": "greeting_status", "line_id": "L0168"}
+{"text": "There are 10 Chinese restaurants in the centre of town. Is there a specific price range you would like?", "source": "multiwoz22", "file": "dialogues_012.json", "category": "greeting_status", "line_id": "L0169"}
+{"text": "There's a 9:10pm show at Cinemark Downtown. Four tickets for that one tonight? Please confirm.", "source": "taskmaster2", "file": "data_17.json", "category": "confirmation", "line_id": "L0170"}
+{"text": "Oh, no, unfortunately this theater is closed.", "source": "taskmaster2", "file": "data_02.json", "category": "error_refusal", "line_id": "L0171"}
+{"text": "You will have a 2 hour layover in Chicago.", "source": "taskmaster2", "file": "flights.json", "category": "greeting_status", "line_id": "L0172"}
+{"text": "Next game is against Leicester City FC.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0173"}
+{"text": "How about the riverside brasserie located at Doubletree by Hilton Cambrdige Granta Place Mill Lane?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "greeting_status", "line_id": "L0174"}
+{"text": "Okay. I have your reservation for the hotel and your reference number for this booking is JAS1X0DX .", "source": "multiwoz22", "file": "dialogues_011.json", "category": "confirmation", "line_id": "L0175"}
+{"text": "I have booked you with a grey honda taxi. The number for contact is 07678148281. Is there anything else I can help with?", "source": "multiwoz22", "file": "dialogues_005.json", "category": "confirmation", "line_id": "L0176"}
+{"text": "Ok, we are booking for Jeffrey Mcknoule, phone number 621-425-5683, is that correct?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0177"}
+{"text": "How about the Joker?", "source": "taskmaster2", "file": "data_04.json", "category": "greeting_status", "line_id": "L0178"}
+{"text": "Hold, One sec.", "source": "taskmaster2", "file": "flights.json", "category": "handoff", "line_id": "L0179"}
+{"text": "The reference number is ELAA65RK . Can I be of further assistance?", "source": "multiwoz22", "file": "dialogues_014.json", "category": "greeting_status", "line_id": "L0180"}
+{"text": "Sorry to hear that! The closest hospital is at Hills Rd, Cambridge.", "source": "multiwoz22", "file": "dialogues_015.json", "category": "error_refusal", "line_id": "L0181"}
+{"text": "We have XL, Lux, Lux Black, Lux Black XL in addition to the Lyft option.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0182"}
+{"text": "I am sorry. Yes it looks like that theater has reclining seats.", "source": "taskmaster2", "file": "data_14.json", "category": "error_refusal", "line_id": "L0183"}
+{"text": "I recommend the aylesbray lodge guest house. Shall I go ahead and book you a room?", "source": "multiwoz22", "file": "dialogues_003.json", "category": "greeting_status", "line_id": "L0184"}
+{"text": "Hold a moment.", "source": "taskmaster2", "file": "flights.json", "category": "handoff", "line_id": "L0185"}
+{"text": "confirm that 'family jewels' in 'AMC holiday theater' at today 2.00pm and three tickets.", "source": "taskmaster2", "file": "data_00.json", "category": "confirmation", "line_id": "L0186"}
+{"text": "I was able to book a table for 6 they will hold the table for you for 15 minutes. The reference number is M4ILDKD4 .", "source": "multiwoz22", "file": "dialogues_016.json", "category": "handoff", "line_id": "L0187"}
+{"text": "No I'm sorry there isn't anything fitting those details. Can we try a different area or type of food?", "source": "multiwoz22", "file": "dialogues_010.json", "category": "error_refusal", "line_id": "L0188"}
+{"text": "I'm sorry, there is no restaurant that has booths by the corner window in the Greater Los Angeles area.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0189"}
+{"text": "Okay great. I will need your email address to send you confirmation after you have purchased the tickets. Please enter your email address.", "source": "taskmaster2", "file": "data_13.json", "category": "confirmation", "line_id": "L0190"}
+{"text": "Okay, can you tell me which time would you prefer to watch the movie?", "source": "taskmaster2", "file": "movies.json", "category": "greeting_status", "line_id": "L0191"}
+{"text": "Alright, you would like two tickets to Emma in Dolby Digital on Wednesday in a standard showing, would you like to confirm the tickets?", "source": "taskmaster2", "file": "data_19.json", "category": "confirmation", "line_id": "L0192"}
+{"text": "are you ready to go now or should I request it for a later time?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0193"}
+{"text": "Okay, I have placed the order, and it will be ready for pick-up in 25 minutes.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0194"}
+{"text": "So you want me to Book at Regal Cinema?", "source": "taskmaster2", "file": "data_15.json", "category": "greeting_status", "line_id": "L0195"}
+{"text": "I'd be happy to help you find something. Can you tell me where you will be departing from?", "source": "multiwoz22", "file": "dialogues_007.json", "category": "greeting_status", "line_id": "L0196"}
+{"text": "Yeah me too, it really some good story line.", "source": "taskmaster2", "file": "data_18.json", "category": "greeting_status", "line_id": "L0197"}
+{"text": "I have your taxi booked for you. It will be a blue Toyota and the contact number is 07786421793. Is there anything else you need today?", "source": "multiwoz22", "file": "dialogues_002.json", "category": "confirmation", "line_id": "L0198"}
+{"text": "I am sorry, 3:00pm is booked today. Is there another time?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0199"}
+{"text": "Of course! Not My Problem is a comedy film, Family Jewels is a romantic comedy, and Shuttered is a horror film.", "source": "taskmaster2", "file": "data_19.json", "category": "greeting_status", "line_id": "L0200"}
+{"text": "Alright please confirm, you want two tickets to the 3pm showing of Little Women at Willow Creek?", "source": "taskmaster2", "file": "data_00.json", "category": "confirmation", "line_id": "L0201"}
+{"text": "$16.36. Is that fine with you?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0202"}
+{"text": "Okay I will hold.", "source": "taskmaster2", "file": "data_00.json", "category": "handoff", "line_id": "L0203"}
+{"text": "Sorry, the Lensfield booking was unavailable, as well. May I help find something else?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "error_refusal", "line_id": "L0204"}
+{"text": "Do you want a confirmation email?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0205"}
+{"text": "cool, the duration of the ride is 5 minutes.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0206"}
+{"text": "You could watch The Naked Gun: From the Files of Police Squad! (1988).", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0207"}
+{"text": "Nope what can I do for you?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0208"}
+{"text": "It has been a pleasure. Have a great day.", "source": "multiwoz22", "file": "dialogues_008.json", "category": "confirmation", "line_id": "L0209"}
+{"text": "Okay hold on one minute and I will complete your purchase.", "source": "taskmaster2", "file": "data_00.json", "category": "handoff", "line_id": "L0210"}
+{"text": "Yep, hold on a second.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "handoff", "line_id": "L0211"}
+{"text": "All done, you should get confirmation soon", "source": "taskmaster2", "file": "data_06.json", "category": "confirmation", "line_id": "L0212"}
+{"text": "The release date of the movie Mulan is postponed until the fall at Mountain AMC 16.", "source": "taskmaster2", "file": "data_17.json", "category": "greeting_status", "line_id": "L0213"}
+{"text": "I have booked you a black volvo. The contact number is 07018935922. How else may I assist you today?", "source": "multiwoz22", "file": "dialogues_003.json", "category": "confirmation", "line_id": "L0214"}
+{"text": "Yeah, that should work name the place and I'll go.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0215"}
+{"text": "done! your pizzas will be ready for pickup at bella luna's soon.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0216"}
+{"text": "All set, your tickets have been confirmed and sent to your mobile device.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0217"}
+{"text": "Perfect! Let check for you with your suitable requirements. This will be take a second. I have found only one round trip flight that is nonstop but it leaves at 11:20 p.m.", "source": "taskmaster2", "file": "flights.json", "category": "greeting_status", "line_id": "L0218"}
+{"text": "No, there are not any booths available.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0219"}
+{"text": "Yes, there are 10 trains that would work. They run every hour starting at 14:36. When would you like to arrive in Norwich?", "source": "multiwoz22", "file": "dialogues_010.json", "category": "greeting_status", "line_id": "L0220"}
+{"text": "Alright I've booked the tickets, you'll get them via mobile in just a moment.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0221"}
+{"text": "Okay I've booked your ticket to What men Want and it'll arrive via mobile in a moment.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0222"}
+{"text": "Yes, room service is available.", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0223"}
+{"text": "ok, and the theater is located at 4000 fort campbell boulevard.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0224"}
+{"text": "Absolutely, but before I move this forward I just want to confirm everything here looks correct. Everything look good?", "source": "taskmaster2", "file": "data_00.json", "category": "confirmation", "line_id": "L0225"}
+{"text": "Yes, I'm afraid they seem to have discontinued that. Is there another specialty pizza you'd like to order?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0226"}
+{"text": "There is also a fitness-center.", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0227"}
+{"text": "The Dodgers played the Colorado Rockies and won 12-6.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0228"}
+{"text": "Alright. I have all the necessary details. Please give me a moment to confirm that tickets are available for this time.", "source": "taskmaster2", "file": "data_17.json", "category": "confirmation", "line_id": "L0229"}
+{"text": "Cima Ultraplex 20 has showings at 4:00pm 6:10pm and 8:30pm. Northgate Cinemas 12 has showtimes of 6:00pm 8:10pm 10:25pm.", "source": "taskmaster2", "file": "data_04.json", "category": "greeting_status", "line_id": "L0230"}
+{"text": "Fairly close to Downtown.", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0231"}
+{"text": "Here is Microphone by Slaughterhouse.", "source": "taskmaster2", "file": "music.json", "category": "greeting_status", "line_id": "L0232"}
+{"text": "Your lyft XL ride is on its way in four minutes to the Folsom Jiffy Lube and your destination has been set at Kohl's in Folsom", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0233"}
+{"text": "Sure, do you want Starbucks or Peets?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0234"}
+{"text": "a pool uber or an uber xl", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0235"}
+{"text": "Okay. Do you preferred hotel with free breakfast?", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0236"}
+{"text": "I'm sorry, but yes.", "source": "taskmaster2", "file": "data_14.json", "category": "error_refusal", "line_id": "L0237"}
+{"text": "Very good. Looks like we were all set. Before I confirm the details can I help with anything else.", "source": "taskmaster2", "file": "data_01.json", "category": "confirmation", "line_id": "L0238"}
+{"text": "There is one that leaves at 05:40, and arrives by 08:23. Would you like to book that train?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "greeting_status", "line_id": "L0239"}
+{"text": "Bad news. They're out of artichokes today. Delivery didn't come in.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0240"}
+{"text": "I have reserved two seats as close to tour specifications as possible.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0241"}
+{"text": "do you want me to send a confirmation of your purchase?", "source": "taskmaster2", "file": "data_02.json", "category": "confirmation", "line_id": "L0242"}
+{"text": "I'm sorry, there is no ten thirty showing. They do have a seven thirty showing, though.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0243"}
+{"text": "\"Family Jewels\" and \"Shuttered\" are both rated R.", "source": "taskmaster2", "file": "data_12.json", "category": "greeting_status", "line_id": "L0244"}
+{"text": "OK, a reminder has been set for 4.", "source": "taskmaster2", "file": "data_16.json", "category": "confirmation", "line_id": "L0245"}
+{"text": "I'm sorry, 7 is full as well. It looks like you will have to book at 4:30 or 8", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0246"}
+{"text": "Alright, your two tickets to Little Women at 7:10 PM in the standard showing at AMC Georgetown 14 have been confirmed.", "source": "taskmaster2", "file": "data_03.json", "category": "confirmation", "line_id": "L0247"}
+{"text": "Four tickets to AMC Holiday Theater to see Family Jewels at 5pm today. Are you ready for me to make the purchase?", "source": "taskmaster2", "file": "data_06.json", "category": "greeting_status", "line_id": "L0248"}
+{"text": "Unfortunately, I do not have any non-stop flights. However, there is a flight leaving at 10:05 PM, it is the cheapest option with only one stop.", "source": "taskmaster2", "file": "flights.json", "category": "error_refusal", "line_id": "L0249"}
+{"text": "I have booked you for University arms, which meets all of your criteria, the reference number is NQC5WW4O, any other questions?", "source": "multiwoz22", "file": "dialogues_004.json", "category": "confirmation", "line_id": "L0250"}
+{"text": "Ok, I have booked your reservation at royal standard. Is there anything else I can help you with?", "source": "multiwoz22", "file": "dialogues_011.json", "category": "confirmation", "line_id": "L0251"}
+{"text": "I'm sorry, there are no Swiss restaurants in the area. Do you have another kind in mind that I could assist with?", "source": "multiwoz22", "file": "dialogues_005.json", "category": "error_refusal", "line_id": "L0252"}
+{"text": "Is there anything else you need from there?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0253"}
+{"text": "Please wait, this will just be in a second.", "source": "taskmaster2", "file": "music.json", "category": "greeting_status", "line_id": "L0254"}
+{"text": "what type of crust", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0255"}
+{"text": "15th of January at 6:30 pm is not available. Would you like another time?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0256"}
+{"text": "Backcountry currently holds a 91% audience approval rating on Rotten Tomatoes.", "source": "taskmaster2", "file": "data_19.json", "category": "handoff", "line_id": "L0257"}
+{"text": "Hi, I called Pasta Too. Unfortunately they’re booked. They only reservation that they have is at 8:30.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0258"}
+{"text": "any veterans?", "source": "taskmaster2", "file": "data_01.json", "category": "greeting_status", "line_id": "L0259"}
+{"text": "ok, your uberxl ride is scheduled for tonight at 9pm.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0260"}
+{"text": "Okay, it is all done. You should get confirmation soon.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0261"}
+{"text": "Anything else before I send your confirmation?", "source": "taskmaster2", "file": "data_06.json", "category": "confirmation", "line_id": "L0262"}
+{"text": "Can you confirm the number of breakfast burritos?", "source": "taskmaster2", "file": "food-ordering.json", "category": "confirmation", "line_id": "L0263"}
+{"text": "Great, please confirm the following details: 6 standard tickets to see Gretel & Hansel at 6:30 PM located at the AMC Village 7 in Manhattan, NY", "source": "taskmaster2", "file": "data_13.json", "category": "confirmation", "line_id": "L0264"}
+{"text": "On Tuesday there is a train from Stevenage to Cambridge at 10:45", "source": "multiwoz22", "file": "dialogues_009.json", "category": "greeting_status", "line_id": "L0265"}
+{"text": "S-sorry. Ok...so one large specialty pizza with jalepenos, black olives and pepperoni and extra cheese, correct?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0266"}
+{"text": "Okay. WHat city are you in?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0267"}
+{"text": "Unfortunately there are no imax showings tonight.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0268"}
+{"text": "You are all set! Reference number YSGI8LQ1 . Is there anything else I can help you with?", "source": "multiwoz22", "file": "dialogues_009.json", "category": "confirmation", "line_id": "L0269"}
+{"text": "sounds delicious. to confirm, you said u want 2 large pizzas, 1 with bacon, sausage, pepperoni, and mushrooms. 1 with green peppers and black olives.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0270"}
+{"text": "Well Carter, they don't have Reclining Seats left for Pet Sematary and No 3D room viewing on this movie, sorry.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0271"}
+{"text": "It looks like there is a showing of that movie starting at 9:30 AM, 10:15 AM, and 12:00 PM. Will one of those work?", "source": "taskmaster2", "file": "data_00.json", "category": "greeting_status", "line_id": "L0272"}
+{"text": "Just one moment, please hold. Have you listened to bon iver?", "source": "taskmaster2", "file": "music.json", "category": "handoff", "line_id": "L0273"}
+{"text": "Ok, I am seeing that Not my Problem and Family Jewels have available showings for today.", "source": "taskmaster2", "file": "data_08.json", "category": "greeting_status", "line_id": "L0274"}
+{"text": "Okay. Please hold the call while I book tickets for you.", "source": "taskmaster2", "file": "data_05.json", "category": "handoff", "line_id": "L0275"}
+{"text": "OK, what type of car do you need?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0276"}
+{"text": "Yes, I can see four continuous seats in the middle row", "source": "taskmaster2", "file": "data_05.json", "category": "greeting_status", "line_id": "L0277"}
+{"text": "No I'm sorry there are not on a Wednesday.", "source": "multiwoz22", "file": "dialogues_001.json", "category": "error_refusal", "line_id": "L0278"}
+{"text": "Do you have a preferred area of town?", "source": "multiwoz22", "file": "dialogues_012.json", "category": "greeting_status", "line_id": "L0279"}
+{"text": "They don't sorry, it's at 7:45 pm. do you still want tickets there?", "source": "taskmaster2", "file": "data_06.json", "category": "error_refusal", "line_id": "L0280"}
+{"text": "Sure, give me a moment to check, ok we have two seats available together", "source": "taskmaster2", "file": "data_12.json", "category": "greeting_status", "line_id": "L0281"}
+{"text": "I'm sorry, they do not offer stuffed crust pizza. Would you like a different type of crust?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0282"}
+{"text": "May I know the dates?", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0283"}
+{"text": "great, you are welcome. good bye.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0284"}
+{"text": "Tuesday, February 7th.", "source": "taskmaster2", "file": "flights.json", "category": "greeting_status", "line_id": "L0285"}
+{"text": "I'm sorry, Tuesday and how many tickets you would like?", "source": "taskmaster2", "file": "data_17.json", "category": "error_refusal", "line_id": "L0286"}
+{"text": "The Joker remake with Joquin Phoenix. Let me see what I can find.", "source": "taskmaster2", "file": "data_06.json", "category": "greeting_status", "line_id": "L0287"}
+{"text": "Searching now. Please hold.", "source": "taskmaster2", "file": "data_09.json", "category": "handoff", "line_id": "L0288"}
+{"text": "One of them said that they really liked the story, and another one said that they thought Brad Pitt was great in the movie.", "source": "taskmaster2", "file": "data_12.json", "category": "greeting_status", "line_id": "L0289"}
+{"text": "Booking was successful. The table will be reserved for 15 minutes. your Reference number is : H0Y7R1NO . is there anything else i could help you with?", "source": "multiwoz22", "file": "dialogues_002.json", "category": "confirmation", "line_id": "L0290"}
+{"text": "Ok, great hold while I book this.", "source": "taskmaster2", "file": "data_10.json", "category": "handoff", "line_id": "L0291"}
+{"text": "great and when did you want the appointment?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0292"}
+{"text": "Unfortunately those are the only options within that price range. Would you like me to look for a more affordable option?", "source": "multiwoz22", "file": "dialogues_010.json", "category": "error_refusal", "line_id": "L0293"}
+{"text": "Great! we're all set then. have a good day.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0294"}
+{"text": "Oh, I’m sorry. I added some foam from another drink to your coffee by accident. I’ll have to start over. Did you say you wanted the light or dark roast?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0295"}
+{"text": "Let me check for you. Hold on. The Milwaukee Brewers play the San Diego Padres and beat them 2-1.", "source": "taskmaster2", "file": "sports.json", "category": "handoff", "line_id": "L0296"}
+{"text": "Confirming you would like to purchase 2 tickets to the noon showing of Underwater at the IMAX in Sedalia.", "source": "taskmaster2", "file": "data_05.json", "category": "confirmation", "line_id": "L0297"}
+{"text": "Okay, searching for recent movies. Hold on just a second.", "source": "taskmaster2", "file": "movies.json", "category": "handoff", "line_id": "L0298"}
+{"text": "Their phone number is 01223335511", "source": "multiwoz22", "file": "dialogues_010.json", "category": "greeting_status", "line_id": "L0299"}
+{"text": "Okay, two tickets have been booked for the 6:50pm showing of Jumanji at the Regal Thornton. Thank you and enjoy your movie.", "source": "taskmaster2", "file": "data_07.json", "category": "confirmation", "line_id": "L0300"}
+{"text": "Alright, your iced Caramel Macchiato with a tripple shot of espresso is in the works. It will be ready for pick up in 8 mins.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0301"}
+{"text": "Wonderful You're all set, have a good day.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0302"}
+{"text": "No, I'm sorry, the shop is full until MOnday.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0303"}
+{"text": "No problem. Your order is on hold.", "source": "taskmaster2", "file": "data_10.json", "category": "handoff", "line_id": "L0304"}
+{"text": "Great. So I will confirm your order. You want a Carmel Macchiato with Soy and whipped cream?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0305"}
+{"text": "It's a 50-minute ride. Can I help you with anything else?", "source": "multiwoz22", "file": "dialogues_002.json", "category": "greeting_status", "line_id": "L0306"}
+{"text": "Ok. Let me know then", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0307"}
+{"text": "You said you want to book this for 9pm tonight, is that right?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0308"}
+{"text": "You're very welcome. Just to confirm, you want two standard tickets for 9:30 this evening to see Bad Boys 3 at the Fashion Square Theater.", "source": "taskmaster2", "file": "data_08.json", "category": "confirmation", "line_id": "L0309"}
+{"text": "The earliest train after 8:30 would be the TR2831, departing at 09:11 and arriving in Kings Lynn at 09:58. Would you like to book a seat on that train?", "source": "multiwoz22", "file": "dialogues_012.json", "category": "greeting_status", "line_id": "L0310"}
+{"text": "Okay Spring Hills Kansas, and which movies are you interested in?", "source": "taskmaster2", "file": "data_10.json", "category": "greeting_status", "line_id": "L0311"}
+{"text": "I cannot find anything in a moderate price, but I found a cheap hotel for you. It's The Cambridge Belfry in the west. It has 4 stars. Is this alright?", "source": "multiwoz22", "file": "dialogues_014.json", "category": "error_refusal", "line_id": "L0312"}
+{"text": "I can't find any entertainment venues in the centre. Would you like to try something different? A museum perhaps?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "error_refusal", "line_id": "L0313"}
+{"text": "yes sir,we will to make our services faster than the usual to our customer sir...you welcome sir", "source": "taskmaster2", "file": "data_19.json", "category": "greeting_status", "line_id": "L0314"}
+{"text": "We'll be here to assist you when you're ready. Bye for now.", "source": "multiwoz22", "file": "dialogues_001.json", "category": "greeting_status", "line_id": "L0315"}
+{"text": "Sure! The reference number for this booking is QA51IFDT and the total fee with be 20.2 GBP payable at the station. Can I assist you with anything else?", "source": "multiwoz22", "file": "dialogues_016.json", "category": "greeting_status", "line_id": "L0316"}
+{"text": "It sounds like Beholden is your best choice! It plays at 8:10pm at the AMC Multiplex Gold.", "source": "taskmaster2", "file": "data_07.json", "category": "handoff", "line_id": "L0317"}
+{"text": "and what type of lyft did you want?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0318"}
+{"text": "The timings are 5 PM to 8 PM.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0319"}
+{"text": "I am sorry but there are none in the south. I have one east, two north and one centre.", "source": "multiwoz22", "file": "dialogues_001.json", "category": "error_refusal", "line_id": "L0320"}
+{"text": "i have booked a table for 2 at ozumo for tomorrow at 6:30pm. can i help with anything else?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0321"}
+{"text": "Okay, just to confirm you need two tickets for Two Times Trouble at the Paramount Ultraplex theater in Needles, California for tonight at 8:40pm?", "source": "taskmaster2", "file": "data_14.json", "category": "confirmation", "line_id": "L0322"}
+{"text": "Great I can arrange that, I see I have your billing information all I will need is to confirm you your email address to send the tickets.", "source": "taskmaster2", "file": "data_00.json", "category": "confirmation", "line_id": "L0323"}
+{"text": "Okay, that will help a lot.", "source": "taskmaster2", "file": "data_11.json", "category": "greeting_status", "line_id": "L0324"}
+{"text": "The Parkside Police Station is in Parkside, Cambridge. Is this close to your location?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "greeting_status", "line_id": "L0325"}
+{"text": "You're welcome have a great day!", "source": "multiwoz22", "file": "dialogues_003.json", "category": "greeting_status", "line_id": "L0326"}
+{"text": "Hold on just a second, no new movies are being released tonight.", "source": "taskmaster2", "file": "movies.json", "category": "handoff", "line_id": "L0327"}
+{"text": "Great, I've confirmed the order. The tickets will arrive via text in a moment.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0328"}
+{"text": "Unfortunately I could not find any restaurants serving food from the Americas in the moderate price range.", "source": "multiwoz22", "file": "dialogues_009.json", "category": "error_refusal", "line_id": "L0329"}
+{"text": "I'm sorry I am not yet able to schedule rides in advance.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0330"}
+{"text": "Okay, let me check. Please hold a minute.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "handoff", "line_id": "L0331"}
+{"text": "It looks like that's not available as well. Would you like to choose a different movie?", "source": "taskmaster2", "file": "data_13.json", "category": "error_refusal", "line_id": "L0332"}
+{"text": "On a standard or imax screen", "source": "taskmaster2", "file": "data_14.json", "category": "greeting_status", "line_id": "L0333"}
+{"text": "One flight for $9211 at 7:50 p.m with one stop.", "source": "taskmaster2", "file": "flights.json", "category": "greeting_status", "line_id": "L0334"}
+{"text": "Got it, hold on a moment. Did you need anything while I booked that?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "handoff", "line_id": "L0335"}
+{"text": "Oh I'm sorry you don't feel well. Would you like me to schedule a reminder to purchase the tickets for next weekend?", "source": "taskmaster2", "file": "data_12.json", "category": "error_refusal", "line_id": "L0336"}
+{"text": "There isn't anything past 10:30 at that time either.", "source": "taskmaster2", "file": "data_04.json", "category": "greeting_status", "line_id": "L0337"}
+{"text": "I am so sorry, the techs are booked up today and are busy since it is a Friday.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0338"}
+{"text": "Their next game is actually tomorrow on July 1st at 4 p.m. against Montreal.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0339"}
+{"text": "Please confirm the order details are correct on the screen.", "source": "taskmaster2", "file": "data_03.json", "category": "confirmation", "line_id": "L0340"}
+{"text": "Hi, What was the name of the team again? I'm sorry.", "source": "taskmaster2", "file": "sports.json", "category": "error_refusal", "line_id": "L0341"}
+{"text": "There is a flight for $562 round trip starting with Virgin Atlantic and the transfer to Delta from the layover and will arrive at 6:55 A.M. the flight leaves at 9:20 A.M.", "source": "taskmaster2", "file": "flights.json", "category": "handoff", "line_id": "L0342"}
+{"text": "Ok, where do you want to watch Us?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0343"}
+{"text": "I'm sorry, but I am not finding any Hungarian restaurants. Would you consider another type of cuisine?", "source": "multiwoz22", "file": "dialogues_003.json", "category": "error_refusal", "line_id": "L0344"}
+{"text": "Okay, to confirm, two tickets to the 10:15 showing of Backcountry at the Cinemark Downtown Theater in Sping Hills, Kansas. Is that correct?", "source": "taskmaster2", "file": "data_06.json", "category": "confirmation", "line_id": "L0345"}
+{"text": "The ride has been booked, you can now see your driver and check their status arrival on your phone.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0346"}
+{"text": "The cheapest ticket will be leaving at 10:20 p.m with one stop.", "source": "taskmaster2", "file": "flights.json", "category": "greeting_status", "line_id": "L0347"}
+{"text": "I'm sorry. 1917 is sold out for the 7:00 PM show. Would you like me to check for the 9:00 PM show?", "source": "taskmaster2", "file": "data_07.json", "category": "error_refusal", "line_id": "L0348"}
+{"text": "I'm glad you liked it. Ok, let's look for something based on another of your favorite artists.", "source": "taskmaster2", "file": "music.json", "category": "greeting_status", "line_id": "L0349"}
+{"text": "Sorry, yes, there is a showing at 2:15 at the Lake Theater. Would that time work for you?", "source": "taskmaster2", "file": "data_06.json", "category": "error_refusal", "line_id": "L0350"}
+{"text": "Just to confirm, you'd lke two tickets?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0351"}
+{"text": "About $110.10!", "source": "taskmaster2", "file": "data_02.json", "category": "greeting_status", "line_id": "L0352"}
+{"text": "The Amazing Spider-Man-2.", "source": "taskmaster2", "file": "movies.json", "category": "greeting_status", "line_id": "L0353"}
+{"text": "Wait! Sorry, but it looks like the movie theaters are both closed temporarily.", "source": "taskmaster2", "file": "data_09.json", "category": "error_refusal", "line_id": "L0354"}
+{"text": "Confirmation for 1 ticket at IMAX theater, for the movie Joker at noon today.", "source": "taskmaster2", "file": "data_10.json", "category": "confirmation", "line_id": "L0355"}
+{"text": "Yes and that is $19.49.", "source": "taskmaster2", "file": "movies.json", "category": "greeting_status", "line_id": "L0356"}
+{"text": "Your tickets are confirmed and are being sent to your mobile device.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0357"}
+{"text": "Order has been placed and is ready.", "source": "taskmaster2", "file": "data_06.json", "category": "confirmation", "line_id": "L0358"}
+{"text": "To confirm, you would like to change 2 movie tickets for Birds of Prey, to 2 movies tickets for Bad Boys for life?", "source": "taskmaster2", "file": "data_08.json", "category": "confirmation", "line_id": "L0359"}
+{"text": "I was able to get that table booked for you for Tuesday. The restaurant will hold the table for 15 minutes. Your reference number is ISYR3HNC .", "source": "multiwoz22", "file": "dialogues_002.json", "category": "handoff", "line_id": "L0360"}
+{"text": "I'm so sorry, we're full for Saturday. Would you like to come in on Sunday?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0361"}
+{"text": "I've found a place which meets almost all of your needs with the exception of the Balcony. It's called Cape Rey Carlsbad resort, it's rated 4.4 stars for $244 per night.", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0362"}
+{"text": "I'm showing it's available on YouTube, Showtime, iTunes, Vudu, Google Play, Amazon video, It´s not showing on Redbox I'm sorry.", "source": "taskmaster2", "file": "movies.json", "category": "error_refusal", "line_id": "L0363"}
+{"text": "Ok your tickets are confirmed and they've been sent to your email adress", "source": "taskmaster2", "file": "data_02.json", "category": "confirmation", "line_id": "L0364"}
+{"text": "should i place the order now? the total is $4.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0365"}
+{"text": "Okay. What do you want to order?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0366"}
+{"text": "Great. Have a good day. Goodbye.", "source": "multiwoz22", "file": "dialogues_005.json", "category": "greeting_status", "line_id": "L0367"}
+{"text": "Purchase confirmed, and email sent.", "source": "taskmaster2", "file": "data_14.json", "category": "confirmation", "line_id": "L0368"}
+{"text": "So that total is $11.98 and can you confirm that you want two large pepperoni and mushroom pizzas by delivery?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0369"}
+{"text": "Your rooms at the El Shaddai have been booked. Your reference number is JYUN4Q2R . Is there anything further I can assist you with today?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "confirmation", "line_id": "L0370"}
+{"text": "Ok please hold on", "source": "taskmaster2", "file": "data_08.json", "category": "handoff", "line_id": "L0371"}
+{"text": "nothing is matching your request. I'm sorry.", "source": "multiwoz22", "file": "dialogues_009.json", "category": "error_refusal", "line_id": "L0372"}
+{"text": "Im sorry that day is unavailable, would a shorter stay work or any other day or place?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "error_refusal", "line_id": "L0373"}
+{"text": "Your order has been placed and will be ready for pick up at 7pm.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "confirmation", "line_id": "L0374"}
+{"text": "there are three shows running. One in the afternoon and two evening shows", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0375"}
+{"text": "Sorry. We don't have any menu items for that drink. Is there another item I can get y ou.", "source": "taskmaster2", "file": "data_06.json", "category": "error_refusal", "line_id": "L0376"}
+{"text": "The price is 8.08 pounds. Would you like to me book a seat?", "source": "multiwoz22", "file": "dialogues_012.json", "category": "greeting_status", "line_id": "L0377"}
+{"text": "Unfortunately, the booking system is still down.", "source": "multiwoz22", "file": "dialogues_005.json", "category": "error_refusal", "line_id": "L0378"}
+{"text": "I'm sorry, but that movie does not play at 4pm or 6pm at the Cinemark in Greeley, CO. Do you have another time?", "source": "taskmaster2", "file": "data_14.json", "category": "error_refusal", "line_id": "L0379"}
+{"text": "I booked you on train TR2716 and your reference number is FNNVMU8Z .", "source": "multiwoz22", "file": "dialogues_002.json", "category": "confirmation", "line_id": "L0380"}
+{"text": "Ok, got it, I have put the order on hold, do you want me to remind you later to place the order?", "source": "taskmaster2", "file": "data_02.json", "category": "handoff", "line_id": "L0381"}
+{"text": "Thanks for that information and would you like it in 3D or standard?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0382"}
+{"text": "There are 19 trains that meet that criteria. Would you like to narrow it down by departure or arrival time?", "source": "multiwoz22", "file": "dialogues_003.json", "category": "greeting_status", "line_id": "L0383"}
+{"text": "I have confirmed the reservation for Friday night. Is there anything else you need?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0384"}
+{"text": "Unfortunately, that store is out of honey, would you like something else added?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0385"}
+{"text": "The Houston Rockets are currently in first place of the Western Conference with a record of 17 wins and 4 losses.", "source": "taskmaster2", "file": "sports.json", "category": "greeting_status", "line_id": "L0386"}
+{"text": "Just a moment. Hold on. They have won over 50% of the games they've played.", "source": "taskmaster2", "file": "sports.json", "category": "handoff", "line_id": "L0387"}
+{"text": "Hold on for a while. They offer Summer Heirloom Caprese Salad and Chopped Mixed Green Salad with Almond Crusted Goat Cheese.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "handoff", "line_id": "L0388"}
+{"text": "Unfortunately on Sundays, They are closed but they are open on Saturdays from 5 p.m to 9 p.m.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "error_refusal", "line_id": "L0389"}
+{"text": "I'm sorry, I don't know, but I can get you a coffee or tea to drink while you look that up.", "source": "taskmaster2", "file": "data_02.json", "category": "error_refusal", "line_id": "L0390"}
+{"text": "great, what model is your car?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0391"}
+{"text": "sure, are there any other additional restaurant characteristics you would like?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0392"}
+{"text": "thanks so much. i tried.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0393"}
+{"text": "You are welcome. Good bye.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0394"}
+{"text": "Ok,Great! Please confirm: three tickets to see 1917 at 3:30 PM in the West Village theater and a IMAX screen?", "source": "taskmaster2", "file": "data_03.json", "category": "confirmation", "line_id": "L0395"}
+{"text": "Do you want me to purchase the tickets?\\r", "source": "taskmaster2", "file": "data_00.json", "category": "greeting_status", "line_id": "L0396"}
+{"text": "Okay, you're all set. Have a great flight.", "source": "taskmaster2", "file": "flights.json", "category": "confirmation", "line_id": "L0397"}
+{"text": "Sure! you're looking for a ride?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0398"}
+{"text": "No problem. I see here your account has been inactive.", "source": "taskmaster2", "file": "data_18.json", "category": "confirmation", "line_id": "L0399"}
+{"text": "jojo rabitt is a film about a boy in world war 2 times in Germany whos world is turned upside down when he discovers his mother has been hiding a young girl in their attic.", "source": "taskmaster2", "file": "data_04.json", "category": "confirmation", "line_id": "L0400"}
+{"text": "I'm sorry I can't find any price listings. Can I help you find something else?", "source": "multiwoz22", "file": "dialogues_006.json", "category": "error_refusal", "line_id": "L0401"}
+{"text": "Yes, just confirm your items. Three tickets to see birds of prey at the castle theater today at 4pm in standard view.", "source": "taskmaster2", "file": "data_14.json", "category": "confirmation", "line_id": "L0402"}
+{"text": "Friday has multiple showtimes.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0403"}
+{"text": "Your tickets have been booked. You will receive a text in the next few minutes with your ticket information. Have a great day and enjoy your movie.", "source": "taskmaster2", "file": "data_16.json", "category": "confirmation", "line_id": "L0404"}
+{"text": "Okay, the same Airlines I have a 6:20 a.m. Alaska non-stop the flight is 5 hours and 32 minutes.", "source": "taskmaster2", "file": "flights.json", "category": "greeting_status", "line_id": "L0405"}
+{"text": "Alright. Give me a moment to collect those details please.", "source": "taskmaster2", "file": "data_13.json", "category": "greeting_status", "line_id": "L0406"}
+{"text": "There are a few hotels within walking distance from the restaurants.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0407"}
+{"text": "Hold on just a second. I found a flight for you.", "source": "taskmaster2", "file": "flights.json", "category": "handoff", "line_id": "L0408"}
+{"text": "your tickets are confirmed and they've been sent to your email address, thank you.", "source": "taskmaster2", "file": "data_16.json", "category": "confirmation", "line_id": "L0409"}
+{"text": "I am sorry to hear that, would you like to try another resturant?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0410"}
+{"text": "i'm sorry there aren't 6 available the most i have together are 4", "source": "taskmaster2", "file": "data_07.json", "category": "error_refusal", "line_id": "L0411"}
+{"text": "Okay, and lastly what day and what showing time would you like to see this movie?", "source": "taskmaster2", "file": "data_04.json", "category": "greeting_status", "line_id": "L0412"}
+{"text": "The ticket confirmation has been sent to your email. Have a great day!", "source": "taskmaster2", "file": "data_13.json", "category": "confirmation", "line_id": "L0413"}
+{"text": "Do you want this order for now or a set time later?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0414"}
+{"text": "Perfect! so to confirm you are ordering one large cheese pie with half pepperoni and half sausage", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0415"}
+{"text": "So, let me confirm. Two tickets for King Johnny at 9pm tomorrow the 22nd at the AMC Holiday Theater.", "source": "taskmaster2", "file": "data_06.json", "category": "confirmation", "line_id": "L0416"}
+{"text": "Okay. Hold one moment. The best value ticket is with Jet Blue for $2,497. It is a nonstop flight that leaves at 4:20 p.m. and arrives in New York at 12:45 p.m. How does that sound to you?", "source": "taskmaster2", "file": "flights.json", "category": "handoff", "line_id": "L0417"}
+{"text": "I'm sorry, I checked every Indian restaurant in the city and could not find a table for 3 people on Tuesday at 19:30. Do you have another time perhaps?", "source": "multiwoz22", "file": "dialogues_013.json", "category": "error_refusal", "line_id": "L0418"}
+{"text": "Yes. So, to confirm, I have 4 tickets for 1917 tonight at Orchard 4.", "source": "taskmaster2", "file": "data_02.json", "category": "confirmation", "line_id": "L0419"}
+{"text": "Okay, So 2 tickets for beyond the storm today at 8:30 and that is showing at Cinemark Downtown?", "source": "taskmaster2", "file": "data_12.json", "category": "greeting_status", "line_id": "L0420"}
+{"text": "OK, where do you want to be driven to?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0421"}
+{"text": "I have booked you a taxi to arrive at your destination by 18:00. It will be a grey honda and the contact number is 07912899437. Anything else I can help with?", "source": "multiwoz22", "file": "dialogues_005.json", "category": "confirmation", "line_id": "L0422"}
+{"text": "Thank you. Just give me one moment while this processes.", "source": "taskmaster2", "file": "data_09.json", "category": "greeting_status", "line_id": "L0423"}
+{"text": "Okay, the rental price for that movie is $2 per day.", "source": "taskmaster2", "file": "movies.json", "category": "greeting_status", "line_id": "L0424"}
+{"text": "I'm sorry but I'm having a hard time finding a video with pig pen with Janis Joplin.", "source": "taskmaster2", "file": "music.json", "category": "error_refusal", "line_id": "L0425"}
+{"text": "Let's find out. One second. I was unable to locate this information.", "source": "taskmaster2", "file": "sports.json", "category": "error_refusal", "line_id": "L0426"}
+{"text": "To confirm, you have a check engine light on for a 2002 toyota camry and would like to get it checked out at 1 pm this afternoon", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0427"}
+{"text": "Sure! I can help! what seems to be the issue?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0428"}
+{"text": "I'm sorry, the Cinemark Downtown is not playing Family Jewels. But, it is playing at AMC Holiday Theater.", "source": "taskmaster2", "file": "data_00.json", "category": "error_refusal", "line_id": "L0429"}
+{"text": "All right, I found three seats near the isle on the left hand side, would you want me to book the three seats for this location?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0430"}
+{"text": "Your tickets have been booked. Enjoy!", "source": "taskmaster2", "file": "data_04.json", "category": "confirmation", "line_id": "L0431"}
+{"text": "Thank you. Have a good night, goodbye.", "source": "multiwoz22", "file": "dialogues_015.json", "category": "greeting_status", "line_id": "L0432"}
+{"text": "I'm sorry, there are no fusion restaurants in Cambridge. Can I find a different type of cuisine for you?", "source": "multiwoz22", "file": "dialogues_017.json", "category": "error_refusal", "line_id": "L0433"}
+{"text": "Okay looks like everything is set to go for your reservation.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0434"}
+{"text": "I have times opening for 3:00 PM,4:00 PM,5:00 PM", "source": "taskmaster2", "file": "data_07.json", "category": "greeting_status", "line_id": "L0435"}
+{"text": "Ok, you are all set for cote on Friday, table for 8 at 17:30. Can I help with anything else?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "confirmation", "line_id": "L0436"}
+{"text": "Done! Your train leaves London Kings Cross at 11:17. Please pay 23.6 Pounds at the station. Your reference number is IDCU3WFU . Can I help you with anything else?", "source": "multiwoz22", "file": "dialogues_011.json", "category": "confirmation", "line_id": "L0437"}
+{"text": "i booked your hotel here is your conformation codeYI2WGUQA .", "source": "multiwoz22", "file": "dialogues_016.json", "category": "confirmation", "line_id": "L0438"}
+{"text": "Sorry. I must've misunderstood. I'll correct that right away!", "source": "taskmaster2", "file": "data_00.json", "category": "error_refusal", "line_id": "L0439"}
+{"text": "I successfully booked your 5 tickets for Sunday, the total fee is 94.4 GBP payable at the station and the reference number is : N30IQYXX .", "source": "multiwoz22", "file": "dialogues_001.json", "category": "confirmation", "line_id": "L0440"}
+{"text": "There is a train leaving at 5:09 on Friday and arriving at 6:54.", "source": "multiwoz22", "file": "dialogues_004.json", "category": "greeting_status", "line_id": "L0441"}
+{"text": "Sorry, all of the shows are sold out tomorrow night.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0442"}
+{"text": "That's not a problem, anything else that you're looking for?", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0443"}
+{"text": "Great, Go ahead with your order, please.", "source": "taskmaster2", "file": "food-ordering.json", "category": "greeting_status", "line_id": "L0444"}
+{"text": "No problem, your ticket is confirmed and it has been sent to your email address. Anything else I can help with?", "source": "taskmaster2", "file": "data_11.json", "category": "confirmation", "line_id": "L0445"}
+{"text": "before i confirm the appointment.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "confirmation", "line_id": "L0446"}
+{"text": "I have Salt Fish House, Roman's Kitchen and Madam M's Crush.", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0447"}
+{"text": "I'm so sorry, 1 ticket.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0448"}
+{"text": "You're welcome, I am sending confirmation to your mobile now", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0449"}
+{"text": "Shall I put the booking on hold for you?", "source": "taskmaster2", "file": "data_07.json", "category": "handoff", "line_id": "L0450"}
+{"text": "Hold on a for a sec.", "source": "taskmaster2", "file": "music.json", "category": "handoff", "line_id": "L0451"}
+{"text": "Once I place the order, it should take 35 mins to bake.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0452"}
+{"text": "I'll check on that for you hold on.", "source": "taskmaster2", "file": "flights.json", "category": "handoff", "line_id": "L0453"}
+{"text": "No problem. I have now booked those tickets for the 03:00 pm showing of Jumanji: The Next Level.", "source": "taskmaster2", "file": "data_00.json", "category": "confirmation", "line_id": "L0454"}
+{"text": "Okay, \"Not My Problem\" is showing at AMC Holiday Theater today. The showtimes are 1pm, 3:55pm, 7pm, and 10:05pm.", "source": "taskmaster2", "file": "data_07.json", "category": "greeting_status", "line_id": "L0455"}
+{"text": "Shuttered: AMC Holiday Theater - 3:00pm - 5:45 - 9:00pm all today of course.", "source": "taskmaster2", "file": "data_14.json", "category": "greeting_status", "line_id": "L0456"}
+{"text": "Ok great hold while I book your tickets...", "source": "taskmaster2", "file": "data_09.json", "category": "handoff", "line_id": "L0457"}
+{"text": "I'm sorry, we won't have a corner table available at 8pm, but we would be able to seat your party outside.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0458"}
+{"text": "Alright. When would you like the order ready by?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0459"}
+{"text": "No problem. What do you want to add in your drink?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0460"}
+{"text": "Ok. Your order is now confirmed. Can I help you with anything else?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0461"}
+{"text": "Alright, What kind of restaurant?", "source": "taskmaster2", "file": "restaurant-search.json", "category": "greeting_status", "line_id": "L0462"}
+{"text": "I have put in your information. All I need is a debit/credit card to hold you appointment.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "handoff", "line_id": "L0463"}
+{"text": "Already your movie tickets are booked and they are being sent to your mobile via text message.", "source": "taskmaster2", "file": "self-dialogs.json", "category": "confirmation", "line_id": "L0464"}
+{"text": "Accessing AMC Classic Camp Hill 12 showtimes. I'm sorry, but the movie, Parasite, is not playing on either Thursday the 20th or Friday the 21st.", "source": "taskmaster2", "file": "data_01.json", "category": "error_refusal", "line_id": "L0465"}
+{"text": "so your 2008 mercedes benz c class is making noises when you turn, correct?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0466"}
+{"text": "Here's the song Cold by Crossfade.", "source": "taskmaster2", "file": "music.json", "category": "greeting_status", "line_id": "L0467"}
+{"text": "i'm sorry i didn't catch that, can you repeat that?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0468"}
+{"text": "Okay! Just to confirm, 3 tickets for The Catch at Paramount Ultraplex for today at 4pm?", "source": "taskmaster2", "file": "data_14.json", "category": "confirmation", "line_id": "L0469"}
+{"text": "What day and time would you like the booking for?", "source": "multiwoz22", "file": "dialogues_002.json", "category": "greeting_status", "line_id": "L0470"}
+{"text": "Is there anything else I can get you with?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0471"}
+{"text": "Okay, Got it. Multi outbound flight and return flights have been booked. Is there anything else I can help you with?", "source": "taskmaster2", "file": "flights.json", "category": "confirmation", "line_id": "L0472"}
+{"text": "There are no 7 or 8 pm showtimes at sunset station for Knives out.", "source": "taskmaster2", "file": "data_13.json", "category": "greeting_status", "line_id": "L0473"}
+{"text": "I'm sorry there seems to be no Iced Latte Macchiato at this time, will you like something else?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "error_refusal", "line_id": "L0474"}
+{"text": "unfortunately, the shop is fully booked today. the soonest appointment is tomorrow morning. you'll have to drop the car off before 8:30am.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0475"}
+{"text": "Sure! give me one moment while I send your order to Bella Luna.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0476"}
+{"text": "Ok, can you confirm the order for me?", "source": "taskmaster2", "file": "data_05.json", "category": "confirmation", "line_id": "L0477"}
+{"text": "I'm sorry there are no available bookings for that time. Would you like to try something else?", "source": "multiwoz22", "file": "dialogues_006.json", "category": "error_refusal", "line_id": "L0478"}
+{"text": "I'm sorry but I don't see any multi sports in the centre of town. Is there another area of town I can check for you?", "source": "multiwoz22", "file": "dialogues_003.json", "category": "error_refusal", "line_id": "L0479"}
+{"text": "Of course. Two tickets for \"Us\", tonight at the Carmike theater, right?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0480"}
+{"text": "You have your choice of La Margherita, which serves Italian food, or Thanh Binh, which offers vietnamese cuisine.", "source": "multiwoz22", "file": "dialogues_014.json", "category": "greeting_status", "line_id": "L0481"}
+{"text": "To confirm, you would like 2 tickets to see the 7:30 PM standard showing of Dolittle in Columbus?", "source": "taskmaster2", "file": "data_14.json", "category": "confirmation", "line_id": "L0482"}
+{"text": "Please confirm your order is correct.", "source": "taskmaster2", "file": "data_06.json", "category": "confirmation", "line_id": "L0483"}
+{"text": "Okay. Is there anything else more?", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0484"}
+{"text": "I believe they do sir. If that is all, I have reserved you two tickets for Jumanji 2 at AMC for 9pm on Friday.", "source": "taskmaster2", "file": "data_02.json", "category": "confirmation", "line_id": "L0485"}
+{"text": "Unfortunately, that length of stay is not available. Would you like to try again for a shorter stay?", "source": "multiwoz22", "file": "dialogues_001.json", "category": "error_refusal", "line_id": "L0486"}
+{"text": "Your reservation is set. The reference number is ADW35I6E . Can I help you with anything else?", "source": "multiwoz22", "file": "dialogues_002.json", "category": "confirmation", "line_id": "L0487"}
+{"text": "Those were the two options. Which one do you want?", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0488"}
+{"text": "So, we have regular rooms, condos, suites, cottages, apartments, motels and studios.", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0489"}
+{"text": "Okay, a three-night stay from February 22nd to February 25th.", "source": "taskmaster2", "file": "hotels.json", "category": "greeting_status", "line_id": "L0490"}
+{"text": "sorry, can you spell that?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "error_refusal", "line_id": "L0491"}
+{"text": "Sure thing. your driver will arrive in 15 minutes and it will cost about $64.79.", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0492"}
+{"text": "Okay. Hold one moment.", "source": "taskmaster2", "file": "music.json", "category": "handoff", "line_id": "L0493"}
+{"text": "do you know the address to the shop?", "source": "taskmaster2", "file": "woz-dialogs.json", "category": "greeting_status", "line_id": "L0494"}
+{"text": "Sure. To confirm, you would like two adults tickets to CATS at AMC Theatre to see the standard show at 9:00 PM. Is that correct?", "source": "taskmaster2", "file": "data_11.json", "category": "confirmation", "line_id": "L0495"}
+{"text": "Okay, let me find a flight for you. Hold on for a moment. I found a round trip flight for $9,095 that leaves at 8:45 am with one single stop and you will arrive at your destination at 8:15 a.m.", "source": "taskmaster2", "file": "flights.json", "category": "handoff", "line_id": "L0496"}
+{"text": "I'm sorry this didn't work out. Do you need anything else from me?", "source": "taskmaster2", "file": "data_02.json", "category": "error_refusal", "line_id": "L0497"}
+{"text": "OK, a reminder has been set for Saturday at 2 o'clock.", "source": "taskmaster2", "file": "data_05.json", "category": "confirmation", "line_id": "L0498"}
+{"text": "Sure. Where and what time?", "source": "taskmaster2", "file": "self-dialogs.json", "category": "greeting_status", "line_id": "L0499"}

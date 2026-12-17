@@ -1,0 +1,802 @@
+{
+ "bench": "kokoro_misaki_known_answer",
+ "rule": "target word lowercase with a single entry in misaki's US gold lexicon; entry mapped to the WHD reading with the strictly smallest phone-token edit distance; agreement = EXC pred equals it",
+ "lexicon": "misaki/data/us_gold.json",
+ "lexicon_sha256": "dc414872a49a28ae6c141463d502fd945f3b2fde040484fdc47d00cc4612686f",
+ "data": "data/homograph_clean/en",
+ "n_set": 1500,
+ "n_known": 142,
+ "n_words": 19,
+ "excluded": {
+  "POS-keyed entry": 1288,
+  "capitalised target word": 52,
+  "not in lexicon": 18
+ },
+ "words": {
+  "aged": {
+   "homograph": "aged",
+   "misaki": "ˈAʤd",
+   "ipa": "eɪd͡ʒd",
+   "reading": "aged",
+   "dists": {
+    "aged_adj": 1,
+    "aged": 0
+   }
+  },
+  "blessed": {
+   "homograph": "blessed",
+   "misaki": "blˈɛst",
+   "ipa": "blɛst",
+   "reading": "blessed_vrb",
+   "dists": {
+    "blessed_adj": 2,
+    "blessed_vrb": 0
+   }
+  },
+  "export": {
+   "homograph": "export",
+   "misaki": "ˈɛkspˌɔɹt",
+   "ipa": "ɛkspɔɹt",
+   "reading": "export_nou",
+   "dists": {
+    "export_nou": 0,
+    "export_vrb": 1
+   }
+  },
+  "expose": {
+   "homograph": "expose",
+   "misaki": "ɪkspˈOz",
+   "ipa": "ɪkspoʊz",
+   "reading": "expose_vrb",
+   "dists": {
+    "expose_nou": 3,
+    "expose_vrb": 1
+   }
+  },
+  "impact": {
+   "homograph": "impact",
+   "misaki": "ˈɪmpˌækt",
+   "ipa": "ɪmpækt",
+   "reading": "impact_nou",
+   "dists": {
+    "impact_nou": 0,
+    "impact_vrb": 1
+   }
+  },
+  "increment": {
+   "homograph": "increment",
+   "misaki": "ˈɪŋkɹəmənt",
+   "ipa": "ɪŋkɹəmənt",
+   "reading": "increment_nou",
+   "dists": {
+    "increment_nou": 1,
+    "increment_vrb": 2
+   }
+  },
+  "lead": {
+   "homograph": "lead",
+   "misaki": "lˈid",
+   "ipa": "lid",
+   "reading": "lead_nou-vrb",
+   "dists": {
+    "lead_nou": 1,
+    "lead_nou-vrb": 0
+   }
+  },
+  "mate": {
+   "homograph": "mate",
+   "misaki": "mˈAt",
+   "ipa": "meɪt",
+   "reading": "mate",
+   "dists": {
+    "mate_nou": 3,
+    "mate": 0
+   }
+  },
+  "mobile": {
+   "homograph": "mobile",
+   "misaki": "mˈObᵊl",
+   "ipa": "moʊbəl",
+   "reading": "mobile",
+   "dists": {
+    "mobile": 0,
+    "mobile_geo": 1,
+    "mobile_nou-art": 1
+   }
+  },
+  "nestle": {
+   "homograph": "nestle",
+   "misaki": "nˈɛsᵊl",
+   "ipa": "nɛsəl",
+   "reading": "nestle_vrb",
+   "dists": {
+    "nestle_nam": 2,
+    "nestle_vrb": 0
+   }
+  },
+  "perfume": {
+   "homograph": "perfume",
+   "misaki": "pˌɜɹfjˈum",
+   "ipa": "pɜɹfjum",
+   "reading": "perfume_vrb",
+   "dists": {
+    "perfume_nou": 2,
+    "perfume_vrb": 2
+   }
+  },
+  "polish": {
+   "homograph": "polish",
+   "misaki": "pˈɑlɪʃ",
+   "ipa": "pɑlɪʃ",
+   "reading": "polish",
+   "dists": {
+    "polish_geo": 3,
+    "polish": 1
+   }
+  },
+  "protest": {
+   "homograph": "protest",
+   "misaki": "pɹˈOtˌɛst",
+   "ipa": "pɹoʊtɛst",
+   "reading": "protest_nou",
+   "dists": {
+    "protest_nou": 0,
+    "protest_vrb": 2
+   }
+  },
+  "ravel": {
+   "homograph": "ravel",
+   "misaki": "ɹˈævᵊl",
+   "ipa": "ɹævəl",
+   "reading": "ravel_nou",
+   "dists": {
+    "ravel_nam": 2,
+    "ravel_nou": 0
+   }
+  },
+  "reading": {
+   "homograph": "reading",
+   "misaki": "ɹˈidɪŋ",
+   "ipa": "ɹidɪŋ",
+   "reading": "reading_en",
+   "dists": {
+    "reading_en": 1,
+    "reading_geo": 2
+   }
+  },
+  "recount": {
+   "homograph": "recount",
+   "misaki": "ɹikˈWnt",
+   "ipa": "ɹikaʊnt",
+   "reading": "recount_vrb",
+   "dists": {
+    "recount_nou": 0,
+    "recount_vrb": 0
+   }
+  },
+  "resume": {
+   "homograph": "resume",
+   "misaki": "ɹəzˈum",
+   "ipa": "ɹəzum",
+   "reading": "resume_vrb",
+   "dists": {
+    "resume_nou": 4,
+    "resume_vrb": 0
+   }
+  },
+  "rodeo": {
+   "homograph": "rodeo",
+   "misaki": "ɹˈOdiˌO",
+   "ipa": "ɹoʊdioʊ",
+   "reading": "rodeo",
+   "dists": {
+    "rodeo_geo": 2,
+    "rodeo": 0
+   }
+  },
+  "sake": {
+   "homograph": "sake",
+   "misaki": "sˈAk",
+   "ipa": "seɪk",
+   "reading": "sake",
+   "dists": {
+    "sake_jp": 3,
+    "sake": 0
+   }
+  }
+ },
+ "leaves": {
+  "results/kokoro/homograph_clean/en": {
+   "config": "lambda=0.0 norm=1 flag_pct=0.01 calibration=calibration_en.json sha256=d088ba1f2749 recognizer=changelinglab/PhoneticXeus@8d83dee exc=whisper_large_v3:L28 bank_sha256=9db34ddf0866 span=bounded exc_readings=tested exc_decision=wccn ctc_fallback=off neither_gate=off",
+   "n": 140,
+   "agree": 115,
+   "acc": 0.8214,
+   "ci": [
+    0.7497,
+    0.876
+   ],
+   "by_position": {
+    "final": {
+     "n": 12,
+     "agree": 12,
+     "acc": 1.0,
+     "ci": [
+      0.7575,
+      1.0
+     ]
+    },
+    "medial": {
+     "n": 128,
+     "agree": 103,
+     "acc": 0.8047,
+     "ci": [
+      0.7276,
+      0.8641
+     ]
+    }
+   },
+   "lexicon_reading_is_gold": {
+    "n": 83,
+    "agree": 75,
+    "acc": 0.9036,
+    "ci": [
+     0.8212,
+     0.9503
+    ]
+   },
+   "per_word": {
+    "perfume": {
+     "n": 6,
+     "agree": 0,
+     "acc": 0.0,
+     "ci": [
+      0.0,
+      0.3903
+     ]
+    },
+    "aged": {
+     "n": 10,
+     "agree": 3,
+     "acc": 0.3,
+     "ci": [
+      0.1078,
+      0.6032
+     ]
+    },
+    "increment": {
+     "n": 9,
+     "agree": 4,
+     "acc": 0.4444,
+     "ci": [
+      0.1888,
+      0.7333
+     ]
+    },
+    "recount": {
+     "n": 12,
+     "agree": 8,
+     "acc": 0.6667,
+     "ci": [
+      0.3906,
+      0.8619
+     ]
+    },
+    "impact": {
+     "n": 5,
+     "agree": 4,
+     "acc": 0.8,
+     "ci": [
+      0.3755,
+      0.9638
+     ]
+    },
+    "blessed": {
+     "n": 8,
+     "agree": 7,
+     "acc": 0.875,
+     "ci": [
+      0.5291,
+      0.9776
+     ]
+    },
+    "export": {
+     "n": 11,
+     "agree": 10,
+     "acc": 0.9091,
+     "ci": [
+      0.6226,
+      0.9838
+     ]
+    },
+    "expose": {
+     "n": 12,
+     "agree": 12,
+     "acc": 1.0,
+     "ci": [
+      0.7575,
+      1.0
+     ]
+    },
+    "lead": {
+     "n": 11,
+     "agree": 11,
+     "acc": 1.0,
+     "ci": [
+      0.7412,
+      1.0
+     ]
+    },
+    "mate": {
+     "n": 2,
+     "agree": 2,
+     "acc": 1.0,
+     "ci": [
+      0.3424,
+      1.0
+     ]
+    },
+    "mobile": {
+     "n": 3,
+     "agree": 3,
+     "acc": 1.0,
+     "ci": [
+      0.4385,
+      1.0
+     ]
+    },
+    "nestle": {
+     "n": 6,
+     "agree": 6,
+     "acc": 1.0,
+     "ci": [
+      0.6097,
+      1.0
+     ]
+    },
+    "polish": {
+     "n": 3,
+     "agree": 3,
+     "acc": 1.0,
+     "ci": [
+      0.4385,
+      1.0
+     ]
+    },
+    "protest": {
+     "n": 12,
+     "agree": 12,
+     "acc": 1.0,
+     "ci": [
+      0.7575,
+      1.0
+     ]
+    },
+    "reading": {
+     "n": 5,
+     "agree": 5,
+     "acc": 1.0,
+     "ci": [
+      0.5655,
+      1.0
+     ]
+    },
+    "resume": {
+     "n": 12,
+     "agree": 12,
+     "acc": 1.0,
+     "ci": [
+      0.7575,
+      1.0
+     ]
+    },
+    "rodeo": {
+     "n": 1,
+     "agree": 1,
+     "acc": 1.0,
+     "ci": [
+      0.2065,
+      1.0
+     ]
+    },
+    "sake": {
+     "n": 12,
+     "agree": 12,
+     "acc": 1.0,
+     "ci": [
+      0.7575,
+      1.0
+     ]
+    }
+   },
+   "disagreements": [
+    {
+     "uttid": "homograph_en_0034",
+     "word": "aged",
+     "text": "Moumita, though, takes good care of aged Pranabendu.",
+     "position": "medial",
+     "lexicon_ipa": "eɪd͡ʒd",
+     "lexicon_reading": "aged",
+     "pred": "aged_adj",
+     "gold": "aged_adj",
+     "ctc_winner": "aged",
+     "typ": {
+      "aged_adj": 0.9494,
+      "aged": 0.8704
+     }
+    },
+    {
+     "uttid": "homograph_en_0036",
+     "word": "aged",
+     "text": "On 2 August 1934, the aged President von Hindenberg died.",
+     "position": "medial",
+     "lexicon_ipa": "eɪd͡ʒd",
+     "lexicon_reading": "aged",
+     "pred": "aged_adj",
+     "gold": "aged_adj",
+     "ctc_winner": "aged",
+     "typ": {
+      "aged_adj": 0.962,
+      "aged": 0.963
+     }
+    },
+    {
+     "uttid": "homograph_en_0037",
+     "word": "aged",
+     "text": "Bouie died aged 83 in June 2011 following a long illness.",
+     "position": "medial",
+     "lexicon_ipa": "eɪd͡ʒd",
+     "lexicon_reading": "aged",
+     "pred": "aged_adj",
+     "gold": "aged",
+     "ctc_winner": "aged",
+     "typ": {
+      "aged_adj": 0.0506,
+      "aged": 0.1235
+     }
+    },
+    {
+     "uttid": "homograph_en_0038",
+     "word": "aged",
+     "text": "New York City Police Department detective Frank Thorn lives with aged friend and \"book\" (a police analyst) Solomon \"Sol\" Roth.",
+     "position": "medial",
+     "lexicon_ipa": "eɪd͡ʒd",
+     "lexicon_reading": "aged",
+     "pred": "aged_adj",
+     "gold": "aged_adj",
+     "ctc_winner": "aged",
+     "typ": {
+      "aged_adj": 1.0,
+      "aged": 1.0
+     }
+    },
+    {
+     "uttid": "homograph_en_0040",
+     "word": "aged",
+     "text": "Como, appearing aged and unwell, had the flu during the show which took four hours to record.",
+     "position": "medial",
+     "lexicon_ipa": "eɪd͡ʒd",
+     "lexicon_reading": "aged",
+     "pred": "aged_adj",
+     "gold": "aged_adj",
+     "ctc_winner": "aged",
+     "typ": {
+      "aged_adj": 0.9557,
+      "aged": 0.8765
+     }
+    },
+    {
+     "uttid": "homograph_en_0041",
+     "word": "aged",
+     "text": "The effective literacy rate (i.e. the literacy rate of population excluding children aged 6 and below) is 62.16%.",
+     "position": "medial",
+     "lexicon_ipa": "eɪd͡ʒd",
+     "lexicon_reading": "aged",
+     "pred": "aged_adj",
+     "gold": "aged",
+     "ctc_winner": "aged",
+     "typ": {
+      "aged_adj": 0.0886,
+      "aged": 0.216
+     }
+    },
+    {
+     "uttid": "homograph_en_0042",
+     "word": "aged",
+     "text": "Gnarl, the aged Minion advisor from the previous games, is the main recurring character in Overlord II.",
+     "position": "medial",
+     "lexicon_ipa": "eɪd͡ʒd",
+     "lexicon_reading": "aged",
+     "pred": "aged_adj",
+     "gold": "aged_adj",
+     "ctc_winner": "aged",
+     "typ": {
+      "aged_adj": 0.962,
+      "aged": 0.9012
+     }
+    },
+    {
+     "uttid": "homograph_en_0191",
+     "word": "blessed",
+     "text": "Betz notes that in Jesus' time blessed was a common way of describing someone who is wealthy.",
+     "position": "medial",
+     "lexicon_ipa": "blɛst",
+     "lexicon_reading": "blessed_vrb",
+     "pred": "blessed_adj",
+     "gold": "blessed_adj",
+     "ctc_winner": "blessed_vrb",
+     "typ": {
+      "blessed_adj": 0.1783,
+      "blessed_vrb": 0.1859
+     }
+    },
+    {
+     "uttid": "homograph_en_0656",
+     "word": "export",
+     "text": "These Tiles are export to Fareast, Europe, Australia, Africa and as close as Middle Eastern Countries.",
+     "position": "medial",
+     "lexicon_ipa": "ɛkspɔɹt",
+     "lexicon_reading": "export_nou",
+     "pred": "export_vrb",
+     "gold": "export_vrb",
+     "ctc_winner": "export_nou",
+     "typ": {
+      "export_nou": 0.2897,
+      "export_vrb": 0.6055
+     }
+    },
+    {
+     "uttid": "homograph_en_0714",
+     "word": "impact",
+     "text": "These animals, though they usually pose little threat to adult iguanas, do impact their reproduction by feeding off their eggs.",
+     "position": "medial",
+     "lexicon_ipa": "ɪmpækt",
+     "lexicon_reading": "impact_nou",
+     "pred": "impact_vrb",
+     "gold": "impact_vrb",
+     "ctc_winner": "impact_nou",
+     "typ": {
+      "impact_nou": 0.1453,
+      "impact_vrb": 0.2427
+     }
+    },
+    {
+     "uttid": "homograph_en_0779",
+     "word": "increment",
+     "text": "Liebermeister's rule concerns the increment ratio between an adult individual's cardiac frequency and temperature when in fever.",
+     "position": "medial",
+     "lexicon_ipa": "ɪŋkɹəmənt",
+     "lexicon_reading": "increment_nou",
+     "pred": "increment_vrb",
+     "gold": "increment_nou",
+     "ctc_winner": "increment_nou",
+     "typ": {
+      "increment_nou": 0.9231,
+      "increment_vrb": 0.9038
+     }
+    },
+    {
+     "uttid": "homograph_en_0783",
+     "word": "increment",
+     "text": "The increment may be regarded as a \"view tax.\"",
+     "position": "medial",
+     "lexicon_ipa": "ɪŋkɹəmənt",
+     "lexicon_reading": "increment_nou",
+     "pred": "increment_vrb",
+     "gold": "increment_nou",
+     "ctc_winner": "increment_nou",
+     "typ": {
+      "increment_nou": 0.8308,
+      "increment_vrb": 0.8077
+     }
+    },
+    {
+     "uttid": "homograph_en_0784",
+     "word": "increment",
+     "text": "Convert to a negative number, then increment toward zero.",
+     "position": "medial",
+     "lexicon_ipa": "ɪŋkɹəmənt",
+     "lexicon_reading": "increment_nou",
+     "pred": "increment_vrb",
+     "gold": "increment_vrb",
+     "ctc_winner": "increment_nou",
+     "typ": {
+      "increment_nou": 0.9231,
+      "increment_vrb": 0.8077
+     }
+    },
+    {
+     "uttid": "homograph_en_0786",
+     "word": "increment",
+     "text": "The tabulator used electromechanical relays to increment mechanical counters.",
+     "position": "medial",
+     "lexicon_ipa": "ɪŋkɹəmənt",
+     "lexicon_reading": "increment_nou",
+     "pred": "increment_vrb",
+     "gold": "increment_vrb",
+     "ctc_winner": "increment_nou",
+     "typ": {
+      "increment_nou": 0.9231,
+      "increment_vrb": 0.7692
+     }
+    },
+    {
+     "uttid": "homograph_en_0787",
+     "word": "increment",
+     "text": "The increment m is normally a finite fraction in whatever number system is used to represent the numbers.",
+     "position": "medial",
+     "lexicon_ipa": "ɪŋkɹəmənt",
+     "lexicon_reading": "increment_nou",
+     "pred": "increment_vrb",
+     "gold": "increment_nou",
+     "ctc_winner": "increment_nou",
+     "typ": {
+      "increment_nou": 0.5692,
+      "increment_vrb": 0.7308
+     }
+    },
+    {
+     "uttid": "homograph_en_1043",
+     "word": "perfume",
+     "text": "To add it to a perfume was called \"jassing it up.\"",
+     "position": "medial",
+     "lexicon_ipa": "pɜɹfjum",
+     "lexicon_reading": "perfume_vrb",
+     "pred": "perfume_nou",
+     "gold": "perfume_nou",
+     "ctc_winner": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.6623,
+      "perfume_vrb": 1.0
+     }
+    },
+    {
+     "uttid": "homograph_en_1044",
+     "word": "perfume",
+     "text": "Many green trees and flowers that perfume the air are located at the base of the fall.",
+     "position": "medial",
+     "lexicon_ipa": "pɜɹfjum",
+     "lexicon_reading": "perfume_vrb",
+     "pred": "perfume_nou",
+     "gold": "perfume_vrb",
+     "ctc_winner": "perfume_nou",
+     "typ": {
+      "perfume_nou": 1.0,
+      "perfume_vrb": 1.0
+     }
+    },
+    {
+     "uttid": "homograph_en_1045",
+     "word": "perfume",
+     "text": "He instead experimented with diverse areas such as perfume making and working with wood.",
+     "position": "medial",
+     "lexicon_ipa": "pɜɹfjum",
+     "lexicon_reading": "perfume_vrb",
+     "pred": "perfume_nou",
+     "gold": "perfume_nou",
+     "ctc_winner": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.9091,
+      "perfume_vrb": 1.0
+     }
+    },
+    {
+     "uttid": "homograph_en_1046",
+     "word": "perfume",
+     "text": "The finished potpourri was set out in special pots with perforated lids to perfume rooms.",
+     "position": "medial",
+     "lexicon_ipa": "pɜɹfjum",
+     "lexicon_reading": "perfume_vrb",
+     "pred": "perfume_nou",
+     "gold": "perfume_vrb",
+     "ctc_winner": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.9221,
+      "perfume_vrb": 1.0
+     }
+    },
+    {
+     "uttid": "homograph_en_1047",
+     "word": "perfume",
+     "text": "Kit has managed to keep a handkerchief from Olga, and Christina and her friends start tracing the perfume on it.",
+     "position": "medial",
+     "lexicon_ipa": "pɜɹfjum",
+     "lexicon_reading": "perfume_vrb",
+     "pred": "perfume_nou",
+     "gold": "perfume_nou",
+     "ctc_winner": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.7597,
+      "perfume_vrb": 0.9091
+     }
+    },
+    {
+     "uttid": "homograph_en_1048",
+     "word": "perfume",
+     "text": "They were used to perfume garments and bedclothes, and even to kill insects.",
+     "position": "medial",
+     "lexicon_ipa": "pɜɹfjum",
+     "lexicon_reading": "perfume_vrb",
+     "pred": "perfume_nou",
+     "gold": "perfume_vrb",
+     "ctc_winner": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.7078,
+      "perfume_vrb": 1.0
+     }
+    },
+    {
+     "uttid": "homograph_en_1213",
+     "word": "recount",
+     "text": "On 11 December, in an unprecedented decision the Constitutional Court decided to recount all 138,476 invalid votes.",
+     "position": "medial",
+     "lexicon_ipa": "ɹikaʊnt",
+     "lexicon_reading": "recount_vrb",
+     "pred": "recount_nou",
+     "gold": "recount_nou",
+     "ctc_winner": "recount_nou",
+     "typ": {
+      "recount_nou": 0.5263,
+      "recount_vrb": 0.2083
+     }
+    },
+    {
+     "uttid": "homograph_en_1215",
+     "word": "recount",
+     "text": "The result of the recount would be used as evidences in the lawsuits.",
+     "position": "medial",
+     "lexicon_ipa": "ɹikaʊnt",
+     "lexicon_reading": "recount_vrb",
+     "pred": "recount_nou",
+     "gold": "recount_nou",
+     "ctc_winner": "recount_nou",
+     "typ": {
+      "recount_nou": 0.2632,
+      "recount_vrb": 0.1528
+     }
+    },
+    {
+     "uttid": "homograph_en_1217",
+     "word": "recount",
+     "text": "After the election, Moehau requested a recount, which took place.",
+     "position": "medial",
+     "lexicon_ipa": "ɹikaʊnt",
+     "lexicon_reading": "recount_vrb",
+     "pred": "recount_nou",
+     "gold": "recount_nou",
+     "ctc_winner": "recount_nou",
+     "typ": {
+      "recount_nou": 0.4035,
+      "recount_vrb": 0.1528
+     }
+    },
+    {
+     "uttid": "homograph_en_1221",
+     "word": "recount",
+     "text": "After the certification, Obenshain requested a recount, which began on December 16.",
+     "position": "medial",
+     "lexicon_ipa": "ɹikaʊnt",
+     "lexicon_reading": "recount_vrb",
+     "pred": "recount_nou",
+     "gold": "recount_nou",
+     "ctc_winner": "recount_nou",
+     "typ": {
+      "recount_nou": 0.0702,
+      "recount_vrb": 0.0417
+     }
+    }
+   ],
+   "ungraded": [
+    {
+     "uttid": "homograph_en_1162",
+     "word": "ravel",
+     "instrument": "na"
+    },
+    {
+     "uttid": "homograph_en_1164",
+     "word": "ravel",
+     "instrument": "na"
+    }
+   ]
+  }
+ }
+}

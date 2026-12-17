@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "digits", "carrier": "Votre référence client pour le contrat d'électricité est {}.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Pouvez-vous me confirmer le code {} inscrit sur votre compteur ?", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le relevé de votre compteur de gaz indique {} ce mois-ci.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Merci de rappeler la référence {} lors de votre prochain appel.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le technicien vous demandera le code d'accès {} à son arrivée.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Pour régler votre facture d'eau, saisissez {} sur notre site.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre point de livraison est identifié par {} dans nos fichiers.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Avez-vous bien reçu le code de vérification {} par courrier ?", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Indiquez {} comme identifiant lors du paiement en ligne.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le dossier de raccordement porte la référence {} depuis hier.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Notez bien {} pour suivre votre demande de mise en service.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code {} permet d'ouvrir le boîtier du compteur extérieur.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre échéancier mensuel est rattaché au contrat {} uniquement.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Quelle démarche faut-il suivre pour le dossier {} déjà ouvert ?", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Saisissez {} puis validez pour consulter votre consommation.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le prélèvement automatique est associé à la référence {} désormais.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre demande de résiliation est enregistrée sous {} chez nous.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Communiquez {} au conseiller pour signaler la coupure de courant.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "La facture rectificative mentionne le code {} en haut de page.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Gardez précieusement {} pour toute réclamation sur votre consommation.", "domain": "utilities", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre code de déblocage de la carte SIM est {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Entrez {} pour activer votre nouvelle ligne mobile.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code de portabilité de votre ligne est {} actuellement.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Pour réinitialiser la box, utilisez le code {} indiqué au dos.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre identifiant de connexion à l'espace client est {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le ticket d'incident {} est en cours de traitement par nos équipes.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Pouvez-vous me lire le code {} affiché sur l'écran de la box ?", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code confidentiel provisoire de votre téléphone est {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Tapez {} sur votre clavier pour confirmer le changement d'offre.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre commande de fibre optique porte la référence {} chez nous.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code de sécurité {} vous a été envoyé par message.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Merci d'indiquer {} au technicien lors de l'installation.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Quel est le statut du dossier {} concernant ma connexion ?", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Nous avons bien noté {} comme code de votre répondeur.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre contrat d'abonnement est enregistré sous le code {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Saisissez {} pour accéder au service de messagerie vocale.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "La carte SIM de remplacement porte le code {} au verso.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Retenez {} pour suivre la réparation de votre téléphone.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code de parrainage {} vous donne droit à des réductions.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre demande d'assistance technique est référencée {} dans notre outil.", "domain": "telecom", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre code de retrait en magasin est {}.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Présentez le code {} à l'accueil pour récupérer votre commande.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le ticket de caisse porte la référence {} en bas à droite.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Pouvez-vous me donner le code {} imprimé sur votre carte de fidélité ?", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre commande {} est prête à être retirée au comptoir.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code article {} correspond bien au modèle que vous cherchez.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Saisissez {} sur la borne pour imprimer votre bon d'achat.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre carte cadeau est activée avec le code {}.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le remboursement de l'article est enregistré sous {} dans notre système.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Indiquez {} au vendeur pour réserver ce produit.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code de suivi de votre retour est {} pour le moment.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Est-ce que la référence {} est encore disponible en rayon ?", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Nous avons retrouvé votre achat grâce au code {}.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le casier automatique s'ouvre avec le code {} jusqu'à demain.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre garantie produit est liée au code {} sur la facture.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Merci de conserver {} pour tout échange ou retour.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "La caisse affiche {} comme code de transaction.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre bon de commande porte le code {} en en-tête.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Avec {} vous pouvez suivre votre livraison depuis l'application.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le vendeur a noté {} sur votre fiche de réservation.", "domain": "retail", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre déclaration de sinistre est enregistrée sous la référence {}.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le contrat d'assurance habitation porte le code {}.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Pouvez-vous rappeler {} pour que je retrouve votre dossier ?", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre attestation d'assurance mentionne la référence {} en haut.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Indiquez {} sur le constat avant de nous l'envoyer.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le dossier {} est actuellement étudié par notre expert.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre code adhérent est {} pour la mutuelle santé.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Merci de joindre la référence {} à vos justificatifs.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le remboursement concernant le dossier {} a été validé aujourd'hui.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Quel est l'avancement de la demande {} déposée la semaine dernière ?", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre contrat automobile est rattaché au code {} dans nos fichiers.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code {} vous permet d'accéder à votre espace assuré.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Notre expert vous contactera au sujet du sinistre {} rapidement.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Saisissez {} pour télécharger votre carte de tiers payant.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "La résiliation du contrat {} prendra effet à l'échéance.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Conservez {} comme référence pour toute question future.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre devis d'assurance emprunteur porte le code {}.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le gestionnaire a ouvert le dossier {} à votre nom.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Pour toute indemnisation, citez {} dans votre courrier.", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Avez-vous noté {} comme référence de votre déclaration ?", "domain": "insurance", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre code de réservation pour l'hôtel est {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Présentez {} au comptoir d'enregistrement de l'aéroport.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le dossier de voyage {} est confirmé pour vos dates.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Pouvez-vous vérifier la réservation {} faite sur votre site ?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre billet de train électronique porte la référence {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Saisissez {} pour modifier votre réservation en ligne.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code d'accès à votre location est {} pour la porte d'entrée.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre demande d'annulation est enregistrée sous {} chez nous.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le loueur de voitures vous demandera la référence {} au guichet.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Indiquez {} pour ajouter des bagages à votre vol.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre carte d'embarquement mentionne le code {} sous votre nom.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Est-ce que le voucher {} inclut le petit déjeuner ?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le remboursement du séjour {} sera versé sous peu.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Notez {} pour retrouver votre circuit dans l'application.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Le code {} ouvre la boîte à clés devant l'appartement.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Votre programme de fidélité est associé au code {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Rappelez {} à l'agence pour changer de siège.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "La croisière réservée porte le code de dossier {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Merci de communiquer {} à la réception de l'hôtel.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "fr", "class": "digits", "carrier": "Avec la référence {} vous pouvez consulter votre itinéraire complet.", "domain": "travel booking", "author": "digits_1"}

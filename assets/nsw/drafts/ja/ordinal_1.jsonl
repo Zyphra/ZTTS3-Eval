@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "ordinal", "carrier": "本日は{}診察室へお進みください。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "次回のご来院は{}回の定期検診となります。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お名前を呼ばれましたら{}処置室にお入りください。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}病棟の受付で面会の手続きをお願いします。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "リハビリは今回で{}回目となりますね。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "予約票に記載された{}外来までお越しください。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "健康診断の会場は{}会議室に変更になりました。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}回の検診結果について、担当医からご説明いたします。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ワクチン接種は{}接種会場で受け付けております。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "こちらの検査は{}検査室で行います。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お客様の順番は{}番目ですので、もうしばらくお待ちください。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "カウンセリングは{}回のセッションまで保険が適用されます。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "内科は{}診察室に移転いたしました。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お子様の予防接種は{}回目の予定ですか？", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "歯科の治療は{}回で終了する見込みです。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}待合室にてお呼び出しまでお待ちいただけますか？", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "採血は{}採血室で順番に実施しています。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "入院患者様は{}病棟のナースステーションにお声がけください。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "当院の{}回健康講座へのお申し込みを受け付けています。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "理学療法の予約は{}回目まで確定しております。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ただいまのお客様は本日{}番目のご来店です！", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "当店の{}回創業祭を来週から開催いたします。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お探しの商品は{}売り場にございます。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}回のポイント感謝デーにぜひご来店ください。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "抽選会の当選者は{}番目にお並びの方でした。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "人気ランキングでこちらの商品は{}位となっております。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "レジは{}レジが空いておりますので、どうぞこちらへ。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "駐車場は{}駐車場をご利用いただけますか？", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}期の会員特典は来月から適用されます。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "本日のセールは{}弾のキャンペーンです。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お取り寄せ品は{}倉庫から発送いたします。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご予約の商品は{}便で入荷する予定です。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "当店は全国で{}号店としてオープンしました。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "スタンプカードは今回で{}回目のご利用ですね。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}会場の特設ブースで試着ができます。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "新作コレクションの{}弾はいつ発売されますか？", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お客様の整理券は{}グループとなっております。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "試食コーナーは{}催事場にございます。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}回の買い付けフェアに多くのご来場をいただきました。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "福引きの結果、お客様は{}位の賞に当選されました！", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "処方箋の受付は{}窓口でお願いいたします。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お薬の受け取りは{}カウンターまでお越しください。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "こちらは今回で{}回目のリフィル処方となります。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご注文のお薬は{}便で店舗に届きます。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "健康相談会は{}会場にて開催しております。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "服薬指導は{}相談室で行いますがよろしいですか？", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}回の健康フェアでは無料の血圧測定を実施します。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お薬手帳の記録は{}ページに記載されております。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "当薬局は{}号店として駅前に開店しました。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お取り置きのサプリメントは{}棚にご用意しております。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ポイントの交換は{}回目のご来店からご利用いただけます。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}待合スペースにお掛けになってお待ちください。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ドライブスルーは{}レーンをご利用ください。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "本日の調剤は{}便の配送に間に合いますか？", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "予防接種の予約は{}枠までしか空いておりません。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}期の薬剤師研修のため、明日は営業時間が変わります。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "薬剤師への質問は{}相談窓口でお受けしています。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "在宅配送サービスの{}便はもう出発しましたか？", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "処方の更新は{}回目となりますので、医師の確認が必要です。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お待ちのお客様は{}番目にお呼びする予定です。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご予約のお客様は{}個室にご案内いたします。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "当店の{}回料理コンテストで優勝したメニューです。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "季節限定メニューの{}弾が本日から始まりました！", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}テーブルのお客様にデザートをお出ししてください。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "宴会は{}宴会場でのご用意となります。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "本日のお客様は{}番目のご来店となりました！", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}回のワインフェアにぜひお越しください。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "テラス席は{}フロアにございますがよろしいですか？", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ランチの整理券は{}グループまで配布しております。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご注文の料理は{}便でご自宅までお届けします。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "当店はグルメランキングで{}位に選ばれました！", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}号店のオープンを記念して特別メニューをご用意しました。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お席の準備ができましたら{}待合室からお呼びします。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "料理教室は今回で{}回目の開催となります。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}期のアルバイトスタッフを現在募集しております。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}ホールでの立食パーティーは何名様までご利用いただけますか？", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "試食会の{}部は満席となっております。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お持ち帰りのご注文は{}窓口でお受け取りください。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "今回のご予約は当店の{}回記念ディナーへのご招待となります。", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お待ちのお客様、{}番目の方はいらっしゃいますか？", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ご用件の方は{}窓口までお越しください。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "本年の{}回定時株主総会は本店で開催されます。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お客様のお呼び出しは{}番目となっております。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "この口座の明細は{}期の分までお送りしております。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}回目の返済日が近づいておりますのでご確認ください。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "融資のご相談は{}応接室にてお伺いします。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "当行の{}期決算は増収となりました。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "ローンのお支払いは今回で{}回目となりますね。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}会議室で資産運用セミナーを開催しております。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "定期預金のキャンペーンは今回で{}弾を迎えました。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お客様の振込は{}便で処理されますか？", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "住宅ローンの{}回分のお引き落としが完了しました。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "新しい支店は当行の{}号店として開業いたします。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "現金自動預払機は{}出張所にも設置されております。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "貸金庫のご利用は{}金庫室からとなります。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}期の配当金については後日ご案内いたします。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "外貨のご相談は{}カウンターで承っております。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "積立投資は今月で{}回目の買い付けとなりました。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "{}回の顧客説明会への参加をご希望ですか？", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ja", "class": "ordinal", "carrier": "お手続きの書類は{}条の規定に基づいて作成されております。", "domain": "banking", "author": "ordinal_1"}

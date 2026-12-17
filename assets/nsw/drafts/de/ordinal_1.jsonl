@@ -1,0 +1,100 @@
+{"lang": "de", "class": "ordinal", "carrier": "Das ist bereits die {} Umbuchung für diese Reise.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Kabine liegt auf dem Deck, und die {} Tür links gehört Ihnen.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das wirklich die {} Anfrage zu diesem Hotel?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte steigen Sie in die {} Wagenreihe hinter der Lok ein.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Sie sind der {} Gast auf unserer Warteliste für diesen Flug.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Nacht im Hotel ist bei diesem Angebot kostenlos.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut Buchung ist das die {} Etappe Ihrer Rundreise.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Gepäckband ist das {} Band in der Ankunftshalle.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Haben Sie gesehen, dass die {} Reihe im Flugzeug noch frei ist?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Für Stammkunden ist die {} Buchung im Jahr ohne Gebühr.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte bestätigen Sie, dass die {} Station der Kreuzfahrt gestrichen wurde.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Leider ist das schon die {} Verspätung auf dieser Verbindung.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Mietwagen steht in der Garage auf der {} Ebene bereit.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bei uns ist die {} Übernachtung immer im Paketpreis enthalten.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wussten Sie, dass dies die {} Reise mit unserem Bonusprogramm ist?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das Shuttle hält an der {} Haltestelle nach dem Terminal.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte melden Sie sich am Schalter, Ihr Platz ist die {} Reihe am Gang.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Der Reiseleiter erwartet Sie am {} Ausgang des Bahnhofs.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir haben Ihnen das {} Zimmer auf dem Flur reserviert.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist die {} Teilnahme an der Führung auch inklusive?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist bereits die {} Schadensmeldung in diesem Vertragsjahr.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ab der {} Meldung prüfen wir den Vertrag gesondert.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre {} Beitragszahlung ist heute bei uns eingegangen.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte beachten Sie, dass die {} Mahnung Gebühren auslöst.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Haben Sie die {} Seite des Antrags schon unterschrieben?", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir haben Ihre {} Rückfrage an den Gutachter weitergeleitet.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Änderung der Police wird zum Monatsende wirksam.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut Akte ist dies die {} Verlängerung Ihres Vertrags.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ab dem {} Vertragsjahr erhalten Sie einen Treuerabatt.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Können Sie mir sagen, ob die {} Rate schon fällig ist?", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte lesen Sie die {} Klausel der Bedingungen genau durch.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Der Sachbearbeiter hat die {} Prüfung Ihres Falls abgeschlossen.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Fahrzeug steht in der {} Schadenfreiheitsklasse.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das schon die {} Kündigung, die wir von Ihnen erhalten?", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Anlage zum Formular fehlt leider noch.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir senden Ihnen die {} Fassung des Gutachtens per Post zu.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte füllen Sie die {} Zeile im Formular nicht aus.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Mit der {} Zahlung ist Ihr Rückstand vollständig ausgeglichen.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Gilt der Bonus auch für die {} Versicherung im Haushalt?", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das Gericht hat die {} Instanz für diesen Fall bestätigt.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist die {} Ablesung Ihres Zählers in diesem Jahr.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre {} Abschlagszahlung wurde erfolgreich abgebucht.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte geben Sie den Zählerstand bis zur {} Woche des Quartals durch.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Techniker kommt zur {} Wohnung im Erdgeschoss.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Haben Sie die {} Erinnerung zur Ablesung bekommen?", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Rechnung nach dem Umzug enthält eine Gutschrift.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut System ist das die {} Störung in Ihrer Straße.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Der Anschluss liegt im Keller hinter der {} Tür rechts.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte schalten Sie die {} Sicherung im Kasten aus.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ab der {} Kilowattstunde gilt der günstigere Tarif nicht mehr.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wurde die {} Mahnung bereits an Sie verschickt?", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Wartung der Heizung ist im Vertrag inbegriffen.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihr Haushalt ist der {} Anschluss an das neue Glasfasernetz.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir haben die {} Nachzahlung auf Raten verteilt.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte notieren Sie, dass die {} Leitung abgestellt wurde.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das Wasser ist im Gebäude bis zur {} Etage wieder verfügbar.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Preisanpassung wird Ihnen schriftlich angekündigt.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das wirklich schon die {} Beschwerde über den Lärm?", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre Zählernummer steht auf der {} Seite der Abrechnung.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Der Monteur hat die {} Leitung von links ersetzt.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre {} Rate für den Kredit wurde heute abgebucht.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist bereits die {} Überweisung an diesen Empfänger.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte geben Sie die {} Stelle Ihrer Geheimzahl ein.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ab der {} Abhebung im Monat fällt eine Gebühr an.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Haben Sie die {} Seite des Kreditvertrags unterschrieben?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut unseren Unterlagen ist das die {} Sperrung Ihrer Karte.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Buchung auf Ihrem Auszug ist eine Rückerstattung.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir haben die {} Tilgung wie vereinbart verschoben.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist die {} Kontoführung im Jahr wirklich kostenlos?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte gehen Sie zum {} Schalter auf der rechten Seite.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Der Berater erwartet Sie im {} Büro am Ende des Flurs.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre {} Sparrate fließt automatisch in den Fonds.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Mahnung zum Dispokredit liegt Ihnen bereits vor.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte prüfen Sie die {} Zeile der Umsatzliste.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist die {} Anfrage zu diesem Darlehen in dieser Woche.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Mit der {} Zahlung ist das Darlehen vollständig getilgt.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Kann ich die {} Transaktion auf dem Auszug noch stornieren?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Lastschrift wurde mangels Deckung zurückgegeben.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Unser Automat steht im Foyer, es ist das {} Gerät von links.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte bestätigen Sie die {} Freigabe in Ihrer App.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist bereits die {} Störungsmeldung zu Ihrem Anschluss.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre {} Rechnung nach dem Tarifwechsel ist jetzt online.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte drücken Sie die {} Taste im Menü für den Kundendienst.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Sie sind der {} Anrufer in der Warteschleife.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Haben Sie die {} Lampe am Router schon geprüft?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Leitung von oben ist für das Telefon reserviert.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Laut System ist das die {} Vertragsverlängerung bei uns.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ab der {} Minute zahlen Sie den Auslandstarif.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte stecken Sie das Kabel in die {} Buchse von links.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre {} Rufnummer im Familientarif ist jetzt aktiv.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wurde die {} Karte im Vertrag schon freigeschaltet?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Der Techniker kommt zum {} Termin am Vormittag.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Option im Menü öffnet die Datennutzung.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Mit der {} Verlängerung erhalten Sie ein neues Gerät.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ist das schon die {} Beschwerde zu diesem Funkloch?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Bitte wählen Sie die {} Einstellung in der Liste aus.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Ihre {} Mahnung ist leider bereits unterwegs.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Die {} Datei im Kundenportal ist Ihr Vertrag.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Wir haben die {} Gutschrift auf Ihr Konto gebucht.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "de", "class": "ordinal", "carrier": "Das ist die {} SIM-Karte, die wir Ihnen in diesem Jahr senden.", "domain": "telecom", "author": "ordinal_1"}

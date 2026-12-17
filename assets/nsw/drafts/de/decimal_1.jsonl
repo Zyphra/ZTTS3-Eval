@@ -1,0 +1,100 @@
+{"lang": "de", "class": "decimal", "carrier": "Die durchschnittliche Kundenbewertung für diesen Artikel liegt aktuell bei {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte tragen Sie den Rabattfaktor {} in das Kassensystem ein.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Umrechnungsfaktor für diese Ware beträgt laut Lieferschein {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie mir sagen, warum der Lagerwert bei {} steht?", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Inventurliste ergibt sich für das Regal eine Kennzahl von {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Multiplikator {} wird automatisch auf alle Bonuspunkte angewendet.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Unsere Filiale erreichte im letzten Quartal einen Zufriedenheitswert von {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Notieren Sie bitte den Messwert {} auf dem Etikett der Probe.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ist der Faktor {} für die Treuepunkte wirklich korrekt hinterlegt?", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Im Bestandsbericht steht beim Artikel der Umschlagswert {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Preisindex für Haushaltswaren wurde auf {} angepasst.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Wir haben für Ihre Bestellung den Gewichtungsfaktor {} berechnet.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte prüfen Sie, ob die Kennziffer {} mit dem Kassenbon übereinstimmt.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Artikelnote im Testbericht lautet {}, wie Sie online sehen können.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Lagerumschlag dieser Abteilung lag zuletzt bei {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Welche Bedeutung hat der Wert {} in Ihrer Produktbeschreibung?", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Das System zeigt für dieses Sortiment einen Durchschnitt von {} an.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Mit dem Aktionsfaktor {} sammeln Sie diese Woche mehr Punkte.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte geben Sie im Retourenformular den Prüfwert {} an.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Kundenservice wurde in der Umfrage zuletzt mit {} bewertet.", "domain": "retail", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ihre durchschnittliche Signalqualität wurde mit dem Wert {} gemessen.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Netzanalyse liegt der Störfaktor in Ihrer Straße bei {}.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Router meldet aktuell einen Dämpfungswert von {}.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie bestätigen, dass der Leitungswert {} angezeigt wird?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte lesen Sie mir den Wert {} vom Display Ihres Modems vor.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Tarif wird mit dem Faktor {} auf das neue Volumen umgerechnet.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Techniker hat an Ihrem Anschluss einen Messwert von {} notiert.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Netzauslastung in Ihrer Region beträgt derzeit {}.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Warum zeigt meine App beim Datenverbrauch den Wert {} an?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Für Ihren Vertrag gilt ab sofort der Abrechnungsfaktor {}.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Unser Prüfprotokoll weist für Ihre Leitung den Kennwert {} aus.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte notieren Sie den Signalwert {} für die Störungsmeldung.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Kundenzufriedenheit mit unserem Netz erreichte zuletzt {}.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Rauschabstand an Ihrer Dose wurde mit {} protokolliert.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Messung erreicht Ihr Anschluss eine Stabilitätskennzahl von {}.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ist der Wert {} für die Empfangsstärke bei Ihnen normal?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Im Kundenportal finden Sie unter Verbrauch den Eintrag {}.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Verteilerkasten in Ihrer Nähe meldet derzeit den Wert {}.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Wir haben die Bewertung unserer Hotline auf {} verbessert.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte geben Sie beim Rückruf den Messwert {} an.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Unser Restaurant hat auf dem Bewertungsportal eine Note von {} erhalten.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Hygieneprüfung ergab für unsere Küche den Wert {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Gastrokritiker vergab unserem Menü die Bewertung {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Rezeptur wird die Zutatenmenge mit dem Faktor {} multipliziert.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie bestätigen, dass das Thermometer der Kühltheke {} anzeigt?", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte skalieren Sie das Rezept für die Feier mit dem Faktor {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die durchschnittliche Gästebewertung lag im letzten Monat bei {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Im Küchenprotokoll wurde der Messwert {} für die Kühlzelle eingetragen.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Säurewert der Marinade sollte ungefähr bei {} liegen.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Warum steht auf der Lieferliste beim Gemüse der Wert {}?", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Unsere Bewertung für den Service ist inzwischen auf {} gestiegen.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Wareneinsatz liegt laut Kalkulation bei einem Faktor von {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte tragen Sie den Wert {} in das Temperaturblatt der Küche ein.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Gästebefragung erreichte unser Frühstück die Note {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Wie kommt die Bewertung von {} auf unserer Webseite zustande?", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Sommelier gibt diesem Wein eine Wertung von {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Auslastung unserer Terrasse lag am Wochenende bei {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Unser Koch rechnet die Portionen für das Bankett mit dem Faktor {} hoch.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Prüfer hat für die Spülmaschine den Kennwert {} festgehalten.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte prüfen Sie, ob der Zuckergehalt der Sauce dem Wert {} entspricht.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Bonitätsindex wird derzeit mit {} angegeben.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Wechselkurs für diese Transaktion lag bei {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Depotauszug beträgt das Kurs-Gewinn-Verhältnis der Aktie {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie mir erklären, warum der Risikowert bei {} liegt?", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte bestätigen Sie den Umrechnungskurs {} für Ihre Auslandsüberweisung.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Zinssatz für Ihr Sparkonto wurde auf {} angepasst.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Volatilität Ihres Fonds lag zuletzt bei {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Score bei der Auskunftei beträgt aktuell {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Beleihungsfaktor für Ihre Immobilie wurde mit {} berechnet.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Im Kreditantrag ist die Kennzahl {} für Ihre Verschuldung vermerkt.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Ratingagentur bewertet die Anleihe mit einem Faktor von {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Warum zeigt mein Online-Banking beim Fonds den Index {} an?", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte notieren Sie den Devisenkurs {} für Ihre Unterlagen.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Anlageprofil hat die Risikokennzahl {} erhalten.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Fondsanteil wurde gestern zu einem Kurs von {} abgerechnet.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Eigenkapitalquote im Antrag wurde mit {} angesetzt.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Berechnung ergibt sich für Ihre Finanzierung der Wert {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie den Faktor {} in meiner Kreditberechnung erläutern?", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Beta-Kennzahl Ihres Wertpapiers liegt derzeit bei {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Berater hat Ihre Risikobereitschaft mit {} eingestuft.", "domain": "banking", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Blutzuckerwert auf Ihrem Messgerät lautet {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte teilen Sie dem Arzt den gemessenen Wert {} mit.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Rezept beträgt der Dosierungsfaktor für Ihr Kind {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ist ein Gerinnungswert von {} bei meiner Medikation noch in Ordnung?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Laborbericht weist für den Eisenspiegel den Wert {} aus.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Apothekerin hat den Messwert {} in Ihre Kundenkarte eingetragen.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Säurewert dieser Hautcreme liegt bei {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte bringen Sie den Wert {} aus Ihrem Blutdrucktagebuch mit.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Beipackzettel gilt für Kinder der Umrechnungsfaktor {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Cholesterinquotient wurde zuletzt mit {} gemessen.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Warum steht auf meinem Befund beim Vitamin der Wert {}?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Lichtschutzfaktor dieser Sonnencreme wird mit {} angegeben.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Wir haben bei Ihrer Messung einen Body-Mass-Index von {} ermittelt.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte vergleichen Sie den Wert {} mit Ihrer letzten Messung.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Hausarzt hat den Schilddrüsenwert {} auf dem Rezept notiert.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Prüfwert dieser Charge liegt laut Labor bei {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie mir sagen, ob der Wert {} für Kalium normal ist?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Der Mischfaktor für diese Rezeptur beträgt {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Messgerät liegt Ihr Hämoglobinwert bei {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "de", "class": "decimal", "carrier": "Die Apotheke hat für das Präparat den Qualitätswert {} dokumentiert.", "domain": "pharmacy", "author": "decimal_1"}

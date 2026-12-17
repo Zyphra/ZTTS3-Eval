@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "date", "carrier": "ご契約の開始は{}からとなります。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "次回の検針は{}に予定しております。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "電気料金のお支払い期限は{}までです。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "ガスの開栓作業には{}に伺います。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "水道の使用停止は{}付けで承りました。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "口座振替の開始は{}からでよろしいでしょうか？", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "前回のお支払いは{}に確認できております。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "解約のお手続きは{}で完了いたしました。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}に工事のため停電が予定されています。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "引っ越し先での使用開始希望は{}でお間違いないですか？", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "料金プランの変更は{}から適用されます。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "督促状は{}に発送されております。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "お客様の記録上、最後の検針は{}です。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "給湯器の点検には{}にお伺いする予定です。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "新しい請求書は{}にお届けします。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "未払い分のお振込みは{}までにお願いいたします。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "メーターの交換は{}に実施いたしました。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "インターネット回線の開通予定は{}となっております。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}以降のご利用分から割引が適用されます。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "基本料金の値下げは{}の検針分から反映されます。", "domain": "utilities", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "次回の診察は{}でご予約を承りました。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}の午後に空きがございますが、いかがですか？", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "検査結果は{}以降にお伝えできます。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "前回のご来院は{}となっております。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "予防接種のご予約を{}にお取りしました。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "健康診断の受診期限は{}までです。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}に採血がございますので、朝食は抜いてお越しください。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "処方箋の有効期限は{}までとなります。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "お生まれは{}でお間違いないでしょうか？", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "手術の予定は{}に決まりました。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "リハビリの再開は{}からを予定しています。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "予約の変更先として{}をご希望ですね？", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "紹介状は{}までにお渡しいたします。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}は休診となりますのでご注意ください。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "最後の歯科検診は{}と記録されています。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "再診のご案内を{}にお送りしました。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "入院のご予定は{}からで承っております。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "保険証の確認は{}に済んでおります。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}までに問診票をご提出ください。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "担当医の外来は{}から再開いたします。", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "ご出発は{}でお取りしております。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "ホテルのチェックインは{}で承りました。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "復路の便は{}の出発となります。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}発の便にまだ空席がございます。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "キャンセル料は{}から発生いたします。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "旅券の有効期限は{}までとなっております。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "ご予約の変更は{}まで無料で承ります。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}に現地ツアーを追加なさいますか？", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "早割の締め切りは{}です。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "お帰りの予定は{}でよろしいでしょうか？", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "宿泊は{}から連泊でご予約いただいております。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "列車の指定席は{}の分を確保いたしました。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "査証の申請は{}までにお済ませください。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "ご搭乗は{}の早朝便となります。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "残金のお支払いは{}が期限でございます。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}出発のプランでお見積もりをお送りします。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "レンタカーの返却は{}でご予約されています。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "お申し込みの受付は{}に完了しております。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "大型連休中の{}は満室となっております。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "航空会社から{}付けで運航変更のお知らせが届きました。", "domain": "travel booking", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "この商品の保証は{}まで有効です。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "ご購入は{}と記録されております。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "セール期間は{}までとなっております。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "予約商品の発売は{}を予定しております。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}以降でしたら店頭でお受け取りいただけます。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "返品の受付は{}までとなりますのでご了承ください。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "クーポンの有効期限は{}でございます。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "新作の入荷は{}になる見込みです。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "お取り置きは{}までで承りました。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "会員登録は{}にお済みですね？", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "修理品のお渡しは{}以降となります。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}にご購入された商品で間違いございませんか？", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "ポイントは{}に失効いたしますのでお早めにどうぞ。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "特別ご招待会は{}に開催いたします。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "レシートには{}と印字されております。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "店舗改装のため{}は休業いたします。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "お直しの仕上がりは{}をお約束いたします。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "前回のご来店は{}でしたね。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "価格改定は{}から実施されます。", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "交換のお申し出は{}までにお願いできますか？", "domain": "retail", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "お荷物は{}にお届け予定です。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "再配達のご希望は{}でよろしいですか？", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}に不在票を投函いたしました。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "当店での保管期限は{}までとなっております。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "荷物は{}に営業所へ到着しております。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "お届け先の変更は{}まで承れます。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "発送の手続きは{}に完了いたしました。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "配達希望を{}に変更しておきました。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "通関の手続きは{}に終わる見込みです。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}のお届けで手配を進めてもよろしいでしょうか？", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "集荷にお伺いするのは{}になります。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "追跡情報によると、{}に発送元を出ております。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "ご依頼主様からは{}着の指定がございます。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "天候の影響で、お届けは{}以降にずれ込みます。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "受取人様のサインは{}に頂いております。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "冷凍便は{}の到着でご予約されています。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "{}までにお受け取りがない場合は返送となります。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "宅配ボックスへの投函は{}と記録されています。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "引き取りのご予約を{}で承りました。", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "ja", "class": "date", "carrier": "転送のご依頼は{}から有効になります。", "domain": "parcel delivery", "author": "date_1"}

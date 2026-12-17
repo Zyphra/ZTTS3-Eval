@@ -1,0 +1,100 @@
+{"lang": "es", "class": "cardinal", "carrier": "La farmacia tiene {} cajas de ibuprofeno en el almacén central.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Puede confirmar si quedan {} envases de este jarabe?", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Según el sistema, hemos dispensado {} recetas esta semana.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El lote de vacunas contiene {} dosis listas para distribuir.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Apunte {} como el número de comprimidos entregados al paciente.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Hoy hemos recibido {} pedidos de mascarillas desde la web.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Su tarjeta sanitaria acumula {} puntos en nuestro programa de fidelidad.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El laboratorio nos ha enviado {} unidades del nuevo colirio.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Por favor, reserve {} frascos de suero para el hospital.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Es cierto que la farmacia atendió a {} clientes el sábado?", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Nuestro registro indica {} ventas de protector solar este verano.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El farmacéutico revisó {} prescripciones antes del cierre.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Tenemos {} tubos de pomada pendientes de etiquetar.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La cadena ha repartido {} folletos sobre la gripe en el barrio.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Anote que el proveedor retiró {} blísteres caducados.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Necesita realmente {} sobres de suero oral para la residencia?", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El inventario de antibióticos muestra {} existencias disponibles.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Este mes se vendieron {} termómetros digitales en todas las sucursales.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Le informamos de que su pedido incluye {} tiras reactivas.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El almacén regional guarda {} cajas de vendas estériles.", "domain": "pharmacy", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Nuestra flota entregó {} paquetes durante la campaña navideña.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Sabía que hoy hay {} envíos pendientes en su zona?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El centro logístico clasificó {} bultos esta noche.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Su número de seguimiento es {} y ya está en reparto.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Por favor, indique {} como el número de referencia del envío.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La furgoneta lleva {} sobres certificados en esta ruta.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Hemos registrado {} devoluciones desde principios de año.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El repartidor ha completado {} entregas sin incidencias.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Puede confirmar que la caja pesa menos de {} gramos según la etiqueta?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El almacén de destino recibió {} palés de mercancía.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Introduzca {} en el campo de código postal del formulario.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La empresa gestiona {} pedidos urgentes cada temporada.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Este año hemos contratado {} conductores nuevos para las rutas.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El sistema detectó {} direcciones incompletas en la base de datos.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Escriba {} en la casilla del número de cliente, por favor.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Nuestros puntos de recogida guardan ahora {} paquetes sin reclamar.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La aduana retuvo {} envíos internacionales la semana pasada.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Cómo es posible que haya {} reclamaciones abiertas en esta sucursal?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El cliente tiene {} entregas programadas para el próximo trimestre.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Le recordamos que su cuenta acumula {} envíos realizados.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La tienda vendió {} camisetas durante las rebajas.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Quedan todavía {} pares de zapatillas en el almacén?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Nuestro catálogo ofrece {} artículos diferentes en la web.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Su tarjeta de socio suma {} puntos canjeables por descuentos.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El código del producto es {} y aparece en la etiqueta.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Hemos repuesto {} latas de conserva en los estantes.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El centro comercial recibió {} visitantes el fin de semana.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Por favor, cuente {} bolsas antes de cerrar la caja.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La cadena abrirá {} puestos de trabajo para la temporada alta.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Este modelo de televisor ha alcanzado {} unidades vendidas.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Me confirma que el pedido incluye {} botellas de agua?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El inventario anual registró {} productos en la sección de hogar.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Escriba {} como cantidad en la hoja de pedido.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La promoción atrajo a {} compradores nuevos a la tienda online.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El encargado ha etiquetado {} prendas de la nueva colección.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Tenemos {} referencias agotadas en la sección de electrónica.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Nuestra aplicación se ha descargado {} veces este año.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El proveedor nos enviará {} cajas de galletas el lunes.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Cuántas tiendas necesitan {} carritos nuevos para el aparcamiento?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La encuesta recogió {} opiniones de clientes satisfechos.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La clínica atendió a {} pacientes durante el último trimestre.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Su número de historia clínica es {}, consérvelo para la próxima visita.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Es verdad que hay {} personas en lista de espera para dermatología?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El centro de salud gestionó {} citas por teléfono este mes.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Por favor, facilite {} como número de paciente en recepción.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La consulta de pediatría registró {} visitas el año pasado.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Hemos enviado {} recordatorios de cita por mensaje de texto.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El hospital realizó {} análisis de sangre esta semana.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Indique {} en el formulario de admisión, en la casilla de expediente.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Nuestra agenda tiene {} huecos libres para revisiones generales.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El servicio de fisioterapia completó {} sesiones de rehabilitación.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Puede comprobar si su volante corresponde al expediente {}?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Este año se han vacunado {} personas mayores en el centro.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La recepcionista anotó {} cancelaciones en el sistema.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El programa de prevención llegó a {} familias del distrito.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Su código de cita es {} y debe mostrarlo al llegar.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La clínica dental ha programado {} limpiezas para el próximo trimestre.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Se han registrado {} consultas por videollamada desde el verano.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El laboratorio procesó {} muestras de orina sin retrasos.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Por favor, recuerde que su expediente es el {} al pedir cita.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Su número de póliza es {} y figura en el contrato.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La aseguradora tramitó {} siniestros durante el invierno.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Puede indicar {} como número de expediente en la reclamación?", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Nuestra compañía cuenta con {} asegurados en todo el país.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El perito revisó {} partes de accidente esta semana.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Hemos renovado {} pólizas de hogar en lo que va de año.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Escriba {} en la casilla del número de afiliado.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La oficina recibió {} solicitudes de cobertura dental.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "¿Es correcto que su referencia de cliente sea {}?", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El seguro de salud cubre a {} familias de la región.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Tenemos registrados {} vehículos con seguro a todo riesgo.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El departamento de atención resolvió {} consultas por correo.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Anote {} como código de autorización para el tratamiento.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La campaña de verano atrajo {} contratos nuevos de viaje.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Su expediente de reclamación es el {}, guárdelo bien.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El agente ha gestionado {} renovaciones automáticas este mes.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "La mutua ha aprobado {} reembolsos médicos desde enero.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Por favor, confirme {} como número de su certificado de seguro.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "Nuestra red incluye {} talleres concertados para reparaciones.", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "es", "class": "cardinal", "carrier": "El informe anual recoge {} incidencias por daños de agua.", "domain": "insurance", "author": "cardinal_2"}

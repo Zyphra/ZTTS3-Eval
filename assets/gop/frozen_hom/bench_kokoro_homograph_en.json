@@ -1,0 +1,1848 @@
+{
+  "bench": "kokoro_homograph_known_answer",
+  "n_items": 120,
+  "runs": {
+    "lambda0": {
+      "lambda": 0.0,
+      "agreement_misaki": 0.7745,
+      "agreement_ci": [
+        0.6961,
+        0.8529
+      ],
+      "n_agreement": 102,
+      "acc_gold": 0.6981,
+      "acc_gold_ci": [
+        0.6132,
+        0.783
+      ],
+      "n_acc_gold": 106,
+      "neither": 0,
+      "n_defined": 120
+    },
+    "config": {
+      "lambda": 0.0,
+      "agreement_misaki": 0.7745,
+      "agreement_ci": [
+        0.6961,
+        0.8529
+      ],
+      "n_agreement": 102,
+      "acc_gold": 0.6981,
+      "acc_gold_ci": [
+        0.6132,
+        0.783
+      ],
+      "n_acc_gold": 106,
+      "neither": 0,
+      "n_defined": 120
+    },
+    "exc": {
+      "lambda": null,
+      "agreement_misaki": 0.7857,
+      "agreement_ci": [
+        0.6429,
+        0.9286
+      ],
+      "n_agreement": 28,
+      "acc_gold": 0.8667,
+      "acc_gold_ci": [
+        0.7333,
+        0.9667
+      ],
+      "n_acc_gold": 30,
+      "neither": 0,
+      "n_defined": 34
+    }
+  },
+  "per_item": {
+    "lambda0": {
+      "homograph_en_0001": {
+        "pred": "abuse_nou",
+        "pmr": 0.0,
+        "margin": 0.2566482109919548
+      },
+      "homograph_en_0002": {
+        "pred": "abuse_vrb",
+        "pmr": 0.0,
+        "margin": 7.492174440301369
+      },
+      "homograph_en_0003": {
+        "pred": "advocate_nou",
+        "pmr": 0.0,
+        "margin": 6.687727387605378
+      },
+      "homograph_en_0004": {
+        "pred": "advocate_vrb",
+        "pmr": 0.0,
+        "margin": 8.212745082132244
+      },
+      "homograph_en_0005": {
+        "pred": "aggregate_adj-nou",
+        "pmr": 0.0,
+        "margin": 3.628316916840788
+      },
+      "homograph_en_0006": {
+        "pred": "aggregate_vrb",
+        "pmr": 0.0,
+        "margin": 10.080755731290878
+      },
+      "homograph_en_0007": {
+        "pred": "associate_adj-nou",
+        "pmr": 0.0,
+        "margin": 4.032269843713095
+      },
+      "homograph_en_0008": {
+        "pred": "associate_vrb",
+        "pmr": 0.0,
+        "margin": 11.339124238458794
+      },
+      "homograph_en_0009": {
+        "pred": "axes_nou",
+        "pmr": 0.0,
+        "margin": 4.21823661976498
+      },
+      "homograph_en_0010": {
+        "pred": "axes_nou",
+        "pmr": 0.0,
+        "margin": -5.331525564731123
+      },
+      "homograph_en_0011": {
+        "pred": "celtic",
+        "pmr": 0.0,
+        "margin": 5.253743610335846
+      },
+      "homograph_en_0012": {
+        "pred": "celtic",
+        "pmr": 0.0,
+        "margin": -3.346255364439571
+      },
+      "homograph_en_0013": {
+        "pred": "close_vrb",
+        "pmr": 0.2,
+        "margin": -1.353083002090841
+      },
+      "homograph_en_0014": {
+        "pred": "close_vrb",
+        "pmr": 0.0,
+        "margin": 6.1733127103296965
+      },
+      "homograph_en_0015": {
+        "pred": "conduct_vrb",
+        "pmr": 0.0,
+        "margin": -0.6871554082412104
+      },
+      "homograph_en_0016": {
+        "pred": "conduct_vrb",
+        "pmr": 0.0,
+        "margin": 10.569243696219417
+      },
+      "homograph_en_0017": {
+        "pred": "confines_vrb",
+        "pmr": 0.0,
+        "margin": -2.974205331250573
+      },
+      "homograph_en_0018": {
+        "pred": "confines_vrb",
+        "pmr": 0.0,
+        "margin": 5.500983176392737
+      },
+      "homograph_en_0019": {
+        "pred": "conglomerate_adj-nou",
+        "pmr": 0.0,
+        "margin": 4.842838701573214
+      },
+      "homograph_en_0020": {
+        "pred": "conglomerate_vrb",
+        "pmr": 0.0,
+        "margin": 5.906571538103833
+      },
+      "homograph_en_0021": {
+        "pred": "conjugate_adj-nou",
+        "pmr": 0.0,
+        "margin": 0.599178108868216
+      },
+      "homograph_en_0022": {
+        "pred": "conjugate_vrb",
+        "pmr": 0.1111111111111111,
+        "margin": 11.688735390403963
+      },
+      "homograph_en_0023": {
+        "pred": "construct_vrb",
+        "pmr": 0.0,
+        "margin": -5.743919555367086
+      },
+      "homograph_en_0024": {
+        "pred": "construct_vrb",
+        "pmr": 0.1111111111111111,
+        "margin": 11.301014289879504
+      },
+      "homograph_en_0025": {
+        "pred": "consummate_adj",
+        "pmr": 0.0,
+        "margin": 7.9794031867513695
+      },
+      "homograph_en_0026": {
+        "pred": "consummate_vrb",
+        "pmr": 0.1111111111111111,
+        "margin": 12.325098074538744
+      },
+      "homograph_en_0027": {
+        "pred": "converse_vrb",
+        "pmr": 0.16666666666666666,
+        "margin": -3.6674268549514295
+      },
+      "homograph_en_0028": {
+        "pred": "converse_vrb",
+        "pmr": 0.16666666666666666,
+        "margin": 9.747152501639306
+      },
+      "homograph_en_0029": {
+        "pred": "convert_vrb",
+        "pmr": 0.16666666666666666,
+        "margin": -2.1044559900098534
+      },
+      "homograph_en_0030": {
+        "pred": "convert_vrb",
+        "pmr": 0.0,
+        "margin": 11.41865435747468
+      },
+      "homograph_en_0031": {
+        "pred": "coordinate_adj-nou",
+        "pmr": 0.0,
+        "margin": 10.218284072909796
+      },
+      "homograph_en_0032": {
+        "pred": "coordinate_vrb",
+        "pmr": 0.09090909090909091,
+        "margin": 7.857666339543215
+      },
+      "homograph_en_0033": {
+        "pred": "decrease_nou",
+        "pmr": 0.0,
+        "margin": 7.243088737476285
+      },
+      "homograph_en_0034": {
+        "pred": "decrease_nou",
+        "pmr": 0.0,
+        "margin": -7.464307659239495
+      },
+      "homograph_en_0035": {
+        "pred": "degenerate_adj-nou",
+        "pmr": 0.125,
+        "margin": 6.943078199451236
+      },
+      "homograph_en_0036": {
+        "pred": "degenerate_adj-nou",
+        "pmr": 0.0,
+        "margin": -3.7948544651364386
+      },
+      "homograph_en_0037": {
+        "pred": "deliberate_adj",
+        "pmr": 0.0,
+        "margin": 6.68826383530876
+      },
+      "homograph_en_0038": {
+        "pred": "deliberate_vrb",
+        "pmr": 0.1111111111111111,
+        "margin": 9.436002226286462
+      },
+      "homograph_en_0039": {
+        "pred": "discard_nou",
+        "pmr": 0.0,
+        "margin": 6.23159446238293
+      },
+      "homograph_en_0040": {
+        "pred": "discard_nou",
+        "pmr": 0.0,
+        "margin": -9.248750540575259
+      },
+      "homograph_en_0041": {
+        "pred": "discharge_nou",
+        "pmr": 0.0,
+        "margin": 11.520575656468282
+      },
+      "homograph_en_0042": {
+        "pred": "discharge_nou",
+        "pmr": 0.0,
+        "margin": -11.046788778969471
+      },
+      "homograph_en_0043": {
+        "pred": "document_vrb",
+        "pmr": 0.0,
+        "margin": -2.7779430903306093
+      },
+      "homograph_en_0044": {
+        "pred": "document_vrb",
+        "pmr": 0.0,
+        "margin": 3.268734231285862
+      },
+      "homograph_en_0045": {
+        "pred": "dove",
+        "pmr": 0.0,
+        "margin": 18.87606943571072
+      },
+      "homograph_en_0046": {
+        "pred": "dove_vrb",
+        "pmr": 0.0,
+        "margin": 19.352989683656517
+      },
+      "homograph_en_0047": {
+        "pred": "duplicate_adj-nou",
+        "pmr": 0.0,
+        "margin": 7.423500166517499
+      },
+      "homograph_en_0048": {
+        "pred": "duplicate_vrb",
+        "pmr": 0.0,
+        "margin": 4.926916829956639
+      },
+      "homograph_en_0049": {
+        "pred": "escort_nou",
+        "pmr": 0.0,
+        "margin": 5.760449202823054
+      },
+      "homograph_en_0050": {
+        "pred": "escort_nou",
+        "pmr": 0.0,
+        "margin": -2.835235138090411
+      },
+      "homograph_en_0051": {
+        "pred": "excuse_nou",
+        "pmr": 0.0,
+        "margin": 2.8646065249687354
+      },
+      "homograph_en_0052": {
+        "pred": "excuse_vrb",
+        "pmr": 0.0,
+        "margin": 3.5487605590858493
+      },
+      "homograph_en_0053": {
+        "pred": "export_nou",
+        "pmr": 0.0,
+        "margin": 9.27871463574229
+      },
+      "homograph_en_0054": {
+        "pred": "export_nou",
+        "pmr": 0.0,
+        "margin": -7.712805879940561
+      },
+      "homograph_en_0055": {
+        "pred": "expose_vrb",
+        "pmr": 0.0,
+        "margin": -18.85186353508226
+      },
+      "homograph_en_0056": {
+        "pred": "expose_vrb",
+        "pmr": 0.0,
+        "margin": 16.66164455919511
+      },
+      "homograph_en_0057": {
+        "pred": "extract_nou",
+        "pmr": 0.0,
+        "margin": 8.166985078494946
+      },
+      "homograph_en_0058": {
+        "pred": "extract_nou",
+        "pmr": 0.0,
+        "margin": -7.336952068811058
+      },
+      "homograph_en_0059": {
+        "pred": "frequent_adj",
+        "pmr": 0.0,
+        "margin": 7.630146229970023
+      },
+      "homograph_en_0060": {
+        "pred": "frequent_adj",
+        "pmr": 0.0,
+        "margin": -8.787797879467377
+      },
+      "homograph_en_0061": {
+        "pred": "graduate_adj-nou",
+        "pmr": 0.0,
+        "margin": 1.5028638564023424
+      },
+      "homograph_en_0062": {
+        "pred": "graduate_vrb",
+        "pmr": 0.0,
+        "margin": 6.350954462113663
+      },
+      "homograph_en_0063": {
+        "pred": "impact_nou",
+        "pmr": 0.0,
+        "margin": 3.159699381555612
+      },
+      "homograph_en_0064": {
+        "pred": "impact_nou",
+        "pmr": 0.0,
+        "margin": -2.4516578700428937
+      },
+      "homograph_en_0065": {
+        "pred": "implement_nou",
+        "pmr": 0.0,
+        "margin": 7.132289446900273
+      },
+      "homograph_en_0066": {
+        "pred": "implement_nou",
+        "pmr": 0.0,
+        "margin": -4.990198414470456
+      },
+      "homograph_en_0067": {
+        "pred": "import_nou",
+        "pmr": 0.0,
+        "margin": 4.262442680298079
+      },
+      "homograph_en_0068": {
+        "pred": "import_nou",
+        "pmr": 0.0,
+        "margin": -0.9749900084548813
+      },
+      "homograph_en_0069": {
+        "pred": "incline_vrb",
+        "pmr": 0.0,
+        "margin": -0.5579106064050734
+      },
+      "homograph_en_0070": {
+        "pred": "incline_vrb",
+        "pmr": 0.0,
+        "margin": 0.807121741602657
+      },
+      "homograph_en_0071": {
+        "pred": "insert_nou",
+        "pmr": 0.0,
+        "margin": 0.6950131530190902
+      },
+      "homograph_en_0072": {
+        "pred": "insert_vrb",
+        "pmr": 0.0,
+        "margin": 3.024872662473342
+      },
+      "homograph_en_0073": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0074": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0075": {
+        "pred": "intrigue_nou",
+        "pmr": 0.0,
+        "margin": 1.7978475479984581
+      },
+      "homograph_en_0076": {
+        "pred": "intrigue_nou-vrb",
+        "pmr": 0.0,
+        "margin": 1.1001904528996818
+      },
+      "homograph_en_0077": {
+        "pred": "invert_vrb",
+        "pmr": 0.0,
+        "margin": -0.02023644043197237
+      },
+      "homograph_en_0078": {
+        "pred": "invert_vrb",
+        "pmr": 0.0,
+        "margin": 0.6359211878792621
+      },
+      "homograph_en_0079": {
+        "pred": "invite_nou",
+        "pmr": 0.0,
+        "margin": 2.0487851500629404
+      },
+      "homograph_en_0080": {
+        "pred": "invite_vrb",
+        "pmr": 0.0,
+        "margin": 0.15153115068221723
+      },
+      "homograph_en_0081": {
+        "pred": "isolate",
+        "pmr": 0.0,
+        "margin": 13.702018084967818
+      },
+      "homograph_en_0082": {
+        "pred": "isolate",
+        "pmr": 0.0,
+        "margin": -2.2270858740956214
+      },
+      "homograph_en_0083": {
+        "pred": "lead_nou",
+        "pmr": 0.0,
+        "margin": 1.2646053705151274
+      },
+      "homograph_en_0084": {
+        "pred": "lead_nou",
+        "pmr": 0.0,
+        "margin": -5.529216732418604
+      },
+      "homograph_en_0085": {
+        "pred": "live_adj",
+        "pmr": 0.0,
+        "margin": 4.33279985333786
+      },
+      "homograph_en_0086": {
+        "pred": "live_adj",
+        "pmr": 0.0,
+        "margin": -8.496291277274793
+      },
+      "homograph_en_0087": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0088": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0089": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0090": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0091": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0092": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0093": {
+        "pred": "precipitate_adj-nou",
+        "pmr": 0.0,
+        "margin": 3.7586552442592733
+      },
+      "homograph_en_0094": {
+        "pred": "precipitate_vrb",
+        "pmr": 0.0,
+        "margin": 6.771831827218932
+      },
+      "homograph_en_0095": {
+        "pred": "produce_vrb",
+        "pmr": 0.0,
+        "margin": -2.8649360329191325
+      },
+      "homograph_en_0096": {
+        "pred": "produce_vrb",
+        "pmr": 0.0,
+        "margin": 17.687801022877352
+      },
+      "homograph_en_0097": {
+        "pred": "progress_nou",
+        "pmr": 0.0,
+        "margin": 8.656516692988532
+      },
+      "homograph_en_0098": {
+        "pred": "progress_vrb",
+        "pmr": 0.0,
+        "margin": 3.777639804836838
+      },
+      "homograph_en_0099": {
+        "pred": "read_past",
+        "pmr": 0.0,
+        "margin": 1.3639254388725135
+      },
+      "homograph_en_0100": {
+        "pred": "read_past",
+        "pmr": 0.0,
+        "margin": -4.533421246182314
+      },
+      "homograph_en_0101": {
+        "pred": "refund_nou",
+        "pmr": 0.0,
+        "margin": 0.4775046889975556
+      },
+      "homograph_en_0102": {
+        "pred": "refund_nou",
+        "pmr": 0.0,
+        "margin": -0.15494266561529457
+      },
+      "homograph_en_0103": {
+        "pred": "refuse_nou",
+        "pmr": 0.0,
+        "margin": 1.324187740237221
+      },
+      "homograph_en_0104": {
+        "pred": "refuse_vrb",
+        "pmr": 0.0,
+        "margin": 12.821375414002205
+      },
+      "homograph_en_0105": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0106": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0107": {
+        "pred": "retard_nou",
+        "pmr": 0.0,
+        "margin": 5.59747106355988
+      },
+      "homograph_en_0108": {
+        "pred": "retard_nou",
+        "pmr": 0.0,
+        "margin": -3.2560669577367207
+      },
+      "homograph_en_0109": {
+        "pred": "sake",
+        "pmr": 0.0,
+        "margin": 39.56234503212164
+      },
+      "homograph_en_0110": {
+        "pred": "sake",
+        "pmr": 0.0,
+        "margin": -33.75740822146392
+      },
+      "homograph_en_0111": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0112": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0113": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0114": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0115": {
+        "pred": "use_nou",
+        "pmr": 0.0,
+        "margin": 7.7498421129947985
+      },
+      "homograph_en_0116": {
+        "pred": "use_nou",
+        "pmr": 0.0,
+        "margin": -1.006233972772236
+      },
+      "homograph_en_0117": {
+        "pred": "uses_nou",
+        "pmr": 0.0,
+        "margin": 0.22578372658728085
+      },
+      "homograph_en_0118": {
+        "pred": "uses_vrb",
+        "pmr": 0.0,
+        "margin": 5.988775566784199
+      },
+      "homograph_en_0119": {
+        "pred": "wound_nou-vrb",
+        "pmr": 0.0,
+        "margin": 2.2405400410203526
+      },
+      "homograph_en_0120": {
+        "pred": "wound_vrb",
+        "pmr": 0.0,
+        "margin": 11.399636443287392
+      }
+    },
+    "config": {
+      "homograph_en_0001": {
+        "pred": "abuse_nou",
+        "pmr": 0.0,
+        "margin": 0.2566482109919548
+      },
+      "homograph_en_0002": {
+        "pred": "abuse_vrb",
+        "pmr": 0.0,
+        "margin": 7.492174440301369
+      },
+      "homograph_en_0003": {
+        "pred": "advocate_nou",
+        "pmr": 0.0,
+        "margin": 6.687727387605378
+      },
+      "homograph_en_0004": {
+        "pred": "advocate_vrb",
+        "pmr": 0.0,
+        "margin": 8.212745082132244
+      },
+      "homograph_en_0005": {
+        "pred": "aggregate_adj-nou",
+        "pmr": 0.0,
+        "margin": 3.628316916840788
+      },
+      "homograph_en_0006": {
+        "pred": "aggregate_vrb",
+        "pmr": 0.0,
+        "margin": 10.080755731290878
+      },
+      "homograph_en_0007": {
+        "pred": "associate_adj-nou",
+        "pmr": 0.0,
+        "margin": 4.032269843713095
+      },
+      "homograph_en_0008": {
+        "pred": "associate_vrb",
+        "pmr": 0.0,
+        "margin": 11.339124238458794
+      },
+      "homograph_en_0009": {
+        "pred": "axes_nou",
+        "pmr": 0.0,
+        "margin": 4.21823661976498
+      },
+      "homograph_en_0010": {
+        "pred": "axes_nou",
+        "pmr": 0.0,
+        "margin": -5.331525564731123
+      },
+      "homograph_en_0011": {
+        "pred": "celtic",
+        "pmr": 0.0,
+        "margin": 5.253743610335846
+      },
+      "homograph_en_0012": {
+        "pred": "celtic",
+        "pmr": 0.0,
+        "margin": -3.346255364439571
+      },
+      "homograph_en_0013": {
+        "pred": "close_vrb",
+        "pmr": 0.2,
+        "margin": -1.353083002090841
+      },
+      "homograph_en_0014": {
+        "pred": "close_vrb",
+        "pmr": 0.0,
+        "margin": 6.1733127103296965
+      },
+      "homograph_en_0015": {
+        "pred": "conduct_vrb",
+        "pmr": 0.0,
+        "margin": -0.6871554082412104
+      },
+      "homograph_en_0016": {
+        "pred": "conduct_vrb",
+        "pmr": 0.0,
+        "margin": 10.569243696219417
+      },
+      "homograph_en_0017": {
+        "pred": "confines_vrb",
+        "pmr": 0.0,
+        "margin": -2.974205331250573
+      },
+      "homograph_en_0018": {
+        "pred": "confines_vrb",
+        "pmr": 0.0,
+        "margin": 5.500983176392737
+      },
+      "homograph_en_0019": {
+        "pred": "conglomerate_adj-nou",
+        "pmr": 0.0,
+        "margin": 4.842838701573214
+      },
+      "homograph_en_0020": {
+        "pred": "conglomerate_vrb",
+        "pmr": 0.0,
+        "margin": 5.906571538103833
+      },
+      "homograph_en_0021": {
+        "pred": "conjugate_adj-nou",
+        "pmr": 0.0,
+        "margin": 0.599178108868216
+      },
+      "homograph_en_0022": {
+        "pred": "conjugate_vrb",
+        "pmr": 0.1111111111111111,
+        "margin": 11.688735390403963
+      },
+      "homograph_en_0023": {
+        "pred": "construct_vrb",
+        "pmr": 0.0,
+        "margin": -5.743919555367086
+      },
+      "homograph_en_0024": {
+        "pred": "construct_vrb",
+        "pmr": 0.1111111111111111,
+        "margin": 11.301014289879504
+      },
+      "homograph_en_0025": {
+        "pred": "consummate_adj",
+        "pmr": 0.0,
+        "margin": 7.9794031867513695
+      },
+      "homograph_en_0026": {
+        "pred": "consummate_vrb",
+        "pmr": 0.1111111111111111,
+        "margin": 12.325098074538744
+      },
+      "homograph_en_0027": {
+        "pred": "converse_vrb",
+        "pmr": 0.16666666666666666,
+        "margin": -3.6674268549514295
+      },
+      "homograph_en_0028": {
+        "pred": "converse_vrb",
+        "pmr": 0.16666666666666666,
+        "margin": 9.747152501639306
+      },
+      "homograph_en_0029": {
+        "pred": "convert_vrb",
+        "pmr": 0.16666666666666666,
+        "margin": -2.1044559900098534
+      },
+      "homograph_en_0030": {
+        "pred": "convert_vrb",
+        "pmr": 0.0,
+        "margin": 11.41865435747468
+      },
+      "homograph_en_0031": {
+        "pred": "coordinate_adj-nou",
+        "pmr": 0.0,
+        "margin": 10.218284072909796
+      },
+      "homograph_en_0032": {
+        "pred": "coordinate_vrb",
+        "pmr": 0.09090909090909091,
+        "margin": 7.857666339543215
+      },
+      "homograph_en_0033": {
+        "pred": "decrease_nou",
+        "pmr": 0.0,
+        "margin": 7.243088737476285
+      },
+      "homograph_en_0034": {
+        "pred": "decrease_nou",
+        "pmr": 0.0,
+        "margin": -7.464307659239495
+      },
+      "homograph_en_0035": {
+        "pred": "degenerate_adj-nou",
+        "pmr": 0.125,
+        "margin": 6.943078199451236
+      },
+      "homograph_en_0036": {
+        "pred": "degenerate_adj-nou",
+        "pmr": 0.0,
+        "margin": -3.7948544651364386
+      },
+      "homograph_en_0037": {
+        "pred": "deliberate_adj",
+        "pmr": 0.0,
+        "margin": 6.68826383530876
+      },
+      "homograph_en_0038": {
+        "pred": "deliberate_vrb",
+        "pmr": 0.1111111111111111,
+        "margin": 9.436002226286462
+      },
+      "homograph_en_0039": {
+        "pred": "discard_nou",
+        "pmr": 0.0,
+        "margin": 6.23159446238293
+      },
+      "homograph_en_0040": {
+        "pred": "discard_nou",
+        "pmr": 0.0,
+        "margin": -9.248750540575259
+      },
+      "homograph_en_0041": {
+        "pred": "discharge_nou",
+        "pmr": 0.0,
+        "margin": 11.520575656468282
+      },
+      "homograph_en_0042": {
+        "pred": "discharge_nou",
+        "pmr": 0.0,
+        "margin": -11.046788778969471
+      },
+      "homograph_en_0043": {
+        "pred": "document_vrb",
+        "pmr": 0.0,
+        "margin": -2.7779430903306093
+      },
+      "homograph_en_0044": {
+        "pred": "document_vrb",
+        "pmr": 0.0,
+        "margin": 3.268734231285862
+      },
+      "homograph_en_0045": {
+        "pred": "dove",
+        "pmr": 0.0,
+        "margin": 18.87606943571072
+      },
+      "homograph_en_0046": {
+        "pred": "dove_vrb",
+        "pmr": 0.0,
+        "margin": 19.352989683656517
+      },
+      "homograph_en_0047": {
+        "pred": "duplicate_adj-nou",
+        "pmr": 0.0,
+        "margin": 7.423500166517499
+      },
+      "homograph_en_0048": {
+        "pred": "duplicate_vrb",
+        "pmr": 0.0,
+        "margin": 4.926916829956639
+      },
+      "homograph_en_0049": {
+        "pred": "escort_nou",
+        "pmr": 0.0,
+        "margin": 5.760449202823054
+      },
+      "homograph_en_0050": {
+        "pred": "escort_nou",
+        "pmr": 0.0,
+        "margin": -2.835235138090411
+      },
+      "homograph_en_0051": {
+        "pred": "excuse_nou",
+        "pmr": 0.0,
+        "margin": 2.8646065249687354
+      },
+      "homograph_en_0052": {
+        "pred": "excuse_vrb",
+        "pmr": 0.0,
+        "margin": 3.5487605590858493
+      },
+      "homograph_en_0053": {
+        "pred": "export_nou",
+        "pmr": 0.0,
+        "margin": 9.27871463574229
+      },
+      "homograph_en_0054": {
+        "pred": "export_nou",
+        "pmr": 0.0,
+        "margin": -7.712805879940561
+      },
+      "homograph_en_0055": {
+        "pred": "expose_vrb",
+        "pmr": 0.0,
+        "margin": -18.85186353508226
+      },
+      "homograph_en_0056": {
+        "pred": "expose_vrb",
+        "pmr": 0.0,
+        "margin": 16.66164455919511
+      },
+      "homograph_en_0057": {
+        "pred": "extract_nou",
+        "pmr": 0.0,
+        "margin": 8.166985078494946
+      },
+      "homograph_en_0058": {
+        "pred": "extract_nou",
+        "pmr": 0.0,
+        "margin": -7.336952068811058
+      },
+      "homograph_en_0059": {
+        "pred": "frequent_adj",
+        "pmr": 0.0,
+        "margin": 7.630146229970023
+      },
+      "homograph_en_0060": {
+        "pred": "frequent_adj",
+        "pmr": 0.0,
+        "margin": -8.787797879467377
+      },
+      "homograph_en_0061": {
+        "pred": "graduate_adj-nou",
+        "pmr": 0.0,
+        "margin": 1.5028638564023424
+      },
+      "homograph_en_0062": {
+        "pred": "graduate_vrb",
+        "pmr": 0.0,
+        "margin": 6.350954462113663
+      },
+      "homograph_en_0063": {
+        "pred": "impact_nou",
+        "pmr": 0.0,
+        "margin": 3.159699381555612
+      },
+      "homograph_en_0064": {
+        "pred": "impact_nou",
+        "pmr": 0.0,
+        "margin": -2.4516578700428937
+      },
+      "homograph_en_0065": {
+        "pred": "implement_nou",
+        "pmr": 0.0,
+        "margin": 7.132289446900273
+      },
+      "homograph_en_0066": {
+        "pred": "implement_nou",
+        "pmr": 0.0,
+        "margin": -4.990198414470456
+      },
+      "homograph_en_0067": {
+        "pred": "import_nou",
+        "pmr": 0.0,
+        "margin": 4.262442680298079
+      },
+      "homograph_en_0068": {
+        "pred": "import_nou",
+        "pmr": 0.0,
+        "margin": -0.9749900084548813
+      },
+      "homograph_en_0069": {
+        "pred": "incline_vrb",
+        "pmr": 0.0,
+        "margin": -0.5579106064050734
+      },
+      "homograph_en_0070": {
+        "pred": "incline_vrb",
+        "pmr": 0.0,
+        "margin": 0.807121741602657
+      },
+      "homograph_en_0071": {
+        "pred": "insert_nou",
+        "pmr": 0.0,
+        "margin": 0.6950131530190902
+      },
+      "homograph_en_0072": {
+        "pred": "insert_vrb",
+        "pmr": 0.0,
+        "margin": 3.024872662473342
+      },
+      "homograph_en_0073": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0074": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0075": {
+        "pred": "intrigue_nou",
+        "pmr": 0.0,
+        "margin": 1.7978475479984581
+      },
+      "homograph_en_0076": {
+        "pred": "intrigue_nou-vrb",
+        "pmr": 0.0,
+        "margin": 1.1001904528996818
+      },
+      "homograph_en_0077": {
+        "pred": "invert_vrb",
+        "pmr": 0.0,
+        "margin": -0.02023644043197237
+      },
+      "homograph_en_0078": {
+        "pred": "invert_vrb",
+        "pmr": 0.0,
+        "margin": 0.6359211878792621
+      },
+      "homograph_en_0079": {
+        "pred": "invite_nou",
+        "pmr": 0.0,
+        "margin": 2.0487851500629404
+      },
+      "homograph_en_0080": {
+        "pred": "invite_vrb",
+        "pmr": 0.0,
+        "margin": 0.15153115068221723
+      },
+      "homograph_en_0081": {
+        "pred": "isolate",
+        "pmr": 0.0,
+        "margin": 13.702018084967818
+      },
+      "homograph_en_0082": {
+        "pred": "isolate",
+        "pmr": 0.0,
+        "margin": -2.2270858740956214
+      },
+      "homograph_en_0083": {
+        "pred": "lead_nou",
+        "pmr": 0.0,
+        "margin": 1.2646053705151274
+      },
+      "homograph_en_0084": {
+        "pred": "lead_nou",
+        "pmr": 0.0,
+        "margin": -5.529216732418604
+      },
+      "homograph_en_0085": {
+        "pred": "live_adj",
+        "pmr": 0.0,
+        "margin": 4.33279985333786
+      },
+      "homograph_en_0086": {
+        "pred": "live_adj",
+        "pmr": 0.0,
+        "margin": -8.496291277274793
+      },
+      "homograph_en_0087": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0088": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0089": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0090": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0091": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0092": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0093": {
+        "pred": "precipitate_adj-nou",
+        "pmr": 0.0,
+        "margin": 3.7586552442592733
+      },
+      "homograph_en_0094": {
+        "pred": "precipitate_vrb",
+        "pmr": 0.0,
+        "margin": 6.771831827218932
+      },
+      "homograph_en_0095": {
+        "pred": "produce_vrb",
+        "pmr": 0.0,
+        "margin": -2.8649360329191325
+      },
+      "homograph_en_0096": {
+        "pred": "produce_vrb",
+        "pmr": 0.0,
+        "margin": 17.687801022877352
+      },
+      "homograph_en_0097": {
+        "pred": "progress_nou",
+        "pmr": 0.0,
+        "margin": 8.656516692988532
+      },
+      "homograph_en_0098": {
+        "pred": "progress_vrb",
+        "pmr": 0.0,
+        "margin": 3.777639804836838
+      },
+      "homograph_en_0099": {
+        "pred": "read_past",
+        "pmr": 0.0,
+        "margin": 1.3639254388725135
+      },
+      "homograph_en_0100": {
+        "pred": "read_past",
+        "pmr": 0.0,
+        "margin": -4.533421246182314
+      },
+      "homograph_en_0101": {
+        "pred": "refund_nou",
+        "pmr": 0.0,
+        "margin": 0.4775046889975556
+      },
+      "homograph_en_0102": {
+        "pred": "refund_nou",
+        "pmr": 0.0,
+        "margin": -0.15494266561529457
+      },
+      "homograph_en_0103": {
+        "pred": "refuse_nou",
+        "pmr": 0.0,
+        "margin": 1.324187740237221
+      },
+      "homograph_en_0104": {
+        "pred": "refuse_vrb",
+        "pmr": 0.0,
+        "margin": 12.821375414002205
+      },
+      "homograph_en_0105": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0106": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0107": {
+        "pred": "retard_nou",
+        "pmr": 0.0,
+        "margin": 5.59747106355988
+      },
+      "homograph_en_0108": {
+        "pred": "retard_nou",
+        "pmr": 0.0,
+        "margin": -3.2560669577367207
+      },
+      "homograph_en_0109": {
+        "pred": "sake",
+        "pmr": 0.0,
+        "margin": 39.56234503212164
+      },
+      "homograph_en_0110": {
+        "pred": "sake",
+        "pmr": 0.0,
+        "margin": -33.75740822146392
+      },
+      "homograph_en_0111": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0112": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0113": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0114": {
+        "pred": "tie",
+        "pmr": 0.0,
+        "margin": 0.0
+      },
+      "homograph_en_0115": {
+        "pred": "use_nou",
+        "pmr": 0.0,
+        "margin": 7.7498421129947985
+      },
+      "homograph_en_0116": {
+        "pred": "use_nou",
+        "pmr": 0.0,
+        "margin": -1.006233972772236
+      },
+      "homograph_en_0117": {
+        "pred": "uses_nou",
+        "pmr": 0.0,
+        "margin": 0.22578372658728085
+      },
+      "homograph_en_0118": {
+        "pred": "uses_vrb",
+        "pmr": 0.0,
+        "margin": 5.988775566784199
+      },
+      "homograph_en_0119": {
+        "pred": "wound_nou-vrb",
+        "pmr": 0.0,
+        "margin": 2.2405400410203526
+      },
+      "homograph_en_0120": {
+        "pred": "wound_vrb",
+        "pmr": 0.0,
+        "margin": 11.399636443287392
+      }
+    },
+    "exc": {
+      "homograph_en_0001": {
+        "pred": "abuse_nou",
+        "typ": {
+          "abuse_nou": 0.7096774193548387,
+          "abuse_vrb": 0.19047619047619047
+        }
+      },
+      "homograph_en_0002": {
+        "pred": "abuse_vrb",
+        "typ": {
+          "abuse_nou": 0.3870967741935484,
+          "abuse_vrb": 0.6666666666666666
+        }
+      },
+      "homograph_en_0003": {
+        "pred": "advocate_nou",
+        "typ": {
+          "advocate_nou": 0.8695652173913043,
+          "advocate_vrb": 0.16666666666666666
+        }
+      },
+      "homograph_en_0004": {
+        "pred": "advocate_vrb",
+        "typ": {
+          "advocate_nou": 0.34782608695652173,
+          "advocate_vrb": 0.8333333333333334
+        }
+      },
+      "homograph_en_0005": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0006": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0007": {
+        "pred": "associate_adj-nou",
+        "typ": {
+          "associate_adj-nou": 0.75,
+          "associate_vrb": 0.13793103448275862
+        }
+      },
+      "homograph_en_0008": {
+        "pred": "associate_vrb",
+        "typ": {
+          "associate_adj-nou": 0.6,
+          "associate_vrb": 0.6896551724137931
+        }
+      },
+      "homograph_en_0009": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0010": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0011": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0012": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0013": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0014": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0015": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0016": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0017": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0018": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0019": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0020": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0021": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0022": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0023": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0024": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0025": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0026": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0027": {
+        "pred": "converse_adj-nou",
+        "typ": {
+          "converse_adj-nou": 0.05263157894736842,
+          "converse_vrb": 0.030303030303030304
+        }
+      },
+      "homograph_en_0028": {
+        "pred": "converse_vrb",
+        "typ": {
+          "converse_adj-nou": 0.05263157894736842,
+          "converse_vrb": 0.3333333333333333
+        }
+      },
+      "homograph_en_0029": {
+        "pred": "convert_nou",
+        "typ": {
+          "convert_nou": 0.15384615384615385,
+          "convert_vrb": 0.07142857142857142
+        }
+      },
+      "homograph_en_0030": {
+        "pred": "convert_vrb",
+        "typ": {
+          "convert_nou": 0.15384615384615385,
+          "convert_vrb": 0.5357142857142857
+        }
+      },
+      "homograph_en_0031": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0032": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0033": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0034": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0035": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0036": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0037": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0038": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0039": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0040": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0041": {
+        "pred": "discharge_nou",
+        "typ": {
+          "discharge_nou": 0.18181818181818182,
+          "discharge_vrb": 0.05555555555555555
+        }
+      },
+      "homograph_en_0042": {
+        "pred": "discharge_vrb",
+        "typ": {
+          "discharge_nou": 0.15151515151515152,
+          "discharge_vrb": 0.3888888888888889
+        }
+      },
+      "homograph_en_0043": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0044": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0045": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0046": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0047": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0048": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0049": {
+        "pred": "escort_vrb",
+        "typ": {
+          "escort_nou": 0.030303030303030304,
+          "escort_vrb": 0.05263157894736842
+        }
+      },
+      "homograph_en_0050": {
+        "pred": "escort_vrb",
+        "typ": {
+          "escort_nou": 0.09090909090909091,
+          "escort_vrb": 0.15789473684210525
+        }
+      },
+      "homograph_en_0051": {
+        "pred": "excuse_nou",
+        "typ": {
+          "excuse_nou": 0.9230769230769231,
+          "excuse_vrb": 0.23076923076923078
+        }
+      },
+      "homograph_en_0052": {
+        "pred": "excuse_vrb",
+        "typ": {
+          "excuse_nou": 0.38461538461538464,
+          "excuse_vrb": 0.5384615384615384
+        }
+      },
+      "homograph_en_0053": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0054": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0055": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0056": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0057": {
+        "pred": "extract_nou",
+        "typ": {
+          "extract_nou": 1.0,
+          "extract_vrb": 0.11764705882352941
+        }
+      },
+      "homograph_en_0058": {
+        "pred": "extract_vrb",
+        "typ": {
+          "extract_nou": 0.17391304347826086,
+          "extract_vrb": 1.0
+        }
+      },
+      "homograph_en_0059": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0060": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0061": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0062": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0063": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0064": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0065": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0066": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0067": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0068": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0069": {
+        "pred": "incline_vrb",
+        "typ": {
+          "incline_nou": 0.05263157894736842,
+          "incline_vrb": 0.058823529411764705
+        }
+      },
+      "homograph_en_0070": {
+        "pred": "incline_vrb",
+        "typ": {
+          "incline_nou": 0.21052631578947367,
+          "incline_vrb": 1.0
+        }
+      },
+      "homograph_en_0071": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0072": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0073": {
+        "pred": "insult_nou",
+        "typ": {
+          "insult_nou": 0.8055555555555556,
+          "insult_vrb": 0.125
+        }
+      },
+      "homograph_en_0074": {
+        "pred": "insult_vrb",
+        "typ": {
+          "insult_nou": 0.4166666666666667,
+          "insult_vrb": 0.8125
+        }
+      },
+      "homograph_en_0075": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0076": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0077": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0078": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0079": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0080": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0081": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0082": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0083": {
+        "pred": "lead_nou",
+        "typ": {
+          "lead_nou": 0.09090909090909091,
+          "lead_nou-vrb": 0.04878048780487805
+        }
+      },
+      "homograph_en_0084": {
+        "pred": "lead_nou-vrb",
+        "typ": {
+          "lead_nou": 0.18181818181818182,
+          "lead_nou-vrb": 0.34146341463414637
+        }
+      },
+      "homograph_en_0085": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0086": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0087": {
+        "pred": "overthrow_nou",
+        "typ": {
+          "overthrow_nou": 0.8421052631578947,
+          "overthrow_vrb": 0.21428571428571427
+        }
+      },
+      "homograph_en_0088": {
+        "pred": "overthrow_vrb",
+        "typ": {
+          "overthrow_nou": 0.2631578947368421,
+          "overthrow_vrb": 1.0
+        }
+      },
+      "homograph_en_0089": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0090": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0091": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0092": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0093": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0094": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0095": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0096": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0097": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0098": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0099": {
+        "pred": "read_past",
+        "typ": {
+          "read_past": 0.8695652173913043,
+          "read_present": 0.3448275862068966
+        }
+      },
+      "homograph_en_0100": {
+        "pred": "read_past",
+        "typ": {
+          "read_past": 0.43478260869565216,
+          "read_present": 0.2413793103448276
+        }
+      },
+      "homograph_en_0101": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0102": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0103": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0104": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0105": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0106": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0107": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0108": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0109": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0110": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0111": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0112": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0113": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0114": {
+        "pred": null,
+        "typ": null
+      },
+      "homograph_en_0115": {
+        "pred": "use_nou",
+        "typ": {
+          "use_nou": 0.9629629629629629,
+          "use_vrb": 0.08
+        }
+      },
+      "homograph_en_0116": {
+        "pred": "use_vrb",
+        "typ": {
+          "use_nou": 0.037037037037037035,
+          "use_vrb": 1.0
+        }
+      },
+      "homograph_en_0117": {
+        "pred": "uses_nou",
+        "typ": {
+          "uses_nou": 0.6666666666666666,
+          "uses_vrb": 0.07142857142857142
+        }
+      },
+      "homograph_en_0118": {
+        "pred": "uses_vrb",
+        "typ": {
+          "uses_nou": 0.041666666666666664,
+          "uses_vrb": 0.17857142857142858
+        }
+      },
+      "homograph_en_0119": {
+        "pred": "wound_vrb",
+        "typ": {
+          "wound_nou-vrb": 0.029411764705882353,
+          "wound_vrb": 0.1111111111111111
+        }
+      },
+      "homograph_en_0120": {
+        "pred": "wound_vrb",
+        "typ": {
+          "wound_nou-vrb": 0.058823529411764705,
+          "wound_vrb": 1.0
+        }
+      }
+    }
+  },
+  "labels": "misaki G2P sense (known answer by construction); gold = llm-authored WHD sense"
+}

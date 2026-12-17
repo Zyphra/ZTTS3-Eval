@@ -1,0 +1,100 @@
+{"lang": "de", "class": "decimal", "carrier": "Der Umrechnungsfaktor für Ihre Buchung beträgt {} laut aktuellem Tageskurs.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihre Bewertung für dieses Hotel liegt derzeit bei {} Punkten.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie bestätigen, dass der Wechselkurs mit {} angegeben wurde?", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Buchungsbestätigung beträgt der Faktor für Ihren Treuebonus {} in dieser Saison.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Die Gäste haben unsere Ferienwohnung im Schnitt mit {} bewertet.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte tragen Sie den Wert {} in das Feld für den Saisonaufschlag ein.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Multiplikator für Ihre Meilengutschrift liegt bei {} auf dieser Strecke.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Mit {} ist die Pünktlichkeitsquote dieser Verbindung leider etwas gesunken.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Wir rechnen Ihre Prämienpunkte mit dem Faktor {} um.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ist Ihnen bekannt, dass die Zufriedenheitsnote der Unterkunft bei {} liegt?", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der angezeigte Kurs von {} gilt nur für heutige Reservierungen.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Unser Reiseportal zeigt für diese Ferienanlage eine Durchschnittsnote von {} an.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Notieren Sie bitte den Tarifkoeffizienten {} für Ihre Rückfrage beim Reisebüro.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Die Kundenbewertung der Fluggesellschaft wurde zuletzt auf {} angehoben.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Wie Sie sehen, beträgt der Zuschlagsfaktor für Wochenendreisen genau {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Index für die Auslastung des Zuges liegt aktuell bei {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bei einem Kurs von {} lohnt sich der Geldumtausch vor der Abreise.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Unsere Gäste vergeben dem Frühstücksbuffet im Mittel die Note {}.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Würden Sie den Umrechnungskurs {} bitte erneut prüfen?", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Bewertungsportal erreicht das Strandhotel aktuell {} von möglichen Punkten.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Schadenfreiheitsfaktor liegt nach dem Unfall nun bei {}.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Risikofaktor für Ihren Tarif wurde auf {} festgelegt.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte beachten Sie, dass der Beitragsfaktor {} ab dem kommenden Jahr gilt.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Gutachten beträgt der Wertminderungsfaktor für Ihr Fahrzeug {}.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie mir sagen, warum mein Regionalfaktor auf {} gestiegen ist?", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Typklassenwert {} wurde von unserem Versicherungsmathematiker berechnet.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Mit einem Faktor von {} wird Ihre Prämie im neuen Vertrag berechnet.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Gutachter hat den Schadensindex mit {} angegeben.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihre Bonitätskennzahl beträgt laut Auskunft {} und ist damit unauffällig.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Wir haben den Korrekturfaktor {} in Ihrer Police vermerkt.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Stimmt es, dass mein Zuschlagsfaktor jetzt {} beträgt?", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Anpassungswert für Ihre Hausratversicherung liegt dieses Jahr bei {}.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Tariftabelle gilt für Ihre Berufsgruppe der Faktor {} bei der Berechnung.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte geben Sie bei Rückfragen den Kennwert {} aus Ihrem Schreiben an.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Unsere Berechnung ergibt für Ihr Gebäude einen Baukostenindex von {}.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Rabattfaktor von {} wird automatisch auf Ihren Beitrag angerechnet.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Haben Sie gesehen, dass der Sachverständige den Wert {} ermittelt hat?", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihre Schadenquote liegt mit {} unter dem Durchschnitt unserer Kunden.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Indexwert {} bildet die Grundlage für Ihre Beitragsanpassung.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Teilen Sie uns bitte mit, ob der Faktor {} in Ihrem Angebot korrekt ist.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Das Volumengewicht Ihrer Sendung wurde mit dem Faktor {} berechnet.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihre Zustellerbewertung liegt in diesem Monat bei {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte geben Sie den Umrechnungswert {} beim Ausfüllen des Zollformulars an.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Kraftstoffzuschlag wird derzeit mit dem Faktor {} berechnet.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Scanner hat die Sendung einen Prüfwert von {} erreicht.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie den Tarifindex {} auf Ihrem Lieferschein finden?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Unsere Kunden bewerten die Paketzustellung im Durchschnitt mit {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Sperrgutfaktor für Ihr Paket beträgt laut System {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Die Zuverlässigkeitsnote unseres Lieferdienstes ist auf {} gestiegen.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Mit {} liegt der Zustellindex in Ihrer Region über dem Vorjahr.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte bestätigen Sie, dass auf dem Etikett der Wert {} steht.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Zoll rechnet Ihre Warensendung mit dem Kurs {} um.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ist der Faktor {} für Auslandssendungen schon in Ihrem Angebot enthalten?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Das System hat für diese Lieferung einen Prioritätswert von {} vergeben.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Durchschnittswert der Kundenzufriedenheit beträgt in Ihrem Bezirk {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Für Expresspakete gilt aktuell der Aufschlagsfaktor {} auf den Grundpreis.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Haben Sie bemerkt, dass Ihre Packstation mit {} bewertet wurde?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Abrechnung wurde der Gewichtsfaktor {} für Ihre Retoure angesetzt.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Die Zustellquote unseres Depots lag gestern bei {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Notieren Sie sich den Kennwert {} für die Reklamation Ihrer Sendung.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Laborwert lag bei der letzten Untersuchung bei {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Arzt hat Ihren Blutzuckerwert mit {} im Befund notiert.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte bringen Sie den Befund mit, in dem der Wert {} vermerkt ist.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Langzeitzuckerwert beträgt laut Labor aktuell {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie mir sagen, ob der Kreatininwert von {} bedenklich ist?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Messung liegt Ihr Augeninnendruck bei {} und damit im Normbereich.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Die Sehstärke Ihres linken Auges wurde mit {} gemessen.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Entzündungswert {} sollte beim nächsten Termin kontrolliert werden.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Mit {} liegt Ihr Schilddrüsenwert leicht über der Norm.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Body-Mass-Index wurde beim Check-up mit {} berechnet.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Gerinnungswert von {} erlaubt den geplanten Eingriff in der kommenden Woche.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Wurde Ihnen schon mitgeteilt, dass Ihr Eisenwert {} beträgt?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Unsere Praxis hat den Laborbefund mit dem Wert {} heute erhalten.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte melden Sie sich, falls Ihr gemessener Wert über {} steigt.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihre Lungenfunktion ergab bei der Prüfung einen Quotienten von {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Kaliumwert in Ihrer Blutprobe lag bei {} und ist unauffällig.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Die Ärztin möchte den Wert {} beim Kontrolltermin mit Ihnen besprechen.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Überweisung beträgt Ihr Cholesterinquotient derzeit {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ist der Vitaminwert von {} schon in Ihrer Patientenakte eingetragen?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Hörtest hat für Ihr rechtes Ohr einen Indexwert von {} ergeben.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Zählerstand wurde bei der Ablesung mit {} erfasst.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Brennwert des Gases lag im Abrechnungszeitraum bei {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte übermitteln Sie uns den Zählerstand {} auch schriftlich.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Die Zustandszahl für Ihren Gasanschluss beträgt laut Abrechnung {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Können Sie bestätigen, dass Ihr Wasserzähler den Stand {} anzeigt?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Umrechnungsfaktor {} wird für Ihre Gasrechnung verwendet.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Ablesung beträgt der aktuelle Stand Ihres Stromzählers {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Mit {} liegt Ihr Verbrauchsfaktor deutlich unter dem Vorjahr.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Netzbetreiber hat den Korrekturwert {} für Ihre Anlage gemeldet.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihre Wärmepumpe erreichte im Winter eine Jahresarbeitszahl von {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Wurde der Zählerstand {} bereits in Ihrem Kundenkonto gespeichert?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Härtegrad Ihres Leitungswassers wurde zuletzt mit {} bestimmt.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Bitte prüfen Sie, ob der abgelesene Wert {} mit Ihrer Rechnung übereinstimmt.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der Verbrauchsindex für Ihren Haushalt beträgt in diesem Quartal {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Unser Techniker hat am Heizungszähler den Wert {} notiert.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ihr Abschlag wurde mit dem Anpassungsfaktor {} neu berechnet.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Der gemessene Leistungsfaktor Ihrer Anlage beträgt {} laut Prüfprotokoll.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Ist Ihnen aufgefallen, dass der Zwischenzählerstand {} ungewöhnlich hoch ist?", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Laut Messprotokoll liegt der Säurewert Ihres Trinkwassers bei {}.", "domain": "utilities", "author": "decimal_2"}
+{"lang": "de", "class": "decimal", "carrier": "Tragen Sie den Zählerstand {} bitte in das Onlineformular ein.", "domain": "utilities", "author": "decimal_2"}

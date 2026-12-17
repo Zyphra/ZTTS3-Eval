@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "ordinal", "carrier": "요금제 변경은 {} 회차 청구서부터 적용됩니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님의 상담은 현재 {} 대기 순번으로 접수되었습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "개통 서류는 {} 창구에서 받아 주시기 바랍니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 달 데이터 이벤트는 {} 회차로 진행됩니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "해당 기지국은 {} 구역 정비가 끝나면 다시 운영됩니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 회차 약정 할인 내역을 확인하시겠어요?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님은 {} 회 멤버십 추첨 대상자로 선정되셨습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "인터넷 설치 기사님은 {} 작업 조로 배정되었습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "분실 신고 처리는 {} 단계에서 완료됩니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "휴대폰 수리는 서비스센터 {} 접수대에서 도와드립니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 차 요금 납부 안내를 문자로 보내 드렸습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "약관의 {} 조항을 다시 읽어 주시겠어요?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "요청하신 통신사 변경은 {} 처리 순서로 등록되었습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객센터 상담원 연결은 {} 순번까지 진행되었습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "신규 가입 혜택은 {} 기 회원에게만 제공됩니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "해당 내용은 이용 약관 {} 항에 명시되어 있습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "단말기 할부는 {} 회차 결제가 남아 있습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "매장 방문 예약은 {} 상담 창구로 잡아 드렸어요.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "통신 장애 보상은 {} 차 공지에서 안내될 예정입니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님의 문의는 {} 접수 건으로 기록되어 있습니다.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "전기 요금 고지서는 {} 회차분이 미납 상태입니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "가스 점검은 {} 차 정기 점검 일정에 포함되었습니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "수도관 정비는 {} 구역부터 순서대로 진행됩니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "관리비 납부 확인서는 {} 창구에서 발급해 드립니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 단수는 {} 차 배관 교체 작업 때문입니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님 댁은 {} 검침 구역에 속해 있습니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "요금 감면 신청은 {} 단계 심사를 기다리고 있습니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 회 에너지 절약 캠페인에 참여해 주셔서 감사합니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "검침원이 {} 방문 순서로 댁을 찾아갈 예정입니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "공급 규정 {} 조에 따라 연체료가 부과됩니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "정전 복구 작업은 {} 작업 조가 맡고 있습니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "분할 납부는 {} 회차까지 완료되었나요?", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "보일러 점검 신청은 {} 접수 순번으로 처리됩니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "계량기 교체는 {} 차 교체 사업으로 진행됩니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "민원 처리 결과는 {} 회차 회의에서 결정됩니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "도시가스 안전 교육은 {} 기 수료생 대상입니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "요금 조정 내용은 공급 약관 {} 항을 참고해 주세요.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "해당 아파트는 {} 공급 권역으로 분류되어 있습니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "자동이체 등록은 {} 처리 단계에서 확인됩니다.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 차 요금 인상 안내문을 받아 보셨나요?", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님의 택배는 {} 물류센터에서 분류 중입니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님의 상자는 {} 배송 구역으로 옮겨집니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "반품 상품은 {} 회수 차량이 가지러 갈 예정입니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "오늘 배송은 {} 순번으로 도착할 예정입니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "택배 기사님은 {} 배송 경로를 담당하고 계십니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "주문하신 물건은 {} 차 출고 대상에 포함되었습니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 집하장으로 소포를 가져가 주시겠어요?", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "국제 소포는 {} 통관 단계를 지나고 있습니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "보관함 물건은 {} 칸에서 꺼내 주시기 바랍니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "파손 신고는 {} 접수 창구에서 도와드립니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "묶음 배송 상품은 {} 회차 배송으로 나누어 보내 드립니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님 주소는 {} 권역 배송 지역에 해당합니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "새벽 배송 신청은 {} 마감 회차까지 가능합니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "해당 운송장은 {} 레일 컨베이어에서 처리되었습니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "착불 택배는 {} 보관 선반에 두었습니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "배송 지연 보상은 운송 약관 {} 조에 따릅니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "현재 {} 터미널에서 간선 차량을 기다리고 있습니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 하차 구역에서 화물을 내려 주세요.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "교환 상품은 {} 차 재발송으로 처리하겠습니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "택배 조회 결과 {} 경유지를 통과했다고 나옵니다.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "주문하신 음식은 {} 순번으로 준비하고 있습니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "예약하신 자리는 {} 테이블 구역에 있습니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "대기 명단에서 고객님은 {} 대기 순서입니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "오늘 코스는 {} 요리부터 바로 나가겠습니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "단체 손님은 {} 연회장으로 안내해 드릴게요.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 회 시식 행사에 오신 것을 환영합니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "포장 주문은 {} 픽업 창구에서 받아 가세요.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "주방에서는 {} 조리 순서를 확인하고 있습니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "생일 손님 이벤트는 {} 회차로 진행 중입니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "오늘의 특선 메뉴는 {} 시즌 한정 메뉴입니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "배달 주문은 {} 배달 순번으로 출발했습니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "요리 교실은 {} 기 수강생을 모집하고 있어요.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 룸으로 디저트를 가져다 드릴까요?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "주차는 {} 주차 구역을 이용해 주시기 바랍니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "셰프 특선 요리는 {} 코스 순서에 포함됩니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님 호출 번호는 곧 {} 차례로 불립니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 와인 시음회는 {} 회째를 맞았습니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "알레르기 안내는 메뉴판 {} 항목을 참고해 주세요.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "키오스크 주문은 {} 대기열에 등록되었습니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "단골 고객 혜택은 {} 등급부터 적용됩니다.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "계산은 {} 계산대에서 도와드리겠습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "찾으시는 상품은 {} 진열대에 있습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 할인 행사는 {} 회 정기 할인전입니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님은 {} 등급 회원으로 분류되어 있습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "교환과 환불은 {} 고객 창구에서 가능합니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "신상품은 {} 매장 구역에 새로 들어왔어요.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 탈의실이 지금 비어 있습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "사은품 증정은 {} 회차 구매 고객까지입니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "재고 확인은 {} 창고 구역에서 진행 중입니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "포인트 적립 규정은 회원 약관 {} 조에 나와 있습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "멤버십 추첨 결과 고객님은 {} 당첨자입니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "해당 제품은 {} 세대 모델로 출시되었습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "반품 접수는 {} 처리 단계에 있습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 엘리베이터 쪽으로 가시면 화장품 매장이 나옵니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "수선 맡기신 옷은 {} 보관함에 있습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "오늘 행사 대기 번호는 {} 순번까지 입장했습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "매장 안내 방송은 {} 공지 순서로 나갑니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객 감사제는 올해로 {} 회를 맞이했습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "배송 요청 상품은 {} 출고 대기열에 있습니다.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "ko", "class": "ordinal", "carrier": "가전 설치 예약은 {} 설치 조에 배정되었습니다.", "domain": "retail", "author": "ordinal_1"}

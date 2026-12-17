@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "time", "carrier": "ご予約は{}からで承っております。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ランチの受付は{}までとなっております。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "本日のラストオーダーは{}です。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}にお席をご用意してお待ちしております。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ディナーの開店は{}からでよろしいでしょうか？", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "テイクアウトのお受け取りは{}でお願いいたします。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "個室のご利用は{}までとさせていただきます。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ご注文の料理は{}頃にお届けできる見込みです。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}以降のご来店はカウンター席のみとなります。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "当店は{}に閉店いたしますので、ご注意ください。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "誕生日ケーキのお渡しを{}にご用意できますか？", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ご予約を{}に変更してもよろしいですか？", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "厨房の仕込みは毎朝{}に始まります。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "宴会コースのご開始は{}を予定しております。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "混雑が予想されますので、{}までにお越しください。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "モーニングメニューは{}で終了いたします。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お持ち帰りのご注文は{}まで承ります。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}にご予約のお客様、お待たせいたしました。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "本日は{}から貸切営業となっております。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お得なドリンクの提供は{}までです。", "domain": "restaurant", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "当店の営業開始は{}です。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "セール会場は{}にオープンいたします。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "閉店は{}となりますので、お早めにお会計ください。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お取り置きの商品は{}以降にお受け取りいただけます。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "本日のタイムセールは{}から始まります。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "試着室のご利用は{}までとなっております。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "修理品のお渡しは{}頃になる予定です。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}から店内放送で抽選会のご案内をいたします。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "返品の受付は{}で締め切らせていただきます。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "新商品の発売開始は{}を予定しております。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}までにご来店いただければ、本日中にお渡しできます。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ネット注文の店舗受け取りは{}からご利用いただけますか？", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お直しの仕上がりは{}頃でよろしいでしょうか？", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "駐車場は{}に閉鎖されますのでご注意ください。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "福袋の販売は{}より整理券順に行います。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "店内のレジは{}以降、こちらのみの営業となります。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ギフト包装のご依頼は{}までにお願いいたします。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "店長が{}に戻りますので、少々お待ちいただけますか？", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "在庫の入荷作業は{}に終わる見込みです。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}を過ぎますと、ポイント交換はできなくなります。", "domain": "retail", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "断水は{}から始まる予定です。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "停電の復旧は{}頃を見込んでおります。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ガスの開栓作業に{}頃お伺いいたします。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "検針員が{}にご自宅を訪問いたします。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "工事による通行止めは{}までとなります。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お電話窓口の受付は{}で終了いたします。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "水道の点検は{}に開始してもよろしいですか？", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}以降は夜間料金が適用されます。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "作業員の到着は{}の予定ですが、ご在宅でしょうか？", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "計画停電は{}に解除される見込みです。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ガス漏れの点検に伺うのは{}でよろしいでしょうか？", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "電気の使用量が最も多いのは{}頃です。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}から配管の交換作業を行いますので、水道をご利用になれません。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "立ち会いのご希望は{}と承りました。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "メーターの交換は{}までに完了する予定です。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お引っ越し先での電気の開通は{}からとなります。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "漏水調査の担当者が{}に到着いたします。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}を目安に、お湯が使えるようになります。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "システムのメンテナンスは{}に終わります。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "料金のお支払い窓口は{}に閉まります。", "domain": "utilities", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "事故の発生は{}頃で間違いありませんか？", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "担当者から{}にお電話を差し上げます。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "面談のご予約は{}で承りました。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ロードサービスは{}頃に現場へ到着する見込みです。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お客様の記録では、受付は{}となっております。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "契約の変更手続きは{}までにお済ませください。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "損害調査員が{}にご自宅へ伺います。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "保険金請求のご相談は{}以降も承っております。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "補償の開始は本日の{}からとなります。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "盗難に気付かれたのは{}頃でしょうか？", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "コールセンターの受付は{}で終了いたします。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}にお越しいただければ、窓口でご説明いたします。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "代理店の担当者は{}に戻る予定です。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "事故当日、お客様が出発されたのは{}でしたか？", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "オンライン相談は{}から開始してもよろしいですか？", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "書類の受付締め切りは本日の{}です。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "診察を受けられたのは{}と記録されています。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "折り返しのご連絡は{}頃でご都合よろしいでしょうか？", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}以前に発生した損害は、補償の対象外となります。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "現場検証は{}に実施される予定です。", "domain": "insurance", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お荷物は{}頃にお届けする予定です。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "再配達のご希望は{}以降でよろしいですか？", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ドライバーが{}に集荷に伺います。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "本日の集荷受付は{}で締め切ります。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}までにお申し込みいただくと、翌日にお届けできます。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "配達予定は{}に変更になりました。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "宅配ロッカーへの投函は{}に完了しました。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "ご不在のため、{}に不在票を投函いたしました。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "営業所での受け取りは{}まで可能です。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "冷蔵便のお届けは{}頃を予定しております。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "{}頃に配達員から到着のご連絡を差し上げます。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "コンビニからの発送は{}までにお願いいたします。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "荷物の追跡情報によると、{}に営業所を出発しました。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "お届け指定は{}でよろしいでしょうか？", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "配達員は{}に再訪問いたしますので、ご在宅をお願いします。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "大型家具の搬入は{}から始めさせていただきます。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "集荷の担当者が{}を過ぎても来ない場合はご連絡ください。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "本日の最終便は{}に出発いたします。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "置き配の完了通知は{}に送信されました。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ja", "class": "time", "carrier": "返送品の引き取りに{}頃伺ってもよろしいですか？", "domain": "parcel delivery", "author": "time_1"}

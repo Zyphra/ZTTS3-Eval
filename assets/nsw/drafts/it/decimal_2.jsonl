@@ -1,0 +1,100 @@
+{"lang": "it", "class": "decimal", "carrier": "Il valore di segnale rilevato sulla sua linea è {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Può confermarmi se sul modem compare {} accanto alla voce attenuazione?", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Stando al tecnico, il rapporto segnale rumore della sua utenza vale {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La versione del firmware installata sul suo router è la {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Ci risulta un indice di qualità della chiamata pari a {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Per la sua offerta il coefficiente di sconto applicato è {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Ha letto {} sul pannello di controllo della fibra?", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Le comunico che la latenza media registrata ieri sera era {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Inserisca {} nel campo del valore di soglia e salvi le modifiche.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il nostro sistema indica {} come media di utilizzo giornaliero.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il punteggio di stabilità della connessione è sceso a {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Mi conferma che il parametro di guadagno impostato è {}?", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Dal controllo remoto emerge un valore di perdita pari a {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Annoti pure {} come indice di copertura della sua zona.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il fattore di correzione previsto dal contratto è {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Sul display dell'antenna dovrebbe leggere {} in questo momento.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La media dei suoi consumi di traffico risulta {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il tecnico ha misurato {} come livello di disturbo sulla linea.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Per riattivare il servizio, digiti {} quando richiesto dal menu vocale.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "L'ultimo aggiornamento ha portato la valutazione del servizio a {}.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il peso dichiarato per la sua spedizione è {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il nostro magazzino ha registrato {} come peso effettivo del collo.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Può confermare che il valore indicato sull'etichetta è {}?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il coefficiente volumetrico applicato al suo pacco è {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Sul modulo di ritiro abbiamo annotato {} come peso lordo.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il corriere ha rilevato {} alla pesatura in filiale.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La invitiamo a verificare il valore {} riportato in bolla.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Alla bilancia del deposito il pacco risulta di {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Le confermiamo che il fattore di ingombro calcolato è {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Abbiamo ricevuto {} come peso dichiarato dal mittente.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore {} supera la soglia prevista per la consegna standard?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Nel sistema di tracciamento compare {} accanto al suo collo.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Indichi per favore {} nel campo peso del modulo online.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il centro di smistamento ha corretto il peso in {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La tariffa è stata calcolata su un valore di {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il suo pacco pesava {} al momento della partenza.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Durante il controllo doganale è stato annotato {} come peso netto.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Ci risulta che il collo abbia un indice di ingombro pari a {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il fattorino ha inserito {} come peso rilevato alla consegna.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Ricordi che il valore massimo consentito per questa spedizione è {}.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "L'ultimo esame del sangue riporta un valore di {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il medico desidera ricontrollare il risultato di {} emerso dalle analisi.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il suo indice di massa corporea risulta {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Può riferire al dottore che la glicemia misurata era {}?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Nella cartella clinica è annotato {} come valore dell'emoglobina.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il laboratorio ci ha trasmesso un risultato pari a {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La temperatura rilevata stamattina in ambulatorio era {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Porti con sé il referto con il valore {} alla visita di controllo.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il suo livello di colesterolo è sceso a {} rispetto all'ultima volta.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "L'infermiera ha registrato {} come misura della pressione oculare.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Ci conferma che il valore indicato nel referto è {}?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Per lo specialista il risultato di {} rientra nella norma.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il dosaggio del farmaco è stato ricalcolato su un valore di {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Abbiamo ricevuto il suo esame: la creatinina risulta {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Prima della visita annoti il valore {} sul diario della terapia.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il referto del mese scorso indicava {} come valore della ferritina.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il dottore vorrebbe sapere se il valore di {} è stato confermato.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Dall'ecografia, lo spessore misurato risulta {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La sua saturazione media nelle ultime settimane è stata {}.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Al prossimo appuntamento verificheremo se il valore {} è stabile.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il coefficiente di sconto applicato al suo carrello è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il punteggio fedeltà medio del suo profilo è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Sul cartellino del prodotto compare il valore {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Può verificare se sulla scatola è indicato {} come misura?", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La valutazione media dei clienti per questo articolo è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il nostro catalogo riporta {} come spessore del materiale.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il suo saldo punti è stato aggiornato a {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Abbiamo registrato {} come valore del reso nel sistema.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La taglia europea corrispondente al suo ordine è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il moltiplicatore dei punti per questa promozione è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il modello che cerca ha una valutazione di {} sul nostro sito.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Inserisca {} nel campo della misura per completare l'ordine.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Le confermo che il fattore di conversione dei buoni è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "L'indice di gradimento del negozio questo mese è salito a {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Sullo scontrino è riportato il valore {} accanto all'articolo.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il diametro del prodotto, come da scheda tecnica, è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il punteggio che ha ottenuto nel nostro programma è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Ci conferma di aver letto {} sull'etichetta della confezione?", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il commesso ha annotato {} come misura richiesta.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La media delle recensioni per questa linea di prodotti è {}.", "domain": "retail", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La dose indicata nella ricetta del medico è {}.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Sulla confezione del farmaco trova scritto {} come concentrazione.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il farmacista ha calcolato {} come dose per il bambino.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Può confermarmi che la prescrizione riporta {}?", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore di {} indicato sul foglietto è la dose massima giornaliera.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Per lo sciroppo il medico ha indicato {} come dosaggio.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La concentrazione del principio attivo in questa crema è {}.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Nel suo piano terapeutico è annotato {} come dose serale.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il misurino in dotazione arriva fino a {}.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Abbiamo registrato {} come dose nel suo profilo cliente.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La preghiamo di non superare {} nell'arco della giornata.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il medico ha ridotto la posologia a {} dopo l'ultima visita.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "La soluzione che le prepariamo ha una concentrazione di {}.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il pediatra ha prescritto {} in base al peso del bambino.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Sulla ricetta elettronica compare {} accanto al nome del farmaco.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Mi conferma che la dose abituale è {}?", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore {} riportato in etichetta si riferisce a ogni compressa.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il glucometro le ha segnalato {} questa mattina?", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Per questa pomata il fattore di protezione indicato è {}.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "it", "class": "decimal", "carrier": "Il dosaggio consigliato dal produttore è {}.", "domain": "pharmacy", "author": "decimal_2"}

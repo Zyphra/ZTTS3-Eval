@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-14",
+ "what": "share of correctly spoken words the span graders' live rule passes (Kokoro saying each word of the set with its gold reading, the voices listed; bootstrap over words); a system that says every word right scores about this, not 100",
+ "rule": {
+  "max_per": 0.25,
+  "far_margin_min": -5.0
+ },
+ "human_speech": {
+  "pass": 87.5,
+  "pass_without_margin": 90.8
+ },
+ "sets": {
+  "pseudoword_clean": {
+   "bench": "results/_gop_bench/pronsets/ctxfix/bench_live/first",
+   "voices": [
+    "af_heart",
+    "am_michael"
+   ],
+   "groups": {
+    "pseudoword": {
+     "words": 120,
+     "clips": 240,
+     "pass": 86.7,
+     "ci": [
+      80.4,
+      92.1
+     ],
+     "pass_without_margin": 87.5
+    },
+    "regular": {
+     "words": 120,
+     "clips": 240,
+     "pass": 99.6,
+     "ci": [
+      98.8,
+      100.0
+     ],
+     "pass_without_margin": 100.0
+    }
+   }
+  },
+  "phoneseq_clean": {
+   "bench": "results/_gop_bench/pronsets/ctxfix/bench_live/phoneseq",
+   "voices": [
+    "af_heart",
+    "am_michael"
+   ],
+   "groups": {
+    "common": {
+     "words": 60,
+     "clips": 120,
+     "pass": 98.3,
+     "ci": [
+      95.8,
+      100.0
+     ],
+     "pass_without_margin": 100.0
+    },
+    "mid": {
+     "words": 60,
+     "clips": 120,
+     "pass": 86.7,
+     "ci": [
+      78.3,
+      93.3
+     ],
+     "pass_without_margin": 90.8
+    },
+    "rare": {
+     "words": 60,
+     "clips": 120,
+     "pass": 89.2,
+     "ci": [
+      81.7,
+      95.8
+     ],
+     "pass_without_margin": 96.7
+    }
+   }
+  },
+  "pseudoword_v2_clean": {
+   "bench": "results/_gop_bench/pronsets/ctxfix/bench_live/v2",
+   "voices": [
+    "af_bella",
+    "am_fenrir"
+   ],
+   "groups": {
+    "plain": {
+     "words": 225,
+     "clips": 450,
+     "pass": 94.9,
+     "ci": [
+      92.4,
+      96.9
+     ],
+     "pass_without_margin": 94.9
+    },
+    "pseudoword": {
+     "words": 439,
+     "clips": 878,
+     "pass": 95.1,
+     "ci": [
+      93.4,
+      96.7
+     ],
+     "pass_without_margin": 95.7
+    },
+    "regular": {
+     "words": 113,
+     "clips": 226,
+     "pass": 99.1,
+     "ci": [
+      97.8,
+      100.0
+     ],
+     "pass_without_margin": 100.0
+    },
+    "repeat": {
+     "words": 67,
+     "clips": 134,
+     "pass": 96.3,
+     "ci": [
+      92.5,
+      99.3
+     ],
+     "pass_without_margin": 97.0
+    },
+    "three": {
+     "words": 147,
+     "clips": 294,
+     "pass": 94.9,
+     "ci": [
+      91.5,
+      97.6
+     ],
+     "pass_without_margin": 96.3
+    }
+   }
+  }
+ }
+}

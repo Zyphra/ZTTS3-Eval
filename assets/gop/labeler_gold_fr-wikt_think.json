@@ -1,0 +1,568 @@
+{
+ "set": "fr-wikt",
+ "model": "Qwen/Qwen3.8-27B@1d4bf0f",
+ "prompt_version": "wikt-sense-v1",
+ "temperature": 0,
+ "n": 763,
+ "n_homographs": 131,
+ "acc": 0.983,
+ "ci": [
+  0.9725,
+  0.9921
+ ],
+ "unparsed_first_pass": 30,
+ "unparsed": 1,
+ "bar": 0.975,
+ "passes_bar": false,
+ "thinking": true,
+ "reasoning_effort": "xhigh (chat-template default)",
+ "dev": {
+  "n": 403,
+  "acc": 0.9801,
+  "ci": [
+   0.9653,
+   0.9926
+  ]
+ },
+ "test": {
+  "n": 360,
+  "acc": 0.9861,
+  "ci": [
+   0.9722,
+   0.9972
+  ]
+ },
+ "by_type": {
+  "segmental": {
+   "n": 763,
+   "acc": 0.983
+  }
+ },
+ "by_homograph": {
+  "as": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "audit": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "baby": {
+   "n": 8,
+   "acc": 1.0
+  },
+  "baby-sitter": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "ban": {
+   "n": 14,
+   "acc": 0.9286
+  },
+  "beeper": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "ben": {
+   "n": 14,
+   "acc": 1.0
+  },
+  "bigos": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "biker": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "biper": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "bis": {
+   "n": 10,
+   "acc": 1.0
+  },
+  "bitter": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "bomber": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "bookcrosser": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "booster": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "broc": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "bronzer": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "bubu": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "bumper": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "bus": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "buzzer": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "call": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "camp": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "carter": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "champ": {
+   "n": 11,
+   "acc": 0.9091
+  },
+  "chat": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "cholent": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "chopper": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "coke": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "commandante": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "commit": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "corner": {
+   "n": 11,
+   "acc": 0.9091
+  },
+  "couvent": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "cron": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "crépis": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "dataminer": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "disliker": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "don": {
+   "n": 10,
+   "acc": 1.0
+  },
+  "drifter": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "driller": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "driver": {
+   "n": 4,
+   "acc": 0.75
+  },
+  "désiloter": {
+   "n": 5,
+   "acc": 0.8
+  },
+  "désioniser": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "est": {
+   "n": 11,
+   "acc": 1.0
+  },
+  "fader": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "fit": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "fixer": {
+   "n": 13,
+   "acc": 1.0
+  },
+  "flipper": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "gaffer": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "gambas": {
+   "n": 2,
+   "acc": 0.5
+  },
+  "gens": {
+   "n": 12,
+   "acc": 0.75
+  },
+  "hacker": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "han": {
+   "n": 14,
+   "acc": 1.0
+  },
+  "hydrocooler": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "instagrammer": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "interviewer": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "jet": {
+   "n": 11,
+   "acc": 1.0
+  },
+  "jober": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "jogger": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "killer": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "kite-surfer": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "kitesurfer": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "lacs": {
+   "n": 11,
+   "acc": 0.9091
+  },
+  "latte": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "leva": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "lis": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "live": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "logos": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "loler": {
+   "n": 8,
+   "acc": 1.0
+  },
+  "looser": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "loutron": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "luger": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "lut": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "machisme": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "mails": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "main": {
+   "n": 11,
+   "acc": 1.0
+  },
+  "manne": {
+   "n": 12,
+   "acc": 1.0
+  },
+  "marc": {
+   "n": 16,
+   "acc": 1.0
+  },
+  "mater": {
+   "n": 10,
+   "acc": 1.0
+  },
+  "mon": {
+   "n": 11,
+   "acc": 1.0
+  },
+  "papet": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "pater": {
+   "n": 10,
+   "acc": 1.0
+  },
+  "percent": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "pinger": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "piper": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "pointer": {
+   "n": 12,
+   "acc": 1.0
+  },
+  "poker": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "popper": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "port": {
+   "n": 12,
+   "acc": 1.0
+  },
+  "porter": {
+   "n": 14,
+   "acc": 1.0
+  },
+  "prester": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "primer": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "prononce": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "prévalent": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "pub": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "pull": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "punch": {
+   "n": 10,
+   "acc": 1.0
+  },
+  "puter": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "ranger": {
+   "n": 8,
+   "acc": 1.0
+  },
+  "reporter": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "rider": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "rot": {
+   "n": 8,
+   "acc": 1.0
+  },
+  "runer": {
+   "n": 2,
+   "acc": 0.5
+  },
+  "runner": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "résident": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "sampler": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "sens": {
+   "n": 13,
+   "acc": 1.0
+  },
+  "shaker": {
+   "n": 8,
+   "acc": 1.0
+  },
+  "shite": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "singer": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "slasher": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "soit": {
+   "n": 11,
+   "acc": 0.9091
+  },
+  "spotter": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "stepper": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "streamer": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "stride": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "stud": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "styloche": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "super": {
+   "n": 10,
+   "acc": 1.0
+  },
+  "supporter": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "surfcaster": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "sus": {
+   "n": 10,
+   "acc": 0.9
+  },
+  "suspense": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "tan": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "tanker": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "toaster": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "tous": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "transpiler": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "têt": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "ventripotent": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "vis": {
+   "n": 9,
+   "acc": 1.0
+  }
+ },
+ "labels": "human (dataset annotation)"
+}

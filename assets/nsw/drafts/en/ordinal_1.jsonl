@@ -1,0 +1,100 @@
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in line for the doctor this morning.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your name is now {} on the waiting list for the clinic.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Is my daughter really {} in the queue for her checkup?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please take a seat, you are {} to be called.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The nurse says you will be {} to see the specialist.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "This is your {} visit to our clinic this year.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "We have you down as {} for blood tests tomorrow.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you confirm that this is your {} appointment with us?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The dentist will see you {} after lunch.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your child is {} on the list for vaccinations.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "According to our records, this will be your {} physiotherapy session.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Is my son {} for the eye exam or should we wait longer?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You moved up and are now {} for the cardiologist.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please remember this is your {} follow-up with the surgeon.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The receptionist told me I am {} in the queue.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your husband is {} for the scan this afternoon.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Our system shows you as {} for the morning walk-in clinic.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Was that my {} missed appointment this season?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} on the cancellation list for next week.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Kindly wait, the doctor will call you {} today.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your party is {} on the waiting list for a table.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "We are celebrating our {} anniversary here tonight.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in line for the terrace seating.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Is our order really {} in the kitchen queue?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "This is the {} time you have dined with us this year.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please wait at the bar, your table is {} to be ready.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The host says we are {} for a window table.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your delivery order is {} in line for pickup.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Congratulations, you are our {} guest to join the loyalty club today!", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you tell me if we are {} for the chef's table?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Our bakery is marking its {} year on this street.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your name has moved up to {} on the reservation list.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The sommelier will visit your table {} this evening.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "We are proud to be ranked {} among local restaurants.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your takeaway bag will be handed out {} from the counter.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Tonight is the {} tasting menu in our autumn series.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Are we still {} on the list for the private room?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in the queue for the brunch buffet.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Our food truck arrives at the market {} in the lineup.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please let us know when you are {} in line for dessert.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in the queue for a customer service agent.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your call is currently {} in line, please stay on the line.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "This is your {} support ticket about the slow internet.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Is my repair request really {} on the technician's route?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Our engineer will visit your home {} on today's schedule.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in line for the new phone launch.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "We noticed this is the {} outage reported in your area.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your number is {} on the waitlist for fiber installation.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please hold, you are {} to speak with billing.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you confirm this is your {} contract renewal with us?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your chat request is {} in the queue right now.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The store has you {} on the list for the tablet trade-in.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "This is your {} complaint about dropped calls this quarter.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are now {} in line for a callback from our team.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your network upgrade is {} on the engineering plan.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Is my account really {} in the queue after all this time?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Thank you, you are {} to receive the router replacement.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "We celebrate our {} year of service in your region.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The technician lists your address {} on the route.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your porting request is {} in the processing queue.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your prescription is {} in line to be filled.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "This will be your {} refill of this medication.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please wait, you are {} at the pharmacy counter.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Is my order really {} in the queue for delivery?", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} on the list for the flu vaccine.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The pharmacist will call you {} for the consultation.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your repeat prescription is {} to be checked today.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you confirm this is your {} request for this inhaler?", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in line for the drive-through window.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Our records show this is your {} order this year.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your name is {} on the waiting list for the booster.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your package will be packed {} this afternoon.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Is this really my {} renewal of the allergy tablets?", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are now {} in the queue for medication review.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The courier will deliver your parcel {} on the route.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please note this is the {} reminder about your pickup.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You were {} to sign up for the health screening.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your home delivery is {} on today's driver list.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "We are marking our {} anniversary at this location.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your vitamins order sits {} in the online queue.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your claim is {} in the review queue.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "This is your {} policy renewal with our company.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in line to speak with an adjuster.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Is my appeal really {} on the list for review?", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please hold, you are {} to reach the claims team.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Our records show this is your {} claim this year.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The assessor will inspect your car {} tomorrow.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you confirm this is your {} change of beneficiary?", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your application is {} in the underwriting queue.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Congratulations on your {} year without a claim!", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are now {} in line for a callback from your agent.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "This marks the {} payment on your premium plan.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your file has moved up to {} in the processing queue.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Was that really my {} accident report this decade?", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "The inspector lists your home {} on today's visits.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your request for a quote is {} in line.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "We are celebrating our {} year insuring local families.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Please be aware this is the {} notice about your lapsed policy.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "Your dental claim sits {} on the reviewer's desk.", "domain": "insurance", "author": "ordinal_1"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} on the waiting list for the new health plan.", "domain": "insurance", "author": "ordinal_1"}

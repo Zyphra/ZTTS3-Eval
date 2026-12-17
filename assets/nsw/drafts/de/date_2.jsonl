@@ -1,0 +1,100 @@
+{"lang": "de", "class": "date", "carrier": "Ihr Versicherungsschutz beginnt am {} um Mitternacht.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Kündigung Ihrer Hausratversicherung wird zum {} wirksam.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte melden Sie den Schaden vom {} so bald wie möglich.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wann genau ist der Unfall passiert, am {}?", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Laut unseren Unterlagen endet Ihr Vertrag am {} automatisch.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Der Beitrag wird ab dem {} von Ihrem Konto abgebucht.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Am {} haben wir Ihre Schadensmeldung erhalten.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Könnten Sie mir bestätigen, dass der Wasserschaden am {} entstanden ist?", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihre neue Police ist seit dem {} gültig.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Beitragsanpassung tritt zum {} in Kraft.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte reichen Sie die Rechnungen bis zum {} bei uns ein.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Der Gutachter kommt am {} zu Ihnen nach Hause.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Unser Schreiben vom {} enthält alle weiteren Details.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ist Ihnen bekannt, dass die Frist am {} abläuft?", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wir haben Ihre Zahlung am {} verbucht, vielen Dank.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Auszahlung der Versicherungssumme erfolgt voraussichtlich am {}.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte tragen Sie als Schadensdatum den {} ins Formular ein.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihr Fahrzeug ist bei uns bis einschließlich {} versichert.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Seit dem {} sind Ihre Kinder in der Familienversicherung mitversichert.", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Können wir den Beratungstermin auf den {} verschieben?", "domain": "insurance", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Dieses Medikament ist nur bis zum {} haltbar.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihr Rezept wurde am {} ausgestellt und ist noch gültig.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die bestellte Salbe liegt ab dem {} zur Abholung bereit.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte bringen Sie das Rezept vom {} mit in die Apotheke.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Laut Packung läuft das Verfallsdatum am {} ab.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Haben Sie die Tabletten am {} zuletzt eingenommen?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Unsere Filiale bleibt am {} wegen Inventur geschlossen.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Grippeimpfung können Sie ab dem {} bei uns erhalten.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Am {} hat Ihr Arzt die Dosis geändert, richtig?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihre Zuzahlungsbefreiung gilt noch bis zum {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wir haben Ihr Medikament am {} beim Großhandel nachbestellt.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte nehmen Sie die Kapseln bis zum {} weiter ein.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Notdienst hat unsere Apotheke am {} rund um die Uhr.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Der Hersteller hat am {} einen Rückruf für diese Charge veröffentlicht.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ist das Rezept vom {} schon eingelöst worden?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Lieferung der Blutdruckmessgeräte erwarten wir am {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ab dem {} gibt es dieses Präparat nur noch auf Rezept.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte bewahren Sie den Beleg vom {} für die Krankenkasse auf.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihre Kundenkarte wurde am {} für Sie freigeschaltet.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wann wurde das Antibiotikum verordnet, am {}?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihre Bestellung wird voraussichtlich am {} zugestellt.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Der Kassenbon zeigt als Kaufdatum den {}.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Rücksendungen sind noch bis zum {} kostenlos möglich.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Unser Sommerschlussverkauf startet am {} in allen Filialen.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Haben Sie den Fernseher am {} bei uns gekauft?", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Garantie für Ihr Gerät läuft am {} aus.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihr Gutschein ist bis einschließlich {} einlösbar.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Am {} eröffnen wir unsere neue Filiale in der Innenstadt.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte holen Sie die reservierte Ware bis zum {} ab.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Reparatur Ihres Staubsaugers ist seit dem {} abgeschlossen.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihre Treuepunkte verfallen am {}, falls Sie sie nicht einlösen.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Laut System wurde die Rückerstattung am {} veranlasst.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wir liefern das Sofa frühestens am {} aus.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ab dem {} gelten in unserem Markt neue Öffnungszeiten.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Können Sie mir sagen, ob die Ware am {} wieder vorrätig ist?", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihre Reklamation vom {} wird gerade von unserem Team bearbeitet.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Der Preis bleibt bis zum {} unverändert.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte geben Sie bei der Rückgabe das Lieferdatum {} an.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Am {} hat unser Lager Ihr Paket an den Versanddienst übergeben.", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ist die Aktion am {} auch online gültig?", "domain": "retail", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihr Flug nach Lissabon geht am {} vom Terminal ab.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Hotelbuchung gilt für die Anreise am {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Möchten Sie die Rückreise am {} antreten?", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Eine kostenlose Stornierung ist bis zum {} möglich.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Am {} checken Sie bitte bis mittags aus dem Zimmer aus.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wir haben Ihre Reise auf den {} umgebucht.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihr Reisepass muss mindestens bis zum {} gültig sein.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Restzahlung für die Pauschalreise ist am {} fällig.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wann möchten Sie anreisen, am {}?", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Der Zug am {} ist leider bereits ausgebucht.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte bestätigen Sie, dass Sie am {} mit uns reisen.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Seit dem {} ist der Mietwagen auf Ihren Namen reserviert.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Kreuzfahrt legt am {} im Hafen von Kiel ab.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihr Visum ist ab dem {} für die Einreise gültig.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Gibt es am {} noch freie Plätze im Nachtzug?", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Laut Buchung endet Ihr Aufenthalt am {} nach dem Frühstück.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Buchungsbestätigung vom {} haben wir Ihnen erneut geschickt.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Für Abflüge ab dem {} gelten neue Gepäckregeln.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte geben Sie als Abreisedatum den {} an.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Am {} erhalten Sie Ihre Reiseunterlagen per E-Mail.", "domain": "travel booking", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihr Mobilfunkvertrag verlängert sich am {} automatisch.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Der Techniker schaltet Ihren Internetanschluss am {} frei.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wie gewünscht kündigen wir Ihren Festnetzanschluss zum {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihre Rechnung vom {} enthält eine Gutschrift.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ab dem {} gilt für Sie der neue Tarif.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wurde die Störung am {} gemeldet?", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihr neues Smartphone wird am {} an Sie verschickt.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Rufnummernmitnahme ist für den {} geplant.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte begleichen Sie den offenen Betrag bis zum {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Seit dem {} ist Ihre Datenoption aktiv.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Am {} wird Ihr alter Router abgeschaltet.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Können Sie den Wechsel zum {} für mich vormerken?", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Laut unseren Unterlagen endet die Mindestlaufzeit am {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ihre Prepaid-Karte ist noch bis zum {} gültig.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Die Wartungsarbeiten im Netz finden am {} statt.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Wir haben Ihre Kündigung am {} schriftlich bestätigt.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Ist Ihr Vertrag am {} oder später abgeschlossen worden?", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Das Aktionsangebot gilt nur für Bestellungen bis zum {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Bitte senden Sie das Leihgerät bis zum {} an uns zurück.", "domain": "telecom", "author": "date_2"}
+{"lang": "de", "class": "date", "carrier": "Am {} haben Sie die neue SIM-Karte aktiviert.", "domain": "telecom", "author": "date_2"}

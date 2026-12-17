@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "money", "carrier": "您本次转账的金额是{}，请核对后确认。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "截至今日，您的活期账户余额为{}。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问这笔{}的汇款需要加急处理吗？", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您申请的贷款本月应还款{}，请按时存入。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这张信用卡的当前欠款共计{}。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "柜台已为您办理取现，金额为{}，请当面清点。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的定期存款到期后将获得利息{}。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请确认您要存入{}到储蓄账户。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "本次跨行转账的手续费为{}。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "系统显示您昨天消费了{}，是本人操作吗？", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的账户刚刚收到汇款{}，请注意查收。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "信用卡最低还款额是{}，请在到期日前还清。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问您今天想取出{}吗？", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "{}已经成功转入您指定的账户。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的透支额度目前还剩{}可用。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "理财产品到期后，您将收回本金和收益共{}。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这笔{}的退款已经退回您的银行卡。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您设置的单日转账上限为{}，需要调整吗？", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "根据账单，您上个周期的利息支出为{}。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请在下方签名，确认收到现金{}。", "domain": "banking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您预订的往返机票总价为{}，含税费。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这家酒店每晚的房费是{}，需要现在预订吗？", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "改签这张火车票需要补交{}的差价。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的旅行套餐已付定金{}，余款出发前付清。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问{}以内的经济舱航班还有座位吗？", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "取消这个订单将收取手续费{}。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "超重的行李需要另付{}。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的租车费用合计{}，押金另算。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "本次订单使用优惠券后实付{}。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "导游服务的费用是{}，可以在线支付。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "退款{}将原路返回您的支付账户。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "签证代办服务需要支付{}，请问您需要吗？", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您选的海景房比标准间贵{}。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这趟邮轮行程的人均价格为{}。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "机场接送服务的报价是{}，包含高速费。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问您是否同意支付{}升级到商务舱？", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "门票加缆车的联票售价为{}。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的积分可以抵扣{}，要使用吗？", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "我们已经为您预留房间，请于入住时支付{}。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "晚到的预订按规定要扣除{}的违约金。", "domain": "travel booking", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您这份车险今年的保费是{}。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "本次理赔核定的赔付金额为{}，将打入您的账户。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问您愿意每月缴纳{}购买这份医疗险吗？", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "意外险的最高保额为{}，详情请阅读条款。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的保单现金价值目前是{}。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "根据合同，免赔额为{}，超出的由我们承担。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "如果现在退保，您可以拿回{}。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "续保后您的年缴保费将上调到{}。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这次住院的自付费用是{}，其余已报销。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "我们已收到您缴纳的{}，保单正式生效。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "家财险的保费是{}，请问需要加保吗？", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您申报的损失金额为{}，我们会派人核查。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请确认这次理赔申请的金额是{}。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "宠物保险的年费为{}，可以按月支付。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "{}的赔款已经到账，请您查收。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "旅游意外险每人收费{}，出发前购买即可。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您还有{}的保费尚未缴清，请尽快补缴。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "本次体检费用{}可以申请报销。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这份重疾险的保额提高后，保费会变成{}吗？", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "根据评估，您的房屋修复费用约为{}。", "domain": "insurance", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您当前的话费余额为{}，请及时充值。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问您要为这个号码充值{}吗？", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您本月的通信账单合计{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这个流量套餐的月租是{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "国际漫游期间产生的费用共{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "宽带续费需要支付{}，可以在线办理。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的账户已欠费{}，号码将暂停服务。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "新手机的合约价是{}，含话费返还。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "我们为您退还了多收的{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "升级到这个套餐每月要多付{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的语音信箱服务每月收费{}，需要取消吗？", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "安装光纤需缴纳设备押金{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "本次充值成功，到账金额为{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您上月的超额流量费为{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "携号转网前需要结清欠款{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这部手机按月付款，每期需要{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "{}的赠送话费已经存入您的账户。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问您是否同意支付{}的换卡费？", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "家庭共享套餐的总价为{}，可供全家使用。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您办理的副卡月费为{}。", "domain": "telecom", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您家本月的电费为{}，请在月底前缴纳。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "上季度的水费账单金额是{}。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "燃气费已欠缴{}，请尽快补缴以免停气。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问您要预存{}的电费吗？", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "物业费按年收取，今年应缴{}。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的暖气费为{}，可以通过网上营业厅支付。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "系统已扣除您的电费{}，请注意余额。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "本次燃气表维修的费用是{}。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的滞纳金累计为{}，请及时处理。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "根据新的阶梯电价，您这期要付{}。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "小区垃圾处理费每户收取{}。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "{}的水费已经缴纳成功，感谢您的配合。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您申请的电表迁移需要缴纳{}。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "这期账单比上期多出{}，主要是空调用电增加。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请确认您要用余额支付燃气费{}。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "停车管理费本季度共计{}。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "您的预付卡里还剩{}，建议尽快充值。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "退还的水费押金{}将存入您的银行账户。", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "请问您是否需要开具金额为{}的发票？", "domain": "utilities", "author": "money_2"}
+{"lang": "zh", "class": "money", "carrier": "新开户需要预交{}的燃气费。", "domain": "utilities", "author": "money_2"}

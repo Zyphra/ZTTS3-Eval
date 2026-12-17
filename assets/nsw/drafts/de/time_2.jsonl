@@ -1,0 +1,100 @@
+{"lang": "de", "class": "time", "carrier": "Ihr Tisch auf der Terrasse ist für heute Abend um {} reserviert.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Können wir die Reservierung auf {} verschieben?", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Küche nimmt Bestellungen nur noch bis {} entgegen.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Um {} beginnt bei uns das Mittagsbuffet.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wäre Ihnen {} für das Abendessen recht?", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Lieferdienst bringt Ihre Pizza voraussichtlich gegen {} vorbei.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte seien Sie spätestens um {} da, sonst vergeben wir den Tisch.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Unser Frühstück servieren wir täglich ab {} im Wintergarten.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Haben Sie für Samstag um {} noch Plätze am Fenster frei?", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Happy Hour an der Bar endet heute um {} pünktlich.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ich hätte gern einen Tisch für meine Familie um {} am Sonntag.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Abholung Ihrer Bestellung ist ab {} an der Theke möglich.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Leider sind wir um {} schon komplett ausgebucht.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Laut Buchung erwartet Sie das Team um {} zur Weinprobe.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ab {} gilt bei uns die Abendkarte.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Könnten Sie bitte bestätigen, dass die Feier um {} beginnt?", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wir schließen die Küche heute ausnahmsweise schon um {}.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihr Catering wird morgen früh um {} angeliefert.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Brunch am Feiertag startet um {} und ist bereits gut gebucht.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte rufen Sie uns vor {} an, falls Sie absagen möchten.", "domain": "restaurant", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihr Termin bei Frau Doktor Weber ist am Dienstag um {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte kommen Sie morgen um {} nüchtern zur Blutabnahme.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Praxis ist mittwochs nur bis {} geöffnet.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Passt Ihnen {} für die Kontrolluntersuchung?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Sprechstunde beginnt heute später, nämlich um {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wir haben kurzfristig um {} noch etwas frei.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Melden Sie sich bitte um {} am Empfang im Erdgeschoss.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Können Sie Ihren Impftermin auf {} vorverlegen?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die telefonische Sprechzeit endet täglich um {}.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihre Physiotherapie wurde auf {} am Freitag verschoben.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ab {} ist die Notfallpraxis im Krankenhaus zuständig.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte erscheinen Sie um {}, damit wir die Formulare vorbereiten können.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Zahnarzt erwartet Sie nächste Woche um {} zur Prophylaxe.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ist um {} noch Platz für eine Beratung zur Ernährung?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihre Röntgenaufnahme ist für Donnerstag um {} geplant.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Ergebnisse können Sie ab {} telefonisch erfragen.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wir erinnern Sie an Ihren Termin morgen um {} in unserer Praxis.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Rezepte liegen heute ab {} zur Abholung bereit.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Könnten Sie mir bitte einen Termin um {} geben?", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Videosprechstunde startet pünktlich um {}, bitte halten Sie Ihre Karte bereit.", "domain": "clinic appointments", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Techniker kommt am Montag zwischen {} und Mittag zu Ihnen.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Wartungsarbeiten am Netz beginnen heute Nacht um {}.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihr Anschluss wird morgen ab {} freigeschaltet.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Unsere Hotline ist werktags bis {} für Sie erreichbar.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Können wir Sie um {} wegen Ihres Vertrags zurückrufen?", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Störung in Ihrer Region sollte bis {} behoben sein.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ab {} gilt Ihr neuer Tarif mit mehr Datenvolumen.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte halten Sie sich um {} für den Rückruf bereit.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Shop in der Innenstadt öffnet am Samstag später als sonst, nämlich um {}.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wäre {} ein guter Zeitpunkt für die Installation des Routers?", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Laut Protokoll wurde die Verbindung um {} unterbrochen.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihr Datenvolumen wird heute Nacht um {} zurückgesetzt.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wir haben den Technikertermin auf {} am Mittwoch gelegt.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Netzausbau in Ihrer Straße startet morgen um {}.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihre Rufnummer wird um {} auf die neue Karte übertragen.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Leitung war gestern von {} an gestört, richtig?", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte starten Sie Ihr Gerät nach {} neu.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Das Kundenportal ist heute bis {} wegen Updates nicht verfügbar.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihr Beratungsgespräch per Video findet um {} statt.", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Können Sie bestätigen, dass der Monteur um {} vor Ort war?", "domain": "telecom", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Zählerableser kommt am Donnerstag gegen {} vorbei.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Wasserversorgung wird morgen ab {} kurz unterbrochen.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte sorgen Sie dafür, dass um {} jemand zu Hause ist.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Strom ist in Ihrem Viertel voraussichtlich bis {} abgeschaltet.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Unser Kundenzentrum schließt freitags bereits um {}.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Heizungswartung ist für Dienstag um {} eingeplant.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Laut Störungsmeldung fiel das Gas um {} aus.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Können Sie mir sagen, ob der Monteur noch vor {} kommt?", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ab {} gilt der günstigere Nachtstrom in Ihrem Tarif.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Müllabfuhr leert die Tonnen ab {}, bitte stellen Sie sie rechtzeitig raus.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wir haben Ihren Termin zum Zählerwechsel auf {} verschoben.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Bauarbeiten an der Leitung dauern heute bis {}.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte melden Sie Ihren Zählerstand bis morgen {} online.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Bereitschaftsdienst ist ab {} unter der Notrufnummer erreichbar.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wäre {} für die Ablesung bei Ihnen passend?", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Das Wasser war heute früh ab {} wieder verfügbar.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Fernwärme wird nach der Reparatur um {} wieder eingeschaltet.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Unser Energieberater ruft Sie morgen um {} an.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ist die Straßenbeleuchtung seit {} ausgefallen?", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Hotline für Störungen ist bis {} besetzt, danach übernimmt der Notdienst.", "domain": "utilities", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Unser Geschäft hat samstags bis {} geöffnet.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihre Bestellung liegt ab {} zur Abholung an der Kasse bereit.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Schlussverkauf beginnt morgen früh um {}.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Können Sie die Ware vor {} liefern?", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Filiale am Bahnhof öffnet sonntags schon um {}.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte holen Sie Ihr Paket bis {} in der Filiale ab.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wir liefern Ihr Sofa am Freitag gegen {} an.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ab {} gibt es frische Brötchen an der Backtheke.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ist das Kaufhaus heute auch noch nach {} geöffnet?", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Kassen schließen bereits um {}, also beeilen Sie sich bitte.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Ihre Änderungsschneiderei hat die Hose ab {} fertig.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Der Kundenservice beantwortet Fragen werktags bis {}.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Laut Beleg wurde der Einkauf um {} bezahlt.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Könnten Sie mir das Geschenk bis {} einpacken?", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Das Möbelhaus schickt den Monteur morgen um {} zu Ihnen.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Rabattaktion im Onlineshop endet heute Nacht um {}.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Am Feiertag öffnen wir den Markt ausnahmsweise um {}.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Bitte kommen Sie um {} zur Anprobe Ihres Brautkleids.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Die Lieferung an Ihre Adresse ist für {} angekündigt.", "domain": "retail", "author": "time_2"}
+{"lang": "de", "class": "time", "carrier": "Wäre es möglich, die Reparatur bis {} abzuschließen?", "domain": "retail", "author": "time_2"}

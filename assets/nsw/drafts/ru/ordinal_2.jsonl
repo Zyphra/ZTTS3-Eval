@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "ordinal", "carrier": "Ваша покупка сегодня уже {} заказ в нашем магазине.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Товар лежит на стеллаже, ищите {} ряд слева от входа.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, это действительно мой {} заказ в этом году?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Отдел электроники находится через {} проход от кассы.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Поздравляем, вы получили {} подарок по программе лояльности!", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, пройдите в {} отдел, там вам помогут с примеркой.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мы перенесли распродажу, теперь скидки начнутся в {} день акции.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваша карта покупателя перешла на {} уровень бонусной программы.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Возврат оформляется через {} терминал у выхода.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Где мне найти {} стеллаж с бытовой химией?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это ваш {} визит в наш торговый центр, спасибо, что вы с нами!", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Примерочная занята, пожалуйста, подождите или займите {} кабинет справа.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Заказ на сборку передан, он стоит {} в списке выдачи.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Касса самообслуживания работает, подходите на {} терминал.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш подарочный сертификат уже {} по счёту за этот сезон.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Сообщите, пожалуйста, какой это {} артикул в вашей корзине?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Новая коллекция выставлена на {} этаж торгового центра.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скидка действует, если это ваш {} чек в нашей сети.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Укажите, пожалуйста, {} пункт из списка покупок.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Наш консультант ждёт вас у входа в {} зал.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваша посылка ожидает вас, ячейка находится в постамате, {} блок сверху.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Курьер поднимется на {} этаж и позвонит в дверь.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, подойдите к окну выдачи, сейчас вызывают {} номер очереди.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} отправитель, который указал неверный адрес.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш груз погрузили в {} вагон поезда.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, пожалуйста, ваш дом выходит на {} подъезд?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Курьер ждёт вас у подъезда, подъезд {} по ходу движения.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Посылка находится на складе, стеллаж {} в зоне выдачи.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Отслеживание показывает, что это {} пункт маршрута доставки.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мы попробуем доставить заказ снова, это будет {} визит курьера.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Можно ли оставить посылку у соседа, если мой этаж {}?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Получатель просит заносить коробки через {} подъезд.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваше отправление уже {} день лежит в пункте выдачи.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Оператор сообщает, что ваш вызов {} в очереди.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Укажите, пожалуйста, {} этаж в комментарии к доставке.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Курьерская машина подъедет в {} рейс сегодня вечером.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Груз сортируется, он стоит {} в списке отправки.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, оставьте заказ у двери, мой этаж {} и лифт не работает.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Сегодня ваш заказ пошёл в {} рейс между складами.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Посылку можно забрать, окошко {} от входа.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш платёж за электричество учтён как {} взнос за год.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мастер придёт в {} подъезд и проверит счётчики.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Отключение воды затронет {} корпус вашего дома.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} перерасчёт по вашему лицевому счёту.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, укажите показания за {} расчётный период.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Аварийная бригада работает, ваш дом в списке {} по очереди.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, труба течёт через ваш {} этаж?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Подача тепла возобновится в {} квартал нашего района.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш счёт за газ будет выставлен через {} цикл начисления.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Электрик поднимется на {} этаж и заменит автомат.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мы отправили {} запрос на поверку вашего счётчика.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Заявка принята, она стоит {} в журнале диспетчера.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, оплатите {} платёж до конца срока.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Плановые работы затронут {} подъезд вашего дома.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Напоминаем, что это {} месяц задолженности по квартплате.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Укажите, пожалуйста, {} корпус в заявке на ремонт.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Новый тариф вступает в силу через {} расчётный цикл.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваше обращение зарегистрировано как {} в этом квартале.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Сантехник ждёт вас у входа в {} подъезд.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Проверьте, пожалуйста, это ваш {} счёт за отопление?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш полис продлевается уже на {} год подряд.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это {} страховой случай по вашему договору.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, ознакомьтесь с пунктом, указанным как {} в приложении.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш взнос учтён как {} платёж по рассрочке.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, это действительно {} год вашего страхования у нас?", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Агент приедет на осмотр, это его {} выезд за неделю.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Компенсация будет выплачена через {} этап проверки.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш автомобиль стоит {} в очереди на осмотр.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Обратите внимание на {} раздел правил страхования.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваше заявление рассматривается, это {} пакет документов.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скидка за безаварийную езду начинается, когда идёт {} год без выплат.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мы получили {} запрос от вашего банка по ипотечному полису.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, подпишите {} лист договора внизу.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш клиентский статус повышен, теперь у вас {} уровень обслуживания.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Эксперт рассматривает {} пункт вашей претензии.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} визит к врачу по полису за этот год.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Укажите, пожалуйста, {} параграф, на который вы ссылаетесь.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Офис компании занимает {} этаж бизнес-центра.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш договор перешёл в {} период действия.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Вы можете подать документы через {} отдел урегулирования убытков.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, начинайте {} курс лечения после консультации с врачом.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Препарат принимают каждый {} день, как указано в рецепте.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это ваш {} заказ лекарств через приложение.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Нужное средство стоит на витрине, {} ряд снизу.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, пожалуйста, это уже {} рецепт на это лекарство?", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваша аптечная карта перешла на {} уровень скидок.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Провизор ждёт вас у окна, подходите к кассе, это {} номер.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Вакцинация проводится, сейчас идёт {} этап прививок.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, обратите внимание на {} пункт инструкции.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Заказ собран и ждёт вас, ячейка {} справа.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Аптека переехала и теперь занимает {} этаж поликлиники.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Врач назначил {} курс витаминов на этот год.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш препарат будет доставлен в {} рейс сегодня.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Лекарство отпускается только по рецепту, ваш рецепт {} в очереди.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это ваш {} визит в нашу аптеку в этом месяце.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Сейчас обслуживается {} клиент, пожалуйста, подождите.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мазь хранится в холодильнике, {} отсек сверху.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Нам пришёл {} запрос на это лекарство за неделю.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Укажите, пожалуйста, {} день приёма в дневнике лечения.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ru", "class": "ordinal", "carrier": "Аллергия проявилась на {} день приёма?", "domain": "pharmacy", "author": "ordinal_2"}

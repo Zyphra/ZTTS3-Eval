@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "measure", "carrier": "이번 검침에서 확인된 측정값은 {} 입니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "계량기에 표시된 수치가 {} 맞습니까?", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "점검 기사님이 기록한 값은 {} 으로 나와 있습니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "보일러 설정값을 {} 으로 맞춰 주세요.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "배관 점검 결과 {} 로 측정되었습니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "지난번 기록보다 {} 늘어난 것으로 보입니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "고객님 댁의 기준값은 {} 으로 등록되어 있어요.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "{} 이상이면 경고 알림이 발송됩니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "수도 사용량 화면에 {} 라고 표시되나요?", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "현장 측정 결과는 {} 였습니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "설비 교체 기준은 {} 로 정해져 있습니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "안내문에 적힌 수치는 {} 입니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "고객센터에서 확인한 값은 {} 이었어요.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "점검표에는 {} 로 기재되어 있습니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "자동 검침 장치가 {} 를 기록했습니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "측정값을 {} 으로 다시 입력해 주시겠어요?", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "관리사무소 기록상 {} 로 확인됩니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "이번 달 평균 수치는 {} 정도입니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "허용 범위는 최대 {} 까지입니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "센서가 감지한 값이 {} 로 나왔습니다.", "domain": "utilities", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "수하물 허용 기준은 {} 입니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "예약하신 항공편의 수하물 제한은 {} 이에요.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "부치실 짐이 {} 를 넘으면 추가 요금이 붙습니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "기내 반입 기준은 {} 까지 가능합니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "공항에서 호텔까지는 대략 {} 정도 됩니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "숙소에서 해변까지 거리는 {} 라고 안내되어 있어요.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "측정된 가방 무게가 {} 맞으신가요?", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "현지 날씨 정보에 따르면 {} 정도라고 합니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "투어 코스는 총 {} 구간으로 구성됩니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "액체류는 용기당 {} 이하만 반입됩니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "렌터카 반납 시 기록된 값은 {} 입니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "예약 확인서에 {} 라고 적혀 있습니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "고객님 짐은 {} 로 계량되었습니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "트레킹 코스 안내에는 {} 로 나와 있어요.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "{} 를 초과하는 짐은 따로 맡겨 주세요.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "객실 수영장 수심은 {} 입니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "셔틀버스 노선 길이는 {} 정도예요.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "출국 전에 {} 이하인지 꼭 확인해 주세요.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "승무원이 확인한 수치는 {} 였습니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "요청하신 기준은 {} 로 변경되었습니다.", "domain": "travel booking", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "보험 청구서에 기재된 수치는 {} 입니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "사고 현장 측정 결과는 {} 로 확인되었습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "검진 기록상 측정값은 {} 이었습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "피해 범위가 {} 로 산정되었습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "감정인이 보고한 값은 {} 입니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "계약서에 명시된 기준은 {} 이에요.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "{} 이상인 경우 보장 대상에서 제외됩니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "손해사정 보고서에 {} 라고 적혀 있습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "신고하신 내용은 {} 로 접수되었습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "현장 조사관이 {} 를 측정했습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "보장 기준이 {} 로 바뀌었나요?", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "서류에 기록된 값이 {} 맞으신가요?", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "제출하신 자료에는 {} 로 나와 있습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "측정 기준을 {} 으로 다시 적용하겠습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "화물 보험은 {} 까지 보장됩니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "조사 결과 차이는 {} 정도로 확인됐어요.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "건강검진 결과표에 {} 로 표시되어 있습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "사고 차량의 주행 거리는 {} 로 추정됩니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "심사 기준인 {} 를 넘지 않았습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "보상 산정에 {} 가 반영되었습니다.", "domain": "insurance", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "오늘 준비된 스테이크는 {} 입니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "주문하신 메뉴의 양은 {} 이에요.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "육수는 {} 정도 넣어 주시면 됩니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "조리 온도는 {} 으로 유지해 주세요.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "레시피에는 {} 로 적혀 있습니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "포장 용기는 {} 까지 담을 수 있어요.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "냉장고 온도가 {} 로 표시되고 있습니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "소스는 {} 만큼 추가해 드릴까요?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "주방에서 계량한 결과 {} 였습니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "재료 주문량을 {} 으로 늘려 주세요.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "오븐 설정값이 {} 맞나요?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "고기는 {} 단위로 판매하고 있습니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "매장에서 주차장까지는 {} 정도 걸어오시면 됩니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "음료는 잔당 {} 로 제공됩니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "쌀은 {} 정도 남아 있습니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "배달 가능 거리는 최대 {} 입니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "반죽은 {} 로 나누어 준비해 주세요.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "위생 점검표에 {} 라고 기록되어 있습니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "추가 주문하실 양은 {} 이신가요?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "테이블 간격은 {} 로 맞춰 두었습니다.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "설치 기사님이 측정한 값은 {} 입니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "필요한 케이블 길이는 {} 정도예요.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "공유기와의 거리가 {} 로 확인됩니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "기지국에서 댁까지는 약 {} 떨어져 있습니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "장비 보관 온도는 {} 이하로 유지해 주세요.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "택배로 보내실 단말기 무게는 {} 입니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "선로 점검 결과 {} 로 나왔습니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "모뎀 내부 온도가 {} 까지 올라갔어요.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "신청서에 {} 로 적어 주시면 됩니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "설치 가능한 최대 거리는 {} 입니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "고객님 댁 배선은 {} 로 기록되어 있습니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "반납 상자는 {} 를 넘지 않아야 합니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "현장 기사님이 {} 를 추가로 연결했습니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "측정 장비에 {} 라고 표시되나요?", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "안테나 높이는 {} 로 설정되었습니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "광케이블 연장은 {} 까지 무료입니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "점검 보고서에는 {} 로 나와 있어요.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "{} 이내라면 바로 개통이 가능합니다.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "요청하신 길이 {} 로 주문 넣어 드릴게요.", "domain": "telecom", "author": "measure_2"}
+{"lang": "ko", "class": "measure", "carrier": "서버실 적정 온도는 {} 정도입니다.", "domain": "telecom", "author": "measure_2"}

@@ -1,0 +1,53 @@
+{
+  "bench": "whd_probe_exc_vs_ctc",
+  "encoder": "hubert_large",
+  "layer": 18,
+  "n_test_utts": 1193,
+  "n_covered": 1193,
+  "coverage": 1.0,
+  "acc_exc": 0.9195,
+  "acc_exc_ci": [
+    0.9044,
+    0.9355
+  ],
+  "acc_ctc": 0.8114,
+  "acc_ctc_ci": [
+    0.7904,
+    0.8324
+  ],
+  "delta": 0.1081,
+  "delta_ci": [
+    0.083,
+    0.1341
+  ],
+  "exc_beats_ctc": true,
+  "stress_only": {
+    "n": 174,
+    "acc": 0.9195,
+    "ci": [
+      0.8793,
+      0.9598
+    ],
+    "n_total": 174,
+    "homographs": [
+      "insult",
+      "overthrow",
+      "transport",
+      "upset"
+    ]
+  },
+  "labels": "llm-authored (WHD probe, frozen 2026-09)",
+  "neither_gate": false,
+  "with_gate": {
+    "acc_exc": 0.912,
+    "n_neither": 19,
+    "neither_gold_would_have_won": 9
+  },
+  "minus_gated": {
+    "delta": 0.0075,
+    "ci": [
+      0.0034,
+      0.0126
+    ]
+  }
+}

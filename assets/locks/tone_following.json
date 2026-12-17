@@ -1,0 +1,44 @@
+{
+ "locked_on": "2026-12-15",
+ "code_sha256": "8374d22bf495fc95fc499b600172d10830bb220b0ee924d88308ab89d6777e0b",
+ "files": [
+  "scripts/analysis/confirm_tone_following.py",
+  "scripts/analysis/analyze_dialogue_context.py",
+  "scripts/score/score_laion_ev.py"
+ ],
+ "spec": {
+  "sets": [
+   "dialogueroll",
+   "dialogue",
+   "multidialogroll"
+  ],
+  "ref": "clean",
+  "probes": [
+   "L-tone",
+   "L-emo"
+  ],
+  "models": [
+   [
+    "CSM-turns",
+    "csmturns_zonos3mini_ctx",
+    "csmturns_zonos3mini_noctx"
+   ],
+   [
+    "Sesame CSM-1B",
+    "sesame_csm1b",
+    "sesamenoctx_csm1b"
+   ]
+  ],
+  "n_boot": 10000,
+  "seed": 0,
+  "alpha": 0.05,
+  "multiplicity": "Holm over the probes of a model"
+ },
+ "relocated": [
+  {
+   "on": "2026-11-10",
+   "from_sha256": "e770bc2eaaf9d5aa3490facfed4cc10ddd001b472c6878cbe9a68b4fd5b0ec69",
+   "note": "ztts3-restructure phase 1: moves, bootstrap and import rewrites only"
+  }
+ ]
+}

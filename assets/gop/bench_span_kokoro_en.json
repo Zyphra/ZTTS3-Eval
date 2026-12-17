@@ -1,0 +1,708 @@
+{
+ "date": "2026-12-12",
+ "voices": [
+  "af_heart",
+  "am_michael"
+ ],
+ "shipped_rule": {
+  "max_per": 0.25,
+  "flag": true
+ },
+ "sets": {
+  "pseudoword": {
+   "n_words": 240,
+   "n_dev": 120,
+   "n_test": 120,
+   "shipped": {
+    "right_pass": [
+     0.9354,
+     0.9042,
+     0.9625
+    ],
+    "wrong_v_fail": [
+     0.2625,
+     0.2125,
+     0.3146
+    ],
+    "wrong_k_fail": [
+     0.4917,
+     0.4333,
+     0.5479
+    ],
+    "wrong_d_fail": [
+     0.4875,
+     0.4229,
+     0.5458
+    ],
+    "balanced": [
+     0.6747,
+     0.6545,
+     0.6937
+    ]
+   },
+   "by_group": {
+    "pseudoword": {
+     "n_words": 120,
+     "right_pass": 0.8708,
+     "wrong_v_fail": 0.3458,
+     "wrong_k_fail": 0.5917,
+     "wrong_d_fail": 0.55
+    },
+    "regular": {
+     "n_words": 120,
+     "right_pass": 1.0,
+     "wrong_v_fail": 0.1792,
+     "wrong_k_fail": 0.3917,
+     "wrong_d_fail": 0.425
+    }
+   },
+   "by_voice": {
+    "af_heart": {
+     "right_pass": 0.9291666666666667,
+     "wrong_v_fail": 0.25,
+     "wrong_k_fail": 0.5,
+     "wrong_d_fail": 0.49583333333333335
+    },
+    "am_michael": {
+     "right_pass": 0.9416666666666667,
+     "wrong_v_fail": 0.275,
+     "wrong_k_fail": 0.48333333333333334,
+     "wrong_d_fail": 0.4791666666666667
+    }
+   },
+   "dev_grid": {
+    "per<=0.00+flag": {
+     "dev_right_pass": 0.5667,
+     "dev_balanced": 0.7764,
+     "dev_wrong_v_fail": 1.0,
+     "dev_wrong_k_fail": 0.9625,
+     "dev_wrong_d_fail": 0.9958
+    },
+    "per<=0.00": {
+     "dev_right_pass": 0.5667,
+     "dev_balanced": 0.7764,
+     "dev_wrong_v_fail": 1.0,
+     "dev_wrong_k_fail": 0.9625,
+     "dev_wrong_d_fail": 0.9958
+    },
+    "per<=0.10+flag": {
+     "dev_right_pass": 0.5667,
+     "dev_balanced": 0.7764,
+     "dev_wrong_v_fail": 1.0,
+     "dev_wrong_k_fail": 0.9625,
+     "dev_wrong_d_fail": 0.9958
+    },
+    "per<=0.10": {
+     "dev_right_pass": 0.5667,
+     "dev_balanced": 0.7764,
+     "dev_wrong_v_fail": 1.0,
+     "dev_wrong_k_fail": 0.9625,
+     "dev_wrong_d_fail": 0.9958
+    },
+    "per<=0.15+flag": {
+     "dev_right_pass": 0.6625,
+     "dev_balanced": 0.7618,
+     "dev_wrong_v_fail": 0.8417,
+     "dev_wrong_k_fail": 0.8417,
+     "dev_wrong_d_fail": 0.9
+    },
+    "per<=0.15": {
+     "dev_right_pass": 0.6625,
+     "dev_balanced": 0.7542,
+     "dev_wrong_v_fail": 0.8333,
+     "dev_wrong_k_fail": 0.8292,
+     "dev_wrong_d_fail": 0.875
+    },
+    "per<=0.20+flag": {
+     "dev_right_pass": 0.9167,
+     "dev_balanced": 0.6826,
+     "dev_wrong_v_fail": 0.325,
+     "dev_wrong_k_fail": 0.5,
+     "dev_wrong_d_fail": 0.5208
+    },
+    "per<=0.20": {
+     "dev_right_pass": 0.9167,
+     "dev_balanced": 0.6583,
+     "dev_wrong_v_fail": 0.3083,
+     "dev_wrong_k_fail": 0.4542,
+     "dev_wrong_d_fail": 0.4375
+    },
+    "per<=0.25+flag": {
+     "dev_right_pass": 0.9167,
+     "dev_balanced": 0.6604,
+     "dev_wrong_v_fail": 0.2833,
+     "dev_wrong_k_fail": 0.4708,
+     "dev_wrong_d_fail": 0.4583
+    },
+    "per<=0.25": {
+     "dev_right_pass": 0.9167,
+     "dev_balanced": 0.634,
+     "dev_wrong_v_fail": 0.2667,
+     "dev_wrong_k_fail": 0.4125,
+     "dev_wrong_d_fail": 0.375
+    },
+    "per<=0.34+flag": {
+     "dev_right_pass": 0.9958,
+     "dev_balanced": 0.5979,
+     "dev_wrong_v_fail": 0.0833,
+     "dev_wrong_k_fail": 0.2667,
+     "dev_wrong_d_fail": 0.25
+    },
+    "per<=0.34": {
+     "dev_right_pass": 0.9958,
+     "dev_balanced": 0.5556,
+     "dev_wrong_v_fail": 0.0458,
+     "dev_wrong_k_fail": 0.1708,
+     "dev_wrong_d_fail": 0.1292
+    }
+   },
+   "dev_best": {
+    "max_per": 0.0,
+    "flag": true
+   },
+   "test_best_minus_shipped_balanced": [
+    0.1146,
+    0.0597,
+    0.1722
+   ],
+   "test": {
+    "shipped": {
+     "right_pass": 0.9542,
+     "balanced": 0.6889,
+     "wrong_v_fail": 0.2417,
+     "wrong_k_fail": 0.5125,
+     "wrong_d_fail": 0.5167
+    },
+    "dev_best": {
+     "right_pass": 0.6167,
+     "balanced": 0.8035,
+     "wrong_v_fail": 1.0,
+     "wrong_k_fail": 0.975,
+     "wrong_d_fail": 0.9958
+    }
+   },
+   "human_pass_dev_best": 0.7173076923076923,
+   "render_dropped": {},
+   "neighbour_rule": {
+    "what": "prototype, not shipped: pass iff the shipped rule passes and the best accepted reading is more likely than every reading one phone away by more than t nats on the word's frames; t = the grid value with the best dev balanced accuracy among those that pass >= 0.90 of the dev known-right clips and >= 0.85 of the human clips",
+    "dev_grid": {
+     "margin>-8": {
+      "dev_right_pass": 0.7917,
+      "dev_balanced": 0.7625,
+      "dev_wrong_v_fail": 0.6875,
+      "dev_wrong_k_fail": 0.6875,
+      "dev_wrong_d_fail": 0.825,
+      "human_pass": 0.8226
+     },
+     "margin>-5": {
+      "dev_right_pass": 0.6167,
+      "dev_balanced": 0.7681,
+      "dev_wrong_v_fail": 0.9542,
+      "dev_wrong_k_fail": 0.8542,
+      "dev_wrong_d_fail": 0.95,
+      "human_pass": 0.7481
+     },
+     "margin>-3": {
+      "dev_right_pass": 0.4917,
+      "dev_balanced": 0.7243,
+      "dev_wrong_v_fail": 0.9792,
+      "dev_wrong_k_fail": 0.925,
+      "dev_wrong_d_fail": 0.9667,
+      "human_pass": 0.6957
+     },
+     "margin>-2": {
+      "dev_right_pass": 0.4375,
+      "dev_balanced": 0.7042,
+      "dev_wrong_v_fail": 0.9792,
+      "dev_wrong_k_fail": 0.9583,
+      "dev_wrong_d_fail": 0.975,
+      "human_pass": 0.6625
+     },
+     "margin>-1": {
+      "dev_right_pass": 0.3792,
+      "dev_balanced": 0.6813,
+      "dev_wrong_v_fail": 0.9958,
+      "dev_wrong_k_fail": 0.9708,
+      "dev_wrong_d_fail": 0.9833,
+      "human_pass": 0.6108
+     },
+     "margin>0": {
+      "dev_right_pass": 0.3208,
+      "dev_balanced": 0.6542,
+      "dev_wrong_v_fail": 0.9958,
+      "dev_wrong_k_fail": 0.9792,
+      "dev_wrong_d_fail": 0.9875,
+      "human_pass": 0.5368
+     },
+     "margin>1": {
+      "dev_right_pass": 0.25,
+      "dev_balanced": 0.6208,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.9833,
+      "dev_wrong_d_fail": 0.9917,
+      "human_pass": 0.4591
+     },
+     "margin>2": {
+      "dev_right_pass": 0.1875,
+      "dev_balanced": 0.591,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.9875,
+      "dev_wrong_d_fail": 0.9958,
+      "human_pass": 0.3793
+     }
+    },
+    "picked_t": null
+   },
+   "far_neighbour_rule": {
+    "what": "prototype, not shipped: pass iff the shipped rule passes and the best accepted reading is more likely than every reading one phone away except a vowel against schwa, the cot/caught pair, r-colouring and a change of voicing by more than t nats on the word's frames; t = the grid value with the best dev balanced accuracy among those that pass >= 0.90 of the dev known-right clips and >= 0.85 of the human clips",
+    "dev_grid": {
+     "margin>-8": {
+      "dev_right_pass": 0.9167,
+      "dev_balanced": 0.7979,
+      "dev_wrong_v_fail": 0.5542,
+      "dev_wrong_k_fail": 0.6625,
+      "dev_wrong_d_fail": 0.8208,
+      "human_pass": 0.8925
+     },
+     "margin>-5": {
+      "dev_right_pass": 0.9125,
+      "dev_balanced": 0.9,
+      "dev_wrong_v_fail": 0.9083,
+      "dev_wrong_k_fail": 0.8083,
+      "dev_wrong_d_fail": 0.9458,
+      "human_pass": 0.8752
+     },
+     "margin>-3": {
+      "dev_right_pass": 0.8792,
+      "dev_balanced": 0.9049,
+      "dev_wrong_v_fail": 0.9708,
+      "dev_wrong_k_fail": 0.8667,
+      "dev_wrong_d_fail": 0.9542,
+      "human_pass": 0.8486
+     },
+     "margin>-2": {
+      "dev_right_pass": 0.825,
+      "dev_balanced": 0.8868,
+      "dev_wrong_v_fail": 0.9708,
+      "dev_wrong_k_fail": 0.9083,
+      "dev_wrong_d_fail": 0.9667,
+      "human_pass": 0.8269
+     },
+     "margin>-1": {
+      "dev_right_pass": 0.7292,
+      "dev_balanced": 0.8479,
+      "dev_wrong_v_fail": 0.9958,
+      "dev_wrong_k_fail": 0.925,
+      "dev_wrong_d_fail": 0.9792,
+      "human_pass": 0.7829
+     },
+     "margin>0": {
+      "dev_right_pass": 0.5792,
+      "dev_balanced": 0.7778,
+      "dev_wrong_v_fail": 0.9958,
+      "dev_wrong_k_fail": 0.9458,
+      "dev_wrong_d_fail": 0.9875,
+      "human_pass": 0.7103
+     },
+     "margin>1": {
+      "dev_right_pass": 0.4333,
+      "dev_balanced": 0.7083,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.9583,
+      "dev_wrong_d_fail": 0.9917,
+      "human_pass": 0.5942
+     },
+     "margin>2": {
+      "dev_right_pass": 0.325,
+      "dev_balanced": 0.6583,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.9792,
+      "dev_wrong_d_fail": 0.9958,
+      "human_pass": 0.4772
+     }
+    },
+    "picked_t": -5.0,
+    "test": {
+     "right_pass": 0.9292,
+     "balanced": 0.9069,
+     "wrong_v_fail": 0.8875,
+     "wrong_k_fail": 0.8333,
+     "wrong_d_fail": 0.9333
+    },
+    "test_minus_shipped_balanced": [
+     0.2181,
+     0.1868,
+     0.2486
+    ],
+    "by_group_test": {
+     "pseudoword": {
+      "right_pass": 0.8814,
+      "wrong_v_fail": 0.8898,
+      "wrong_k_fail": 0.9068,
+      "wrong_d_fail": 0.9492
+     },
+     "regular": {
+      "right_pass": 0.9754,
+      "wrong_v_fail": 0.8852,
+      "wrong_k_fail": 0.7623,
+      "wrong_d_fail": 0.918
+     }
+    }
+   }
+  },
+  "phoneseq": {
+   "n_words": 180,
+   "n_dev": 90,
+   "n_test": 90,
+   "shipped": {
+    "right_pass": [
+     0.9583,
+     0.9306,
+     0.9833
+    ],
+    "wrong_v_fail": [
+     0.4056,
+     0.3389,
+     0.4722
+    ],
+    "wrong_k_fail": [
+     0.3972,
+     0.336,
+     0.4639
+    ],
+    "wrong_d_fail": [
+     0.45,
+     0.3806,
+     0.5167
+    ],
+    "balanced": [
+     0.688,
+     0.6667,
+     0.7093
+    ]
+   },
+   "by_group": {
+    "common": {
+     "n_words": 60,
+     "right_pass": 1.0,
+     "wrong_v_fail": 0.3333,
+     "wrong_k_fail": 0.375,
+     "wrong_d_fail": 0.45
+    },
+    "mid": {
+     "n_words": 60,
+     "right_pass": 0.9083,
+     "wrong_v_fail": 0.475,
+     "wrong_k_fail": 0.3833,
+     "wrong_d_fail": 0.4583
+    },
+    "rare": {
+     "n_words": 60,
+     "right_pass": 0.9667,
+     "wrong_v_fail": 0.4083,
+     "wrong_k_fail": 0.4333,
+     "wrong_d_fail": 0.4417
+    }
+   },
+   "by_voice": {
+    "af_heart": {
+     "right_pass": 0.9722222222222222,
+     "wrong_v_fail": 0.37777777777777777,
+     "wrong_k_fail": 0.38333333333333336,
+     "wrong_d_fail": 0.42777777777777776
+    },
+    "am_michael": {
+     "right_pass": 0.9444444444444444,
+     "wrong_v_fail": 0.43333333333333335,
+     "wrong_k_fail": 0.4111111111111111,
+     "wrong_d_fail": 0.4722222222222222
+    }
+   },
+   "dev_grid": {
+    "per<=0.00+flag": {
+     "dev_right_pass": 0.7889,
+     "dev_balanced": 0.863,
+     "dev_wrong_v_fail": 0.9944,
+     "dev_wrong_k_fail": 0.8778,
+     "dev_wrong_d_fail": 0.9389
+    },
+    "per<=0.00": {
+     "dev_right_pass": 0.7889,
+     "dev_balanced": 0.863,
+     "dev_wrong_v_fail": 0.9944,
+     "dev_wrong_k_fail": 0.8778,
+     "dev_wrong_d_fail": 0.9389
+    },
+    "per<=0.10+flag": {
+     "dev_right_pass": 0.7889,
+     "dev_balanced": 0.862,
+     "dev_wrong_v_fail": 0.9944,
+     "dev_wrong_k_fail": 0.8722,
+     "dev_wrong_d_fail": 0.9389
+    },
+    "per<=0.10": {
+     "dev_right_pass": 0.7889,
+     "dev_balanced": 0.862,
+     "dev_wrong_v_fail": 0.9944,
+     "dev_wrong_k_fail": 0.8722,
+     "dev_wrong_d_fail": 0.9389
+    },
+    "per<=0.15+flag": {
+     "dev_right_pass": 0.8556,
+     "dev_balanced": 0.8676,
+     "dev_wrong_v_fail": 0.9611,
+     "dev_wrong_k_fail": 0.7944,
+     "dev_wrong_d_fail": 0.8833
+    },
+    "per<=0.15": {
+     "dev_right_pass": 0.8556,
+     "dev_balanced": 0.8639,
+     "dev_wrong_v_fail": 0.95,
+     "dev_wrong_k_fail": 0.7944,
+     "dev_wrong_d_fail": 0.8722
+    },
+    "per<=0.20+flag": {
+     "dev_right_pass": 0.95,
+     "dev_balanced": 0.7361,
+     "dev_wrong_v_fail": 0.5389,
+     "dev_wrong_k_fail": 0.5,
+     "dev_wrong_d_fail": 0.5278
+    },
+    "per<=0.20": {
+     "dev_right_pass": 0.95,
+     "dev_balanced": 0.6769,
+     "dev_wrong_v_fail": 0.4611,
+     "dev_wrong_k_fail": 0.3722,
+     "dev_wrong_d_fail": 0.3778
+    },
+    "per<=0.25+flag": {
+     "dev_right_pass": 0.9833,
+     "dev_balanced": 0.6889,
+     "dev_wrong_v_fail": 0.3944,
+     "dev_wrong_k_fail": 0.3722,
+     "dev_wrong_d_fail": 0.4167
+    },
+    "per<=0.25": {
+     "dev_right_pass": 0.9833,
+     "dev_balanced": 0.6056,
+     "dev_wrong_v_fail": 0.2833,
+     "dev_wrong_k_fail": 0.2167,
+     "dev_wrong_d_fail": 0.1833
+    },
+    "per<=0.34+flag": {
+     "dev_right_pass": 0.9889,
+     "dev_balanced": 0.6546,
+     "dev_wrong_v_fail": 0.2889,
+     "dev_wrong_k_fail": 0.3056,
+     "dev_wrong_d_fail": 0.3667
+    },
+    "per<=0.34": {
+     "dev_right_pass": 0.9889,
+     "dev_balanced": 0.5676,
+     "dev_wrong_v_fail": 0.1778,
+     "dev_wrong_k_fail": 0.1389,
+     "dev_wrong_d_fail": 0.1222
+    }
+   },
+   "dev_best": {
+    "max_per": 0.15,
+    "flag": true
+   },
+   "test_best_minus_shipped_balanced": [
+    0.1278,
+    0.0796,
+    0.1741
+   ],
+   "test": {
+    "shipped": {
+     "right_pass": 0.9333,
+     "balanced": 0.687,
+     "wrong_v_fail": 0.4167,
+     "wrong_k_fail": 0.4222,
+     "wrong_d_fail": 0.4833
+    },
+    "dev_best": {
+     "right_pass": 0.7889,
+     "balanced": 0.8148,
+     "wrong_v_fail": 0.8833,
+     "wrong_k_fail": 0.7889,
+     "wrong_d_fail": 0.85
+    }
+   },
+   "human_pass_dev_best": 0.7774038461538462,
+   "render_dropped": {},
+   "neighbour_rule": {
+    "what": "prototype, not shipped: pass iff the shipped rule passes and the best accepted reading is more likely than every reading one phone away by more than t nats on the word's frames; t = the grid value with the best dev balanced accuracy among those that pass >= 0.90 of the dev known-right clips and >= 0.85 of the human clips",
+    "dev_grid": {
+     "margin>-8": {
+      "dev_right_pass": 0.8722,
+      "dev_balanced": 0.7731,
+      "dev_wrong_v_fail": 0.7667,
+      "dev_wrong_k_fail": 0.5722,
+      "dev_wrong_d_fail": 0.6833,
+      "human_pass": 0.8226
+     },
+     "margin>-5": {
+      "dev_right_pass": 0.7444,
+      "dev_balanced": 0.7944,
+      "dev_wrong_v_fail": 0.9722,
+      "dev_wrong_k_fail": 0.7167,
+      "dev_wrong_d_fail": 0.8444,
+      "human_pass": 0.7481
+     },
+     "margin>-3": {
+      "dev_right_pass": 0.7111,
+      "dev_balanced": 0.8019,
+      "dev_wrong_v_fail": 0.9833,
+      "dev_wrong_k_fail": 0.8056,
+      "dev_wrong_d_fail": 0.8889,
+      "human_pass": 0.6957
+     },
+     "margin>-2": {
+      "dev_right_pass": 0.6667,
+      "dev_balanced": 0.7944,
+      "dev_wrong_v_fail": 0.9889,
+      "dev_wrong_k_fail": 0.8722,
+      "dev_wrong_d_fail": 0.9056,
+      "human_pass": 0.6625
+     },
+     "margin>-1": {
+      "dev_right_pass": 0.5778,
+      "dev_balanced": 0.7611,
+      "dev_wrong_v_fail": 0.9944,
+      "dev_wrong_k_fail": 0.9222,
+      "dev_wrong_d_fail": 0.9167,
+      "human_pass": 0.6108
+     },
+     "margin>0": {
+      "dev_right_pass": 0.5222,
+      "dev_balanced": 0.7435,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.95,
+      "dev_wrong_d_fail": 0.9444,
+      "human_pass": 0.5368
+     },
+     "margin>1": {
+      "dev_right_pass": 0.4111,
+      "dev_balanced": 0.6954,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.9611,
+      "dev_wrong_d_fail": 0.9778,
+      "human_pass": 0.4591
+     },
+     "margin>2": {
+      "dev_right_pass": 0.35,
+      "dev_balanced": 0.6685,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.9778,
+      "dev_wrong_d_fail": 0.9833,
+      "human_pass": 0.3793
+     }
+    },
+    "picked_t": null
+   },
+   "far_neighbour_rule": {
+    "what": "prototype, not shipped: pass iff the shipped rule passes and the best accepted reading is more likely than every reading one phone away except a vowel against schwa, the cot/caught pair, r-colouring and a change of voicing by more than t nats on the word's frames; t = the grid value with the best dev balanced accuracy among those that pass >= 0.90 of the dev known-right clips and >= 0.85 of the human clips",
+    "dev_grid": {
+     "margin>-8": {
+      "dev_right_pass": 0.9833,
+      "dev_balanced": 0.7981,
+      "dev_wrong_v_fail": 0.6222,
+      "dev_wrong_k_fail": 0.5444,
+      "dev_wrong_d_fail": 0.6722,
+      "human_pass": 0.8925
+     },
+     "margin>-5": {
+      "dev_right_pass": 0.9278,
+      "dev_balanced": 0.8574,
+      "dev_wrong_v_fail": 0.8944,
+      "dev_wrong_k_fail": 0.65,
+      "dev_wrong_d_fail": 0.8167,
+      "human_pass": 0.8752
+     },
+     "margin>-3": {
+      "dev_right_pass": 0.9,
+      "dev_balanced": 0.8833,
+      "dev_wrong_v_fail": 0.9833,
+      "dev_wrong_k_fail": 0.75,
+      "dev_wrong_d_fail": 0.8667,
+      "human_pass": 0.8486
+     },
+     "margin>-2": {
+      "dev_right_pass": 0.8556,
+      "dev_balanced": 0.8778,
+      "dev_wrong_v_fail": 0.9889,
+      "dev_wrong_k_fail": 0.8167,
+      "dev_wrong_d_fail": 0.8944,
+      "human_pass": 0.8269
+     },
+     "margin>-1": {
+      "dev_right_pass": 0.7722,
+      "dev_balanced": 0.8463,
+      "dev_wrong_v_fail": 0.9889,
+      "dev_wrong_k_fail": 0.8722,
+      "dev_wrong_d_fail": 0.9,
+      "human_pass": 0.7829
+     },
+     "margin>0": {
+      "dev_right_pass": 0.7167,
+      "dev_balanced": 0.8324,
+      "dev_wrong_v_fail": 0.9944,
+      "dev_wrong_k_fail": 0.9167,
+      "dev_wrong_d_fail": 0.9333,
+      "human_pass": 0.7103
+     },
+     "margin>1": {
+      "dev_right_pass": 0.5889,
+      "dev_balanced": 0.7778,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.9333,
+      "dev_wrong_d_fail": 0.9667,
+      "human_pass": 0.5942
+     },
+     "margin>2": {
+      "dev_right_pass": 0.4611,
+      "dev_balanced": 0.7185,
+      "dev_wrong_v_fail": 1.0,
+      "dev_wrong_k_fail": 0.9556,
+      "dev_wrong_d_fail": 0.9722,
+      "human_pass": 0.4772
+     }
+    },
+    "picked_t": -5.0,
+    "test": {
+     "right_pass": 0.9,
+     "balanced": 0.8583,
+     "wrong_v_fail": 0.9222,
+     "wrong_k_fail": 0.6944,
+     "wrong_d_fail": 0.8333
+    },
+    "test_minus_shipped_balanced": [
+     0.1713,
+     0.137,
+     0.2065
+    ],
+    "by_group_test": {
+     "common": {
+      "right_pass": 0.9828,
+      "wrong_v_fail": 0.8793,
+      "wrong_k_fail": 0.6207,
+      "wrong_d_fail": 0.8276
+     },
+     "mid": {
+      "right_pass": 0.8077,
+      "wrong_v_fail": 0.9231,
+      "wrong_k_fail": 0.7115,
+      "wrong_d_fail": 0.7308
+     },
+     "rare": {
+      "right_pass": 0.9,
+      "wrong_v_fail": 0.9571,
+      "wrong_k_fail": 0.7429,
+      "wrong_d_fail": 0.9143
+     }
+    }
+   }
+  }
+ }
+}

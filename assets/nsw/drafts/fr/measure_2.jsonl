@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "measure", "carrier": "Le technicien a relevé {} lors de son passage chez vous.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous confirmer la mesure de {} inscrite sur votre bon d'intervention ?", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Notre fiche technique indique {} pour ce boîtier.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Selon le rapport du technicien, la valeur mesurée atteint {} sur votre ligne.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le colis contenant votre modem affiche {} sur l'étiquette.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Merci de vérifier que l'antenne respecte bien la limite de {} indiquée.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le relevé de l'installateur mentionne {} pour le câble posé.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Votre nouveau routeur est livré avec une notice qui précise {} comme valeur maximale.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le conseiller vient de saisir {} dans votre dossier technique.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La mesure enregistrée hier soir était de {} selon nos outils.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pour l'installation de la fibre, nous avons noté {} entre le boîtier et la prise.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Est-ce que vous pouvez me lire la valeur {} inscrite au dos de l'appareil ?", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le formulaire de raccordement indique {} pour votre logement.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Notre équipe a mesuré {} lors du dernier contrôle de l'armoire.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Attention, le support mural ne doit pas dépasser {} selon le fabricant.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le rapport d'incident signale {} relevés sur le site.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Dans votre contrat, la valeur de référence est fixée à {} pour cet équipement.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Je vous confirme que la mesure retenue est bien {} pour ce raccordement.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Veuillez noter {} sur la fiche de suivi du chantier.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La sonde a enregistré {} dans le local technique ce matin.", "domain": "telecom", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "L'infirmière a noté {} dans votre dossier lors de la dernière visite.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Lors de votre consultation, le médecin a relevé {} sur la fiche.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous nous confirmer la mesure de {} indiquée par votre généraliste ?", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le compte rendu de l'examen mentionne {} pour ce patient.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Avant le rendez-vous, merci de noter {} sur le questionnaire d'accueil.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La secrétaire a enregistré {} dans votre dossier médical.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le cardiologue souhaite comparer la valeur actuelle avec les {} relevés au printemps.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Votre fiche de suivi indique {} lors de la dernière pesée.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Selon le pédiatre, la mesure de {} est tout à fait normale à cet âge.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Nous avons bien reçu le résultat de {} transmis par le laboratoire.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le kinésithérapeute recommande de ne pas porter plus de {} pendant votre convalescence.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Merci de signaler toute variation au-delà de {} avant votre prochain rendez-vous.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le dossier de préadmission mentionne {} pour votre enfant.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Votre médecin a inscrit {} comme valeur de référence.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Est-ce que la mesure de {} a été prise au cabinet ou à domicile ?", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "L'assistante médicale vous rappelle que la valeur relevée était de {} lors du bilan.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Lors du contrôle annuel, la mesure de {} a été jugée satisfaisante.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le praticien a reporté {} sur votre carnet de santé.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "D'après la fiche d'accueil, vous avez déclaré {} lors de votre arrivée.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pensez à apporter le relevé indiquant {} pour la consultation de suivi.", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le chef recommande de prévoir {} pour cette recette.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Notre fournisseur nous a livré {} ce matin pour le service du soir.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La fiche technique du plat indique {} par portion.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous vérifier que la commande comporte bien {} comme prévu ?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le cuisinier a noté {} sur le bon de réception.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pour le dessert, la recette demande {} selon le pâtissier.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La chambre froide affichait {} lors du contrôle de ce matin.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Merci de préparer {} pour la table réservée au nom de Martin.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le registre d'hygiène mentionne {} pour le dernier relevé.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Notre livreur ne prend pas de commande au-delà de {} de votre adresse.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Est-ce que le fournisseur a bien indiqué {} sur la facture ?", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le serveur précise que la portion servie fait environ {} dans l'assiette.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La sauce doit réduire jusqu'à obtenir {} dans la casserole.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le traiteur prévoit {} pour un buffet de cette taille.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Selon la carte des allergènes, ce plat contient {} de fruits à coque.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le responsable de salle a relevé {} sur la balance de la cuisine.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pour votre événement, nous proposons {} de boisson par invité.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La terrasse se trouve à {} de l'entrée principale du restaurant.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le bon de livraison de la cave indique {} pour cette référence.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Veuillez inscrire {} sur l'étiquette avant de ranger la préparation.", "domain": "restaurant", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "L'expert a mesuré {} lors de sa visite du sinistre.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Votre déclaration de sinistre mentionne {} pour le dégât constaté.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le rapport d'expertise indique {} pour la zone endommagée.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous confirmer la valeur de {} figurant dans votre déclaration ?", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Selon le constat, le véhicule se trouvait à {} du carrefour.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le contrat couvre les bagages jusqu'à {} par passager.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Notre gestionnaire a enregistré {} dans votre dossier d'indemnisation.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La garantie s'applique si la mesure relevée dépasse {} au moment des faits.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le dépanneur a noté {} sur le bordereau de remorquage.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Est-ce que l'expert a bien reporté {} dans son compte rendu ?", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pour ce dossier, le plafond retenu correspond à {} selon les conditions générales.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le relevé joint à votre réclamation affiche {} pour la cave inondée.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Merci de nous transmettre la photo qui montre {} sur l'appareil de mesure.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La station météo a enregistré {} le jour de l'incident déclaré.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Votre conseiller a saisi {} comme valeur déclarée pour le colis.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "D'après le procès-verbal, la fissure mesure {} dans le salon.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le questionnaire de santé indique {} lors de votre souscription.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Nous retenons {} comme base de calcul pour cette indemnité.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "L'assuré déclare avoir parcouru {} avant l'accident.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Veuillez préciser {} dans le champ prévu du formulaire en ligne.", "domain": "insurance", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le pharmacien vous conseille de ne pas dépasser {} par jour.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Votre ordonnance mentionne {} pour ce traitement.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le flacon contient {} selon l'étiquette du laboratoire.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pouvez-vous vérifier que la boîte indique bien {} sur le côté ?", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Ce sirop doit être conservé à {} maximum, à l'abri de la lumière.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La préparatrice a noté {} sur le bon de commande.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Pour votre enfant, le médecin a prescrit {} matin et soir.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le thermomètre de la pharmacie affichait {} ce matin.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Selon la notice, la dose recommandée est de {} après chaque repas.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Est-ce que votre médecin a précisé {} sur la prescription ?", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Nous avons commandé {} de cette crème pour vous.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La balance de l'officine indique {} pour votre enfant aujourd'hui.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Merci de rapporter les médicaments périmés, jusqu'à {} par dépôt.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le vaccin doit rester à {} pendant tout le transport.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "La pharmacienne recommande {} de solution par lavage.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Votre dossier pharmaceutique indique {} pour le dernier renouvellement.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le livreur de la pharmacie peut se déplacer jusqu'à {} de l'officine.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Veuillez diluer le produit dans {} avant de le boire.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "Le tube de pommade fait {} selon la référence du fournisseur.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "fr", "class": "measure", "carrier": "D'après le carnet de suivi, vous avez reçu {} lors de la dernière délivrance.", "domain": "pharmacy", "author": "measure_2"}

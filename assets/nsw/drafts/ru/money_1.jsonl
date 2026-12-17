@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "money", "carrier": "Стоимость вашего рецептурного препарата составляет {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "С учётом скидки по карте покупателя вы заплатите {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш заказ лекарств в аптеке обойдётся в {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Пожалуйста, внесите {} на кассе при получении заказа.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Курс витаминов на месяц стоит {}, оплата при получении.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Мы вернём вам {} за возвращённый тонометр.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Сумма вашего чека в аптеке составила {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Подтвердите, пожалуйста, оплату заказа на {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваша накопительная скидка в аптеке уже достигла {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Доставка лекарств на дом будет стоить {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Цена этой мази без рецепта сейчас {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш бонусный счёт в аптечной сети пополнен на {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "За этот ингалятор с вас причитается {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Скажите, вы готовы оплатить {} за аналог препарата?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Итоговая сумма к оплате в аптеке: {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "По страховому полису вам компенсируют {} за лекарства.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Предоплата за редкий препарат составляет {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш заказ на {} собран и ждёт вас в аптеке.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Фармацевт сообщил, что упаковка таблеток стоит {}.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Можно ли оплатить {} картой прямо в аптеке?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Стоимость билета до Казани составляет {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "За номер в гостинице с завтраком вы заплатите {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Пожалуйста, внесите предоплату {} до конца недели.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Сбор за изменение даты вылета составит {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваше бронирование тура обошлось в {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Мы вернём {} на вашу карту после отмены поездки.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Доплата за место у окна составляет {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Итоговая цена путёвки с перелётом: {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Скажите, устроит ли вас тариф за {}?", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Страховка для поездки за границу стоит {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Трансфер из аэропорта до отеля обойдётся в {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш депозит за апартаменты составляет {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Билеты на поезд для всей семьи стоят {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Штраф за отказ от брони составит {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Оплатите {} на сайте, чтобы подтвердить бронь.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Багаж сверх нормы обойдётся вам в {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Экскурсия по городу с гидом стоит {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Компенсация за задержку рейса составит {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Можно ли разбить оплату {} на несколько частей?", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Аренда автомобиля на выходные будет стоить {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Приём у кардиолога стоит {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Стоимость полного обследования в нашей клинике составляет {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Пожалуйста, оплатите {} в регистратуре перед приёмом.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Анализ крови с расшифровкой обойдётся вам в {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Повторная консультация терапевта стоит {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Мы вернём {} за отменённый приём.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ультразвуковое исследование будет стоить {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Скажите, вас устроит консультация за {}?", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш долг перед клиникой составляет {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "По договору страховая компания оплатит {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Вызов врача на дом обойдётся в {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Итоговая стоимость лечения зубов составит {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш аванс за курс массажа составляет {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Справка для бассейна стоит {}, оформление сразу.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Остаток к оплате за процедуры: {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Медицинская книжка оформляется за {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Вакцинация от гриппа в клинике стоит {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Можно ли внести {} наличными в регистратуре?", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Неявка без предупреждения обойдётся вам в {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш налоговый вычет за лечение составит {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "С вас {} за покупку, пожалуйста.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Итого к оплате на кассе: {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Эта куртка сейчас продаётся за {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваша скидка по акции составила {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Мы вернём {} на карту в течение недели.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "На подарочной карте осталось {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Доставка мебели до квартиры стоит {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Скажите, вы точно хотите потратить {} на этот телефон?", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Цена холодильника с установкой: {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш чек на {} отправлен на электронную почту.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Сдача составляет {}, проверьте, пожалуйста.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Рассрочка позволяет заплатить {} сразу, а остальное позже.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Кешбэк за покупку составит {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Этот набор посуды стоит {} по новой цене.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Начислено бонусами {} на ваш счёт покупателя.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Пожалуйста, внесите {} за сборку шкафа.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Гарантийный ремонт обойдётся вам в {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Покупка на {} даёт право на бесплатную доставку.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваша корзина в интернет-магазине стоит {}.", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Можно ли вернуть {} наличными, а не на карту?", "domain": "retail", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш счёт за электричество составляет {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Задолженность по квартплате на сегодня: {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Пожалуйста, оплатите {} за воду до конца месяца.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Начисление за отопление в этом месяце составило {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Мы зачли переплату {} в счёт следующего периода.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Пени за просрочку составили {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Скажите, вы подтверждаете платёж на {} за газ?", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Перерасчёт за горячую воду составил {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Замена счётчика обойдётся вам в {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Взнос на капитальный ремонт составляет {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Итого к оплате по квитанции: {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Вывоз мусора в этом квартале стоит {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваш платёж на {} успешно зачислен.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Субсидия на оплату жилья составит {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Подключение к газовой сети стоит {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "На вашем лицевом счёте числится {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Автоплатёж спишет {} с вашей карты.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Обслуживание домофона будет стоить {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Можно ли погасить долг {} частями?", "domain": "utilities", "author": "money_1"}
+{"lang": "ru", "class": "money", "carrier": "Ваша переплата за интернет составляет {}.", "domain": "utilities", "author": "money_1"}

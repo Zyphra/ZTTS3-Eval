@@ -1,0 +1,576 @@
+{
+ "set": "de-wikt",
+ "model": "Qwen/Qwen3.8-27B@1d4bf0f",
+ "prompt_version": "wikt-sense-v1",
+ "temperature": 0,
+ "n": 736,
+ "n_homographs": 132,
+ "acc": 0.9348,
+ "ci": [
+  0.9171,
+  0.9524
+ ],
+ "unparsed_first_pass": 0,
+ "unparsed": 0,
+ "bar": 0.975,
+ "passes_bar": false,
+ "thinking": false,
+ "reasoning_effort": null,
+ "dev": {
+  "n": 385,
+  "acc": 0.9325,
+  "ci": [
+   0.9065,
+   0.9558
+  ]
+ },
+ "test": {
+  "n": 351,
+  "acc": 0.9373,
+  "ci": [
+   0.9117,
+   0.9601
+  ]
+ },
+ "by_type": {
+  "segmental": {
+   "n": 500,
+   "acc": 0.956
+  },
+  "stress": {
+   "n": 236,
+   "acc": 0.8898
+  }
+ },
+ "by_homograph": {
+  "abteilung": {
+   "n": 8,
+   "acc": 1.0
+  },
+  "allegro": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "allerlei": {
+   "n": 7,
+   "acc": 0.5714
+  },
+  "allgemeine relativitätstheorie": {
+   "n": 3,
+   "acc": 0.6667
+  },
+  "assi": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "aubergine": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "band": {
+   "n": 44,
+   "acc": 0.9545
+  },
+  "barkasse": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "bierernst": {
+   "n": 11,
+   "acc": 0.9091
+  },
+  "bingen": {
+   "n": 8,
+   "acc": 0.875
+  },
+  "blank": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "blutarm": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "bug": {
+   "n": 15,
+   "acc": 0.9333
+  },
+  "burren": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "buten": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "check": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "die": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "diner": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "durchfließen": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "durchgehen": {
+   "n": 4,
+   "acc": 0.75
+  },
+  "durchmengen": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "durchschauen": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "durchschlafen": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "durchschlagen": {
+   "n": 7,
+   "acc": 0.7143
+  },
+  "durchschneiden": {
+   "n": 5,
+   "acc": 0.4
+  },
+  "durchsegeln": {
+   "n": 3,
+   "acc": 0.6667
+  },
+  "durchsetzen": {
+   "n": 7,
+   "acc": 0.8571
+  },
+  "durchsetzung": {
+   "n": 11,
+   "acc": 1.0
+  },
+  "editor": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "eina": {
+   "n": 12,
+   "acc": 0.9167
+  },
+  "einerlei": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "eis": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "elegant": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "essener": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "fehlerklärung": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "flame": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "fort": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "funk": {
+   "n": 15,
+   "acc": 0.8667
+  },
+  "für und wider": {
+   "n": 4,
+   "acc": 0.75
+  },
+  "gang": {
+   "n": 26,
+   "acc": 0.9231
+  },
+  "gate": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "glacé": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "gros": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "handeln": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "heroin": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "hexen": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "hi": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "high five": {
+   "n": 2,
+   "acc": 0.5
+  },
+  "hinweg": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "hub": {
+   "n": 5,
+   "acc": 0.8
+  },
+  "ionisch": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "item": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "iterativ": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "jota": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "jus": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "krater": {
+   "n": 10,
+   "acc": 1.0
+  },
+  "latex": {
+   "n": 8,
+   "acc": 1.0
+  },
+  "live": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "loser": {
+   "n": 6,
+   "acc": 0.6667
+  },
+  "lurch": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "maser": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "missfallen": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "misstrauen": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "mithilfe": {
+   "n": 11,
+   "acc": 0.8182
+  },
+  "narrativ": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "negus": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "oblast": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "ostfriesisch": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "pad": {
+   "n": 15,
+   "acc": 0.9333
+  },
+  "page": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "parole": {
+   "n": 8,
+   "acc": 1.0
+  },
+  "pascha": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "perfekt": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "perl": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "piano": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "pillepalle": {
+   "n": 5,
+   "acc": 0.6
+  },
+  "pint": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "promotion": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "prosit": {
+   "n": 2,
+   "acc": 0.5
+  },
+  "python": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "queue": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "rechtschreiben": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "reunion": {
+   "n": 6,
+   "acc": 0.8333
+  },
+  "rocken": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "schiwa": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "seiche": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "service": {
+   "n": 9,
+   "acc": 1.0
+  },
+  "snack": {
+   "n": 3,
+   "acc": 0.6667
+  },
+  "sommer": {
+   "n": 11,
+   "acc": 0.9091
+  },
+  "sowieso": {
+   "n": 14,
+   "acc": 1.0
+  },
+  "stecken": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "tag": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "talk": {
+   "n": 2,
+   "acc": 0.5
+  },
+  "tausend": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "tee": {
+   "n": 12,
+   "acc": 1.0
+  },
+  "tenor": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "trance": {
+   "n": 10,
+   "acc": 0.9
+  },
+  "trial": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "typo": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "umfahren": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "umfassen": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "umgehen": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "umpflanzen": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "umrahmen": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "umreiten": {
+   "n": 5,
+   "acc": 0.8
+  },
+  "umreißen": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "umschlagen": {
+   "n": 2,
+   "acc": 0.5
+  },
+  "umschreibung": {
+   "n": 4,
+   "acc": 0.5
+  },
+  "umspringen": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "umstricken": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "umtreten": {
+   "n": 3,
+   "acc": 0.6667
+  },
+  "uni": {
+   "n": 7,
+   "acc": 1.0
+  },
+  "untermischen": {
+   "n": 4,
+   "acc": 0.5
+  },
+  "unterstehen": {
+   "n": 3,
+   "acc": 0.6667
+  },
+  "unterstellung": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "urbar": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "verholen": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "viola": {
+   "n": 4,
+   "acc": 1.0
+  },
+  "vorband": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "vorweg": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "wa": {
+   "n": 3,
+   "acc": 0.6667
+  },
+  "wachstube": {
+   "n": 8,
+   "acc": 0.875
+  },
+  "walker": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "überfahren": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "übergreifen": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "überlassen": {
+   "n": 5,
+   "acc": 1.0
+  },
+  "überlegen": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "überschütten": {
+   "n": 2,
+   "acc": 1.0
+  },
+  "übersetzen": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "überstehen": {
+   "n": 6,
+   "acc": 1.0
+  },
+  "überstreichen": {
+   "n": 3,
+   "acc": 1.0
+  },
+  "überziehen": {
+   "n": 3,
+   "acc": 1.0
+  }
+ },
+ "labels": "human (dataset annotation)"
+}

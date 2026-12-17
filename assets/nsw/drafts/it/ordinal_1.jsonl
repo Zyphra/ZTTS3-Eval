@@ -1,0 +1,100 @@
+{"lang": "it", "class": "ordinal", "carrier": "Il suo bonifico è al {} posto nella coda di elaborazione.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Questo è il {} prelievo del mese sulla sua carta.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Ha raggiunto il {} accesso non riuscito all'home banking.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La filiale si trova al {} piano del palazzo.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "È il {} mutuo che approviamo oggi in questa agenzia.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il suo conto risulta al {} posto nella classifica dei risparmiatori.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Lei è il {} cliente in attesa allo sportello.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Può confermare che si tratta del {} pagamento rateale?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} estratto conto dell'anno è disponibile online.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Questo è già il {} tentativo di addebito respinto.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Al {} sollecito la pratica passerà all'ufficio legale.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Siamo arrivati al {} rinnovo del suo deposito vincolato.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il consulente la riceverà al {} sportello sulla destra.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Perché il mio assegno è finito al {} posto in lista?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Verifichi il {} movimento dall'alto nella lista delle operazioni.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La nostra banca si è classificata al {} posto per soddisfazione dei clienti.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} versamento sarà accreditato entro domani mattina.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Le ricordiamo che questo è il {} avviso di scoperto.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Si presenti al {} piano con un documento d'identità.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Ci risulta che sia il {} bonifico estero di quest'anno.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Lei è il {} utente in coda, la preghiamo di attendere.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Questo è il {} guasto segnalato sulla sua linea quest'anno.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il tecnico ha completato il {} intervento presso la sua abitazione.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il suo reclamo è al {} posto nella lista di lavorazione.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Siamo al {} rinnovo automatico della sua offerta mobile.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Ha appena effettuato il {} cambio di piano tariffario.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Quante ricariche mancano per il {} bonus fedeltà?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Al {} tentativo errato la scheda verrà bloccata.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il ripetitore è installato al {} piano dell'edificio.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} operatore disponibile risponderà a breve.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La nostra rete si è piazzata al {} posto per velocità di navigazione.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Questo è il {} messaggio di avviso inviato alla sua utenza.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Può dirmi se è il {} reclamo per lo stesso problema?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il modem verrà sostituito al {} malfunzionamento.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Con il {} rinnovo riceverà traffico dati extra in omaggio.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il suo ticket è salito al {} posto della coda.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il negozio si trova al {} piano del centro commerciale.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "È il {} addebito non riconosciuto che ci segnala?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Dopo il {} squillo partirà la segreteria telefonica.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Ci conferma che questo è il {} trasloco della linea?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} sollecito di pagamento è stato spedito ieri.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il contatore si trova al {} piano, accanto all'ascensore.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "È il {} sopralluogo del tecnico presso il suo condominio.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Siamo al {} anno consecutivo di tariffa bloccata.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Lei è il {} cliente servito oggi dallo sportello del gas.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il suo condominio è al {} posto nella lista degli allacci.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Al {} mancato pagamento procederemo alla sospensione della fornitura.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Questo è il {} conguaglio emesso sulla sua utenza.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La lettura del contatore è al {} rilevamento dell'anno.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Può confermare che si tratta del {} guasto alla caldaia?", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} reclamo sulla bolletta è stato preso in carico.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "L'impianto fotovoltaico è al {} posto per produzione nella zona.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Abbiamo registrato il {} calo di pressione dell'acqua questa settimana.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il suo appartamento si trova al {} piano della palazzina?", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Perché ricevo il {} avviso di interruzione della corrente?", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La sua domanda di bonus è al {} posto in graduatoria.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} intervento di manutenzione è previsto per lunedì.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Ha già effettuato il {} pagamento rateizzato della bolletta.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La centrale termica è al {} livello interrato.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Ci segnali se è il {} blackout nel suo quartiere.", "domain": "utilities", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il suo pacco è al {} posto nel giro di consegne.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il corriere ha effettuato il {} tentativo di consegna senza successo.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il destinatario abita al {} piano senza ascensore.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Dopo il {} tentativo fallito il pacco torna al mittente.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La sua spedizione è il {} collo caricato sul furgone.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il suo armadietto si trova al {} scaffale del punto di ritiro.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "È il {} ritardo che registriamo per questo ordine?", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} reso dell'anno è gratuito per i clienti premium.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il suo ordine occupa il {} posto nella coda di spedizione.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Consegniamo al {} piano solo su appuntamento.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il pacco è passato per il {} centro di smistamento del percorso.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Lei è il {} cliente del giro di consegne di oggi.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Questo è il {} avviso di giacenza lasciato nella sua cassetta.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Può lasciare il pacco al vicino del {} piano?", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il nostro magazzino è salito al {} posto per puntualità.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} collo della spedizione risulta ancora in transito.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Abbiamo programmato il {} passaggio del corriere per domani.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Ritiri il suo pacco al {} sportello del deposito.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Perché il mio ordine è scivolato al {} posto nella lista?", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "È già il {} cambio di indirizzo richiesto per questa spedizione.", "domain": "parcel delivery", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il vostro tavolo si trova al {} piano con vista sul mare.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Siete il {} gruppo in lista d'attesa per stasera.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Questo è il {} anniversario del nostro ristorante.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il nostro locale si è classificato al {} posto nella guida.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} piatto del menù degustazione è il risotto allo zafferano.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La sala privata è al {} piano, prenda pure l'ascensore.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Lei è il {} ospite a prenotare per la serata di gala.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} brindisi della serata spetta agli sposi.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il nostro chef ha festeggiato il {} compleanno in cucina.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "È il {} reclamo che riceviamo su questo dolce?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La vostra prenotazione è al {} posto della lista.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il cameriere servirà il {} giro di antipasti a breve.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Possiamo spostare la vostra cena al {} turno?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il {} cliente della giornata riceverà un dessert in omaggio.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "La pizzeria compare al {} posto tra le migliori della città.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Desidera che il vino arrivi insieme al {} piatto?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il nostro sommelier è arrivato al {} posto nel concorso nazionale.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Ogni {} caffè della tessera fedeltà è offerto dalla casa.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Questo è il {} ordine a domicilio che effettuate da noi.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "it", "class": "ordinal", "carrier": "Il bagno si trova al {} piano, in fondo al corridoio.", "domain": "restaurant", "author": "ordinal_1"}

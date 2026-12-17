@@ -1,0 +1,100 @@
+{"lang": "en", "class": "ordinal", "carrier": "Your seat is in the {} row of the cabin.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The hotel has placed you on the {} floor with a garden view.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} on the waiting list for this flight.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Is the {} row still available for my family?", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please board when your group is called; you are {} in line.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our records show this is your {} trip with us this year.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you move me to the {} row near the exit?", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The suite on the {} floor has been reserved for you.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your booking is {} in the upgrade queue at the moment.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "For your {} stay, we have added complimentary breakfast.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The tour bus departs from the {} bay outside the terminal.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Would you prefer a room on the {} floor instead?", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "You are currently {} in line for a standby seat.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our loyalty desk thanks you for your {} booking with the agency.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The lounge is located on the {} level of the terminal building.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please proceed to the {} gate in the eastern concourse.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your car is parked on the {} deck of the rental garage.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Is this really my {} cancellation request this season?", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The ferry ticket gives you a cabin on the {} deck.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Check the screen, where your name now appears {} on the list.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in the queue for the fitting rooms.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our electronics department is on the {} floor of the store.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Congratulations, this is your {} purchase with our rewards card!", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The item you want is on the {} shelf from the top.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please take a ticket; you will be served {} at the counter.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Is the shoe section still on the {} floor?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your order is {} in line for gift wrapping today.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "We are celebrating our {} anniversary with special offers in every aisle.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The returns desk has moved to the {} level near the escalators.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you check the {} aisle for the blue towels?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Shoppers who finish {} in the contest receive a store voucher.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your loyalty account shows this as your {} visit this season.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please wait for the {} register to open.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The jacket you reserved is hanging on the {} rack by the window.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "You placed {} in our customer survey draw, well done!", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our flagship store marks its {} birthday this weekend.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Can you tell me which product ranked {} in the reviews?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The pharmacy corner sits on the {} floor beside the café.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "This coupon is valid only on your {} order.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our staff will call you when you are {} in line.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in the queue for a personal adviser.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "This is the {} overdraft notice sent to your account this year.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our mortgage team is on the {} floor of the main branch.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your application is {} in the review queue today.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Is this my {} missed payment on the credit card?", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please note that the {} instalment is now overdue.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our bank celebrates its {} anniversary with lower fees.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The safe deposit boxes are kept on the {} level below ground.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your call is {} in line, so please stay on the phone.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "We have recorded the {} transfer request from your savings account.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your statement will now arrive on the {} business day of each cycle.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you confirm whether this is the {} card replacement?", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The branch ranked {} in our customer satisfaction survey.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please visit the {} counter to collect your new card.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "After the {} failed login, your access will be locked.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your loan becomes fully repaid with the {} payment.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Is the business desk on the {} floor or the ground level?", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our records show this is your {} withdrawal from the branch this week.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "You are listed {} among applicants for the student account.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Kindly wait until the {} window becomes free.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your parcel is {} in the delivery queue for this route.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The courier will stop at your address as the {} drop of the day.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "This is our {} attempt to deliver your package.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please leave the box with the neighbour on the {} floor.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Is my parcel still {} on the driver's list?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your package is waiting in the {} locker of the pickup station.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "We will try again tomorrow, which will be the {} attempt.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The sorting centre has your shipment in the {} batch this morning.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Could the driver leave it at the door on the {} floor?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your return label is for the {} parcel in this order.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please collect your delivery from the {} counter at the depot.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The tracking page lists your stop as {} on today's route.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our van reaches your street as the {} stop after lunch.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Was the {} delivery attempt recorded correctly?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your item has been loaded onto the {} truck leaving the hub.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "This is the {} reminder about your unclaimed package.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The parcel shelf on the {} level is reserved for large items.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Kindly note that your box is {} in line for customs clearance.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "You are now {} in the queue for redelivery booking.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The driver says your parcel sits on the {} shelf of the van.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your meter reading is due on the {} day of the billing cycle.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "You are {} in the queue for our customer service team.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "This is the {} reminder about your unpaid gas bill.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our engineer will visit your flat on the {} floor tomorrow.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Is this the {} outage reported on my street this year?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please note that your {} instalment for electricity is now due.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The water company ranked {} in the regional service survey.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your repair request is {} on the technician's list.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Could you confirm the boiler is in the {} unit of the building?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "We have recorded the {} complaint about low water pressure.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your call is {} in line, so please hold for an agent.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The new tariff starts with your {} bill after the switch.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Our crew will reconnect your street as the {} job today.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Is the meter cupboard on the {} landing of the stairwell?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "This is your {} late payment on the broadband account.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Please read the meter in the {} cabinet beside the lift.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your account will move to direct debit from the {} statement.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "The utility office on the {} floor handles new connections.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "Your household placed {} in our energy saving challenge!", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "en", "class": "ordinal", "carrier": "We are sending the {} notice before the service is suspended.", "domain": "utilities", "author": "ordinal_2"}

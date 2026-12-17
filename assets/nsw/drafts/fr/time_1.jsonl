@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "time", "carrier": "Votre conseiller vous rappellera à {} pour faire le point sur votre contrat.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le rendez-vous avec l'expert est fixé à {} demain matin.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Pouvez-vous confirmer votre disponibilité à {} pour la visite du sinistre ?", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Notre service des déclarations ferme à {} le vendredi.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "À {}, votre attestation sera disponible dans votre espace client.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "L'expertise de votre véhicule commencera vers {} au garage.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Merci de vous présenter à l'agence à {} avec votre constat.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le dépanneur arrivera chez vous aux alentours de {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre appel a été enregistré à {} par notre plateforme d'assistance.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Est-ce que {} vous conviendrait pour signer le nouveau contrat ?", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La garantie prend effet ce soir à {} précises.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Nos conseillers sont joignables jusqu'à {} en semaine.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le sinistre a été déclaré à {} selon notre dossier.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Veuillez rappeler notre service juridique avant {} aujourd'hui.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "L'entretien téléphonique avec votre gestionnaire est prévu à {}.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Rendez-vous à {} pour l'inspection de la toiture endommagée.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La permanence d'urgence ouvre dès {} le samedi.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Je vous propose un rappel à {}, cela vous convient-il ?", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "D'après le rapport, l'incendie s'est déclaré vers {} dans la cuisine.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre demande de remboursement doit nous parvenir avant {} ce soir.", "domain": "insurance", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre colis sera livré entre {} et la fin de journée.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le livreur passera chez vous vers {} aujourd'hui.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le point relais ferme à {} ce soir, pensez à passer avant.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre paquet a été déposé à {} devant votre porte.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Pouvez-vous être présent à {} pour réceptionner la livraison ?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le dernier ramassage du bureau de poste a lieu à {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "À {}, le transporteur a signalé une tentative de livraison.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le camion quittera l'entrepôt à {} demain matin.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Merci de laisser votre colis à l'accueil avant {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre envoi a été scanné à {} au centre de tri.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La consigne automatique reste accessible jusqu'à {} chaque soir.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Souhaitez-vous reprogrammer la livraison à {} demain ?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le coursier a confirmé son arrivée pour {} environ.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Les retraits en agence sont possibles dès {} le lundi.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre commande partira de notre dépôt à {} précises.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le colis a été remis au gardien de l'immeuble à {}.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Notre livreur sonnera chez vous à {}, soyez attentif.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Est-il possible de récupérer mon paquet après {} ?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Les envois déposés avant {} partent le jour même.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Selon le suivi, la livraison est attendue à {} cet après-midi.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le magasin ouvre ses portes à {} le dimanche.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Notre boutique fermera exceptionnellement à {} ce soir.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Les soldes commencent demain à {} dans tous nos magasins.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre commande sera prête au retrait à {}.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Pouvez-vous repasser à {} pour essayer la veste retouchée ?", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le service client répond jusqu'à {} du lundi au samedi.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La caisse rapide ferme à {} pour l'inventaire.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "À {}, nous lancerons la vente privée réservée aux membres.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre ticket indique un achat effectué à {} hier.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le rayon traiteur est réapprovisionné chaque jour vers {}.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La livraison des meubles est programmée pour {} samedi.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Est-ce que le magasin est encore ouvert à {} ?", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Merci de venir chercher votre retouche avant {} demain.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le drive accepte les retraits dès {} le matin.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Notre vendeur vous attendra à {} au comptoir des réparations.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Les nouveautés seront mises en rayon à {} jeudi.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le paiement a été validé à {} sur notre site.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Je vous réserve l'article jusqu'à {}, cela vous va ?", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La démonstration culinaire débutera à {} au rayon cuisine.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Vous pouvez échanger votre article à partir de {} aujourd'hui.", "domain": "retail", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le technicien interviendra chez vous à {} pour installer la fibre.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La maintenance du réseau débutera cette nuit à {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre forfait sera activé à {} au plus tard.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Notre service d'assistance est disponible jusqu'à {} ce soir.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La coupure a été détectée à {} dans votre quartier.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Pouvez-vous redémarrer votre box à {} comme convenu ?", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "À {}, votre ligne sera transférée vers votre nouvel opérateur.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre appel au support a été passé à {} selon nos relevés.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le rétablissement du service est prévu vers {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Est-ce que {} vous arrange pour le rendez-vous d'installation ?", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La boutique de votre opérateur ouvre à {} demain.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Les appels illimités en soirée commencent à {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Notre conseiller vous recontactera à {} pour votre résiliation.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre carte SIM sera opérationnelle à partir de {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le dernier message reçu sur votre messagerie date de {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Merci de rester joignable à {} pour la vérification de la ligne.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La mise à jour du décodeur se fera automatiquement à {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le débit a fortement chuté vers {} hier soir.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Pourriez-vous confirmer le passage du technicien à {} ?", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre portabilité sera effective demain à {}.", "domain": "telecom", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre rendez-vous chez le médecin est confirmé à {}.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Merci d'arriver à la clinique avant {} pour l'accueil.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le docteur pourra vous recevoir à {} cet après-midi.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Pouvez-vous venir à {} pour votre prise de sang ?", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "La consultation de votre fils est prévue à {} mardi.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le secrétariat médical est ouvert jusqu'à {}.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "À {}, l'infirmière vous appellera pour le pansement.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre examen radiologique a été déplacé à {}.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Restez à jeun jusqu'à {} avant l'analyse.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Est-ce que {} vous conviendrait pour la séance de kinésithérapie ?", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le cabinet dentaire ferme à {} le mercredi.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre téléconsultation commencera à {} sur la plateforme.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Les visites aux patients sont autorisées dès {}.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le dermatologue a encore un créneau libre à {}.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Merci de prendre votre traitement à {} chaque soir.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "L'opération est programmée demain à {} au bloc.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre vaccination aura lieu à {} au centre de santé.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Le laboratoire remet les résultats à partir de {}.", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Je vous inscris à {} chez l'ophtalmologue, d'accord ?", "domain": "clinic appointments", "author": "time_1"}
+{"lang": "fr", "class": "time", "carrier": "Votre bilan de contrôle est fixé à {} vendredi prochain.", "domain": "clinic appointments", "author": "time_1"}

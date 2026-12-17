@@ -1,0 +1,100 @@
+{"lang": "it", "class": "cardinal", "carrier": "Il numero della sua prenotazione in ambulatorio è {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Quest'anno la clinica ha registrato {} visite specialistiche.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Può confermarmi che il suo codice paziente è {}?", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Nel nostro archivio risultano {} cartelle cliniche attive.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Per l'accettazione le servirà il numero {} riportato sul foglio.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La lista d'attesa conta ormai {} richieste di visita.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il centro prelievi ha effettuato {} esami nel corso dell'anno.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Comunichi allo sportello il numero {} quando arriva.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il suo appuntamento è registrato con il progressivo {} nel sistema.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Abbiamo inviato {} promemoria ai pazienti questa settimana.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Le ricordiamo che la pratica numero {} attende ancora la firma.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La campagna vaccinale ha raggiunto {} persone in tutta la regione.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Mi scusi, il numero di tessera che leggo è {}, corretto?", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Al momento risultano {} referti pronti per il ritiro.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Indichi {} come numero di riferimento nella sua email.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il reparto di cardiologia ha seguito {} pazienti dall'apertura.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Per disdire la visita citi il codice {} al telefono.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il portale ha gestito {} prenotazioni online da gennaio.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Ecco il suo numero d'ordine per la radiologia: {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Abbiamo contato {} accessi al pronto soccorso nell'ultimo anno.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il nostro ristorante ha servito {} coperti dall'inaugurazione.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La sua prenotazione per stasera ha il numero {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Sulla nostra pagina abbiamo raccolto {} recensioni dei clienti.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il programma fedeltà conta già {} iscritti in città.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Può dirmi il numero dell'ordine? Qui leggo {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Quest'estate la cucina ha preparato {} piatti di pasta fresca.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il codice del suo buono regalo è {}, lo conservi bene.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La nostra catena ha consegnato {} pizze a domicilio quest'anno.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Per ritirare l'asporto basta comunicare il numero {} alla cassa.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Abbiamo ricevuto {} richieste di prenotazione per la festa di fine anno.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Lo scontrino riporta il numero di transazione {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "I nostri ospiti hanno lasciato {} commenti positivi sul sito.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Ricordi che il tavolo è prenotato con il codice cliente {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La cantina custodisce {} bottiglie di vino selezionate.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il ristorante ha accumulato {} punti nella classifica della guida.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Mi conferma il numero della tessera fedeltà, cioè {}?", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Nel mese scorso il servizio catering ha servito {} invitati.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "L'app del locale è stata scaricata {} volte.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Le comunichiamo che l'ordine {} è pronto al bancone.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il forno a legna ha sfornato {} pagnotte da quando abbiamo aperto.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il numero della sua polizza è {}.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il sinistro risulta aperto con il protocollo {}.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Quest'anno la compagnia ha liquidato {} pratiche di risarcimento.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Può confermare che il numero della pratica è {}?", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il nostro portafoglio conta {} assicurati in tutta Italia.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Per qualsiasi comunicazione citi sempre il riferimento {}.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Abbiamo ricevuto {} denunce di sinistro dopo la grandinata.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il contratto è registrato nel nostro sistema come {}.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La sua classe di merito è stata aggiornata nella pratica {}.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Nel corso dell'anno gli agenti hanno firmato {} nuove polizze.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Le chiediamo di indicare il codice cliente {} nel modulo.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il perito ha esaminato {} veicoli danneggiati questo mese.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La copertura sanitaria protegge oggi {} famiglie.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Ecco il numero della richiesta di rimborso: {}.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Le risulta che la pratica {} sia ancora in lavorazione?", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il servizio clienti ha risposto a {} chiamate la settimana scorsa.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Annoti il numero di protocollo {} per seguire il rimborso.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La compagnia gestisce attualmente {} polizze sulla casa.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Quale documento riporta il numero {} accanto alla firma?", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il nostro sito ha elaborato {} preventivi online da gennaio.", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il codice della sua prenotazione alberghiera è {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Quest'anno l'agenzia ha organizzato viaggi per {} clienti.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Può confermarmi che il numero del biglietto è {}?", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La compagnia aerea ha trasportato {} passeggeri nel mese di luglio.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Per il check-in online inserisca il numero {} nel campo richiesto.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il suo saldo nel programma frequent flyer è di {} punti.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La pratica di rimborso del volo è registrata con il numero {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il nostro portale ha confermato {} prenotazioni durante i saldi.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Comunichi il riferimento {} alla reception dell'albergo.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La crociera ha accolto {} ospiti nell'ultima stagione.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Ecco il numero del voucher per l'escursione: {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il treno ad alta velocità ha venduto {} biglietti per le vacanze.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Le ricordo che la tessera socio riporta il numero {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il nostro catalogo propone {} strutture in tutta Europa.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Mi scusi, la prenotazione {} risulta ancora da pagare?", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "I viaggiatori hanno accumulato {} miglia con la nostra carta.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Indichi il numero {} quando chiama per modificare il viaggio.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "L'aeroporto ha registrato {} transiti durante l'estate.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il pacchetto vacanza è stato acquistato {} volte quest'anno.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Riceverà la conferma con il numero di pratica {} via email.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il numero del suo ordine online è {}.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il negozio ha venduto {} articoli durante il fine settimana.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Può verificare che il codice articolo sia {}?", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Sulla sua carta fedeltà risultano {} punti disponibili.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Per il reso indichi il numero di scontrino {}.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il nostro magazzino contiene {} prodotti pronti per la spedizione.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La catena conta {} clienti registrati alla newsletter.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Ecco il codice della sua carta regalo: {}.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Durante i saldi abbiamo emesso {} scontrini in tutti i punti vendita.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Le confermo che la richiesta di assistenza ha il numero {}.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "L'app del negozio ha raggiunto {} download.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il modello che cerca ha il codice prodotto {}.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Abbiamo spedito {} pacchi ai clienti nel mese scorso.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Mi dice il numero della tessera? Il sistema mostra {}.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La campagna promozionale ha raggiunto {} visualizzazioni.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Conservi il numero {} per ritirare la merce in negozio.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Il catalogo di quest'anno comprende {} referenze.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "La pratica di garanzia è stata aperta con il riferimento {}.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "I nostri clienti hanno lasciato {} valutazioni sul sito.", "domain": "retail", "author": "cardinal_1"}
+{"lang": "it", "class": "cardinal", "carrier": "Quante unità ci sono in magazzino? Il gestionale indica {}.", "domain": "retail", "author": "cardinal_1"}

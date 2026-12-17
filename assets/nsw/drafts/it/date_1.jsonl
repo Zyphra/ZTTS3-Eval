@@ -1,0 +1,100 @@
+{"lang": "it", "class": "date", "carrier": "La consegna del suo pacco è prevista per il {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il corriere passerà da lei il {} in mattinata.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Può confermare di essere a casa il {}?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il suo ordine è stato spedito in data {} dal nostro magazzino.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo tentato la consegna il {}, ma non c'era nessuno.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il pacco resterà in giacenza presso il punto di ritiro fino al {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Dal tracciamento risulta che la spedizione è partita il {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Desidera spostare la consegna al {}?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il reso deve arrivare al magazzino entro il {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La informiamo che il ritiro è stato programmato per il {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il nostro sistema riporta la data di consegna {} per questa spedizione.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "In data {} la sua spedizione è stata affidata al corriere.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Mi conferma che il pacco le è stato consegnato il {}?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Per favore, indichi nel modulo la data {} come giorno di ritiro.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La spedizione espressa arriverà a destinazione il {}, salvo imprevisti.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il ritardo è dovuto allo sciopero del {}, ci scusiamo per il disagio.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Quando ha ricevuto la merce? Risulta consegnata il {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo registrato la richiesta di rimborso in data {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il ritiro in negozio sarà disponibile a partire dal {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Le ricordiamo che la giacenza scade il {}, dopodiché il pacco tornerà al mittente.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La sua visita di controllo è fissata per il {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Possiamo anticipare l'appuntamento al {}, le va bene?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il dottore riceve di nuovo il {}, vuole prenotare?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La preghiamo di presentarsi a digiuno il {} per gli esami del sangue.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il referto sarà disponibile dal {} presso lo sportello.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Mi conferma la sua data di nascita, il {}?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "L'ultima vaccinazione risulta registrata in data {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il suo intervento è stato programmato per il {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Desidera disdire la visita del {}?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La impegnativa del medico scade il {}, si ricordi di rinnovarla.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo spostato la sua ecografia al {} per motivi organizzativi.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il nostro ambulatorio resterà chiuso il {} per manutenzione.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Dalla cartella clinica risulta che il ricovero è avvenuto il {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La fisioterapia comincerà il {} e proseguirà per alcune settimane.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Ha già fatto la visita prenotata per il {}?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La preghiamo di annotare {} come data del prossimo controllo.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il certificato medico è valido fino al {} compreso.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La sua richiesta di cambio medico è stata accolta in data {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Potrebbe richiamarci entro il {} per confermare l'appuntamento?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La campagna di screening gratuito si svolgerà il {} nella nostra sede.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il suo volo di andata parte il {} dall'aeroporto di Milano.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Ha prenotato il soggiorno con arrivo il {}, giusto?", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La partenza del treno è confermata per il {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il check-out dall'albergo è previsto per il {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Vorrebbe cambiare la data del ritorno al {}?", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La cancellazione gratuita è possibile fino al {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il suo passaporto scade il {}, verifichi che sia ancora valido per il viaggio.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo ricevuto il pagamento della prenotazione in data {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La crociera salperà il {} dal porto di Genova.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Per il volo del {} le consigliamo di effettuare il check-in online.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il noleggio dell'auto inizia il {} e la riconsegna è in aeroporto.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Le ricordiamo che il saldo del pacchetto va versato entro il {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "È disponibile una camera doppia a partire dal {}?", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il volo previsto per il {} è stato cancellato dalla compagnia aerea.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La sua prenotazione risulta effettuata il {} tramite il nostro sito.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Desidera aggiungere una notte e partire il {}?", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "L'offerta speciale è valida per le partenze fino al {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il visto turistico deve essere richiesto almeno entro il {}.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Ci conferma l'arrivo il {} per organizzare il trasferimento?", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il nostro sistema riporta {} come data di rientro per questa richiesta.", "domain": "travel booking", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La sua polizza auto scade il {}, desidera rinnovarla?", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il sinistro è avvenuto il {}, è corretto?", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La copertura assicurativa decorre dal {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo ricevuto la denuncia del sinistro in data {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il premio annuale deve essere pagato entro il {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La pratica di rimborso è stata aperta il {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Potrebbe indicarci quando è avvenuto l'incidente? Risulta il {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La garanzia sulla casa è attiva fino al {} incluso.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La preghiamo di annotare {} nella sua pratica.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il perito effettuerà il sopralluogo il {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il contratto è stato sottoscritto in data {} presso la nostra agenzia.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Desidera disdire la polizza con effetto dal {}?", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il risarcimento le verrà accreditato entro il {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La sua richiesta di variazione è stata registrata il {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Ci risulta che la rata del {} non sia ancora stata pagata.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il periodo di carenza termina il {}, da allora sarà coperto.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "L'assicurazione viaggio copre il soggiorno fino al {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Mi può confermare la data dell'evento, cioè il {}?", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il documento allegato porta la data {} e non è più valido.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Le nuove condizioni contrattuali entreranno in vigore il {}.", "domain": "insurance", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La lettura del contatore è prevista per il {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La sua bolletta della luce scade il {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il tecnico verrà a installare il nuovo contatore il {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "L'erogazione dell'acqua sarà sospesa il {} per lavori sulla rete.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo ricevuto il suo pagamento in data {}, grazie.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il passaggio al nuovo fornitore sarà effettivo dal {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Desidera fissare l'allaccio del gas per il {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "L'ultima autolettura che ci ha comunicato risale al {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il suo contratto di fornitura è attivo dal {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La rateizzazione richiesta comincerà con la scadenza del {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "In caso di mancato pagamento entro il {}, la fornitura potrebbe essere sospesa.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il guasto è stato segnalato il {} e risulta risolto.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Ci conferma che la voltura deve decorrere dal {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La nuova tariffa sarà applicata a partire dal {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il conguaglio si riferisce ai consumi registrati fino al {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il nostro sistema riporta {} come data di cessazione del contratto.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Può comunicarci la lettura del contatore entro il {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "L'intervento di manutenzione programmata si terrà il {} in tutta la zona.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "Il rimborso del deposito cauzionale le sarà inviato il {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "it", "class": "date", "carrier": "La richiesta di disdetta è stata protocollata in data {}.", "domain": "utilities", "author": "date_1"}

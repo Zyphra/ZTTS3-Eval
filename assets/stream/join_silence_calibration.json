@@ -1,0 +1,532 @@
+{
+ "timit_spliced": {
+  "noise L=0.0": {
+   "n": 114,
+   "median": 0.0,
+   "mae": 0.0183,
+   "p90_abs": 0.0578,
+   "max_abs": 0.12
+  },
+  "noise L=0.1": {
+   "n": 104,
+   "median": 0.0,
+   "mae": 0.0137,
+   "p90_abs": 0.0498,
+   "max_abs": 0.155
+  },
+  "noise L=0.2": {
+   "n": 109,
+   "median": 0.0,
+   "mae": 0.0178,
+   "p90_abs": 0.0551,
+   "max_abs": 0.2123
+  },
+  "noise L=0.35": {
+   "n": 111,
+   "median": 0.0,
+   "mae": 0.0115,
+   "p90_abs": 0.0472,
+   "max_abs": 0.1602
+  },
+  "noise L=0.5": {
+   "n": 111,
+   "median": 0.0,
+   "mae": 0.0151,
+   "p90_abs": 0.05,
+   "max_abs": 0.175
+  },
+  "noise L=0.75": {
+   "n": 100,
+   "median": 0.0,
+   "mae": 0.017,
+   "p90_abs": 0.06,
+   "max_abs": 0.2
+  },
+  "noise L=1.0": {
+   "n": 130,
+   "median": 0.0,
+   "mae": 0.018,
+   "p90_abs": 0.0554,
+   "max_abs": 0.356
+  },
+  "noise L=1.5": {
+   "n": 112,
+   "median": 0.0,
+   "mae": 0.0161,
+   "p90_abs": 0.0636,
+   "max_abs": 0.1068
+  },
+  "noise L=2.0": {
+   "n": 117,
+   "median": 0.0,
+   "mae": 0.0142,
+   "p90_abs": 0.0604,
+   "max_abs": 0.12
+  },
+  "zeros L=0.0": {
+   "n": 105,
+   "median": 0.0,
+   "mae": 0.0301,
+   "p90_abs": 0.06,
+   "max_abs": 0.7
+  },
+  "zeros L=0.1": {
+   "n": 112,
+   "median": 0.0,
+   "mae": 0.0173,
+   "p90_abs": 0.0619,
+   "max_abs": 0.2123
+  },
+  "zeros L=0.2": {
+   "n": 124,
+   "median": 0.0,
+   "mae": 0.0123,
+   "p90_abs": 0.0412,
+   "max_abs": 0.1269
+  },
+  "zeros L=0.35": {
+   "n": 111,
+   "median": 0.0,
+   "mae": 0.0141,
+   "p90_abs": 0.0462,
+   "max_abs": 0.12
+  },
+  "zeros L=0.5": {
+   "n": 104,
+   "median": 0.0,
+   "mae": 0.0129,
+   "p90_abs": 0.0434,
+   "max_abs": 0.1278
+  },
+  "zeros L=0.75": {
+   "n": 117,
+   "median": 0.0,
+   "mae": 0.0139,
+   "p90_abs": 0.051,
+   "max_abs": 0.0928
+  },
+  "zeros L=1.0": {
+   "n": 130,
+   "median": 0.0,
+   "mae": 0.0158,
+   "p90_abs": 0.0583,
+   "max_abs": 0.1251
+  },
+  "zeros L=1.5": {
+   "n": 90,
+   "median": 0.0,
+   "mae": 0.015,
+   "p90_abs": 0.0596,
+   "max_abs": 0.14
+  },
+  "zeros L=2.0": {
+   "n": 115,
+   "median": 0.0,
+   "mae": 0.0163,
+   "p90_abs": 0.0549,
+   "max_abs": 0.2
+  }
+ },
+ "timit_spliced_all": {
+  "n": 2016,
+  "median": 0.0,
+  "mae": 0.016,
+  "p90_abs": 0.0554,
+  "max_abs": 0.7
+ },
+ "timit_long_join_confusion(truth>=0.5,measured>=0.5)": {
+  "(False, False)": 884,
+  "(False, True)": 2,
+  "(True, False)": 2,
+  "(True, True)": 1128
+ },
+ "timit_unspliced": {
+  "n_boundaries": 12873,
+  "err": {
+   "n": 12873,
+   "median": 0.0,
+   "mae": 0.0156,
+   "p90_abs": 0.05,
+   "max_abs": 0.8844
+  },
+  "truth_lt_0.5_measured_ge_0.5": 3,
+  "truth_ge_0.5": 15,
+  "truth_ge_0.5_measured_lt_0.5": 9,
+  "truth_0_measured_gt_0.1": 55,
+  "n_truth_0": 8211
+ },
+ "libri_spliced": {
+  "noise L=0.0": {
+   "n": 70,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "noise L=0.1": {
+   "n": 81,
+   "median": 0.0,
+   "mae": 0.0005,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "noise L=0.2": {
+   "n": 70,
+   "median": 0.0,
+   "mae": 0.0003,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "noise L=0.35": {
+   "n": 71,
+   "median": 0.0,
+   "mae": 0.0004,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "noise L=0.5": {
+   "n": 72,
+   "median": 0.0,
+   "mae": 0.0006,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "noise L=0.75": {
+   "n": 76,
+   "median": 0.0,
+   "mae": 0.0005,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "noise L=1.0": {
+   "n": 62,
+   "median": 0.0,
+   "mae": 0.0003,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "noise L=1.5": {
+   "n": 67,
+   "median": 0.0,
+   "mae": 0.0001,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "noise L=2.0": {
+   "n": 69,
+   "median": 0.0,
+   "mae": 0.0001,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "zeros L=0.0": {
+   "n": 77,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=0.1": {
+   "n": 74,
+   "median": 0.0,
+   "mae": 0.0005,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "zeros L=0.2": {
+   "n": 61,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=0.35": {
+   "n": 82,
+   "median": 0.0,
+   "mae": 0.0001,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "zeros L=0.5": {
+   "n": 65,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=0.75": {
+   "n": 68,
+   "median": 0.0,
+   "mae": 0.0007,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "zeros L=1.0": {
+   "n": 63,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=1.5": {
+   "n": 75,
+   "median": 0.0,
+   "mae": 0.0004,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "zeros L=2.0": {
+   "n": 73,
+   "median": 0.0,
+   "mae": 0.001,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  }
+ },
+ "libri_spliced_at_pauses(err vs pause+L)": {
+  "noise": {
+   "n": 479,
+   "median": 0.0,
+   "mae": 0.0049,
+   "p90_abs": 0.01,
+   "max_abs": 0.29
+  },
+  "zeros": {
+   "n": 479,
+   "median": 0.0,
+   "mae": 0.0014,
+   "p90_abs": 0.0,
+   "max_abs": 0.29
+  }
+ },
+ "libri_spliced_all": {
+  "n": 1276,
+  "median": 0.0,
+  "mae": 0.0003,
+  "p90_abs": 0.0,
+  "max_abs": 0.01
+ },
+ "libri_unspliced_vowel_points": {
+  "n": 638,
+  "measured_ge_0.5": 0
+ },
+ "libri_pauses_pm(>=0.35s)": {
+  "median": 14.387,
+  "p10": 7.937600000000001,
+  "p90": 23.445
+ },
+ "libri_level_floor_thr_db(first 5)": [
+  [
+   -19.0,
+   -60.4,
+   -54.4
+  ],
+  [
+   -19.2,
+   -60.8,
+   -54.8
+  ],
+  [
+   -20.5,
+   -60.8,
+   -54.8
+  ],
+  [
+   -18.9,
+   -60.9,
+   -54.9
+  ],
+  [
+   -18.4,
+   -55.3,
+   -49.3
+  ]
+ ],
+ "zonos161700_spliced": {
+  "noise L=0.0": {
+   "n": 12,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "noise L=0.1": {
+   "n": 21,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "noise L=0.2": {
+   "n": 20,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "noise L=0.35": {
+   "n": 19,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "noise L=0.5": {
+   "n": 20,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "noise L=0.75": {
+   "n": 20,
+   "median": 0.0,
+   "mae": 0.0005,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "noise L=1.0": {
+   "n": 11,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "noise L=1.5": {
+   "n": 17,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "noise L=2.0": {
+   "n": 20,
+   "median": 0.0,
+   "mae": 0.0005,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  },
+  "zeros L=0.0": {
+   "n": 18,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=0.1": {
+   "n": 19,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=0.2": {
+   "n": 20,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=0.35": {
+   "n": 24,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=0.5": {
+   "n": 18,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=0.75": {
+   "n": 9,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=1.0": {
+   "n": 22,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=1.5": {
+   "n": 16,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros L=2.0": {
+   "n": 14,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  }
+ },
+ "zonos161700_spliced_at_pauses(err vs pause+L)": {
+  "noise": {
+   "n": 120,
+   "median": 0.0,
+   "mae": 0.0,
+   "p90_abs": 0.0,
+   "max_abs": 0.0
+  },
+  "zeros": {
+   "n": 120,
+   "median": 0.0,
+   "mae": 0.0001,
+   "p90_abs": 0.0,
+   "max_abs": 0.01
+  }
+ },
+ "zonos161700_spliced_all": {
+  "n": 320,
+  "median": 0.0,
+  "mae": 0.0001,
+  "p90_abs": 0.0,
+  "max_abs": 0.01
+ },
+ "zonos161700_unspliced_vowel_points": {
+  "n": 160,
+  "measured_ge_0.5": 0
+ },
+ "zonos161700_pauses_pm(>=0.35s)": {
+  "median": 12.6625,
+  "p10": 6.4613,
+  "p90": 19.123500000000003
+ },
+ "zonos161700_level_floor_thr_db(first 5)": [
+  [
+   -13.8,
+   -74.9,
+   -53.8
+  ],
+  [
+   -10.9,
+   -67.2,
+   -50.9
+  ],
+  [
+   -13.1,
+   -65.2,
+   -53.1
+  ],
+  [
+   -13.3,
+   -72.7,
+   -53.3
+  ],
+  [
+   -19.4,
+   -72.5,
+   -59.4
+  ]
+ ]
+}

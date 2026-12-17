@@ -1,0 +1,100 @@
+{"lang": "en", "class": "percent", "carrier": "Your insurer covers {} of the cost of this follow-up visit.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Did the nurse say your oxygen saturation was {} this morning?", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "About {} of our evening appointments are already booked for next week.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The clinic reports that {} of patients arrive early for their check-ups.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please remember that {} of the consultation fee is due at check-in.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your cholesterol screening showed an improvement of {} since your last visit.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Could you confirm that {} of the bill will go to your secondary plan?", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The doctor would like your hydration level to stay above {} during recovery.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "We currently fill {} of cancelled slots from the waiting list.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your test result places you at {} on the growth chart.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Is it true that {} of the referral cost is reimbursed after approval?", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Late cancellations are charged at {} of the regular visit price.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The physiotherapist expects you to regain {} of your mobility by spring.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our patient survey found that {} of visitors would recommend this clinic.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Members of the wellness program receive {} off every annual physical.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your body fat reading today came in at {}, according to the scale.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please tell the receptionist whether {} of the deposit was already paid.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Vaccination coverage in this neighborhood has now reached {}, the clinic says.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Will the dentist really take {} off the cleaning if I book online?", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "We aim to answer {} of patient messages before the end of the day.", "domain": "clinic appointments", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your phone battery dropped to {} while the update was installing.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "New customers get {} off their monthly plan for the whole year.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our network now reaches {} of homes in your area.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Have you already used {} of your data allowance this cycle?", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The signal strength meter showed {} at your front door.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Switching to paperless billing saves you {} on every invoice.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "We guarantee uptime of {} for all business fiber connections.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please note that roaming charges rose by {} after the latest change.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Did the technician tell you that {} of the outage was fixed overnight?", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Families who bundle their lines receive a discount of {} on streaming.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your router reported packet loss of {} during the speed test.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Customer satisfaction with our support team climbed to {} this quarter.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Loyal subscribers can claim {} back on their next device upgrade.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "I noticed that my storage is {} full after the photo backup.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our records show that {} of your calls were made abroad.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Can you explain why my bill went up by {} without notice?", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The new tower should improve coverage by {} in rural districts.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Upgrade today and enjoy {} off accessories at any of our shops.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Around {} of complaints this week concerned slow home internet.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The installer confirmed that {} of the cabling work is complete.", "domain": "telecom", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our couriers delivered {} of parcels on time during the holiday rush.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Business accounts receive {} off express shipping this season.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Is it correct that {} of my shipment has already been scanned at the depot?", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Insurance on fragile parcels covers {} of the declared value.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Tracking shows that {} of the route has been completed so far.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please be aware that fuel surcharges increased by {} recently.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Customers who choose locker pickup save {} on standard delivery.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our warehouse is running at {} of capacity this afternoon.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Could you check whether {} of the refund for the late parcel was issued?", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Returned items are refunded at {} of their purchase price after inspection.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The driver's battery was at {} when the van left the depot.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Last month, {} of our customers rated their delivery as excellent.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Weekend deliveries now account for {} of all orders in the city.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Do you know why the customs fee was set at {} of the item value?", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "We were able to recover {} of the damaged goods from the crate.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please let us know if {} of the boxes still show as missing.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Members of our loyalty club get {} back on every international label.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The sorting center processed {} more packages than expected this week.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our new route planner cut late arrivals by {} across the region.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Senders who print labels at home receive a discount of {} at checkout.", "domain": "parcel delivery", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your prescription plan covers {} of the cost of this inhaler.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Seniors receive {} off over-the-counter vitamins every Tuesday.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Has your copay really gone up by {} since last spring?", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Generic versions can save you up to {} compared with the brand name.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "This cream contains {} hydrocortisone, so apply it sparingly.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please use the mouthwash with {} alcohol only as directed.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our pharmacists filled {} of refill requests within the hour yesterday.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Loyalty members earn {} back on every purchase at the counter.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Could you tell me whether {} of this medicine is reimbursed?", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The pharmacist says the solution should be diluted to {} before use.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "We restocked {} of the missing allergy products this morning.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Flu shots are now {} cheaper for customers with a store card.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Is the hand sanitizer on the shelf made with {} ethanol?", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your deductible means you pay {} of the price until the limit is met.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Online orders picked up in store get {} off the delivery charge.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Recent surveys show that {} of our customers use the refill reminder.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The saline spray we recommend has a concentration of {}, which is gentle.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please note that the discount of {} applies to vitamins only.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our records indicate that {} of your medication cost was paid by the plan.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Ask about our program that returns {} of what you spend on supplements.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your policy reimburses {} of covered repair costs after the deductible.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Safe drivers can earn a discount of {} on their next renewal.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Did the adjuster confirm that {} of the claim was approved?", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Bundling home and auto coverage saves our clients {} on average.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Premiums in your region will rise by {} starting next term.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "We settled {} of storm damage claims within a fortnight.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please note that coinsurance of {} applies to specialist visits.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Could you explain why my renewal quote went up by {} this time?", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your no-claims bonus now gives you {} off the standard premium.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The insurer pays {} of the replacement value for older electronics.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Customers who pay annually receive {} off compared with monthly billing.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Our latest report shows that {} of policyholders renewed online.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Is it true that travel cover refunds {} of nonrefundable bookings?", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "The investigator found that {} of the water damage was preexisting.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Installing a smoke alarm can cut your home premium by {}.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "We were told that {} of the hospital bill will be covered.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Pet owners get {} back on veterinary costs under the premium plan.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Your claim history places you in the bracket that pays {} extra.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Agents resolved {} of customer questions during the call last month.", "domain": "insurance", "author": "percent_1"}
+{"lang": "en", "class": "percent", "carrier": "Please confirm that the employer contributes {} toward your health plan.", "domain": "insurance", "author": "percent_1"}

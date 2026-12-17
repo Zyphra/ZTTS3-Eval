@@ -1,0 +1,100 @@
+{"lang": "de", "class": "measure", "carrier": "Für Ihre Sendung haben wir {} als Messwert erfasst.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Paketscanner hat beim Eingang {} gemessen.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte bestätigen Sie, dass die Angabe {} auf dem Etikett korrekt ist.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Versandschein beträgt der Messwert Ihrer Lieferung {}.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie mir sagen, ob {} für diese Sendung stimmt?", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Im Lager wurde für Ihr Paket {} notiert.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Unser Zusteller meldet für die heutige Tour {} als Messwert.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "{} wurde bei der Abholung Ihres Pakets festgehalten.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Kühlbox Ihrer Lieferung zeigte beim Öffnen {} an.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte tragen Sie {} in das Feld für die Maße ein.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Ist es richtig, dass im Auftrag {} angegeben wurde?", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Sortieranlage hat bei Ihrer Sendung {} registriert.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Wir haben in der Retourenmeldung {} vermerkt.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Fahrer hat für diese Station {} protokolliert.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Darf ich {} als Messwert für Ihren Versandauftrag übernehmen?", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Auf der Sendungsverfolgung erscheint jetzt {} als letzter Messwert.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Notieren Sie bitte {} auf dem Abholschein.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Paketstation meldet für Ihr Fach {} als Messung.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bei der Nachkontrolle kam unser Lager auf {} für diese Sendung.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Uns liegt für Ihre Lieferung die Angabe {} vor.", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Gutachter hat am Schadensort {} gemessen.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "In Ihrer Schadensmeldung steht als Messwert {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte bestätigen Sie, dass {} in Ihrem Antrag stimmt.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Protokoll des Sachverständigen beträgt der Wert {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Wurde {} von Ihnen selbst gemessen oder vom Handwerker?", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Für die Regulierung benötigen wir die Angabe {} schriftlich.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "{} ist der Wert, den der Gutachter in seinem Bericht nennt.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Unsere Unterlagen zum Wasserschaden enthalten den Messwert {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie uns erklären, wie Sie auf {} gekommen sind?", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Wert {} wurde in Ihre Akte übernommen.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bei der Besichtigung wurde {} als Ergebnis festgehalten.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte geben Sie {} auch im Online-Formular an.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Bericht der Werkstatt nennt für Ihr Fahrzeug {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Wir haben für Ihren Hausratschaden {} vermerkt.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Stimmt es, dass die Messung vor Ort {} ergeben hat?", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Sachbearbeiter hat {} in die Schadensakte eingetragen.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Für Ihren Tarif ist die Angabe {} maßgeblich.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Fahrtenbuch ergibt sich für den Unfalltag {}.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Ihre Angabe von {} prüfen wir noch mit dem Gutachten.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Ich habe Ihnen den Messwert {} per Post bestätigt.", "domain": "insurance", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte bewahren Sie das Medikament bei höchstens {} auf.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Rezept erhalten Sie heute {} von dem Präparat.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Packung enthält {} der Lösung.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Ist es richtig, dass Ihr Arzt {} verordnet hat?", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Nehmen Sie bitte morgens {} von dem Saft.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "{} ist die Menge, die auf Ihrem Rezept steht.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Kühlschrank für Impfstoffe zeigt gerade {} an.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Wir haben für Ihre Rezeptur {} abgefüllt.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie bestätigen, dass auf der Verordnung {} steht?", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Apothekerin hat {} als Tagesmenge notiert.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte lagern Sie die Salbe nicht über {} im Badezimmer.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Im Beipackzettel wird {} als Höchstmenge genannt.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Ihre Nachfüllpackung umfasst {} des Wirkstoffs.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte messen Sie {} mit dem beiliegenden Becher ab.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Unser Botendienst liefert die Bestellung mit {} aus.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Kundenkarte haben Sie zuletzt {} gekauft.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Wir empfehlen Ihnen, täglich etwa {} zu trinken.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Hat das Fieberthermometer bei Ihrem Kind {} angezeigt?", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Inhalationslösung reicht bei {} pro Anwendung länger.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Geben Sie bitte {} in das Badewasser.", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Techniker hat bis zum Verteilerkasten {} gemessen.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Planung liegt Ihr Anschluss {} vom Knotenpunkt entfernt.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Für die Verlegung benötigen wir {} Kabel.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte bestätigen Sie, dass {} Leitung bis zur Wohnung reicht.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Im Auftrag ist als Kabellänge {} vermerkt.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Router darf laut Hersteller nicht wärmer als {} werden.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Entfernung zum nächsten Sendemast beträgt {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie mir sagen, ob {} für Ihre Hausverkabelung reicht?", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "{} ist die Strecke, die unser Netzplan für Ihren Anschluss ausweist.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Unser Monteur hat im Hausanschlussraum {} notiert.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Das Ersatzgerät wird mit {} als Versandgewicht verschickt.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Messprotokoll ergibt sich für die Glasfaser {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Wir haben für Ihren Glasfaserausbau {} Grabung eingeplant.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Ist es korrekt, dass die Leitung {} lang ist?", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Im Serverraum wurde zuletzt {} gemessen.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte tragen Sie {} als Kabellänge im Portal ein.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Abstand zwischen Router und Repeater sollte {} nicht überschreiten.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Ausbauplanung nennt für Ihre Straße {}.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Unser Kundendienst hat {} in Ihrem Störungsticket eingetragen.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Für die Außenantenne empfehlen wir einen Mast mit {} Höhe.", "domain": "telecom", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Im Schließfach dürfen Sie höchstens {} lagern.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Goldbarren in Ihrem Depot wiegt laut Zertifikat {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte bestätigen Sie, dass {} im Kreditantrag für die Wohnfläche korrekt ist.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Gutachten zur Immobilie beträgt der Wert {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Für die Baufinanzierung haben wir {} als Grundstücksbreite übernommen.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Können Sie mir sagen, ob {} im Exposé richtig angegeben ist?", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "{} steht im Gutachten für den Abstand zur Grundstücksgrenze.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Tresorraum wird konstant auf {} gehalten.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Ihre Edelmetallbestellung umfasst {} Feingold.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Wir haben im Darlehensvertrag {} als Grundstückstiefe vermerkt.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Ist es richtig, dass Ihr Pendelweg {} beträgt?", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Die Münzrolle aus Ihrer Einzahlung wiegt {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Laut Bauplan ergibt sich für die Garage {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Bitte tragen Sie {} als Entfernung zur Arbeitsstätte ein.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Das Wertpaket für Ihre Filiale wurde mit {} gewogen.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Der Sachverständige nennt für die Deckenhöhe {}.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Für den Firmenkredit haben Sie {} als Lagerkapazität angegeben.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Unser Berater hat {} in Ihren Unterlagen notiert.", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "Stimmt die Angabe {} für die Länge Ihres Grundstücks?", "domain": "banking", "author": "measure_2"}
+{"lang": "de", "class": "measure", "carrier": "In der Beleihungsprüfung wurde {} als Messwert festgehalten.", "domain": "banking", "author": "measure_2"}

@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "decimal", "carrier": "本日の商品評価の平均値は{}となっております。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様のポイント倍率は現在{}に設定されています。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "この商品の口コミ評価は{}ですので、ご安心ください。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "レジの集計では、本日の客単価指数が{}と出ています。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "在庫回転率は先月の時点で{}でした。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "店舗の満足度スコアは{}まで上がりました！", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "会員ランクの係数は{}として計算されます。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらの棚の売上比率は{}と記録されています。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "今期の値引き係数を{}に変更してもよろしいですか？", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お買い上げ商品の換算値は{}になります。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "システム上の購入係数は{}と表示されています。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらのサイズ表の測定値は{}です。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "レビューの総合点は{}とお考えください。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お手数ですが、伝票の数値欄に{}とご記入ください。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "返品率の目標値は{}に据え置かれています。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "本日の来店指数は{}で、平日としては高めです。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "{}という評価は、当店の商品の中でも上位です。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様のアカウントには、累計値として{}が登録されています。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらの商品の比較値は{}となりますが、よろしいでしょうか？", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "売場ごとの効率指標は{}と報告されました。", "domain": "retail", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お薬の血中濃度の測定値は{}と記録されています。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "前回の検査結果では、数値が{}でした。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "処方箋に記載された換算係数は{}です。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "体重あたりの投与係数は{}で計算しております。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お薬手帳には{}という値が書かれていますね。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "薬剤師が確認した濃度比は{}となっております。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらの血糖値の記録は{}で間違いございませんか？", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "調剤時の希釈倍率は{}に設定されています。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の腎機能の指標は{}と伺っております。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "体温計の表示が{}でしたら、すぐにご連絡ください。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "検査値が{}を超える場合は、服用をお控えください。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "システムには前回の測定値として{}が登録されています。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お薬の効果判定の指数は{}と出ております。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "ご自宅で測った数値を、こちらの用紙に{}とお書きください。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "今回の処方の換算値は{}になりますので、ご確認ください。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "肝機能の数値は{}で、前回より改善しています。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "{}という数値は、基準範囲内に収まっております。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お子様の体格指数は{}として計算しました。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "検査センターからの報告では、値は{}でした。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "成分の含有比率は{}と表示されております。", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の端末のソフトウェアバージョンは{}です。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "現在の通信品質の指標は{}と表示されています。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "回線の測定値は{}で、正常な範囲です。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "アプリのバージョンを{}に更新してください。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "電波の強さの指数は{}と記録されています。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "今月のデータ使用量の比率は{}となっております。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "ルーターのファームウェアは{}が最新版です。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の通信速度の平均値は{}でした。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "システム上の遅延値は{}と出ていますが、ご不便はありませんか？", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "料金プランの割引係数は{}で計算されております。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "接続試験の結果、数値は{}となりました。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "{}というバージョンは、すでにサポートが終了しております。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お手元の画面に{}と表示されていれば、設定は完了です。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "回線の損失値は{}として記録されています。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "アンテナの感度を{}に調整いたしました。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "前回の点検では、信号の比率が{}でした。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "通話品質の評価値は{}と報告されています。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらの端末の性能指数は{}となります。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "設定画面の数値欄に{}と入力していただけますか？", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の利用係数は{}に更新されました。", "domain": "telecom", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "前回の診察時の測定値は{}と記録されています。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "検査結果の数値は{}でしたので、再検査をお願いします。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の体格指数は{}と登録されております。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "予約前に測った体温が{}でしたら、受付にお伝えください。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "血液検査の値は{}で、先生からご説明があります。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "視力検査の結果は{}となっております。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "カルテには前回の値として{}が書かれています。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "問診票の数値欄には{}とご記入ください。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "当日の検査で{}を上回った場合は、日程を変更いたします。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "先月の測定では{}という結果でした。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "担当医によると、指標は{}まで下がっているそうです。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "受付の記録では、身体指数が{}となっていますね。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "{}という値は、経過観察の範囲に入っています。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "次回の予約では、数値が{}以下かどうかを確認します。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お子様の成長曲線の値は{}と記録しました。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "検査センターから{}という結果が届いております。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "前回の採血の結果は{}でしたが、お変わりありませんか？", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "診察券に登録された基準値は{}です。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "再診の目安となる数値は{}とされています。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "看護師が測定した値は{}でした。", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の会員ステータスの係数は{}となっております。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "このホテルの口コミ評価は{}です。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "ご予約のマイル換算率は{}で計算されます。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "為替の換算レートは本日{}となっております。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらの宿の総合評価は{}と高めです！", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "ポイントの付与倍率は{}に設定されています。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "システムには換算値として{}が登録されています。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "旅行保険の係数は{}で計算しております。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お選びの客室の評価点は{}ですが、よろしいですか？", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "航空券の運賃係数は{}と表示されています。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "{}という評価は、この地域では上位のホテルです。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "ご予約画面に{}と表示されていれば問題ございません。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "燃油の調整係数は{}に改定されました。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の搭乗実績の指数は{}と記録されています。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "このツアーの満足度は{}と報告されています。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "空港の混雑指数は現在{}となっております。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "ご利用の割引率の係数として{}が適用されます。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お申し込みのプランの評価値は{}です。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "現地の天候指数は{}と予報されていますので、ご注意ください。", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の予約記録には{}という数値が残っております。", "domain": "travel booking", "author": "decimal_1"}

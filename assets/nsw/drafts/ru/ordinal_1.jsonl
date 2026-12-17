@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш вагон {}, место у окна уже закреплено за вами.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Посадка на ваш рейс идёт через {} выход в южной части терминала.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Подскажите, пожалуйста, как пройти в {} терминал?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Поднимитесь на {} этаж отеля, там находится стойка для групп.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваши места в автобусе — {} ряд у прохода.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Можно ли пересесть в {} вагон, где есть розетки?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш номер в листе ожидания на этот рейс — {}.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Шаттл до гостиницы ждёт вас, ищите {} сектор парковки.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже ваш {} перелёт с нашей авиакомпанией, спасибо!", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Регистрация на круиз проходит через {} причал морского вокзала.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, а {} вагон идёт до конечной станции?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш багаж прибудет на {} транспортёр в зале прилёта.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, пройдите на {} пост досмотра, там сейчас нет очереди.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Поезд прибывает на {} путь, посадка начнётся заранее.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваша группа садится в {} автобус, он стоит у главного входа.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Бронирование подтверждено, ваш {} отель в маршруте находится у моря.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Объявляем посадку: {} вагон, пассажиров просим пройти к поезду.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш номер забронирован, корпус {}, вход со стороны парка.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Для пересадки вам нужен {} терминал, туда ходит бесплатный поезд.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш запрос на возврат билета сейчас {} в очереди.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш платёж {} в очереди на обработку сегодня.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} перевод за день, лимит почти исчерпан.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш талон {}, подойдите к окну, когда он появится на табло.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Кредитный договор продлён, это ваш {} взнос по графику.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Подскажите, пожалуйста, {} пункт договора касается комиссии?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Обратите внимание на {} раздел выписки, там указаны списания.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш вклад открыт, это {} счёт в нашем банке.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Поднимитесь на {} этаж, там отдел ипотечного кредитования.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} запрос на повышение лимита передан менеджеру.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} случай блокировки карты за месяц.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Сегодня {} рабочий день квартала, выписка будет готова завтра.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш номер в очереди к консультанту — {}.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваше обращение зарегистрировано, это {} звонок по этому вопросу.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Для подписи откройте {} лист договора внизу страницы.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мы начислили кешбэк, это ваш {} бонус в программе лояльности.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Проверьте {} абзац соглашения, там описаны условия досрочного погашения.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} платёж по ипотеке прошёл успешно!", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пройдите, пожалуйста, в {} кабинет, там вас ждёт кредитный специалист.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Почему мой перевод стоит {} в списке ожидающих операций?", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это {} отказ по заявке, советуем обратиться в отделение лично.", "domain": "banking", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пройдите, пожалуйста, в {} кабинет на приём к терапевту.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш номер в электронной очереди — {}.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это ваш {} визит к кардиологу, возьмите прошлые анализы.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Процедурный кабинет выше, поднимитесь на {} этаж.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} сеанс физиотерапии назначен на утро.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Подскажите, где находится {} корпус поликлиники?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Сегодня {} день курса, не пропускайте приём таблеток.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, ожидайте у двери, вы {} в списке пациентов.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} укол по графику вакцинации можно сделать в пятницу.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Анализы сдают в {} кабинет рядом с регистратурой.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Врач просит вас занять {} бокс в дневном стационаре.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} перенос вашей записи, пожалуйста, предупреждайте заранее.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваша карта лежит в регистратуре, шкаф {}, полка у окна.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, пожалуйста, {} талон уже вызвали к педиатру?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Вас госпитализируют в {} блок хирургического отделения.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} курс массажа начнётся после осмотра врача.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мы получили ваш {} запрос на выписку из медицинской карты.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Стоматолог ждёт вас, проходите в {} кабинет в конце коридора.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} анализ крови за год, результаты стабильные.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} осмотр у окулиста назначен после обеда.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} звонок в службу поддержки переведён на старшего специалиста.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Вы {} в очереди, оператор скоро ответит.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это ваш {} тариф за год, подумайте о пакетном предложении.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, выберите {} пункт меню для настройки роуминга.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Обратите внимание на {} раздел счета, там указаны платные подписки.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш роутер обновлён, это {} выпуск прошивки в этом году.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Наш мастер приедет к вам, вы {} в его маршруте на сегодня.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Подскажите, пожалуйста, {} канал в пакете уже подключён?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} запрос на перенос номера принят в работу.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Салон связи находится в торговом центре, поднимитесь на {} этаж.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} сбой на вашей линии за неделю, мы направили инженера.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Нажмите {} пункт в настройках, чтобы включить передачу данных.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} абонентский договор оформлен на ту же фамилию.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш дом {} в списке на подключение оптики.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Почему я всё ещё {} в очереди к оператору?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Выберите {} вариант из списка, если хотите сменить тариф.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} пропущенный звонок от нашей службы, перезвоните, пожалуйста.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} пакет интернета активирован до конца периода.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Для замены сим-карты пройдите в {} павильон торгового центра.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, пожалуйста, {} уровень поддержки работает круглосуточно?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш столик {}, у окна с видом на реку.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Проходите, пожалуйста, за {} столик, официант сейчас подойдёт.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это ваш {} заказ у нас, десерт сегодня за счёт заведения!", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Вы {} в листе ожидания на ужин.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Банкет пройдёт в зале наверху, поднимитесь на {} этаж.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Подскажите, пожалуйста, {} столик уже освободился?", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} визит отмечен в карте гостя, скидка начислена.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Посмотрите {} раздел меню, там блюда без глютена.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Курьер уже в пути, ваш заказ {} в очереди на доставку.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} отзыв о нашей кухне мы передали шеф-повару.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Мы забронировали для вас {} кабинет для частного ужина.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "На летней веранде для вас свободен {} ряд у фонтана.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Сегодня {} вечер дегустационного сета, не пропустите!", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} заказ на доставку оформлен, ожидайте курьера.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Это уже {} перенос брони, пожалуйста, подтвердите время визита.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Сейчас подадут {} сет дегустационного меню.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Ваш {} столик у сцены забронирован на вечер пятницы.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Пожалуйста, подождите у входа, вы {} в очереди за столиком.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Гардероб находится внизу, ваш номерок {}.", "domain": "restaurant", "author": "ordinal_1"}
+{"lang": "ru", "class": "ordinal", "carrier": "Скажите, пожалуйста, {} зал сегодня открыт для гостей с детьми?", "domain": "restaurant", "author": "ordinal_1"}

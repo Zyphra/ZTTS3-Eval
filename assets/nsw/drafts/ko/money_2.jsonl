@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "money", "carrier": "왕복 항공권 요금은 세금 포함 {} 입니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "선택하신 호텔의 하룻밤 숙박비는 {} 입니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "예약을 변경하시면 수수료로 {} 을 추가로 내셔야 합니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "렌터카 보증금 {} 은 반납 후 환불됩니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "패키지 여행 상품을 지금 {} 에 판매하고 있습니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "취소하시면 {} 을 돌려받으실 수 있습니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "좌석 업그레이드를 원하시면 {} 을 더 내셔야 합니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "기차표 총액은 {} 으로 결제되었습니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "수하물 초과 요금이 {} 인데 지금 결제하시겠어요?", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "객실 추가 침대 비용은 {} 이라고 안내받았습니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "공항 픽업 서비스 요금은 {} 입니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "여행자 보험을 추가하면 요금에 {} 을 더하게 됩니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "카드로 결제하신 예약 금액은 {} 입니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "조식 포함 요금은 {} 으로 바뀝니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "마일리지를 사용하시면 {} 을 할인받으실 수 있습니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "현지 투어 요금 {} 은 현장에서 내시면 됩니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "성수기 특별 요금이 적용되어 {} 을 청구했습니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "이번 크루즈 여행의 최종 결제 금액은 {} 입니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "환불 예정 금액은 {} 이며 영업일 기준으로 처리됩니다.", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "리조트 이용권을 {} 에 예약해 드릴까요?", "domain": "travel booking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "고객님의 현재 계좌 잔액은 {} 입니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "방금 고객님 계좌로 {} 을 입금했습니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "내일 자동이체로 {} 을 출금할 예정입니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "하루 이체 가능 금액을 {} 으로 변경해 주세요.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "대출 상환액은 매달 {} 입니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "적금 만기 시 받으실 금액은 {} 입니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "수표에 적힌 금액이 {} 맞는지 확인해 주시겠어요?", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "해외 송금 수수료는 {} 입니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "이번 달 카드 결제 예정 금액은 {} 입니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "예금 이자로 {} 을 지급해 드렸습니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "현금 인출 금액 {} 을 확인하시고 버튼을 눌러 주세요.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "연체 이자로 {} 을 부과했으니 확인 바랍니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "송금하실 금액이 {} 맞으신가요?", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "마이너스 통장 사용액은 현재 {} 입니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "체크카드로 결제하신 {} 은 승인이 거절되었습니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "보내실 금액 {} 을 입력하셨습니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "신용카드 포인트를 {} 으로 전환해 드렸습니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "정기 예금에 {} 을 넣고 싶습니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "창구에서 {} 을 찾으시려면 신분증이 필요합니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "최근 거래 내역에 {} 출금 기록이 있습니다.", "domain": "banking", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "오늘 저녁 식사 비용은 모두 {} 입니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "코스 요리는 고객당 {} 입니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "계산서에 찍힌 금액이 {} 인데 맞나요?", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "단체 예약 보증금으로 {} 을 받고 있습니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "배달 최소 주문 금액은 {} 입니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "추천드리는 와인은 병당 {} 에 드립니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "오늘의 점심 특선은 {} 입니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "쿠폰을 쓰시면 {} 을 할인해 드립니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "봉사료를 포함하여 {} 을 결제하시면 됩니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "생일 케이크 추가 비용은 {} 이에요.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "포장 주문 합계는 {} 입니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "따로 계산하시면 각자 {} 씩 내시면 됩니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "배달비는 별도로 {} 을 받습니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "디저트 세트를 {} 에 추가하시겠어요?", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "룸을 이용하시면 이용료로 {} 을 받습니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "카드로 {} 결제해 드릴게요.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "남은 선불 금액은 {} 입니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "대표 메뉴 가격이 {} 으로 올랐습니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "영수증을 보니 음료값이 {} 이네요.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "주말 뷔페 요금은 {} 입니다.", "domain": "restaurant", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "이번 달 휴대폰 요금은 {} 입니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "데이터 무제한 요금제는 매월 {} 입니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "청구서에는 단말기 할부금 {} 도 포함되어 있습니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "인터넷 결합 할인으로 요금을 {} 줄였습니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "해외에서 사용하신 로밍 요금은 {} 입니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "위약금은 {} 으로 계산됩니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "소액결제 최대 금액을 {} 으로 낮춰 주세요.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "미납 금액 {} 을 납부하셔야 회선이 다시 열립니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "새 스마트폰 출고가는 {} 입니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "가족 결합 시 월 요금이 {} 으로 바뀝니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "지난달보다 요금이 {} 더 나왔는데 이유가 뭔가요?", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "부가서비스 요금으로 매달 {} 을 내고 계십니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "유심 교체 비용은 {} 입니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "선불폰에 {} 을 충전해 드렸습니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "약정 할인 금액은 매월 {} 입니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "요금 정정으로 {} 을 환급해 드리겠습니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "인터넷 설치비 {} 은 다음 청구서에 포함됩니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "콘텐츠 이용료로 {} 을 결제하셨습니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "고객님께서 납부하실 총액은 {} 입니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "요금제를 바꾸시면 {} 을 아끼실 수 있습니다.", "domain": "telecom", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "이번 달 전기 요금은 {} 입니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "도시가스 사용 요금으로 {} 을 청구했습니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "수도 요금 {} 을 납부해 주시기 바랍니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "관리비 고지서에 찍힌 금액은 {} 입니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "고지서에는 연체 가산금 {} 도 포함되어 있습니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "자동 납부 계좌에서 {} 을 출금할 예정입니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "난방비가 지난겨울보다 {} 더 나왔습니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "누진 구간이 적용되어 {} 을 더 내셔야 합니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "계량기 교체 비용은 {} 입니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "미납된 공과금은 모두 {} 입니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "에너지 바우처로 {} 을 지원받으실 수 있습니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "전입 정산 금액 {} 을 확인해 주세요.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "하수도 사용료는 {} 으로 산정되었습니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "분할 납부를 신청하시면 매달 {} 씩 내시면 됩니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "과다 청구된 {} 은 다음 고지서에서 차감됩니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "쓰레기 봉투 구입비로 {} 을 결제하셨습니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "가스 안전 점검 후에 {} 을 따로 내야 하나요?", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "전기차 충전 요금 {} 은 관리비에 합산했습니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "전출 정산 요금은 {} 입니다.", "domain": "utilities", "author": "money_2"}
+{"lang": "ko", "class": "money", "carrier": "고지서 금액이 {} 인데 확인 부탁드립니다.", "domain": "utilities", "author": "money_2"}

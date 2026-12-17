@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "address", "carrier": "请到{}的门诊大楼挂号候诊。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您预约的体检地点在{}，请提前到达。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "复诊时请直接前往{}的社区卫生服务中心。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问您说的诊所是不是在{}？", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "牙科分院已经搬到{}，请您留意。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "明天上午的疫苗接种改在{}进行。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您的家庭医生在{}坐诊，欢迎随时咨询。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "如果找不到医院，请导航到{}。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "专家门诊临时调整到{}，给您带来不便敬请谅解。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请把检查报告送到{}的医生办公室。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您能确认一下就诊地址是{}吗？", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "康复中心位于{}，停车场在后门。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "抽血化验请去{}，记得空腹前往。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "系统显示您登记的居住地址为{}。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "眼科诊所的新地址是{}，请勿走错。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请您核对：本次上门护理的地址是{}。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "儿童保健科在{}，可以乘坐公交到达。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "我们会把药品寄到{}，请保持电话畅通。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "中医馆就在{}，旁边有一家药店。", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问{}附近有没有可以做核磁共振的医院？", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您家的燃气表登记在{}名下。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "维修师傅今天下午会去{}检查水管。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问需要开通宽带的地址是{}吗？", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "因管道施工，{}今晚将暂停供水。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "营业厅已迁至{}，欢迎前来办理业务。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您申请过户的房屋地址为{}，请确认。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "抄表员将于本周上门到{}核对读数。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "{}的供电线路正在抢修，请耐心等待。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请把缴费通知单寄到{}。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "系统里您的用电地址是{}，对吗？", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "我们已经受理{}的暖气报修申请。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "新装的水表安装在{}的楼道里。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问您要停用服务的房屋是不是在{}？", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "物业服务中心设在{}，工作日都可以办理。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您提交的地址{}与账户信息不一致。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "施工队计划下周在{}更换燃气管线。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "如需办理销户，请携带证件前往{}。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您好，{}的停电通知已经发送到您的手机上。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请再说一遍，需要安装的地址是{}吗？", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "本季度的检修范围包括{}的全部住户。", "domain": "utilities", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "我们的旗舰店位于{}，营业到晚上十点。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问{}那家分店今天有货吗？", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您可以到{}的门店自提商品。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "新店开业地址在{}，欢迎光临。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "退换货请把商品送到{}的服务台。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您预订的家具将配送到{}，对吗？", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "会员活动在{}的商场中庭举行。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问最近的专卖店是不是在{}？", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "这款手机只有{}的体验店有现货。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您的收货地址目前填写的是{}。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "超市已经从老地方搬到{}了。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问您能把发票寄到{}吗？", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "周末促销期间，{}的门店人会比较多。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "安装师傅会按照{}上门安装空调。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "我们在{}新开了一家烘焙店。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "如果线上缺货，可以去{}看看。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请把这批货送到{}的仓库门口。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "我想把默认地址改成{}，可以吗？", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您好，{}的门店今天提前关门。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "售后维修点设在{}，请带好购物凭证。", "domain": "retail", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您的包裹将派送到{}，请注意查收。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "快递员已到达{}，请下楼取件。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问收件地址是不是{}？", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "由于地址不详，包裹暂存在{}的驿站。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "寄件人填写的地址为{}。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请把退件寄回{}的售后中心。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您的快递在{}派送失败，请联系我们。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "今天下午会有人到{}上门取件。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "我们需要您确认{}这个收货地址。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您的包裹已从{}发出，正在运输途中。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问能把配送地址改为{}吗？", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "驿站已经搬到{}，取件时请注意。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "这份文件请务必送到{}的前台。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "系统显示收件人住在{}。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请到{}的自提柜领取您的包裹。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "包裹因无人签收，已退回{}的网点。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您好，{}附近今天的派送会稍有延迟。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请在备注里写明送到{}的后门。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "快递柜位于{}的小区门口。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您寄往{}的包裹已经签收了。", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您预订的酒店位于{}，步行可到地铁站。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "接机司机会把您送到{}。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问您要去的民宿是在{}吗？", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "旅行团的集合地点定在{}。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您预订的租车门店在{}，请按时取车。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "酒店已经为您安排好前往{}的接送车。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问从机场到{}大概需要多久？", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "我们的旅游服务中心设在{}。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "退房后可以把行李寄存在{}的前台。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "本次行程的入住地址是{}，请保存好。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "导游明早会在{}等候各位。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问您需要预订{}附近的餐厅吗？", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "景区的售票处已经迁到{}。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您的签证材料请寄到{}的办事处。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "我们为您订的公寓在{}，周边很安静。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请让出租车司机送您到{}。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "返程大巴会停在{}，请准时上车。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "您订的青旅位于{}，离老城区很近。", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "请问{}附近有方便停车的酒店吗？", "domain": "travel booking", "author": "address_2"}
+{"lang": "zh", "class": "address", "carrier": "如需改签，请前往{}的售票窗口办理。", "domain": "travel booking", "author": "address_2"}

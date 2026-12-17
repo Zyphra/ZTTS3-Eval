@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "cardinal", "carrier": "今月の配達件数は{}件に達しました。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お荷物の追跡番号は{}でございます。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "倉庫に保管中の荷物は現在{}個です。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年度の集荷実績は{}件を超えました。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "配送センターでは昨日{}個の荷物を仕分けました。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "再配達の受付件数は{}件と記録されています。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "このルートの累計走行距離は{}として登録されています。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の会員番号は{}で間違いありませんか？", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "年末の繁忙期には{}個の荷物が届く見込みです。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "伝票に記載された番号{}をご確認ください。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "当社の配達員は全国で{}名在籍しております。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今週お届けした宅配便は{}個でした。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お問い合わせいただいた荷物は{}番の棚にございます。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "保管期限切れの荷物が{}個たまっています。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "システム上の受付番号は{}と表示されております。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "{}件のご依頼を本日中に処理する予定です。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今期の不在持ち戻りは{}件にのぼりました。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "配送料のお支払いポイントは{}ポイントとなります。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "こちらの営業所の取扱件数は{}件ですか？", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お手元の控えにある番号{}を窓口でお伝えください。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の診察券番号は{}となっております。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "当院の今年の予約件数は{}件を超えました。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "診察券の番号{}を受付でお知らせください。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今月のオンライン予約は{}件に達しています。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "患者様の登録番号は{}で合っていますか？", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "本日の受付番号は{}番です。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨年度の来院者数は延べ{}人でした。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "検査の予約枠は残り{}枠となっております。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "カルテ番号{}の方は診察室へお入りください。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "健診の受診者は累計で{}名にのぼります。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "予約システムには{}と登録されています。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "このクリニックの会員数は{}人ですか？", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "紹介状の管理番号は{}でございます。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "{}件の予約変更をすでに承りました。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お呼び出しの際は番号{}でお呼びします。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年のワクチン接種件数は{}件に達しました。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "保険証に記載の記号番号{}をご入力ください。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "当院の電子カルテには{}件の記録がございます。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お待ちの患者様は現在{}人となっています。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "受付票の番号が{}であることをご確認ください。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の証券番号は{}となっております。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "契約者番号{}についてお問い合わせいただきました。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年度の保険金請求件数は{}件でした。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "弊社の契約者数は全国で{}名を超えております。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご契約の管理番号は{}で間違いございませんか？", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お支払い済みの事故件数は累計{}件です。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "システムには契約番号{}と登録されています。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご加入いただいている口数は{}口となっております。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨年の新規契約は{}件にのぼりました。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お手続きの際は証券番号{}をお伝えください。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "現在審査中の案件は{}件ございます。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の累計ポイントは{}ポイントです。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今期の解約件数は{}件と報告されています。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "受付番号は{}でよろしいでしょうか？", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "担当窓口では月に{}件のご相談を受けております。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "{}件の請求書類が本日届きました。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "代理店の登録コードは{}でございます。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "こちらの事故受付番号{}を控えておいてください。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "弊社の保有契約は{}件に達しました。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "更新のお知らせは{}名のお客様へ送付済みです。", "domain": "insurance", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様のポイント残高は{}ポイントです。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "この商品の在庫は現在{}個ございます。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "会員番号{}でお間違いないでしょうか？", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "本日のご来店者数は{}人となりました。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今月の販売数は{}点を記録しました。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "レシートに記載の番号{}をお知らせください。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "当店の会員様は{}名にのぼります。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "商品コードは{}と登録されています。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "倉庫にはまだ{}点の在庫が残っております。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年の売上個数は{}個を超えました。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お取り置きの受付番号は{}でございます。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "{}点の商品が本日入荷いたしました。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "このキャンペーンには{}件の応募がありましたか？", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご注文番号{}の商品を発送いたしました。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "アプリの登録者数は{}人に達しています。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の購入履歴には{}件の記録がございます。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "店舗全体の陳列商品は{}点です。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お問い合わせ番号は{}でよろしいですか？", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "セール期間中に{}個が売れました。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "返品受付の管理番号{}を店員にお見せください。", "domain": "retail", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お薬手帳の登録番号は{}となっております。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "処方箋の受付番号{}でお呼びいたします。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今月お渡しした処方箋は{}枚でした。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "当薬局の在庫錠数は現在{}錠です。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お客様の患者番号は{}で合っていますか？", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今年の調剤件数は{}件に達しました。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お薬の在庫管理番号は{}と登録されています。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "店舗のポイント残高は{}ポイントでございます。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "{}件の処方箋を本日受け付けました。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "この医薬品の製造番号は{}です。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "受付票に記載された番号{}をお確かめください。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "昨年度のご来局者数は延べ{}人でした。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "倉庫には{}箱の在庫が保管されています。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お薬の引換番号は{}でよろしいでしょうか？", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "オンライン服薬指導の件数は{}件となりました。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "当店の会員登録は{}名を超えております。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "ご予約番号{}のお薬をご用意しております。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "今期のジェネリック調剤数は{}件でした。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "お手元の番号札{}を窓口にお出しください。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "ja", "class": "cardinal", "carrier": "この薬局で扱う医薬品は{}品目ございます。", "domain": "pharmacy", "author": "cardinal_1"}

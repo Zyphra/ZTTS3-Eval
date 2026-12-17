@@ -1,0 +1,100 @@
+{"lang": "de", "class": "characters", "carrier": "Ihre Buchungsnummer lautet {} und steht auch in der Bestätigung.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte halten Sie den Reservierungscode {} beim Check-in bereit.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Könnten Sie mir den Buchungscode {} noch einmal bestätigen?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Code {} gehört zu Ihrer Hotelbuchung in Hamburg.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Kürzel {} finden Sie Ihre Reise in unserer App.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} die richtige Buchungsreferenz für Ihren Flug?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Geben Sie bitte {} auf der Webseite der Fluggesellschaft ein.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Mietwagenreservierung läuft unter der Kennung {} bei unserem Partner.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ich habe die Reservierung {} gerade für Sie geändert.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Für die Umbuchung brauche ich nur den Code {} von Ihnen.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Am Schalter nennen Sie bitte einfach die Referenz {} und Ihren Namen.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Leider finde ich unter {} keine aktive Buchung.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Die Stornierung wurde unter dem Vorgang {} gespeichert.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Ticket mit der Kennung {} ist ab sofort gültig.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie sich bitte {} für spätere Rückfragen zur Reise.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Haben Sie den Buchungscode {} schon in der Mail gefunden?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Unter {} ist Ihre Ferienwohnung für den Sommer reserviert.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte schicken Sie uns den Code {} zusammen mit Ihrer Anfrage.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Gutschein {} kann bei Ihrer nächsten Reise eingelöst werden.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Zugreservierung hat die Auftragsnummer {} erhalten.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Schadensmeldung wurde unter dem Aktenzeichen {} angelegt.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte geben Sie bei jeder Rückfrage die Kennung {} an.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Die Versicherungsnummer {} finden Sie oben auf Ihrem Schreiben.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} das Aktenzeichen Ihres Schadensfalls?", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Unter dem Vorgang {} bearbeiten wir Ihren Antrag auf Kostenübernahme.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie bitte das Kürzel {} für Ihre Unterlagen.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihr neuer Vertrag läuft ab heute unter der Kennung {} weiter.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Könnten Sie mir das Aktenzeichen {} bitte buchstabieren?", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Gutachter hat den Bericht zum Fall {} bereits hochgeladen.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Zugangscode {} melden Sie sich im Kundenportal an.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Wir haben Ihre Kündigung unter {} registriert.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte schreiben Sie {} in den Betreff Ihrer Nachricht.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Die Police mit der Kennung {} wurde erfolgreich verlängert.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Laut unseren Unterlagen gehört der Vertrag {} zu Ihrem Haushalt.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Haben Sie den Code {} aus unserem Brief zur Hand?", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Rückerstattung wird unter dem Zeichen {} überwiesen.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Schaden am Fahrzeug ist unter {} vermerkt.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Leider passt das Aktenzeichen {} nicht zu Ihrem Namen.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Für die Zusatzversicherung brauchen wir noch die Kennung {} von Ihnen.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Sobald der Fall {} abgeschlossen ist, informieren wir Sie.", "domain": "insurance", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Bestellnummer lautet {} und steht auf der Rechnung.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Rabattcode {} sparen Sie bei Ihrem nächsten Einkauf.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Können Sie mir bitte die Artikelnummer {} vom Etikett vorlesen?", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Die Sendung zu Ihrer Bestellung trägt die Kennung {} im System.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte geben Sie den Gutscheincode {} an der Kasse an.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Artikel {} ist leider gerade nicht vorrätig.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} die Nummer auf Ihrem Kassenbon?", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Rücksendung wurde unter dem Vorgang {} erfasst.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Wir haben den Umtausch für {} bereits freigegeben.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie sich bitte den Abholcode {} für die Filiale.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Laut Lagerbestand ist das Modell {} morgen wieder lieferbar.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Haben Sie den Aktionscode {} schon in Ihrem Konto eingelöst?", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Kundenkonto ist unter dem Kürzel {} gespeichert.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte nennen Sie mir den Code {} von der Rückseite der Karte.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Die Reklamation läuft unter dem Zeichen {} bei unserem Kundendienst.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Unter {} können Sie den Status Ihres Pakets verfolgen.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Abholschein mit dem Code {} liegt der Lieferung bei.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Leider ist der Rabattcode {} bereits abgelaufen.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Suchen Sie im Onlineshop einfach nach {} und legen Sie es in den Warenkorb.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Treuekarte hat die Kennung {} und ist sofort aktiv.", "domain": "retail", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihr Termin ist unter der Kennung {} in der Praxis gespeichert.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte bringen Sie den Überweisungscode {} zur Untersuchung mit.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Code {} können Sie Ihren Termin online verschieben.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} die Patientennummer auf Ihrer Karte?", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Die Laborergebnisse finden Sie unter dem Zeichen {} im Portal.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Nennen Sie am Empfang bitte einfach den Code {} und Ihren Namen.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Terminbestätigung trägt die Kennung {} in der Betreffzeile.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Könnten Sie mir den Buchungscode {} bitte noch einmal vorlesen?", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Unter {} haben wir Ihre Vorsorgeuntersuchung eingetragen.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Befund zum Auftrag {} ist heute eingegangen.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte geben Sie {} ein, um sich im Patientenportal anzumelden.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Absage wurde unter dem Vorgang {} vermerkt.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie sich bitte {} für den Folgetermin.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Das Rezept mit der Kennung {} liegt in der Apotheke bereit.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Haben Sie den Termincode {} schon in Ihrer Nachricht gesehen?", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Laut Kalender gehört der Code {} zu Ihrer Impfung.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Krankenakte ist unter dem Kürzel {} abgelegt.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Leider ist der Code {} für diese Praxis nicht gültig.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Mit {} können Sie den Videotermin mit Ihrer Ärztin starten.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Die Überweisung zum Facharzt läuft unter {} weiter.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Tischreservierung lautet {} und gilt für heute Abend.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte nennen Sie am Eingang die Reservierung {} und Ihren Namen.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Gutscheincode {} erhalten Sie ein Dessert gratis.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ist {} die Bestellnummer von Ihrem Lieferauftrag?", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Abholbestellung ist unter dem Code {} fertig.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Könnten Sie mir den Reservierungscode {} kurz bestätigen?", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Das WLAN im Restaurant hat das Passwort {} für alle Gäste.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Lieferdienst hat Ihre Bestellung unter {} angenommen.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Notieren Sie sich bitte {} für die Abholung an der Theke.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Leider finde ich keine Reservierung unter {} im Buch.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Bewertung wurde unter dem Vorgang {} gespeichert.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Mit dem Code {} können Sie Ihre Rechnung online abrufen.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Haben Sie den Aktionscode {} aus unserem Newsletter dabei?", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Die Feier im Nebenraum läuft unter dem Kürzel {} bei uns.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Bitte zeigen Sie dem Fahrer den Abholcode {} vor.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Unter {} haben wir Ihre Allergiehinweise für den Abend hinterlegt.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Der Gutschein {} ist noch bis Jahresende gültig.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Ihre Stornierung für heute Abend hat die Kennung {} bekommen.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Geben Sie bitte {} in der App ein, um den Tisch zu bestätigen.", "domain": "restaurant", "author": "characters_2"}
+{"lang": "de", "class": "characters", "carrier": "Wir haben Ihr Catering unter der Referenz {} eingeplant.", "domain": "restaurant", "author": "characters_2"}

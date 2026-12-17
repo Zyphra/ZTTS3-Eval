@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "ordinal", "carrier": "Votre ordonnance en est à son {} renouvellement cette année.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "La boîte de gélules se trouve au {} rayon, côté gauche.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Vous êtes le {} client en attente au comptoir des ordonnances.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Est-ce votre {} achat de ce sirop depuis le début du traitement ?", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le pharmacien vous appellera lorsque le {} ticket sera affiché.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre officine fête ce mois-ci son {} anniversaire dans le quartier.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Prenez la gélule rouge dès le {} jour de traitement.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le vaccin antigrippal est rangé sur la {} étagère du réfrigérateur.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pouvez-vous confirmer qu'il s'agit de votre {} délivrance de ce médicament ?", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre carte fidélité vous offre une remise au {} passage en caisse.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le préparateur indique que votre commande occupe le {} rang de la liste.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Selon le registre, c'est la {} fois que ce produit est réclamé.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci de patienter, votre dossier est passé en {} position.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le casier de retrait correspondant porte le {} numéro de la rangée.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "La notice précise que la posologie change à partir du {} jour.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce générique figure au {} rang des ventes de notre pharmacie.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre mutuelle rembourse intégralement à partir du {} flacon acheté.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Je vous rappelle que c'est votre {} retrait sur cette ordonnance.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le conseiller vous attend au {} guichet, juste après la parapharmacie.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Signalez-nous tout effet indésirable avant la {} prise du traitement.", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le cabinet du docteur Martin se trouve au {} étage.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre consultation sera la {} séance de rééducation prévue.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Vous êtes actuellement le {} patient sur la liste d'attente.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Est-ce bien votre {} rendez-vous avec ce spécialiste ?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "La salle de radiologie est au {} niveau du bâtiment principal.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci de vous présenter au {} bureau d'accueil pour l'enregistrement.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre séance de kinésithérapie est la {} de votre protocole.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le laboratoire d'analyses se situe au {} sous-sol de la clinique.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre enfant passera sa visite de contrôle au {} mois de vie.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Nous avons noté que c'est votre {} report de rendez-vous.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Prenez l'ascenseur jusqu'au {} étage, puis tournez à droite.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre nom apparaît en {} position dans le planning de demain.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le médecin souhaite vous revoir à la {} semaine de grossesse.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "La chambre de votre proche se trouve dans le {} couloir.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre dossier prévoit la {} injection lors de la prochaine visite.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pourriez-vous rappeler le secrétariat avant votre {} consultation ?", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Cette clinique célèbre son {} anniversaire avec une journée portes ouvertes.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le service de cardiologie a déménagé au {} étage du pavillon nord.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre bilan de santé correspond au {} examen annuel enregistré.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Veuillez attendre l'appel du {} box avant d'entrer.", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Les chaussures de sport sont au {} rayon, près des cabines.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Félicitations, vous êtes notre {} client de la journée !", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le service après-vente se trouve au {} étage du magasin.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "C'est déjà votre {} commande dans notre boutique en ligne.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre colis est en {} position dans la file de préparation.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le rayon électroménager occupe la {} allée à gauche de l'entrée.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pour votre {} achat, la livraison vous sera offerte.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre enseigne fête son {} anniversaire avec des promotions exceptionnelles.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pouvez-vous me dire si c'est votre {} retour de produit ?", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le vêtement que vous cherchez est sur le {} portant.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre carte cadeau sera activée dès le {} passage en caisse.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Cet article se classe au {} rang de nos meilleures ventes.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Les jouets sont rangés sur la {} étagère, juste derrière vous.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci de vous rendre à la {} caisse, elle vient d'ouvrir.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Cette réclamation est la {} que nous recevons pour ce modèle.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le salon de coiffure du centre commercial est au {} niveau.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre fidélité est récompensée à la {} visite enregistrée.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Est-ce que le cadeau est pour son {} anniversaire ?", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le parking réservé aux clients se trouve au {} sous-sol.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le vendeur vous attend dans la {} cabine d'essayage.", "domain": "retail", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Vous êtes le {} appelant dans la file d'attente.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre forfait entre dans son {} mois d'engagement.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "C'est votre {} signalement de coupure depuis le début de l'année.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre boutique de téléphonie se trouve au {} étage de la galerie.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le technicien interviendra lors du {} créneau de la matinée.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Est-ce votre {} demande de changement de carte SIM ?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre réclamation est passée au {} niveau de traitement.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre opérateur célèbre son {} anniversaire avec des offres spéciales.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre box sera remplacée à partir du {} incident constaté.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci de patienter, un conseiller prendra le {} appel en attente.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre ligne figure en {} position sur la liste des raccordements.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre fidélité vous donne droit à un cadeau à la {} année.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le relais de votre quartier est le {} installé dans la commune.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Cette facture correspond à votre {} mois d'abonnement.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre réseau arrive au {} rang du classement national de couverture.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pourriez-vous préciser si c'est votre {} essai de connexion ?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le dossier technique en est à sa {} relance auprès du service.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre parrainage sera validé dès le {} filleul inscrit.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le guichet des abonnements est le {} à droite de l'entrée.", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Avez-vous déjà redémarré le modem avant ce {} appel ?", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre place se trouve dans la {} voiture du train.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre chambre d'hôtel est située au {} étage, côté jardin.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Vous êtes le {} passager sur la liste d'attente du vol.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pouvez-vous confirmer votre siège au {} rang de la cabine ?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre séjour est votre {} réservation chez nous cette année.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "L'embarquement se fera par la {} porte du terminal.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le restaurant panoramique de l'hôtel se trouve au {} étage.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre cabine de croisière est située sur le {} pont.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Nous vous offrons un surclassement pour votre {} voyage avec nous.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "La navette s'arrête au {} arrêt après la gare centrale.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre hôtel se situe dans le {} arrondissement de Paris.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "C'est la {} modification de votre réservation, des frais s'appliquent.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre statut de membre change à partir du {} vol effectué.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le comptoir d'enregistrement est le {} sur votre gauche.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre appartement de vacances est au {} étage sans ascenseur.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce circuit fête sa {} édition cet été.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre nuit offerte est accordée à partir du {} séjour réservé.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le bagage enregistré sera livré sur le {} tapis.", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Souhaitez-vous votre siège au {} rang, près de l'issue de secours ?", "domain": "travel booking", "author": "ordinal_1"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre groupe partira lors du {} départ de la journée.", "domain": "travel booking", "author": "ordinal_1"}

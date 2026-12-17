@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "decimal", "carrier": "이번 택배의 배송 만족도 평점은 {} 입니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님 지역의 평균 배송 지연 지수는 {} 로 집계되었습니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "택배 기사님에 대한 평가 점수는 {} 입니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "현재 물류센터 처리율 지표는 {} 로 표시됩니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "해당 상자의 부피 환산 계수는 {} 입니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "배송 추적 앱의 최신 버전은 {} 입니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "지난주 반품 비율 지표가 {} 로 확인되었습니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "{} 이라는 혼잡 지수가 오늘 오후 배송에 반영됩니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "우리 동네 배송 품질 점수가 {} 로 올랐네요!", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "화물 적재 효율 지수는 {} 로 기록되어 있습니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "택배 서비스 평가에서 저희 회사는 {} 점을 받았습니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "포장 상태 평가 결과는 {} 로 양호합니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "배송 지연 보상 산정 계수는 {} 입니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "고객센터 응답 만족도는 지금 {} 로 나타납니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "문의하신 송장에 적힌 할증 배율이 {} 맞나요?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "기사님 배정 우선순위 점수를 {} 로 조정해 주세요.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "냉장 택배의 신선도 지수는 도착 당시 {} 였습니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "분실 사고율 지표가 {} 로 낮아졌습니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "배송 경로 최적화 점수가 {} 로 산출되었습니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 분기 정시 도착 지수는 {} 입니다.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "선택하신 호텔의 투숙객 평점은 {} 입니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "선택하신 항공편의 정시 운항 지수는 {} 로 안내됩니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "예약하신 리조트는 리뷰 평점 {} 를 받았습니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "현재 적용되는 성수기 요금 배율은 {} 입니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "여행 예약 앱을 {} 버전으로 업데이트해 주세요.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "말씀하신 숙소의 청결도 점수가 {} 로 꽤 높네요!", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님의 회원 등급 산정 점수는 {} 입니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "해당 객실의 전망 평가는 {} 로 표시되어 있습니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "마일리지 적립 배율이 {} 로 변경되었습니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "{} 라는 평점은 문의하신 지역 숙소 가운데 최고 수준입니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "투어 상품 만족도는 지난달 {} 로 집계되었습니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "렌터카 업체의 서비스 평점은 {} 입니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "선택하신 게스트하우스의 위치 점수가 {} 인가요?", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "취소 수수료 산정 계수는 {} 로 적용됩니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "항공사 수하물 처리 만족도는 {} 입니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "패키지 여행 재구매 지수가 {} 로 올랐습니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "공항 라운지 이용 평가 점수는 {} 로 나타납니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "말씀하신 크루즈의 승객 추천 지수는 {} 입니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "예약 사이트에 표시된 친절도 점수는 {} 입니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "여행 보험 위험 등급 지수는 {} 로 책정되었습니다.", "domain": "travel booking", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "저희 식당의 배달 앱 평점은 {} 입니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "오늘 손님들이 매긴 맛 평가는 평균 {} 였습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "해당 메뉴의 매운맛 지수는 {} 로 표시됩니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "위생 점검 결과 점수는 {} 로 확인되었습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "문의하신 와인의 평론가 평점은 {} 입니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "주방 회전율 지표가 이번 주에 {} 로 집계되었습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "{} 이라는 별점 덕분에 예약이 많이 늘었어요!", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "재방문 의사 지수는 {} 로 매우 높습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "선택하신 레시피의 소스 희석 배율은 {} 입니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "맛집 안내서에서 저희 가게는 {} 점을 받았습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "주문 앱의 최신 버전은 {} 입니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "테이블 회전 지수를 {} 로 맞춰 주실 수 있나요?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "직원 친절도 평가는 {} 로 나왔습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "말씀하신 커피의 산미 점수는 {} 입니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "배달 지연 지수가 오늘 저녁 {} 로 올라갔습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "분위기 평점 {} 는 동네 식당 중에서 가장 높습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 달 고객 만족 지표는 {} 입니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "해당 디저트의 당도 지수는 {} 로 표시되어 있습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "단골 고객 적립 배율은 {} 로 변경되었습니다.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "리뷰 사이트의 음식 품질 점수는 {} 인가요?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "문의하신 상품의 구매자 평점은 {} 입니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "매장 재고 회전율은 이번 달 {} 로 집계되었습니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "포인트 적립 배율이 오늘만 {} 로 적용됩니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "선택하신 화장품의 사용 후기 평점은 {} 입니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "쇼핑 앱을 {} 버전으로 업데이트해 주세요.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "{} 라는 만족도 점수가 말씀하신 제품의 인기를 보여 줍니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "매장 방문객 전환 지표는 {} 입니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "해당 운동화의 착화감 점수는 {} 로 표시됩니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "반품률 지수가 지난 분기에 {} 로 떨어졌습니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님의 우수 회원 산정 점수는 {} 입니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "문의하신 노트북의 소비자 평가는 {} 로 나타납니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "진열대 효율 지수를 {} 로 다시 계산해 주세요.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "계산대 대기 지수는 오후에 {} 로 올라갑니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "선택하신 매트리스의 내구성 점수는 {} 인가요?", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "온라인몰 배송 만족도는 {} 로 집계되었습니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "할인 행사 반응 지수가 {} 로 기대보다 높습니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "말씀하신 가방의 품질 평점은 {} 입니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "매장 청결도 평가는 지난 점검에서 {} 였습니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "추천 상품 클릭 지표는 현재 {} 입니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "해당 청소기의 소음 평가 지수는 {} 로 표시되어 있습니다.", "domain": "retail", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님 휴대폰의 운영체제 버전은 {} 입니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "현재 통신망 품질 지수는 {} 로 측정되었습니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "문의하신 요금제의 고객 평점은 {} 입니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "공유기 펌웨어를 {} 버전으로 업데이트해 주세요.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님 지역의 신호 품질 점수는 {} 로 나타납니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "{} 라는 통화 품질 지수는 매우 양호한 수준입니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "상담 서비스 만족도는 이번 달 {} 로 집계되었습니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "선택하신 단말기의 배터리 효율 지수는 {} 입니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "데이터 사용 증가 배율이 {} 로 확인되었습니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "인터넷 안정성 평가는 {} 로 기록되어 있습니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "설치 기사 평가 점수는 {} 였습니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "요금 할인 적용 계수는 {} 로 변경되었습니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "통신사 앱의 최신 버전이 {} 인가요?", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님의 장기 이용 등급 점수는 {} 입니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "망 혼잡 지수가 오늘 밤 {} 로 올라갔습니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "영상 통화 화질 평가는 {} 로 나타납니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "해지 위험 지수를 {} 로 다시 산정해 주세요.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "말씀하신 지역 기지국 가용성 지표는 {} 입니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "고객님 공유기의 응답 지연 지수는 {} 로 표시됩니다.", "domain": "telecom", "author": "decimal_2"}
+{"lang": "ko", "class": "decimal", "carrier": "이번 분기 고객 추천 지수는 {} 입니다.", "domain": "telecom", "author": "decimal_2"}

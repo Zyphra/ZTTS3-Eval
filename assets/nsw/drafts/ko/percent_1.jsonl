@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "percent", "carrier": "고객님의 정기예금 금리는 연 {} 입니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "현재 적용되는 대출 이자율은 {} 로 안내드립니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "이번 달 적금 우대 금리가 {} 인상되었습니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "신용카드 할부 수수료율은 {} 으로 책정되어 있습니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "주택담보대출 금리가 지난달보다 {} 낮아졌습니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "{} 의 우대 금리를 받으시려면 급여 이체가 필요합니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "해외 송금 환전 수수료는 {} 할인된 금액으로 적용됩니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "고객님의 대출 약정 금액 대비 사용률은 현재 {} 입니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "예금 만기 시 중도해지 이율은 {} 로 계산됩니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "적립식 펀드의 최근 수익률이 {} 로 집계되었습니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "신규 가입 고객에게는 {} 추가 금리가 제공됩니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "연체 이자율이 {} 로 조정된 점 양해 부탁드립니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "마이너스 통장 금리는 {} 로 변경될 예정입니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "체크카드 사용 금액의 {} 가 포인트로 적립됩니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "외화 예금 환율 우대는 최대 {} 까지 가능합니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "고객님, 신용대출 금리 {} 로 진행해 드릴까요?", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "자동이체 등록 시 수수료가 {} 감면됩니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "현재 보유하신 채권의 연 수익률은 {} 입니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "청년 전용 적금은 기본 금리에 {} 가 더해집니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "퇴직연금 운용 수익률이 올해 {} 를 기록했습니다.", "domain": "banking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "고객님의 데이터 사용량이 제공량의 {} 에 도달했습니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "가족 결합 할인으로 월 요금이 {} 줄어듭니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "선택약정 가입 시 기본료의 {} 가 할인됩니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "현재 배터리 잔량은 {} 로 표시되고 있습니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "인터넷 결합 상품은 요금이 {} 저렴해집니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "{} 할인 혜택은 약정 기간 동안 유지됩니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "해당 지역의 통화 품질 만족도는 {} 로 조사되었습니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "장기 고객님께는 단말기 대금 {} 할인을 드립니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "남은 데이터가 {} 이하로 떨어지면 문자로 알려드립니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "요금제를 변경하시면 통신비가 약 {} 절감됩니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "멤버십 등급에 따라 영화 예매가 {} 할인됩니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "이번 분기 해지율은 {} 로 지난 분기와 비슷합니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "로밍 요금은 신청 시 {} 저렴하게 이용하실 수 있습니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "공시지원금 대신 요금 {} 할인을 선택하실 수 있습니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "현재 네트워크 사용률이 {} 를 넘어 속도가 느려질 수 있습니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "부가서비스 해지 후 월 청구액이 {} 감소했습니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "기기 변경 고객님은 액세서리를 {} 할인된 가격에 구매하실 수 있습니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "인터넷 속도가 계약 대비 {} 미만이면 요금이 감면됩니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "알뜰 요금제로 바꾸시면 비용을 {} 아끼실 수 있어요.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "고객님 단말기의 저장 공간은 {} 사용 중입니다.", "domain": "telecom", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "이번 달 전기 사용량이 지난달보다 {} 늘었습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "가스 요금이 다음 달부터 {} 인상됩니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "수도 요금 감면 대상 가구는 기본료의 {} 를 할인받습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "에너지 효율 등급 가전 구매 시 {} 환급이 가능합니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "올겨울 난방비가 작년 대비 {} 상승했습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "{} 의 누진 할인율이 이번 고지서에 반영되었습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "자동이체를 신청하시면 공과금이 {} 할인됩니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "태양광 설비가 아파트 전력의 {} 를 공급하고 있습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "현재 지역 저수율은 {} 로 평년보다 낮습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "전력 예비율이 {} 아래로 떨어지면 경보가 발령됩니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "관리비 중 공용 전기료가 차지하는 비중은 {} 입니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "취약계층 가구에는 도시가스 요금 {} 감면이 적용됩니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "절전 캠페인 참여로 사용량을 {} 줄이시면 포인트를 드립니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "상수도 누수율이 작년보다 {} 개선되었습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "고객님 댁의 전기 사용량은 이웃 평균보다 {} 적습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "하수도 요금은 수도 요금의 {} 로 부과됩니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "이번 고지서의 연체 가산금은 요금의 {} 입니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "지역 난방 열요금이 {} 조정되었음을 알려드립니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "재활용 분리배출 참여율이 {} 를 기록했습니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "보일러 교체 후 가스 사용량이 {} 감소할 것으로 예상됩니다.", "domain": "utilities", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "해당 연고에는 유효 성분이 {} 함유되어 있습니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "처방약 본인 부담률은 {} 로 적용됩니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "소독용 알코올 농도는 {} 이상이어야 합니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "실버 회원님은 일반 의약품을 {} 할인받으실 수 있습니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "{} 농도의 식염수로 상처를 세척해 주세요.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "해당 영양제는 권장 섭취량의 {} 를 충족합니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "복약 순응도가 {} 미만이면 약사와 상담해 주세요.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "건강보험 적용 후 약값의 {} 를 부담하시면 됩니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "저희 약국의 보습 크림은 요소 함량이 {} 입니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "멤버십 고객님께는 건강기능식품을 {} 저렴하게 드립니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "과산화수소수는 {} 제품을 사용하시는 것이 좋습니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "어린이 시럽의 당 함량은 {} 수준으로 낮습니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "제네릭 의약품은 오리지널보다 약 {} 저렴합니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "선크림의 산화아연 함량은 {} 로 표기되어 있습니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "비타민 음료는 하루 권장량의 {} 를 담고 있습니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "보습 로션의 글리세린 비율은 {} 입니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "온라인 처방 접수 시 조제료가 {} 감면됩니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "임상 시험에서 증상 개선율은 {} 로 보고되었습니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "구강 세정제의 알코올 함량은 {} 로 비교적 순합니다.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "이번 주 감기약 판매량이 지난주보다 {} 증가했어요.", "domain": "pharmacy", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "조기 예약 시 항공권 요금이 {} 할인됩니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "출발 직전 취소하시면 위약금은 결제액의 {} 입니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "이번 주말 호텔 객실 예약률은 {} 로 거의 만실입니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "패키지 상품을 함께 예약하시면 {} 추가 할인이 적용됩니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "렌터카 보험료는 대여 요금의 {} 로 책정됩니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "{} 의 봉사료가 숙박 요금에 포함되어 있습니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "제휴 카드로 결제하시면 항공 마일리지가 {} 더 적립됩니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "현재 해당 노선의 정시 출발률은 {} 입니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "여행자 보험에 가입하시면 의료비의 {} 를 보장받습니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "객실 업그레이드는 정상가에서 {} 할인된 가격입니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "출발 전날 취소하시면 환불액은 결제 금액의 {} 입니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "고객님, 리조트 이용권을 {} 할인가로 예약해 드릴까요?", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "성수기에는 숙박비가 평소보다 {} 비쌉니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "재방문 고객님께는 투어 상품 {} 할인 쿠폰을 드립니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "현지 세금 {} 는 체크인 시 따로 결제하셔야 합니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "철도 승차권은 단체 예매 시 {} 저렴해집니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "이번 크루즈 상품의 잔여 좌석 비율은 {} 입니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "마감 특가로 왕복 항공권을 {} 할인받으실 수 있습니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "고객 만족도 조사에서 저희 호텔은 {} 의 추천율을 받았습니다.", "domain": "travel booking", "author": "percent_1"}
+{"lang": "ko", "class": "percent", "carrier": "예약 변경 수수료는 상품 가격의 {} 로 부과됩니다.", "domain": "travel booking", "author": "percent_1"}

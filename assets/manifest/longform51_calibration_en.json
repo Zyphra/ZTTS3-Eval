@@ -1,0 +1,296 @@
+{
+  "calibration_version": "longform51-calibration-v1",
+  "lang": "en",
+  "frozen_on": "2026-09-29",
+  "curves_version": "longform51-curves-v2",
+  "observation_scorer_version": "longform51-s4-v1",
+  "control": {
+    "corpus": "librispeech-original-mp3",
+    "license": {
+      "audio": "LibriVox recordings: public domain (https://librivox.org/pages/public-domain/); files fetched from archive.org at the URLs LibriSpeech raw-metadata records",
+      "text": "Project Gutenberg etexts (public domain in the USA; Project Gutenberg License) as redistributed in LibriSpeech original-books (CC BY 4.0, (c) 2014 Vassil Panayotov)",
+      "metadata": "LibriSpeech raw-metadata / CHAPTERS.TXT / BOOKS.TXT (CC BY 4.0)"
+    },
+    "n_chapters": 32,
+    "n_readers": 16,
+    "n_scored": 32,
+    "n_assessed": 32,
+    "chapter_ids": [
+      "2607-177740",
+      "2607-177749",
+      "2764-36616",
+      "2764-36617",
+      "2764-36619",
+      "3728-105386",
+      "3728-105398",
+      "3967-29012",
+      "3967-292604",
+      "5062-294697",
+      "5062-294700",
+      "5683-32865",
+      "5683-32879",
+      "6313-66129",
+      "6313-76958",
+      "7069-246889",
+      "7095-88484",
+      "7095-88489",
+      "7556-103536",
+      "7556-93308",
+      "7672-96509",
+      "8123-275209",
+      "8123-275216",
+      "8200-278197",
+      "8200-278238",
+      "8273-114823",
+      "8273-283130",
+      "8713-296159",
+      "8713-300047",
+      "922-132291",
+      "922-132299",
+      "922-132300"
+    ],
+    "reader_ids": [
+      922,
+      2607,
+      2764,
+      3728,
+      3967,
+      5062,
+      5683,
+      6313,
+      7069,
+      7095,
+      7556,
+      7672,
+      8123,
+      8200,
+      8273,
+      8713
+    ],
+    "index_path": "data/longform51_controls/en/index.json",
+    "index_sha256": "5221b9a2d532221e9a9af4a8d988531a8d33a0b7823ebbe7011bef74d012ac66",
+    "curve_sha256": {
+      "2607-177740": "a6fc1c18567efc0682aee8b6265ddc1e0d135406b510b7ce85f3fb11d30316d6",
+      "2607-177749": "cc8ce28b600b1c1c2733d1aeda75d8946bb2e2d39881f92ab85c5e245341bb66",
+      "2764-36616": "e9caf524504bb05f685d031b9acc74741a99d53b5cd5c412b2d077be633a41ce",
+      "2764-36617": "b1766eb4fb4fdb654078863d94b7ad0c588ab18c9e7705b38e34850e25df3fb6",
+      "2764-36619": "ab296b5e2082c0ec7e7faac10481e4ab9d1b5846554df98cfdbd8a374eeac97b",
+      "3728-105386": "3a7c7765300731454f836986741512093bfea7f5766bf83a12fce2106ff22175",
+      "3728-105398": "3043c51b65315eb48c8bcd01d17f735cee77527eeff4ce25d01bab47a8f5b909",
+      "3967-29012": "dac758303518bd134d30fc68e0ef93af92501bc8ca792f9d61a8412550c9e82a",
+      "3967-292604": "7b7867b75251ffd86bb91b2a928d2ea0327219e365a13eea6f31bb5b9a5ca3d1",
+      "5062-294697": "7046124a5df6b8e7bf1844fd1f5e432bb5731ac005139e4ffcc63347b4893616",
+      "5062-294700": "f3fdfb7ab5c1d86eb40d664679034ae317a644d2232ae106780181c1159d3625",
+      "5683-32865": "eac57619238cb996b5e095f88593822c28af8973cd1720ab6dc89d1908c4afe1",
+      "5683-32879": "d6a090d0b97b8af1aa2d907d5b9fecd30688161b67205563ba69b79aadf8597b",
+      "6313-66129": "b0edae6b8f336d37c4a15e539415533fd3db7f2d5f4ed7b899411987c19049c8",
+      "6313-76958": "a35f8e4a229a411143bb3ec18755f66606d51cd1e0ae397b1b82b42160598cd8",
+      "7069-246889": "b75d58edccb54b7ae5499091c9d6925f85ae7925c6d00440653faa564cad5d17",
+      "7095-88484": "26a70f50edd998f7c79777856dfd3406c455b226278a7fdf02c28bac4a677982",
+      "7095-88489": "e136065c0970452414c8fa8df43f92367cb45c294e62dc8b919e440510700330",
+      "7556-103536": "0b6c218c08defc262871dde15da8bbd6472972ee2315553f6f5f9d9b873ac6b8",
+      "7556-93308": "dec4dae733a390b9e96b3d40d60918e746d094504627ad25b182b1023dbf5d6e",
+      "7672-96509": "79b4e4b0c27972c16a72cd1d1ba25e5bce5b7f7d1df23a6c4c9b3f87868c3b4e",
+      "8123-275209": "56f0515b357ce6bde0e40f652f55777f929bfe15ae2033ebea507aed6b49aed3",
+      "8123-275216": "fe1a1c2891236fb54dcdff97016b77c2b6e27f1fd688afbb87b91683071ba3cc",
+      "8200-278197": "8362bbc4f4b66a602bfdb3220ccdd7d6d5dda08e3f0b16229996fa02b9f4f953",
+      "8200-278238": "5269fc9a26a77691f91b529daabadd76782664a921a86a7dce413d72b873708a",
+      "8273-114823": "dc7a37e807761cd03b6752b8f736d3857af5b1465babc6083be58013d2e8ed61",
+      "8273-283130": "96d2206dfa903b6875b3fc6888ea1e3de5d30d019038dcc7c6eb776189c7ee48",
+      "8713-296159": "2eaeaefc04a170d522bcb651692a7b99a6a8b0e38713c36e708b2c7c15675377",
+      "8713-300047": "6f676f7bdab1f6aaffdd9efc161812fcc8654188662237a0c01bb614859d1462",
+      "922-132291": "493b10f9b4b05370c27b7c0d4e202dde04366369d8ed4a767cf73abda1b8e101",
+      "922-132299": "ded806a9c3d5f4439da8b2fec8cee891c8e9c2b5f96d90320f7fa7a63640920c",
+      "922-132300": "73fdea9ef60af7e495d1639f2d486e3d388b4e27514be30cfbec7c3504e83669"
+    }
+  },
+  "control_cps_median": 2.7032448865603556,
+  "control_cps_unit": "reference_units_per_second",
+  "n_cps_chapters": 32,
+  "thresholds": {
+    "ins_rep_rate": {
+      "per_bin": 0.09674371786731314,
+      "sustained": 0.07382550335570472,
+      "direction": "above",
+      "abs": false,
+      "quantile": 99,
+      "n_values": 1917,
+      "n_sustained_values": 1917
+    },
+    "del_rate": {
+      "per_bin": 0.09007792207792166,
+      "sustained": 0.04115384615384589,
+      "direction": "above",
+      "abs": false,
+      "quantile": 99,
+      "n_values": 1917,
+      "n_sustained_values": 1917
+    },
+    "rate_drift_pct": {
+      "per_bin": 76.87948717948716,
+      "sustained": 55.00000000000001,
+      "direction": "above",
+      "abs": true,
+      "quantile": 99,
+      "n_values": 1918,
+      "n_sustained_values": 1918
+    },
+    "sim_self": {
+      "per_bin": 68.49746906757355,
+      "sustained": 70.57051287094752,
+      "direction": "below",
+      "abs": false,
+      "quantile": 1,
+      "n_values": 1918,
+      "n_sustained_values": 1918
+    },
+    "lufs_drift_db": {
+      "per_bin": 5.320353128492595,
+      "sustained": 5.167427886332404,
+      "direction": "above",
+      "abs": true,
+      "quantile": 99,
+      "n_values": 1918,
+      "n_sustained_values": 1918
+    },
+    "f0_range_st": {
+      "per_bin": 5.746253724098206,
+      "sustained": 6.072739601135254,
+      "direction": "below",
+      "abs": false,
+      "quantile": 1,
+      "n_values": 1918,
+      "n_sustained_values": 1918
+    },
+    "boundary_df0_st": {
+      "per_bin": 16.04702636825527,
+      "sustained": 13.417509621287579,
+      "direction": "above",
+      "abs": false,
+      "quantile": 99,
+      "n_values": 1259,
+      "n_sustained_values": 1321
+    },
+    "boundary_dlufs_db": {
+      "per_bin": 42.20064547461501,
+      "sustained": 28.953837954651327,
+      "direction": "above",
+      "abs": false,
+      "quantile": 99,
+      "n_values": 1259,
+      "n_sustained_values": 1321
+    },
+    "alignment_confidence": {
+      "per_sentence": 0.778684,
+      "direction": "below",
+      "quantile": 1,
+      "n_sentences": 2513,
+      "definition": "S4 sentence confidence below this cut fails the confidence channel"
+    }
+  },
+  "control_rates": {
+    "ins_rep_rate": {
+      "per_bin_crossing": 1.0432968179447053,
+      "sustained_crossing": 0.99113197704747,
+      "n_bins": 1917,
+      "n_sustained_bins": 1917
+    },
+    "del_rate": {
+      "per_bin_crossing": 1.0432968179447053,
+      "sustained_crossing": 1.0432968179447053,
+      "n_bins": 1917,
+      "n_sustained_bins": 1917
+    },
+    "rate_drift_pct": {
+      "per_bin_crossing": 1.0427528675703859,
+      "sustained_crossing": 0.9906152241918665,
+      "n_bins": 1918,
+      "n_sustained_bins": 1918
+    },
+    "sim_self": {
+      "per_bin_crossing": 1.0427528675703859,
+      "sustained_crossing": 1.0427528675703859,
+      "n_bins": 1918,
+      "n_sustained_bins": 1918
+    },
+    "lufs_drift_db": {
+      "per_bin_crossing": 1.0427528675703859,
+      "sustained_crossing": 1.0427528675703859,
+      "n_bins": 1918,
+      "n_sustained_bins": 1918
+    },
+    "f0_range_st": {
+      "per_bin_crossing": 1.0427528675703859,
+      "sustained_crossing": 0.9906152241918665,
+      "n_bins": 1918,
+      "n_sustained_bins": 1918
+    },
+    "boundary_df0_st": {
+      "per_bin_crossing": 1.0325655281969817,
+      "sustained_crossing": 1.0598031794095382,
+      "n_bins": 1259,
+      "n_sustained_bins": 1321
+    },
+    "boundary_dlufs_db": {
+      "per_bin_crossing": 1.0325655281969817,
+      "sustained_crossing": 0.9841029523088569,
+      "n_bins": 1259,
+      "n_sustained_bins": 1321
+    },
+    "halt_rate": 0.0,
+    "runaway_rate": 0.0,
+    "alignment_failure_rate": 0.0850378874159112,
+    "aligner_placement_rate": 100.0,
+    "n_assessed": 32,
+    "n_chapters": 32,
+    "n_words": 65853,
+    "n_failed_words": 56
+  },
+  "readable": true,
+  "readability_checks": {
+    "n_chapters": {
+      "value": 32,
+      "minimum": 20,
+      "ok": true,
+      "definition": "scored control chapters >= 600 s"
+    },
+    "n_readers": {
+      "value": 16,
+      "minimum": 5,
+      "ok": true
+    },
+    "aligner_placement": {
+      "value": 100.0,
+      "minimum": 99.0,
+      "ok": true,
+      "definition": "control recordings with terminal != unassessed"
+    },
+    "alignment_failure": {
+      "value": 0.0850378874159112,
+      "maximum": 1.0,
+      "ok": true,
+      "definition": "S4 words outside the confidence band or > 1 s off"
+    },
+    "calibrated_alignment_failure": {
+      "value": {
+        "conf_threshold": 0.778684,
+        "not_rescored": []
+      },
+      "ok": true,
+      "definition": "every control rescored at the p1 sentence-confidence cut"
+    },
+    "all_observations_scored": {
+      "value": [],
+      "ok": true
+    }
+  },
+  "curves_without_threshold": [],
+  "statistic": "per-bin quantile over all control chapters x denominator bins; sustained = same quantile of the centered 3-bin rolling median (§5.1 line 288)",
+  "unit": "word",
+  "limitations": [
+    "thresholds are the control's own quantiles; no default threshold exists",
+    "the control ran through the identical S4 + curves pipeline as the SUT",
+    "re-derivation is a §D.1 event and requires --force"
+  ],
+  "rederived_from_sha256": "6f04e4b777e798b64e8655f4e6341ffdb7be39209075e38632de06c6bc2d6577"
+}

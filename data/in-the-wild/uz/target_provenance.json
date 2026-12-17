@@ -1,0 +1,9 @@
+{
+  "source_task": "zero_shot_yodas3",
+  "lang": "uz",
+  "reference": "real recording of the item's target text (same video as the prompt, non-overlapping segment >= 1 s away; speaker-verified ReDimNet2 cosine >= 0.60)",
+  "n_items": 188,
+  "n_references": 188,
+  "n_videos": 188,
+  "excluded": {}
+}

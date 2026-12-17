@@ -1,0 +1,764 @@
+{
+ "source": "wiktextract extracts of English Wiktionary and native editions (kaikki.org, 2026-10-25 dump)",
+ "labeler": "Qwen/Qwen3.8-27B@1d4bf0f",
+ "recall": {
+  "en:WHD": {
+   "n": 162,
+   "has_page": 162,
+   "heteronym": 111,
+   "recall": 0.685,
+   "recall_given_page": 0.685
+  },
+  "ru:RussianHomographDataset": {
+   "n": 56,
+   "has_page": 56,
+   "heteronym": 29,
+   "recall": 0.518,
+   "recall_given_page": 0.518
+  },
+  "ru:HomographResolutionEval": {
+   "n": 509,
+   "has_page": 370,
+   "heteronym": 264,
+   "recall": 0.519,
+   "recall_given_page": 0.714
+  },
+  "pt:infopedia-pt-heterophones": {
+   "n": 124,
+   "has_page": 118,
+   "heteronym": 93,
+   "recall": 0.75,
+   "recall_given_page": 0.788
+  },
+  "pt:bifonia-wild": {
+   "n": 110,
+   "has_page": 108,
+   "heteronym": 92,
+   "recall": 0.836,
+   "recall_given_page": 0.852
+  },
+  "fa:HomoRich": {
+   "n": 288,
+   "has_page": 201,
+   "heteronym": 96,
+   "recall": 0.333,
+   "recall_given_page": 0.478
+  },
+  "bg:bulgarian_homographs": {
+   "n": 1017,
+   "has_page": 330,
+   "heteronym": 42,
+   "recall": 0.041,
+   "recall_given_page": 0.127
+  },
+  "bn:bangla-heteronyms": {
+   "n": 183,
+   "has_page": 72,
+   "heteronym": 9,
+   "recall": 0.049,
+   "recall_given_page": 0.125
+  },
+  "ja:Beam-JA-Yomi": {
+   "n": 29,
+   "has_page": 28,
+   "heteronym": 24,
+   "recall": 0.828,
+   "recall_given_page": 0.857
+  },
+  "ru:RussianHomographDataset (native)": {
+   "n": 56,
+   "has_page": 41,
+   "heteronym": 21,
+   "recall": 0.375,
+   "recall_given_page": 0.512
+  },
+  "ru:HomographResolutionEval (native)": {
+   "n": 509,
+   "has_page": 179,
+   "heteronym": 97,
+   "recall": 0.191,
+   "recall_given_page": 0.542
+  },
+  "pt:infopedia-pt-heterophones (native)": {
+   "n": 124,
+   "has_page": 112,
+   "heteronym": 0,
+   "recall": 0.0,
+   "recall_given_page": 0.0
+  },
+  "pt:bifonia-wild (native)": {
+   "n": 110,
+   "has_page": 104,
+   "heteronym": 0,
+   "recall": 0.0,
+   "recall_given_page": 0.0
+  },
+  "ja:Beam-JA-Yomi (native)": {
+   "n": 29,
+   "has_page": 27,
+   "heteronym": 0,
+   "recall": 0.0,
+   "recall_given_page": 0.0
+  }
+ },
+ "languages": {
+  "ar": {
+   "inventory_en": {
+    "heteronyms": 1493,
+    "heteronyms_lexical": 985,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 18
+   },
+   "labeler_en": {
+    "n": 53,
+    "n_words": 18,
+    "acc": 0.8679,
+    "ci": [
+     0.7736,
+     0.9434
+    ]
+   }
+  },
+  "bg": {
+   "inventory_en": {
+    "heteronyms": 141,
+    "heteronyms_lexical": 56,
+    "stress_only": 20,
+    "with_examples_ge2_groups_lexical": 9
+   },
+   "labeler_en": {
+    "n": 25,
+    "n_words": 9,
+    "acc": 0.84,
+    "ci": [
+     0.68,
+     0.96
+    ]
+   }
+  },
+  "ca": {
+   "inventory_en": {
+    "heteronyms": 14,
+    "heteronyms_lexical": 6,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "cs": {
+   "inventory_en": {
+    "heteronyms": 18,
+    "heteronyms_lexical": 4,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "inventory_native": {
+    "heteronyms": 22,
+    "heteronyms_lexical": 20,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 1
+   }
+  },
+  "da": {
+   "inventory_en": {
+    "heteronyms": 322,
+    "heteronyms_lexical": 81,
+    "stress_only": 2,
+    "with_examples_ge2_groups_lexical": 2
+   }
+  },
+  "de": {
+   "inventory_en": {
+    "heteronyms": 603,
+    "heteronyms_lexical": 200,
+    "stress_only": 81,
+    "with_examples_ge2_groups_lexical": 12
+   },
+   "labeler_en": {
+    "n": 41,
+    "n_words": 12,
+    "acc": 0.9756,
+    "ci": [
+     0.9268,
+     1.0
+    ]
+   },
+   "inventory_native": {
+    "heteronyms": 3786,
+    "heteronyms_lexical": 385,
+    "stress_only": 2739,
+    "with_examples_ge2_groups_lexical": 166
+   },
+   "labeler_native": {
+    "n": 600,
+    "n_words": 166,
+    "acc": 0.9183,
+    "ci": [
+     0.8967,
+     0.94
+    ]
+   },
+   "hits_granary": {
+    "ge10": 172,
+    "ge40": 77,
+    "ge100": 40,
+    "scale": 1.0
+   },
+   "hits_emilia": {
+    "ge10": 252,
+    "ge40": 196,
+    "ge100": 133,
+    "scale": 22.5
+   }
+  },
+  "el": {
+   "inventory_en": {
+    "heteronyms": 16,
+    "heteronyms_lexical": 6,
+    "stress_only": 1,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "inventory_native": {
+    "heteronyms": 61,
+    "heteronyms_lexical": 23,
+    "stress_only": 7,
+    "with_examples_ge2_groups_lexical": 2
+   }
+  },
+  "en": {
+   "inventory_en": {
+    "heteronyms": 1357,
+    "heteronyms_lexical": 860,
+    "stress_only": 295,
+    "with_examples_ge2_groups_lexical": 352
+   },
+   "labeler_en": {
+    "n": 600,
+    "n_words": 297,
+    "acc": 0.9483,
+    "ci": [
+     0.93,
+     0.965
+    ]
+   }
+  },
+  "es": {
+   "inventory_en": {
+    "heteronyms": 21,
+    "heteronyms_lexical": 5,
+    "stress_only": 2,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "inventory_native": {
+    "heteronyms": 5,
+    "heteronyms_lexical": 0,
+    "stress_only": 1,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "fa": {
+   "inventory_en": {
+    "heteronyms": 340,
+    "heteronyms_lexical": 247,
+    "stress_only": 7,
+    "with_examples_ge2_groups_lexical": 16
+   },
+   "labeler_en": {
+    "n": 47,
+    "n_words": 16,
+    "acc": 0.9149,
+    "ci": [
+     0.8298,
+     0.9787
+    ]
+   }
+  },
+  "fi": {
+   "inventory_en": {
+    "heteronyms": 1185,
+    "heteronyms_lexical": 18,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 2
+   }
+  },
+  "fil": {
+   "inventory_en": {
+    "heteronyms": 0,
+    "heteronyms_lexical": 0,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "tl": {
+   "inventory_en": {
+    "heteronyms": 651,
+    "heteronyms_lexical": 500,
+    "stress_only": 407,
+    "with_examples_ge2_groups_lexical": 7
+   },
+   "labeler_en": {
+    "n": 24,
+    "n_words": 7,
+    "acc": 0.9167,
+    "ci": [
+     0.7917,
+     1.0
+    ]
+   }
+  },
+  "fr": {
+   "inventory_en": {
+    "heteronyms": 178,
+    "heteronyms_lexical": 73,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 2
+   },
+   "inventory_native": {
+    "heteronyms": 3984,
+    "heteronyms_lexical": 959,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 302
+   },
+   "labeler_native": {
+    "n": 600,
+    "n_words": 269,
+    "acc": 0.9483,
+    "ci": [
+     0.93,
+     0.9667
+    ]
+   },
+   "hits_granary": {
+    "ge10": 263,
+    "ge40": 148,
+    "ge100": 95,
+    "scale": 1.0
+   },
+   "hits_emilia": {
+    "ge10": 269,
+    "ge40": 195,
+    "ge100": 144,
+    "scale": 25.0
+   }
+  },
+  "he": {
+   "inventory_en": {
+    "heteronyms": 237,
+    "heteronyms_lexical": 172,
+    "stress_only": 29,
+    "with_examples_ge2_groups_lexical": 8
+   },
+   "labeler_en": {
+    "n": 25,
+    "n_words": 8,
+    "acc": 0.76,
+    "ci": [
+     0.6,
+     0.92
+    ]
+   }
+  },
+  "hi": {
+   "inventory_en": {
+    "heteronyms": 5,
+    "heteronyms_lexical": 3,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 1
+   }
+  },
+  "sh": {
+   "inventory_en": {
+    "heteronyms": 389,
+    "heteronyms_lexical": 293,
+    "stress_only": 2,
+    "with_examples_ge2_groups_lexical": 8
+   },
+   "labeler_en": {
+    "n": 38,
+    "n_words": 8,
+    "acc": 0.9211,
+    "ci": [
+     0.8158,
+     1.0
+    ]
+   }
+  },
+  "hu": {
+   "inventory_en": {
+    "heteronyms": 10,
+    "heteronyms_lexical": 2,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "id": {
+   "inventory_en": {
+    "heteronyms": 213,
+    "heteronyms_lexical": 152,
+    "stress_only": 17,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "inventory_native": {
+    "heteronyms": 0,
+    "heteronyms_lexical": 0,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "it": {
+   "inventory_en": {
+    "heteronyms": 1860,
+    "heteronyms_lexical": 98,
+    "stress_only": 1136,
+    "with_examples_ge2_groups_lexical": 1
+   },
+   "inventory_native": {
+    "heteronyms": 44,
+    "heteronyms_lexical": 24,
+    "stress_only": 2,
+    "with_examples_ge2_groups_lexical": 2
+   },
+   "hits_granary": {
+    "ge10": 23,
+    "ge40": 8,
+    "ge100": 3,
+    "scale": 1.0
+   }
+  },
+  "ja": {
+   "inventory_en": {
+    "heteronyms": 3251,
+    "heteronyms_lexical": 2040,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 51
+   },
+   "labeler_en": {
+    "n": 148,
+    "n_words": 51,
+    "acc": 0.8041,
+    "ci": [
+     0.7432,
+     0.865
+    ]
+   },
+   "inventory_native": {
+    "heteronyms": 0,
+    "heteronyms_lexical": 0,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "hits_emilia": {
+    "ge10": 854,
+    "ge40": 601,
+    "ge100": 486,
+    "scale": 17.5
+   }
+  },
+  "ko": {
+   "inventory_en": {
+    "heteronyms": 228,
+    "heteronyms_lexical": 212,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 2
+   },
+   "inventory_native": {
+    "heteronyms": 5,
+    "heteronyms_lexical": 5,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "hits_emilia": {
+    "ge10": 77,
+    "ge40": 21,
+    "ge100": 7,
+    "scale": 10.0
+   }
+  },
+  "ms": {
+   "inventory_en": {
+    "heteronyms": 24,
+    "heteronyms_lexical": 16,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "inventory_native": {
+    "heteronyms": 2,
+    "heteronyms_lexical": 2,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "nb": {
+   "inventory_en": {
+    "heteronyms": 138,
+    "heteronyms_lexical": 29,
+    "stress_only": 3,
+    "with_examples_ge2_groups_lexical": 7
+   },
+   "labeler_en": {
+    "n": 30,
+    "n_words": 7,
+    "acc": 0.9333,
+    "ci": [
+     0.8333,
+     1.0
+    ]
+   }
+  },
+  "no": {
+   "inventory_en": {
+    "heteronyms": 0,
+    "heteronyms_lexical": 0,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "nl": {
+   "inventory_en": {
+    "heteronyms": 238,
+    "heteronyms_lexical": 150,
+    "stress_only": 144,
+    "with_examples_ge2_groups_lexical": 4
+   },
+   "inventory_native": {
+    "heteronyms": 127,
+    "heteronyms_lexical": 47,
+    "stress_only": 13,
+    "with_examples_ge2_groups_lexical": 13
+   },
+   "labeler_native": {
+    "n": 45,
+    "n_words": 13,
+    "acc": 0.8444,
+    "ci": [
+     0.7333,
+     0.9556
+    ]
+   },
+   "hits_granary": {
+    "ge10": 18,
+    "ge40": 4,
+    "ge100": 2,
+    "scale": 1.0
+   }
+  },
+  "pl": {
+   "inventory_en": {
+    "heteronyms": 83,
+    "heteronyms_lexical": 15,
+    "stress_only": 7,
+    "with_examples_ge2_groups_lexical": 1
+   },
+   "inventory_native": {
+    "heteronyms": 27,
+    "heteronyms_lexical": 22,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 2
+   },
+   "hits_granary": {
+    "ge10": 3,
+    "ge40": 3,
+    "ge100": 3,
+    "scale": 1.0
+   }
+  },
+  "pt": {
+   "inventory_en": {
+    "heteronyms": 402,
+    "heteronyms_lexical": 53,
+    "stress_only": 3,
+    "with_examples_ge2_groups_lexical": 6
+   },
+   "labeler_en": {
+    "n": 22,
+    "n_words": 6,
+    "acc": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "inventory_native": {
+    "heteronyms": 17,
+    "heteronyms_lexical": 17,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 1
+   },
+   "hits_granary": {
+    "ge10": 40,
+    "ge40": 21,
+    "ge100": 16,
+    "scale": 1.0
+   }
+  },
+  "ro": {
+   "inventory_en": {
+    "heteronyms": 146,
+    "heteronyms_lexical": 41,
+    "stress_only": 104,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "ru": {
+   "inventory_en": {
+    "heteronyms": 4532,
+    "heteronyms_lexical": 225,
+    "stress_only": 8,
+    "with_examples_ge2_groups_lexical": 19
+   },
+   "labeler_en": {
+    "n": 72,
+    "n_words": 19,
+    "acc": 0.7083,
+    "ci": [
+     0.5972,
+     0.8056
+    ]
+   },
+   "inventory_native": {
+    "heteronyms": 2179,
+    "heteronyms_lexical": 1040,
+    "stress_only": 12,
+    "with_examples_ge2_groups_lexical": 159
+   },
+   "labeler_native": {
+    "n": 543,
+    "n_words": 159,
+    "acc": 0.8692,
+    "ci": [
+     0.8398,
+     0.8969
+    ]
+   },
+   "hits_granary": {
+    "ge10": 252,
+    "ge40": 148,
+    "ge100": 87,
+    "scale": 1.0
+   }
+  },
+  "sk": {
+   "inventory_en": {
+    "heteronyms": 14,
+    "heteronyms_lexical": 1,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "sv": {
+   "inventory_en": {
+    "heteronyms": 98,
+    "heteronyms_lexical": 40,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 6
+   },
+   "hits_granary": {
+    "ge10": 3,
+    "ge40": 2,
+    "ge100": 0,
+    "scale": 1.0
+   }
+  },
+  "th": {
+   "inventory_en": {
+    "heteronyms": 28,
+    "heteronyms_lexical": 20,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "inventory_native": {
+    "heteronyms": 63,
+    "heteronyms_lexical": 25,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 2
+   }
+  },
+  "tr": {
+   "inventory_en": {
+    "heteronyms": 122,
+    "heteronyms_lexical": 15,
+    "stress_only": 60,
+    "with_examples_ge2_groups_lexical": 1
+   },
+   "inventory_native": {
+    "heteronyms": 63,
+    "heteronyms_lexical": 7,
+    "stress_only": 44,
+    "with_examples_ge2_groups_lexical": 0
+   }
+  },
+  "uk": {
+   "inventory_en": {
+    "heteronyms": 485,
+    "heteronyms_lexical": 134,
+    "stress_only": 38,
+    "with_examples_ge2_groups_lexical": 6
+   },
+   "hits_granary": {
+    "ge10": 0,
+    "ge40": 0,
+    "ge100": 0,
+    "scale": 1.0
+   }
+  },
+  "vi": {
+   "inventory_en": {
+    "heteronyms": 5,
+    "heteronyms_lexical": 2,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 0
+   },
+   "inventory_native": {
+    "heteronyms": 3,
+    "heteronyms_lexical": 1,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 1
+   }
+  },
+  "zh": {
+   "inventory_en": {
+    "heteronyms": 1184,
+    "heteronyms_lexical": 955,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 60
+   },
+   "labeler_en": {
+    "n": 274,
+    "n_words": 60,
+    "acc": 0.8394,
+    "ci": [
+     0.792,
+     0.8796
+    ]
+   },
+   "inventory_native": {
+    "heteronyms": 684,
+    "heteronyms_lexical": 566,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 48
+   },
+   "labeler_native": {
+    "n": 235,
+    "n_words": 48,
+    "acc": 0.8511,
+    "ci": [
+     0.8043,
+     0.8936
+    ]
+   },
+   "hits_emilia": {
+    "ge10": 423,
+    "ge40": 423,
+    "ge100": 423,
+    "scale": 230.0
+   }
+  },
+  "bn": {
+   "inventory_en": {
+    "heteronyms": 23,
+    "heteronyms_lexical": 12,
+    "stress_only": 0,
+    "with_examples_ge2_groups_lexical": 1
+   }
+  }
+ }
+}

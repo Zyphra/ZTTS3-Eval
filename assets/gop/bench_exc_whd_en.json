@@ -1,0 +1,46 @@
+{
+  "bench": "whd_probe_exc_vs_ctc",
+  "encoder": "whisper_large_v3",
+  "layer": 28,
+  "n_test_utts": 1193,
+  "n_covered": 1193,
+  "coverage": 1.0,
+  "acc_exc": 0.9246,
+  "acc_exc_ci": [
+    0.9095,
+    0.9396
+  ],
+  "acc_ctc": 0.8114,
+  "acc_ctc_ci": [
+    0.7904,
+    0.8324
+  ],
+  "delta": 0.1132,
+  "delta_ci": [
+    0.0905,
+    0.1366
+  ],
+  "exc_beats_ctc": true,
+  "stress_only": {
+    "n": 174,
+    "acc": 0.8736,
+    "ci": [
+      0.8218,
+      0.9195
+    ],
+    "n_total": 174,
+    "homographs": [
+      "insult",
+      "overthrow",
+      "transport",
+      "upset"
+    ]
+  },
+  "labels": "llm-authored (WHD probe, frozen 2026-09)",
+  "neither_gate": false,
+  "exc_decision": "wccn",
+  "wccn": {
+    "alpha": 0.5,
+    "held_out": "whitening fitted on the non-LibriTTS exemplars; the clip's own LibriTTS speaker left out of the class directions"
+  }
+}

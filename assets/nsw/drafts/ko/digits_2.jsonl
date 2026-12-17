@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "digits", "carrier": "환자분의 진료 접수 번호는 {} 입니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "예약 확인을 위해 {} 번호를 다시 불러 드릴게요.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "진료 카드에 적힌 번호 {} 를 접수 창구에 말씀해 주세요.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "검사 결과 조회 번호가 {} 맞으신가요?", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "오늘 예약하신 진료의 확인 코드는 {} 입니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "{} 번호로 내원 예약이 완료되었습니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "처방전 발급 번호 {} 를 약국에 보여 주시면 됩니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "대기 순번 조회는 {} 을 입력하시면 가능합니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "건강검진 예약 번호를 알려 드리겠습니다, {} 입니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "재진 예약을 변경하시려면 접수 번호 {} 을 준비해 주세요.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "의료 기록 열람 신청 번호는 {} 으로 발급되었습니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "혹시 환자 등록 번호를 {} 로 기억하고 계신가요?", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "문자로 보내 드린 인증 번호 {} 를 입력해 주세요.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "보호자분께서는 면회 신청 번호 {} 를 기억해 주세요.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "채혈실 앞 화면에 {} 번호가 표시되면 들어가시면 됩니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "진료비 영수증 번호는 {} 로 조회하실 수 있습니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "예약 취소 요청 번호 {} 가 정상적으로 접수되었습니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "원무과에서 안내한 환자 번호는 {} 입니다.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "진단서 발급을 원하시면 {} 번호를 말씀해 주십시오.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "방문 전에 예약 확인 번호 {} 를 꼭 확인하세요.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "고객님의 항공권 예약 번호는 {} 입니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "호텔 숙박 확인 번호 {} 로 체크인하실 수 있습니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "렌터카 예약 조회를 위해 {} 를 입력해 주세요.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "여권 정보와 함께 예약 코드 {} 를 제시해 주십시오.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "기차표 승차권 번호가 {} 맞으신가요?", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "마일리지 회원 번호 {} 로 적립이 완료되었습니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "여행 상품 결제 승인 번호는 {} 입니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "환불 요청은 접수 번호 {} 로 처리되고 있습니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "탑승 수속 시 예약 번호 {} 를 말씀해 주세요.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "{} 로 조회된 여행 일정을 문자로 보내 드렸습니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "숙소 변경 문의는 확인 번호 {} 를 알려 주시면 됩니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "투어 예약 바우처 번호가 {} 으로 발급되었습니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "공항 리무진 예약 번호 {} 를 기사님께 보여 주세요.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "패키지 여행 계약 번호를 다시 확인하겠습니다, {} 입니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "좌석 업그레이드 신청 번호는 {} 로 등록되었습니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "여행자 보험 연계 번호 {} 도 함께 메모해 두세요.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "고객님, 예약 확정 번호로 {} 를 받으셨나요?", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "크루즈 승선 확인 코드는 {} 입니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "취소 수수료 안내는 예약 번호 {} 기준으로 드립니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "온라인 체크인 화면에서 {} 를 입력하시면 됩니다.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "고객님의 택배 운송장 번호는 {} 입니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "배송 조회는 송장 번호 {} 로 하실 수 있습니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "반품 접수 번호 {} 를 기사님께 알려 주세요.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "택배 보관함 인증 번호는 {} 입니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "주문하신 상품은 {} 번호로 발송되었습니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "송장 번호가 {} 맞는지 확인해 주시겠어요?", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "교환 요청은 접수 번호 {} 로 처리되었습니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "무인 택배함을 여실 때 {} 를 입력하세요.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "해외 배송 추적 번호는 {} 으로 등록되어 있습니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "분실 신고 접수 번호 {} 를 꼭 보관해 주세요.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "기사님 방문 예약 확인 코드는 {} 입니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "편의점 택배 접수 번호 {} 로 조회가 가능합니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "통관 고유 부호 대신 {} 을 입력하시면 안 됩니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "배송 지연 문의는 운송장 {} 을 말씀해 주시면 됩니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "수령 확인을 위해 {} 번호를 불러 주시겠어요?", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "회수 예정 상품의 반품 송장은 {} 입니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "고객님께 보낸 문자의 인증 코드는 {} 입니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "착불 결제 영수증 번호 {} 가 발행되었습니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "{} 로 등록된 택배가 오늘 배송 출발했습니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "재배송 신청 번호는 {} 으로 확인됩니다.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "고객님의 테이블 예약 번호는 {} 입니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "포장 주문 번호 {} 가 호출되면 카운터로 와 주세요.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "배달 주문 조회 번호는 {} 로 확인됩니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "대기 등록 번호 {} 를 입구 직원에게 보여 주세요.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "예약 확인 문자에 적힌 코드 {} 를 말씀해 주세요.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "키오스크 주문 번호가 {} 맞으신가요?", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "단체 예약 접수 번호는 {} 로 등록되었습니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "멤버십 적립을 위해 회원 번호 {} 를 입력해 주세요.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "기프티콘 사용 번호 {} 가 정상 처리되었습니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "주방에서 {} 주문 메뉴가 준비되었다고 합니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "결제 승인 번호는 {} 입니다, 영수증을 확인해 주세요.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "코스 요리 예약을 변경하려면 {} 를 알려 주세요.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "쿠폰 할인 코드 {} 가 적용되었습니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "픽업 대기 번호 {} 를 화면에서 확인하실 수 있습니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "생일 케이크 사전 주문 번호는 {} 입니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "주문 취소 요청 번호 {} 로 환불이 진행됩니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "매장 와이파이 비밀번호는 {} 입니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "고객님, 예약하실 때 받은 번호가 {} 였나요?", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "좌석 호출 진동벨 대신 {} 번호로 불러 드릴게요.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "리뷰 이벤트 참여 확인 코드는 {} 입니다.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "고객님의 보험 증권 번호는 {} 입니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "사고 접수 번호 {} 로 보상 처리가 진행됩니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "보험금 청구 번호 {} 를 담당자에게 알려 주세요.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "계약 조회를 위해 {} 번호를 입력해 주십시오.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "자동차 보험 갱신 확인 코드는 {} 입니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "보험료 납입 영수증 번호는 {} 로 발급되었습니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "피보험자 등록 번호가 {} 맞으신가요?", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "해지 신청 접수 번호 {} 를 꼭 보관하세요.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "긴급 출동 서비스 요청 번호는 {} 입니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "상담 내용은 접수 번호 {} 로 기록되었습니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "실손 보험 청구 진행 상황은 {} 로 조회하세요.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "보험 가입 설계 번호 {} 로 상담을 이어 가겠습니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "휴대폰으로 받으신 인증 번호 {} 를 입력해 주세요.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "배상 책임 사고 처리 번호는 {} 으로 확인됩니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "계약자 변경 신청은 {} 번호로 접수되었습니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "보상 담당자가 안내한 사건 번호는 {} 입니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "고객님, 증권에 적힌 번호를 {} 로 확인해도 될까요?", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "서류 제출 시 청구 번호 {} 를 함께 적어 주세요.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "여행자 보험 가입 확인 번호 {} 가 발송되었습니다.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ko", "class": "digits", "carrier": "민원 처리 결과는 접수 번호 {} 로 확인하실 수 있습니다.", "domain": "insurance", "author": "digits_2"}

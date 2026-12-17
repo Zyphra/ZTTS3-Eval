@@ -1,0 +1,81 @@
+{
+ "set": "ja-modern",
+ "model": "Qwen/Qwen3.8-27B@1d4bf0f",
+ "prompt_version": "ja-v3",
+ "temperature": 0,
+ "n": 137,
+ "n_homographs": 7,
+ "acc": 0.8321,
+ "ci": [
+  0.7664,
+  0.8905
+ ],
+ "unparsed_first_pass": 21,
+ "unparsed": 3,
+ "bar": 0.975,
+ "passes_bar": false,
+ "provider": "local",
+ "thinking": true,
+ "reasoning_effort": "xhigh (chat-template default)",
+ "dev": {
+  "n": 78,
+  "acc": 0.8462,
+  "ci": [
+   0.7692,
+   0.9231
+  ]
+ },
+ "test": {
+  "n": 59,
+  "acc": 0.8136,
+  "ci": [
+   0.7119,
+   0.8983
+  ]
+ },
+ "by_type": {
+  "JSUT uttered kana": {
+   "n": 34,
+   "acc": 0.8235
+  },
+  "KWDLC hand-corrected": {
+   "n": 29,
+   "acc": 0.8621
+  },
+  "tatoeba editor reading": {
+   "n": 74,
+   "acc": 0.8243
+  }
+ },
+ "by_homograph": {
+  "何時": {
+   "n": 20,
+   "acc": 0.6
+  },
+  "博士": {
+   "n": 14,
+   "acc": 0.7143
+  },
+  "市場": {
+   "n": 20,
+   "acc": 0.85
+  },
+  "米": {
+   "n": 20,
+   "acc": 0.95
+  },
+  "表": {
+   "n": 20,
+   "acc": 1.0
+  },
+  "角": {
+   "n": 25,
+   "acc": 0.76
+  },
+  "骨": {
+   "n": 18,
+   "acc": 0.9444
+  }
+ },
+ "labels": "human (dataset annotation)"
+}

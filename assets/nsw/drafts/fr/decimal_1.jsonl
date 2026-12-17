@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "decimal", "carrier": "Votre consommation de données ce mois-ci atteint {} sur votre forfait mobile.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous confirmer que le relevé indique bien {} pour la ligne principale ?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le débit mesuré chez vous est de {} selon notre dernier test.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons relevé {} comme valeur moyenne du signal dans votre quartier.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le coefficient appliqué à votre option internationale passe à {} cette année.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de vérifier la valeur {} affichée dans votre espace client.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre box a transmis {} lors du diagnostic à distance.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le technicien a noté {} comme mesure de latence sur votre connexion.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que la valeur {} correspond à ce que vous voyez sur votre écran ?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Selon nos relevés, votre usage hors forfait représente {} pour la période.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Indiquez-nous la valeur {} si le conseiller vous la demande.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La version {} du logiciel de votre routeur sera installée cette nuit.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons enregistré un écart de {} entre la mesure du matin et celle du soir.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre facture détaillée mentionne {} pour les appels vers l'étranger.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le ratio de réussite des appels sur votre ligne est de {} cette semaine.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Vous pouvez retrouver {} dans la rubrique consommation de l'application.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Après la mise à jour, la valeur mesurée est passée à {} sur votre ligne.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre outil affiche {} pour la qualité de votre réseau domestique.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le volume consommé hier s'élève à {} d'après le compteur de l'opérateur.", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Confirmez-vous la mesure de {} relevée par notre service technique ?", "domain": "telecom", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le poids indiqué sur l'étiquette de ce colis est de {} selon la balance.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre carte de fidélité affiche un solde de {} points ce matin.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous me dire si la note du produit est bien de {} sur notre site ?", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La remise appliquée correspond à un coefficient de {} sur le prix affiché.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le rayon indique {} comme taille moyenne pour ce modèle.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons mesuré {} pour la largeur de ce meuble en magasin.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de saisir {} dans le champ prévu sur la borne de commande.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Ce client a obtenu une note de satisfaction de {} lors de l'enquête.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La quantité restante en stock est estimée à {} selon l'inventaire.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le facteur de conversion utilisé par la caisse est de {} aujourd'hui.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre vendeuse a relevé {} sur le mètre ruban pour votre commande.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La valeur {} figure sur votre ticket de caisse, en bas à droite.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que la mesure {} convient pour la tringle que vous cherchez ?", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le produit a reçu en moyenne {} étoiles de la part des acheteurs.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre panier présente un indice de fraîcheur de {} selon le contrôle qualité.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La pointure européenne correspondante serait {} pour ce modèle de chaussure.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Veuillez noter {} comme dimension sur le bon de livraison.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le magasin a calculé un rapport de {} entre les ventes et les retours.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Indiquez la valeur {} au service après-vente lors de votre appel.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons relevé {} sur l'écran de la balance au rayon fruits.", "domain": "retail", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La note moyenne de cet hôtel est de {} selon les voyageurs.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre vol affiche un indice de ponctualité de {} pour ce trimestre.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le coefficient tarifaire appliqué à votre billet est de {} pour cette période.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous confirmer la valeur {} indiquée dans votre réservation ?", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La distance jusqu'à la plage est estimée à {} sur la carte du site.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre bagage a été pesé à {} lors de l'enregistrement.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons noté {} comme score de confort pour cette chambre.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le taux de change retenu pour votre séjour est de {} ce jour-là.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de reporter {} dans le formulaire de réclamation.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "L'agence a attribué une note de {} à ce circuit en montagne.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que la valeur {} correspond bien au cumul affiché sur votre carte ?", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le temps de trajet moyen indiqué est de {} selon notre calculateur.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre programme voyageur affiche {} pour le cumul de cette année.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le site de réservation affiche {} pour l'évaluation de ce gîte.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Selon le comparateur, ce séjour obtient {} en rapport qualité-prix.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Veuillez vérifier {} sur la confirmation reçue par courriel.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le facteur d'émission calculé pour votre trajet est de {} selon la compagnie.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons appliqué un multiplicateur de {} à vos miles cette saison.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La valeur {} apparaît dans la section des suppléments de votre dossier.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Ce camping a reçu {} lors de la dernière évaluation des clients.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre compteur d'eau indiquait {} lors du dernier relevé.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le relevé de votre compteur électrique affiche {} ce mois-ci.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous nous communiquer la valeur {} lue sur votre compteur ?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre consommation de gaz est estimée à {} pour la période écoulée.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le coefficient de conversion du gaz retenu est de {} dans votre commune.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons enregistré {} comme index de départ pour votre contrat.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de confirmer que votre compteur affiche bien {} aujourd'hui.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "L'écart entre l'index estimé et l'index réel atteint {} selon nos calculs.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le technicien a relevé {} sur le compteur situé dans la cave.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre index de chauffage s'établit à {} après la régularisation.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La pression mesurée dans votre installation est de {} selon le contrôle.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que l'index {} correspond à la photo que vous avez envoyée ?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le facteur de puissance relevé chez vous est de {} cette semaine.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Veuillez saisir {} dans votre espace en ligne avant la fin du mois.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous retenons {} comme consommation moyenne journalière pour votre logement.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le contrôle qualité de l'eau a mesuré {} pour le niveau de dureté.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre nouvel index, soit {}, sera pris en compte sur la facture suivante.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le coefficient thermique de votre logement est évalué à {} par l'expert.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "L'application affiche {} comme estimation pour votre prochaine échéance.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le compteur communicant a transmis {} pendant la nuit.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le taux de change appliqué à votre virement était de {} ce jour-là.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre indice de risque est évalué à {} selon notre dernière analyse.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous confirmer le coefficient de {} indiqué sur votre contrat ?", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La valeur liquidative de votre fonds s'établit à {} à la clôture.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons appliqué un ratio de {} au calcul de votre capacité d'emprunt.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le cours de l'action a terminé la séance à {} hier soir.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de vérifier la valeur {} sur votre relevé de portefeuille.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre note de crédit interne passe à {} après la révision annuelle.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que le multiplicateur {} vous semble correct pour cette simulation ?", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La part de votre placement vaut désormais {} selon notre conseiller.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre dossier de prêt mentionne un coefficient d'endettement de {} actuellement.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le cours de conversion retenu pour votre carte était de {} à l'étranger.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre simulateur affiche {} comme résultat pour votre projet immobilier.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La valeur de l'indice de référence est de {} pour ce trimestre.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Veuillez indiquer {} dans la case réservée au coefficient de pondération.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Selon votre relevé, l'unité de compte valait {} à la date d'arbitrage.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Le conseiller a noté {} comme ratio de solvabilité de votre entreprise.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons calculé un écart de {} entre le cours d'achat et le cours de vente.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre profil investisseur obtient un score de {} après le questionnaire.", "domain": "banking", "author": "decimal_1"}
+{"lang": "fr", "class": "decimal", "carrier": "La valeur {} figure dans le tableau de votre épargne salariale.", "domain": "banking", "author": "decimal_1"}

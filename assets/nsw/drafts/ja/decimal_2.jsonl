@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "decimal", "carrier": "お客様の今回の査定係数は{}となっております。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "リスク評価の指数は{}と算出されました。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "更新時の調整係数として{}が適用されます。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "事故歴を反映した倍率は{}でございます。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お見積りの基準値は{}と記載されています。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "今回の補正値は{}で間違いありませんか？", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "等級に応じた係数は{}となりますのでご確認ください。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "審査で使用した数値は{}です。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "契約者様の健康スコアは{}と判定されました。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "{}という査定値について、詳しくご説明いたします。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらの書類には係数として{}と記入してください。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "損害率の目安は{}と見込まれております。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "保険料計算の基礎数値は{}で登録されています。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "再計算の結果、評価値は{}に変更されました。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "告知内容から算出された指標は{}です。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お手元の通知書に{}という数値が載っていますか？", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "割引適用後の係数は{}となっております。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "担当者より、調整値は{}とのご連絡がありました。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "今年度の更新倍率は{}に決定いたしました。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "システム上の査定結果は{}と表示されています。", "domain": "insurance", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お荷物の容積換算値は{}となっております。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらの荷物の計測値は{}と記録されました。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "配送料金の算定係数は{}です。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "伝票に記載された計測結果は{}でお間違いないですか？", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "集荷時に測定した数値は{}でした。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "サイズ区分の判定値は{}と登録されています。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "今回のお届けの距離係数は{}となります。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "倉庫での再計測の結果は{}でございました。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お問い合わせの荷物の換算値は{}です。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "{}という計測値をもとに料金を計算しております。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "配達員の端末には{}と表示されています。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "梱包後の測定値は{}と記録されております。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "国際便の換算係数として{}を適用いたします。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "システムに登録された荷物の数値は{}です。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "ご申告いただいた計測値は{}でよろしいでしょうか？", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "追跡画面では計測値が{}となっております。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "再配達の料金係数は{}に設定されています。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "仕分けセンターで測った値は{}でした。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様控えに{}と書かれているかご確認ください。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "荷物の記録上の数値は{}となっています。", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "本日の為替レートは{}となっております。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の口座の適用利率は{}です。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "現在の換算レートは{}でございます。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "ご案内した参考レートは{}で間違いありませんか？", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "今月の基準レートは{}に改定されました。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "融資審査のスコアは{}と算出されております。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "窓口での提示レートは{}となります。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "{}というレートでお取引を承りました。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お取引時点の換算値は{}と記録されています。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "明細書には適用レートとして{}と記載されています。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "投資信託の基準価額指数は{}です。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "本日の仲値は{}と公表されています。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "ご契約時の金利指標は{}でございました。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "外貨預金の適用レートは{}でよろしいでしょうか？", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "アプリには現在のレートが{}と表示されています。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "審査システム上の信用スコアは{}となっております。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お振替時の換算係数は{}を使用いたしました。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "担当者が確認したレートは{}です。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お手続きの際、レート欄に{}とご記入ください。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "前回のお取引のレートは{}となっておりました。", "domain": "banking", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "今月の検針値は{}となっております。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "メーターの指示数は{}と記録されました。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の使用量は{}でございます。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "前回の検針結果は{}で間違いありませんか？", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "燃料費調整単価は{}に改定されました。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "検針票に{}と印字されているかご確認ください。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "今回の推定使用量は{}と算出しております。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "スマートメーターの計測値は{}です。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "{}という検針値をもとに料金を計算いたしました。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "ご契約の力率は{}と登録されています。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "係員が読み取った数値は{}でした。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "再検針の結果は{}となっております。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お客様の平均使用量は{}でございます。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "マイページには今月の数値が{}と表示されています。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "水道メーターの値は{}でよろしいでしょうか？", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "調整後の使用量は{}に修正されました。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "料金計算に使った係数は{}です。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お手元のメーターに{}と出ていますか？", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "ガスの検針値として{}が記録されております。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "今期の基準値は{}と定められています。", "domain": "utilities", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "当店の口コミ評価は{}となっております。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "こちらのワインの度数は{}です。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "お料理の評価スコアは{}でございます。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "アンケートの平均満足度は{}でした。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "本日の仕入れ値の係数は{}と設定しております。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "グルメサイトでの評価は{}と表示されています。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "このお酒の度数は{}で間違いありませんか？", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "{}という評価をいただき、大変光栄です。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "レシピ上の配合比は{}となっております。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "スープの塩分濃度は{}に調整しております。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "厨房で測った糖度は{}でした。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "今月のお客様満足度は{}と集計されました。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "当店のビールの度数は{}となります。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "メニューには度数が{}と記載されています。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "果物の糖度は{}でよろしいでしょうか？", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "審査員の平均点は{}でございました。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "仕込みの際、比率を{}にしてください。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "予約サイトの評価が{}に上がりました。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "このソースの配合比率は{}です。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "ja", "class": "decimal", "carrier": "店長が測定した数値は{}とのことです。", "domain": "restaurant", "author": "decimal_2"}

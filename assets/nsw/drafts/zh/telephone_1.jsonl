@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "telephone", "carrier": "您好，您本次办理的新号码是{}，请注意查收短信。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问您要查询的手机号是{}吗？", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "携号转网申请已受理，涉及的号码为{}。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如需挂失，请先确认您的号码是否为{}。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您的宽带业务绑定的联系电话是{}，对吗？", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "套餐变更成功，生效号码为{}，感谢您的使用。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请拨打{}联系人工客服，我们全天在线。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "系统显示欠费的号码是{}，请及时充值。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "麻烦您把要开通国际漫游的号码报给我，是{}吗？", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "副卡已经激活，对应的号码是{}。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "{}这个号码最近有异常通话记录，请您留意。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请将{}设为紧急联系人，以便故障时通知您。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，营业厅预约成功，回访电话为{}。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请核对实名登记的号码{}，如有误请告知。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "本月话费账单已发送至{}，请注意查看。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "想要取消增值业务，请用{}发送短信给我们。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问{}是您本人在使用的号码吗？", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "这张卡的号码是{}，需要我帮您办理停机保号吗？", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如遇信号问题，请致电{}进行报修。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您申请的靓号{}已为您预留，请尽快到店办理。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您的机票订单已确认，联系人电话为{}。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "酒店前台的电话是{}，入住前可以先打过去问问。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问预订时留的手机号是{}吗？", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "航班如有变动，我们会致电{}通知您。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "旅行社的紧急联络电话为{}，请随身保存。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "租车门店的电话是{}，取车前请提前联系。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请把导游的电话{}存进手机里。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，退改签请拨打{}，工作人员会协助您办理。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "景区门票已发送到{}，请查收短信。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "民宿老板的号码是{}，到了以后给他打电话就行。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如需加订接机服务，请联系{}。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您的火车票候补成功后，通知将发送至{}。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请确认入住人的联系电话是否为{}。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "签证中心的咨询电话是{}，周末也可以拨打。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "邮轮公司的客服电话为{}，有问题随时联系。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "我们已将行程单发到{}，请您核对出发时间。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问这个预订是用{}登记的吗？", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "到达机场后，请拨打{}联系接送司机。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如需修改订单，请用{}登录后操作。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "酒店说房间已经准备好了，有事打{}找他们。", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "出险后请尽快拨打{}报案。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您的保单联系电话目前登记为{}，需要更新吗？", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "理赔专员会通过{}与您联系，请保持畅通。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问投保人的手机号码是{}吗？", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "续保提醒已发送至{}，请注意查看。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如对理赔结果有疑问，可以致电{}咨询。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "车险道路救援电话为{}，请记在车上。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，我们查询到被保险人的电话是{}。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请把{}告诉家人，紧急情况下可以联系保险公司。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "保险顾问的电话是{}，有需要可以随时找她。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "为保障账户安全，验证码将发送至{}。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "健康险的预约服务热线是{}，请工作日拨打。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请确认受益人的联系电话为{}。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您的退保申请已受理，结果将通知到{}。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如需变更保单信息，请拨打{}办理。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "查勘员已经出发，他的号码是{}。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问您登记的手机号{}还在使用吗？", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如果您遇到推销电话冒充我们，请拨打{}核实。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "家财险报案请拨{}，客服会指导您准备材料。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "我们核对到您的备用电话是{}，信息无误。", "domain": "insurance", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问您在银行预留的手机号是{}吗？", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "信用卡挂失请立即拨打{}。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "动账提醒将发送至{}，请注意查收。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您的客户经理电话为{}，有业务需要可以联系他。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "系统显示您绑定的号码是{}，需要更换吗？", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如收到可疑短信，请拨打{}向银行核实。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "贷款审批结果会通过{}通知您。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请用{}接收验证码，完成转账操作。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "网点的预约电话是{}，办理大额取款请提前预约。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请确认收款人的手机号为{}，以免转错。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，账户异常提醒已发送到{}。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如需修改预留号码，请携带证件到柜台，原号码为{}。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "这张借记卡关联的电话是{}，对吗？", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "理财产品到期前，我们会致电{}提醒您。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "银行的官方客服电话只有{}，请勿相信其他号码。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请把{}添加到通讯录，方便接收银行来电。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您刚才填写的联系电话是{}，请再仔细核对。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "开户成功后，账户信息会推送到{}。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如遇卡片被吞，请拨打{}联系值班人员。", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问以后是否通过{}与您联系？", "domain": "banking", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您的挂号信息已发送到{}，请按时就诊。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问预约时登记的手机号是{}吗？", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如需改约，请拨打诊所前台电话{}。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "检查报告出来后，我们会致电{}通知您。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "门诊预约热线是{}，工作日均可拨打。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请确认就诊人的联系电话为{}。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "医生助理的电话是{}，复诊前可以先联系她。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "疫苗接种提醒将发送至{}，请留意短信。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如有急症，请直接拨打{}联系急诊科。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "您好，体检中心的咨询电话为{}。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请把{}留给家属，方便手术期间联系。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "取药通知会通过{}告诉您。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "牙科诊所的号码是{}，记得提前预约洗牙。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请问病历上的电话{}还能联系到您吗？", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "如果需要上门护理，请致电{}安排时间。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "预约成功，确认短信已发到{}。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "心理咨询室的预约电话为{}，信息严格保密。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "请用{}登录小程序，查看您的就诊记录。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "复查时间有变动的话，护士会打{}联系您。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "zh", "class": "telephone", "carrier": "儿科的咨询号码是{}，晚上也有人接听。", "domain": "clinic appointments", "author": "telephone_1"}

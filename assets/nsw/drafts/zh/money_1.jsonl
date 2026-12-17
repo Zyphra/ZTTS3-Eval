@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "money", "carrier": "这件外套打折后的价格是{}，您要试穿看看吗？", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您本次购物的应付金额为{}，请问用什么方式支付？", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "收银台显示合计{}，请您核对购物小票。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "会员卡里目前还有{}的余额可以使用。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问这双运动鞋现在卖{}吗？", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "满减活动结束后，这台电饭煲的售价是{}。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您退回的商品已原路退款{}，请注意查收。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这款耳机的原价是{}，今天会员可以享受优惠。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "我想确认，礼品卡的面值是不是{}？", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "本店的包装费是{}，请问需要礼盒包装吗？", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您这次消费获得的优惠券抵扣了{}。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "麻烦把这条围巾的价格改成{}，标签上写错了。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "店员告诉我，换货需要补差价{}。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问您能接受{}以内的预算吗？", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "购物车里的商品总价已经达到{}了。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这套茶具在网上标价{}，实体店也是这个价格吗？", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您的积分可以兑换价值{}的商品。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请准备好{}，柜台只收现金。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "今天特价区的衬衫都只卖{}。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这次团购下来，每人只需要支付{}。", "domain": "retail", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您预约的专家门诊挂号费是{}，请提前在窗口缴纳。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "本次体检套餐的费用为{}，包含血常规和心电图。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "如果取消预约，需要支付违约金{}。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问牙齿洁治的收费标准是{}吗？", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您的医保报销后，自付部分为{}。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "复诊的诊查费是{}，可以用手机支付。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "预约成功后，系统会先冻结押金{}。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "护士提醒我，检查费用合计{}，请到收费处缴费。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这项核磁共振检查的价格是{}，需要提前预约。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您的就诊卡里还剩{}，建议及时充值。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "儿科夜间急诊需要额外收取{}的服务费。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请确认您要缴纳的预约定金是{}。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "康复理疗每次收费{}，疗程结束后再结算。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "医院退还了您多交的{}，请查看银行账户。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "今天的门诊费用总计{}，请保留好发票。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问视力检查是否需要另付{}？", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您选择的上门问诊服务收费为{}。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "根据账单，您还有{}的检查费没有结清。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "疫苗接种的费用是{}，可以在预约时在线支付。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "住院预交金最低为{}，请到住院处办理。", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您寄往外地的包裹运费是{}，请问现在付款吗？", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这件快递是到付件，收件时请支付{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "超重部分需要加收{}的费用。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "保价服务按申报价值收费，您需要支付{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问同城急送的起步价是不是{}？", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "由于派送失败，重新派送需要支付{}的费用。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您的包裹申报价值为{}，请确认是否正确。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这次国际快递的关税预计为{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "快递员说代收货款是{}，请提前准备好。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "包裹损坏的赔偿金{}已经打到您的账户。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "寄件优惠券可以为您抵扣{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问冷链运输的附加费是{}吗？", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您的退货运费险理赔了{}，请注意查收。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这个大件家具的配送安装费总共是{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "本月您在我们驿站的寄件花费累计{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "如需送货上楼，需另付{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "根据重量计算，这批文件的邮费是{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您好，您还有{}的运费尚未支付。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "包装材料费是{}，请问需要我们帮您打包吗？", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "代收点保管超时，需要缴纳保管费{}。", "domain": "parcel delivery", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这盒感冒药的价格是{}，请问需要吗？", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您这张处方的药费合计{}，医保可以报销部分。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问这瓶维生素片现在卖{}吗？", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "使用医保卡结算后，您需要自付{}。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这款血压计的售价为{}，保修期内免费维修。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "会员日购药可以立减{}。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您的药品已经退款{}，请留意到账信息。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这瓶止咳糖浆比上次贵了{}。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "药店说这种进口药要{}，比医院便宜些。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问这支药膏是不是{}？", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您的健康账户里还有{}可以用来买药。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "送药上门服务需要另付{}的配送费。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这套家庭常备药箱的总价是{}。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请您在收银台支付{}，然后到窗口取药。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这种降糖药按疗程购买，每个疗程花费{}。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "药师告诉我，同类的国产药只要{}。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您这次买的口罩和消毒液总共{}。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "满额赠品的门槛是{}，您还差些才能领取。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "慢性病用药补贴为您节省了{}。", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请确认，您刚才刷卡支付的是{}吗？", "domain": "pharmacy", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您这桌的消费金额是{}，请问怎么结账？", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "包间的最低消费是{}，您看可以吗？", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这道招牌菜现在卖{}，分量很足。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "我们的自助餐每位{}，饮料另算。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问今天的套餐还是{}吗？", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您预订的宴席需要先付定金{}。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "服务费按账单收取，共计{}。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "外卖满{}就可以免配送费。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您用优惠券抵扣后，实付{}。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "我们这家店的人均消费大概是{}。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请帮我把{}的账单平均分摊给大家。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这瓶红酒的开瓶费是{}，您需要吗？", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "店长说可以给您退回多收的{}。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "您的储值卡里还剩{}，可以继续使用。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "儿童餐的价格是{}，还附送果汁。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "不好意思，刚才的账单多算了{}。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "打包盒每个收费{}，请问需要吗？", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "这家火锅店的锅底价格是{}。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "今天的午市特价菜只要{}，欢迎品尝。", "domain": "restaurant", "author": "money_1"}
+{"lang": "zh", "class": "money", "carrier": "请问您要不要为这顿饭留下{}的小费？", "domain": "restaurant", "author": "money_1"}

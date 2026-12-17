@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "ordinal", "carrier": "您的包裹目前在派送队列中排在{}位，请耐心等待。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问我的快递现在排到{}位了吗？", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "本次取件预约中，您排在{}位，快递员会按顺序上门。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "系统显示，这件包裹是今天派送路线上的{}站。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的退货申请在处理队列里位列{}，请留意短信通知。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请到驿站取件，您是今天上午的{}位取件人。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "快递员说您家是他这趟配送的{}个停靠点。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的包裹在分拣中心排在{}位，预计今晚发出。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本月寄出的{}件国际包裹，请确认报关信息。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "麻烦帮我查查，我的件是不是排在{}位？", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "根据物流记录，这已经是{}次派送未成功了。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的催件工单在客服队列中排在{}位。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "我们已将您的包裹调整为{}批次装车。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "本次合箱发货中，这件商品是{}件，请核对清单。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您预约的上门揽收排在{}单，师傅稍后联系您。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "快件将在今天的{}轮派送中送达，请保持电话畅通。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请注意，这是我们{}次尝试联系您签收。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的包裹位于货架的{}格，请凭取件码领取。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "在今天的退件清单里，您的订单排在{}行。", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问我的到付包裹是不是今天派送的{}件？", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的报修申请已受理，目前排在{}位。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问我家的燃气安装预约排在{}位吗？", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "本小区停水检修时，您家属于{}批恢复供水的住户。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的缴费记录显示，这是今年的{}笔电费账单。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "维修师傅今天的上门顺序中，您家是{}户。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您在营业厅取号排队，目前是{}位，请稍候。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "根据检修计划，您所在的楼栋排在{}批次。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本年度{}次申请延期缴费，请说明原因。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "宽带开通工单已提交，您在等待队列中位列{}。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的水表更换任务排在今天的{}单。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "抄表员本月会把您家安排为{}站。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问我的电表故障工单现在排到{}位了？", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的暖气开通申请在本片区排在{}名。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "系统提示，这是您账户的{}次逾期提醒。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您是本次节能补贴名单中的{}位申请人。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "客服热线排队中，您目前是{}位来电者。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的过户申请已进入审核，排在{}位。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "本轮管道检测中，您家被排在{}户。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请记住，您在线预约的办理顺序是{}位。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您家的智能电表将在{}批安装中完成更换。", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您好，您现在排在{}位，请在门口稍候。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问我们这桌排到{}号了吗？", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的外卖订单在后厨排在{}单，马上就做。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "本店今晚的预订名单中，您是{}位客人。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您点的甜品是这桌的{}道菜，会最后上桌。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "叫到{}号时，请到前台取餐。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您在等位名单上排在{}位，请耐心等待。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "恭喜您成为本店今天的{}位会员。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本月在本店的{}次消费，可以享受积分奖励。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您预约的包间在今晚的安排中位列{}。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "主厨推荐的这道菜在本店销量榜上排在{}位。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您是今天的{}位预订客人吗？", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的催单请求已收到，目前排在{}位。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "根据排队系统，您这桌是{}批入座。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的生日蛋糕订单排在明天的{}单。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的点评在本周热门评价中排在{}位。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请稍等，您是{}位取餐的顾客。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "这款新品在本季菜单里排在{}道。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "外卖骑手说您的餐是他这趟配送的{}站。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的会员积分在本店排行榜上位列{}。", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的候补订单目前排在{}位，有票会自动出票。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问我在升舱候补名单中排在{}位吗？", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的座位在车厢的{}排，靠窗。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "本次航班登机时，您属于{}组登机。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您预订的酒店房间位于{}层，视野很好。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您今年通过我们预订的{}次行程。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您在退票处理队列中排在{}位，请耐心等待。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "旅行团集合时，您乘坐的是{}号大巴。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您在值机柜台的排队顺序是{}位吗？", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的签证材料审核排在{}位，预计本周完成。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "本次邮轮行程中，您的舱房在{}层甲板。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "恭喜您成为本条线路的{}位预订旅客。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的改签申请已提交，目前位列{}。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "导游会在{}站带大家下车参观。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您在常旅客等级排行中位列{}名。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请到{}站台候车，列车即将进站。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您购买的门票入园批次是{}批。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "按照行程单，这是您此次旅途中的{}个景点。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的接机服务在今天的排班中是{}单。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的托运行李被安排在{}批卸机。", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的理赔申请已受理，目前排在{}位。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问我的车险报案现在排到{}位了？", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本年度提交的{}次理赔申请。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的保单续保提醒已是{}次发送，请尽快处理。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "查勘员今天的现场勘查顺序中，您排在{}位。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您在电话回访队列中是{}位客户。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的核保资料审核排在{}位，请保持电话畅通。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "本次团体投保名单中，您是{}位被保险人。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的退保申请已进入处理流程，位列{}。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "按照受益人顺序，您被列为{}顺位受益人。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的体检预约排在明天上午的{}位。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问这是我今年的{}次报销吗？", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "系统显示，您的投诉工单排在{}位。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的车辆定损排在维修厂今天的{}单。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "这份保单是您在本公司投保的{}份产品。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的保全变更申请位列{}，预计近期完成。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "恭喜您成为本次活动的{}位参与客户。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的医疗报销单据在审核队列中排在{}位。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "客服经理会把您的案件安排为今天的{}件。", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的赔款支付在本批次中排在{}笔。", "domain": "insurance", "author": "ordinal_2"}

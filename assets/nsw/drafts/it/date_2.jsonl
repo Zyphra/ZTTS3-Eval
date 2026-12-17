@@ -1,0 +1,100 @@
+{"lang": "it", "class": "date", "carrier": "La ricetta del suo medico scade il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il farmaco che ha ordinato sarà disponibile in farmacia dal {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Può ritirare il suo preparato galenico a partire dal {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La confezione riporta come data di scadenza il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il vaccino antinfluenzale verrà somministrato il {}, prenotando al banco.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Le ricordiamo che il piano terapeutico è valido fino al {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Mi può dire se la ricetta emessa il {} è ancora valida?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La nostra farmacia resterà chiusa per inventario il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il controllo della pressione gratuito si terrà il {} in negozio.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo registrato la sua ultima dispensazione il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Entro il {} deve presentare la ricetta rossa al banco.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il lotto richiamato dal produttore è stato distribuito il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Ricordi di tornare per il rinnovo della terapia il {}, grazie.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La tessera fedeltà della farmacia è stata attivata il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "È possibile prenotare il tampone per il {}?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Dal nostro archivio, il suo ultimo acquisto risale al {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il nuovo integratore arriverà sugli scaffali il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Le analisi del sangue in farmacia sono fissate per il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il medicinale sostitutivo ci verrà consegnato il {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Per favore, conservi lo scontrino del {} per la detrazione fiscale.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La sua offerta mobile si rinnoverà automaticamente il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il tecnico installerà la fibra presso la sua abitazione il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La prossima fattura del telefono verrà emessa il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il vincolo contrattuale termina il {}, dopo potrà recedere senza costi.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo ricevuto la sua richiesta di portabilità il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La promozione sui giga extra è valida fino al {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Mi conferma che il guasto è iniziato il {}?", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il nuovo modem le sarà spedito il {} all'indirizzo indicato.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La sua scheda telefonica risulta attiva dal {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il canone agevolato verrà applicato a partire dal {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La rete sarà in manutenzione nella sua zona il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il pagamento della bolletta è scaduto il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Le confermo che la disdetta ha effetto dal {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Può indicarmi quando ha sottoscritto il contratto, era il {}?", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il credito residuo andrà perso se non ricarica entro il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "L'aggiornamento del suo profilo tariffario è avvenuto il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il rimborso per il disservizio sarà accreditato il {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il nostro negozio la aspetta il {} per il cambio della sim.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La linea fissa verrà attivata il {}, salvo imprevisti tecnici.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Dai nostri sistemi risulta che l'ultima ricarica è del {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo registrato la sua prenotazione per il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il ristorante sarà chiuso per ferie fino al {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il nuovo menù di stagione verrà presentato il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Desidera confermare il tavolo per la cena del {}?", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La serata di degustazione dei vini si terrà il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il buono regalo che ha ricevuto scade il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Possiamo organizzare la festa di compleanno il {}, se vi va bene.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il {} ospiteremo in cucina alcuni chef stellati.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Le ricordiamo che la caparra va versata entro il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il pranzo aziendale è stato spostato al {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La sala privata è già occupata il {}, mi dispiace.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il nostro locale riaprirà dopo i lavori il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Vorrei sapere se avete posto per il {} a pranzo.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La fattura della cena del {} le è stata inviata via email.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il corso di cucina per principianti comincia il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo spostato la vostra prenotazione dal sabato al {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il menù speciale per le feste sarà disponibile dal {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Ci risulta che avete cenato da noi l'ultima volta il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il catering per il vostro matrimonio è fissato per il {}.", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Ci farebbe sapere entro il {} quanti ospiti saranno presenti?", "domain": "restaurant", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il bonifico verrà accreditato sul suo conto il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La sua carta di credito scade il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La rata del mutuo verrà addebitata il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "L'estratto conto aggiornato al {} è disponibile nell'area riservata.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il suo appuntamento con il consulente è fissato per il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Mi può confermare la data di nascita, cioè il {}?", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il conto deposito vincolato arriva a scadenza il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "L'operazione contestata risulta eseguita il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Le nuove condizioni contrattuali entreranno in vigore il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La filiale di via centrale chiuderà definitivamente il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Abbiamo ricevuto la sua domanda di prestito il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il pagamento dell'imposta deve avvenire entro il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La nuova carta di debito le verrà recapitata il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "È stato lei a disporre il pagamento ricorrente dal {}?", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il documento d'identità che ci ha fornito scade il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La cedola dell'obbligazione sarà pagata il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il blocco cautelativo sulla carta è attivo dal {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Le chiediamo di aggiornare i suoi dati entro il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La pensione di questo periodo sarà accreditata il {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il saldo indicato si riferisce alla chiusura del {}.", "domain": "banking", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il suo ordine è stato spedito il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "I saldi estivi nel nostro negozio iniziano il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Può restituire l'articolo senza spese fino al {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La garanzia del suo elettrodomestico è valida fino al {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il prodotto prenotato tornerà disponibile il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Lo scontrino che mi mostra è datato {}, quindi il reso è possibile.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il punto vendita del centro inaugurerà il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il buono sconto può essere utilizzato entro il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La consegna del divano è prevista per il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Mi conferma che ha effettuato l'acquisto il {}?", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il programma fedeltà azzererà i punti il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il nostro magazzino effettuerà l'inventario il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La nuova collezione autunnale arriverà in negozio il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il rimborso del reso è stato emesso il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Venga a ritirare il pacco in negozio dal {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "L'offerta lampo su questo televisore termina il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il ritiro dell'usato a domicilio è programmato per il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "La sua tessera cliente è stata registrata il {}.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il montaggio della cucina avverrà il {}, come concordato.", "domain": "retail", "author": "date_2"}
+{"lang": "it", "class": "date", "carrier": "Il {} il negozio osserverà un orario ridotto per la festività.", "domain": "retail", "author": "date_2"}

@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "decimal", "carrier": "这件商品的折后价格系数是{}，请您确认。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "会员积分倍率目前为{}，结账时自动计算。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "本店顾客满意度评分为{}，感谢大家支持。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问这款手机壳的重量是{}吗？", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "系统显示该批货物的折扣率为{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "店员告诉我这台冰箱的能效指数是{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "麻烦帮我查看库存周转率是否为{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "这款运动鞋在网上的评分是{}，挺受欢迎。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您本次购物返利比例记为{}，请留意账户。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "根据称重结果，这袋水果读数为{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "新品试用反馈的平均得分达到{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请把价签上的换算系数改成{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "上周退货率统计结果是{}，比预期略高。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "这块布料的厚度标注为{}，您看合适吗？", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "商场今天公布的客流增长指数是{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "收银台提示您的会员等级系数为{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问这台电视屏幕的尺寸参数是不是{}？", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "仓库盘点后的差异系数为{}，需要复核。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "导购说这款面霜的用户评分是{}。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请在表格里填写调价系数{}，然后提交。", "domain": "retail", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您这笔定期存款的年利率是{}，请知悉。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "今天美元兑人民币的汇率为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问贷款基准利率现在是不是{}？", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "系统核算后，您的信用评分系数为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "理财产品的预期年化收益率显示为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "柜员告诉我这只基金的净值是{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您的账户风险评估得分为{}，属于稳健型。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "本行最新公布的存款利率调整为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请核对一下，这笔外汇的成交价是{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "根据合同约定，违约金系数为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "今天黄金的参考报价倍数是{}，请注意波动。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问信用卡分期的费率是{}吗？", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "客户经理说您的资产配置比例系数为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "该股票今日收盘价格为{}，较昨日略有上涨。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请您确认，提前还款的手续费率为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "按照最新规定，存款准备金率调到了{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您申请的房贷浮动系数核定为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "网银页面显示账户收益指数为{}。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问这款大额存单的利率是否为{}？", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "系统记录的汇款换算比率为{}，请您核对。", "domain": "banking", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您的体温测量结果是{}，属于正常范围。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "医生说您的血糖读数为{}，需要复查。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问上次化验的血红蛋白数值是不是{}？", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "护士记录您的视力检查结果为{}。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您的体重指数测算为{}，建议适当运动。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "报告显示肌酐指标为{}，请预约复诊。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请您记住，您的空腹血糖值是{}。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "检查单上的甲状腺激素数值为{}。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您孩子的身高增长速度记录为{}。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "医生建议的药物剂量调整为{}，请遵医嘱。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问我的胆固醇指标是否为{}？", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "心电图报告中的间期数值显示为{}。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "复诊时请告诉医生您的血压比值是{}。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您的骨密度检测得分为{}，问题不大。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "预约系统里记录的眼压数值是{}。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "化验结果显示您的尿酸指标为{}。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "今天测出的血氧数据是{}，请继续观察。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问您上周的体脂率是{}吗？", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "医生说您的眼镜度数可以按{}来配。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "体检报告中的转氨酶数值为{}，请留意饮食。", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您本月的流量使用量是{}，请注意剩余额度。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "这条宽带线路的实测网速为{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问我的套餐月费是不是{}？", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "系统显示您的话费余额为{}，请及时充值。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "信号测试结果是{}，属于良好水平。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您的网络延迟测量值为{}，可以正常使用。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "客服告诉我国际漫游资费是{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "本月超出套餐部分的费用合计为{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请您确认，这台路由器的固件版本号是{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "根据测速报告，上行带宽为{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问新套餐的通话单价是否为{}？", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您的账户本期优惠折扣为{}，已自动扣减。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "基站覆盖评分在本次检测中达到{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请记下您当前的数据包丢失率{}，方便工程师排查。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "营业厅员工说这张卡的月租为{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您的用户满意度评价得分是{}，谢谢支持。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "系统核算的流量结转额度为{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问这个宽带账户的计费倍率是{}吗？", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "今天的网络稳定性指数显示为{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您上月的平均通话时长记录为{}。", "domain": "telecom", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "本店在点评网站上的评分是{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问这道菜的辣度等级是不是{}？", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "服务员说今天的餐位周转率为{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "厨师长把盐的配比调整成了{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "这份牛排的称重结果是{}，请您过目。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "本月顾客回头率统计为{}，比上月更好。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请帮我确认，这桌的服务费率是{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "菜单上标注这款红酒的酒精度为{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "后厨记录的冷库温度读数是{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "您这次用餐的会员折扣系数为{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问外卖平台上我们店的评分是{}吗？", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "今天的食材损耗率核算结果为{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "这款咖啡豆的烘焙指数标注为{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "经理希望把翻台率提高到{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请把这道汤的出餐重量写成{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "上周的客单价增长系数为{}，表现不错。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "根据检测，这批食用油的酸价为{}。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "请问您刚才说的人均消费是{}吗？", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "本店卫生检查得分为{}，欢迎放心用餐。", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "zh", "class": "decimal", "carrier": "这份奶茶的甜度系数被调整为{}。", "domain": "restaurant", "author": "decimal_2"}

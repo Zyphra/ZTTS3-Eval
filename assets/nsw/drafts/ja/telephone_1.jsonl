@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "telephone", "carrier": "診察のご予約は{}までお電話ください。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご予約の変更は、{}で受け付けております。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "当院の受付窓口の電話番号は{}です。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "夜間に急な症状が出た場合は{}へご連絡ください。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "予約の確認のため、{}からお電話を差し上げることがあります。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "{}にお電話いただければ、空いている時間をご案内します。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "検査結果についてのお問い合わせは{}で承ります。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "キャンセルされる場合は、前日までに{}へご連絡をお願いします。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "こちらの診療所の連絡先は{}で間違いありませんか？", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "歯科の予約センターは{}につながります。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご登録の緊急連絡先は{}でよろしいでしょうか？", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "担当の看護師に代わりますので、{}にかけ直していただけますか？", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "予防接種の予約は{}の専用回線をご利用ください。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "紹介状についてのご相談は、地域連携室の{}までどうぞ。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "{}は平日の午前中のみつながりますのでご注意ください。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "患者様のご自宅の番号として{}が登録されています。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "健康診断の日程調整は{}で承っております。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お手数ですが、{}までお電話のうえ受診日をお決めください。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "リハビリの予約は、{}に直接お問い合わせください。", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "折り返しのご連絡は{}にお願いできますか？", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お薬についてのご質問は{}までお気軽にどうぞ。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "処方箋の受付状況は{}でご確認いただけます。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "薬が準備できましたら、{}にご連絡いたします。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "当薬局の電話番号は{}となっております。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "副作用が心配なときは、{}の相談窓口へお電話ください。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お薬手帳に記載の連絡先は{}でよろしいですか？", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "在庫の確認は{}で承りますので、ご来店前にお電話ください。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "夜間や休日のお問い合わせは{}にお願いいたします。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "かかりつけ薬剤師への直通番号は{}です。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "{}にお電話いただければ、お薬の配達も手配できます。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お客様の記録には{}と登録されています。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご家族の連絡先として{}を追加してもよろしいでしょうか？", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "処方内容の変更があれば、{}からご連絡を差し上げます。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "市販薬の飲み合わせについては{}でご相談いただけます。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "受け取りの日時を変えたい場合は{}までお知らせください。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お問い合わせ先の{}は、土曜日もつながります。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "薬の飲み忘れが続く場合は、{}へご相談ください。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "本日は{}からお電話させていただきました。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "薬局の新しい番号は{}に変わりましたのでご注意ください。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お電話がつながらない場合は{}もお試しください。", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "再配達のご依頼は{}で受け付けております。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ドライバーの携帯番号は{}となっています。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お届け先の電話番号は{}でお間違いないですか？", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "荷物のお問い合わせは、{}の営業所までお電話ください。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "不在票に記載の番号{}へご連絡いただけますか？", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "配達の日時を変更したい場合は{}にお電話ください。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "集荷のご依頼は{}で承っております。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "送り状には{}と書かれていますが、合っていますか？", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "差出人様の連絡先として{}が登録されています。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "{}にかけていただくと、自動音声で再配達を受け付けます。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "荷物が届かない場合は、{}のサポート窓口へご連絡ください。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "配達員から{}でお電話することがございます。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "営業所の受付番号は{}で、夜まで対応しております。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "受取人様の番号を{}に修正いたしました。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お荷物の破損については{}までお知らせください。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "宅配ボックスの暗証についてのご質問は、{}でお答えします。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご不明な点は{}のお客様センターへお問い合わせください。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "着払いの金額は、{}にお電話いただければご案内します。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "本日の配達予定について、{}からご連絡いたしました。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "国際便の手続きは{}の専用窓口で承ります。", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "停電のご連絡は{}で終日受け付けております。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ガス漏れの疑いがある場合は、すぐに{}へお電話ください。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "水道の開栓のお申し込みは{}で承ります。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お引っ越しに伴う手続きは、{}までご連絡ください。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "検針についてのご質問は{}のお客様窓口へどうぞ。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご契約者様の連絡先は{}で登録されております。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "料金プランの変更は{}でもお申し込みいただけます。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "漏水の修理については{}にお問い合わせください。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "電気の契約内容は、{}にお電話いただければ確認できます。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ガス機器の点検予約は{}で承っております。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "緊急時の連絡先として{}をお控えください。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お支払い方法の変更は、{}のセンターにご連絡ください。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "{}は、水道局の夜間受付につながる番号です。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご登録の番号を{}に変更してもよろしいですか？", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "工事の日程については、{}から担当者がご連絡いたします。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "請求書に記載の{}へお電話いただけますか？", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "停電の復旧状況は{}の自動案内でお聞きいただけます。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "太陽光発電のご相談は{}でお受けしております。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お問い合わせ番号の{}は、平日の夕方まで対応しています。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "メーターの交換について、{}にご連絡をお願いします。", "domain": "utilities", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご契約中の携帯電話の番号は{}でお間違いないですか？", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "新しい電話番号は{}に決まりました。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "故障のお問い合わせは{}で受け付けております。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "{}にお電話いただくと、料金の内訳をご案内できます。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お客様の固定電話は{}として登録されています。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "乗り換えの際は、{}の番号をそのままお使いいただけます。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "回線の開通工事については、{}までご連絡ください。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "着信履歴に残っている{}は、当社のサポート窓口です。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "迷惑電話として{}を着信拒否に設定しました。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お手続きの完了後、{}にメッセージをお送りします。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご家族の回線として{}を追加いたしますか？", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "インターネットの接続トラブルは、{}へお問い合わせください。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "解約のお申し出は{}でのみ受け付けております。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "本人確認のため、{}に確認コードをお送りしました。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "ご指定の転送先は{}でよろしいでしょうか？", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "機種変更のご予約は{}でも承ります。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お使いの番号{}は、来月から新しいプランに切り替わります。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "{}が使えない場合は、店舗までお越しください。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "国際ローミングのご相談は{}の専用窓口までどうぞ。", "domain": "telecom", "author": "telephone_1"}
+{"lang": "ja", "class": "telephone", "carrier": "お問い合わせの際は、ご契約の番号{}をお伝えください。", "domain": "telecom", "author": "telephone_1"}

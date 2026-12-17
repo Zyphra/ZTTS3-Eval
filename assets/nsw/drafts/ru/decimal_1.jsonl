@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "decimal", "carrier": "Средняя оценка этого товара сейчас составляет {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Рейтинг магазина на сайте поднялся до {} за последнюю неделю.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Коэффициент скидки для постоянных покупателей равен {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Подскажите, почему индекс лояльности в моём профиле показывает {}?", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Средний чек по вашей карте за квартал составил {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Наша система показывает коэффициент {} для этого заказа.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, укажите в заявке поправочный коэффициент {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Оценка покупателей для этой модели пылесоса снизилась до {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Ваш накопительный балл после покупки стал равен {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Значение {} указано в поле множителя бонусов.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, верно ли, что коэффициент наценки сейчас {}?", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Индекс удовлетворённости клиентов нашего отдела достиг {} в этом сезоне.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Продавец сообщил, что средний рейтинг доставки равен {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Запишите, пожалуйста, итоговый показатель {} в отчёт по продажам.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "По данным кассы, коэффициент возвратов составляет {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Отзывы покупателей дали этой кофеварке оценку {}.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Проверьте, пожалуйста, значение {} в карточке товара.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Система лояльности начислила вам множитель {} на следующую покупку.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "В отчёте магазина стоит показатель {} напротив вашей фамилии.", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Почему у этой куртки теперь рейтинг {}, а не выше?", "domain": "retail", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Фармацевт уточнил, что коэффициент пересчёта дозы равен {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, запишите показатель {} в вашу карточку.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Индекс массы тела в вашем рецепте указан как {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, правильно ли указан коэффициент {} в назначении врача?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Аптечная система рассчитала для вас значение {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Рейтинг нашей аптеки на портале сейчас равен {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Поправочный множитель для этого препарата составляет {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Значение {} стоит в графе дозировочного коэффициента.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Провизор попросил сверить показатель {} с данными рецепта.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Уточните, пожалуйста, откуда в заказе взялся коэффициент {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Ваш уровень сахара по последнему анализу был {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Средняя оценка работы этой аптеки составила {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "В инструкции указан коэффициент разведения {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Покажите, пожалуйста, где в бланке написано значение {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Мы получили от врача расчётный показатель {} для вашего лечения.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Индекс совместимости препаратов в справочнике равен {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, сохранён ли у нас в базе показатель {}?", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Аптека пересчитала ваш бонусный множитель, теперь он {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Для детской формы препарата применяется коэффициент {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Отметьте в журнале, что контрольное значение составило {}.", "domain": "pharmacy", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Ваш кредитный коэффициент на сегодня составляет {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Курс обмена по этой операции был зафиксирован на уровне {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, пожалуйста, почему коэффициент риска в моей анкете равен {}?", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Банк пересчитал показатель долговой нагрузки, теперь он {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Значение {} указано в строке валютного курса.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, подтвердите курс конвертации {} перед оплатой.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Индекс надёжности заёмщика у вас сейчас {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Менеджер сообщил, что коэффициент покрытия составил {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Проверьте, пожалуйста, значение {} в выписке по счёту.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Биржевой курс на момент сделки составлял {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "В договоре зафиксирован повышающий коэффициент {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Наш аналитик рассчитал для вашего портфеля показатель {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Уточните, действует ли ещё курс {} для этого перевода.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Средневзвешенный коэффициент по вкладам составил {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скоринговая система присвоила вашей заявке оценку {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Запишите, пожалуйста, обменный курс {} в квитанцию.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, какой документ подтверждает коэффициент {}?", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "По условиям тарифа применяется множитель {} к кешбэку.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Отчёт показывает, что индекс доходности фонда равен {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Внесите значение {} в поле курса и отправьте форму.", "domain": "banking", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Ваш индекс массы тела по результатам осмотра равен {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Врач записал в карте показатель гемоглобина {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, пожалуйста, нормален ли уровень холестерина {}?", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Результат вашего анализа крови составил {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Медсестра измерила температуру, и термометр показал {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, сообщите врачу, что показатель глюкозы был {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Значение {} указано в заключении кардиолога.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Терапевт попросил пересдать анализ, потому что получилось {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Уровень ферритина в последнем исследовании составил {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Проверьте, пожалуйста, верно ли в направлении записан показатель {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Острота зрения правого глаза у вас сейчас {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, откуда в моей карте взялось значение {}?", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "По данным лаборатории, коэффициент атерогенности равен {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Запишите, пожалуйста, показатель {} в мою медицинскую карту.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Уровень тиреотропного гормона в анализе составил {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Педиатр отметил, что индекс развития ребёнка равен {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Ваш результат теста на витамин был {}, это ниже нормы.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Перед приёмом уточните у регистратуры значение {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Эндокринолог рекомендовал снизить показатель с текущих {}.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Анализ показал уровень креатинина {}, врач свяжется с вами.", "domain": "clinic appointments", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Коэффициент бонус-малус по вашему полису составляет {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Страховая компания применила территориальный коэффициент {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, пожалуйста, почему поправочный коэффициент в полисе равен {}?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Итоговый множитель для расчёта премии составил {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Значение {} указано в графе коэффициента возраста и стажа.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Пожалуйста, проверьте коэффициент {} в вашем договоре страхования.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Агент сообщил, что коэффициент мощности автомобиля равен {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "После продления полиса ваш показатель снизился до {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Уточните, применяется ли к нашему договору коэффициент {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "В расчёте выплаты использован коэффициент износа {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Наш оценщик выставил вашему имуществу показатель риска {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Запишите, пожалуйста, коэффициент {} в заявление на выплату.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Система рассчитала для вашей поездки множитель {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Скажите, можно ли снизить коэффициент {} при продлении?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Индекс убыточности по вашему договору составляет {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Тарифный коэффициент для вашего региона сейчас {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Андеррайтер присвоил заявке оценку {} по шкале риска.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Проверьте, верно ли указан показатель {} в электронном полисе.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Для водителей без аварий действует понижающий коэффициент {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "ru", "class": "decimal", "carrier": "Отчёт страховщика содержит значение {} в итоговой строке.", "domain": "insurance", "author": "decimal_1"}

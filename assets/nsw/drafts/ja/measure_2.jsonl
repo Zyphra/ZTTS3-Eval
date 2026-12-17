@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "measure", "carrier": "本日のおすすめ料理の分量は{}となっております。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "厨房の計量器には{}と表示されていました。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "ご注文の食材は{}でご用意いたしますか？", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "仕込みの記録には{}と書かれています。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "このメニューの規格は{}と決まっております。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "レシピカードの数値は{}で合っていますか？", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "計量した結果は{}でしたので、ご確認ください。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "食材の仕入れ伝票には{}と記載されています。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "{}という数値を店長に報告してください。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "店内の測定値は先ほど{}と記録されました。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "冷蔵庫の点検表に{}と記入をお願いします。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "ソースの量を{}に調整してもよろしいですか？", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お取り置きの分は{}で承っております。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "本日の計測では{}という結果が出ています。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "仕入れ先からは{}で届くと聞いております。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "記録用紙の値が{}になっているか確認してください。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "盛り付けの基準は{}でお願いいたします。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "検品の際に{}と確認できましたか？", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "今朝の計測記録は{}となっています。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "厨房の表示板には{}と出ております。", "domain": "restaurant", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "こちらの商品の表示は{}となっております。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "商品タグには{}と記載されています。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お探しの品は{}のものでよろしいですか？", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "この棚の商品はすべて{}で統一されています。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "パッケージの裏面に{}と書かれております。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "カタログでは{}と紹介されている商品です。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "在庫表には{}と登録されていますが、合っていますか？", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "ご希望の規格は{}でお間違いないでしょうか？", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "店頭見本の表示は{}になっております。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "{}の商品でしたら、奥の売り場にございます。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お取り寄せの品は{}でご注文を承りました。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "箱のラベルには{}と印字されています。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "検品担当によると、実際の計測値は{}でした。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "ネットショップでは{}と案内しております。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "商品の仕様書に{}と明記されております。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "レジの画面には{}と表示されましたか？", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お客様からは{}のものをご希望と伺っています。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "値札の下に{}と小さく書いてあります。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "倉庫の記録では{}と確認できました。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "交換品も同じく{}のものをご用意いたします。", "domain": "retail", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "こちらの薬の内容量は{}となっております。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "処方箋には{}と記載されていました。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お薬手帳の記録では{}となっていますね。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "容器のラベルに{}と書かれているかご確認ください。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "今回お渡しする量は{}でよろしいですか？", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "添付文書には{}と明記されています。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "{}という記載について、薬剤師からご説明いたします。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "保管条件は{}と指定されております。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "前回の調剤記録には{}と残っています。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "医師の指示書では{}となっております。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "この製品の規格は{}で間違いありません。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "計量した結果、{}でしたのでお知らせします。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お問い合わせの商品は{}のものになります。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "窓口のシステムには{}と登録されています。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "ご自宅での測定値が{}だったということですね？", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "外箱の表示は{}となっておりますのでご注意ください。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "同じ成分で{}の製品もご用意できます。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "調剤室の計量器は{}を示していました。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "在庫確認の結果、{}の品がございました。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "メーカーの案内では{}と説明されています。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "今月の検針結果は{}となっております。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "メーターの表示は{}で間違いありませんか？", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お客様の使用量は{}と記録されています。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "配管の点検記録には{}と記載がございます。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "作業員の報告では、測定値は{}でした。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "給湯器の設定は{}になっております。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "{}という数値は、前回の検針と比べて増えています。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "現地調査の結果、{}と確認いたしました。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "システム上の登録値は{}となっています。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "工事の図面には{}と書かれております。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "今回の点検では{}という結果が出ました。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "契約内容の上限は{}と定められています。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お手元の明細書には{}と記載されていますか？", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "ガス漏れ検査の値は{}でしたのでご安心ください。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "水道局の記録では{}となっております。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "設備の仕様は{}で登録されております。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "検針員が{}と記入しておりました。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お問い合わせの数値は{}で合っております。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "新しい設定値を{}に変更いたしました。", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "給水管の規格は{}と伺っておりますが、よろしいですか？", "domain": "utilities", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お荷物の計測結果は{}となっております。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "伝票には{}と記載されています。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "こちらの荷物は{}で受付いたしました。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "集荷の際に{}と計測されましたが、よろしいですか？", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "配送システムには{}と登録されています。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お客様の申告では{}となっておりますね。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "{}という記録が残っておりますのでご確認ください。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "営業所の計量器では{}と表示されました。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "追跡画面に{}と出ているかご確認いただけますか？", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "荷物のラベルには{}と印字されております。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "再計測の結果、{}でしたのでお知らせいたします。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "受付票の数値は{}で合っていますか？", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "配達員からは{}だったと報告を受けています。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "送り状に{}と書かれている荷物をお探しですね。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "規定では{}までお受けできます。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "保冷便の設定は{}となっております。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "倉庫の記録によると、お荷物は{}でした。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "梱包後の計測値は{}と記録されています。", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "窓口では{}と案内されたのですね？", "domain": "parcel delivery", "author": "measure_2"}
+{"lang": "ja", "class": "measure", "carrier": "お預かりした荷物は{}と確認いたしました。", "domain": "parcel delivery", "author": "measure_2"}

@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "digits", "carrier": "Номер вашего страхового полиса {}, сохраните его.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Укажите, пожалуйста, код договора {} при обращении в компанию.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш страховой случай зарегистрирован под кодом {}.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Проверьте, совпадает ли номер полиса {} с данными в договоре?", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Для продления страховки назовите оператору код {}.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Код вашего агента {}, он свяжется с вами завтра.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Мы отправили вам временный пароль {} для входа в личный кабинет.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Назовите, пожалуйста, номер заявления {} ещё раз.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваше обращение по выплате получило номер {}.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код подтверждения {} на странице оформления полиса.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, это правильный номер договора: {}?", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашей медицинской карты в нашей системе {}.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Запишите код {}, он понадобится при осмотре автомобиля.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "По вашему полису {} оплата прошла успешно.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Уточните, пожалуйста, номер свидетельства {} в анкете.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Идентификатор вашего застрахованного имущества {}.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Сообщите эксперту код осмотра {}, когда он приедет.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш персональный код клиента {}, не передавайте его посторонним.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Новый номер полиса {} будет действовать с понедельника.", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Подскажите, к договору {} можно добавить ещё водителя?", "domain": "insurance", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Артикул этого товара {}, найдите его на полке.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш код скидки {} действует до конца недели.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Покажите кассиру номер бонусной карты {}.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашего чека {}, сохраните его для возврата.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код {} на кассе самообслуживания.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Подскажите, артикул {} ещё есть в наличии?", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш заказ в магазине оформлен под номером {}.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Код подарочного сертификата {} уже активирован.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, проверьте штрихкод {} на упаковке.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашей карты лояльности заканчивается на {}.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите продавцу код {}, и он выдаст покупку.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Мы зарезервировали товар по номеру {} до вечера.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Для обмена укажите номер покупки {} в заявлении.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Промокод {} даёт скидку на всю обувь.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Можно ли вернуть товар с артикулом {} без коробки?", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Код выдачи вашего заказа {}, назовите его на кассе.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваша карта покупателя {} привязана к этому телефону.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Найдите в каталоге модель {} и добавьте её в корзину.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер возврата {} оформлен, деньги придут на карту.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Сотрудник склада ищет позицию {} прямо сейчас.", "domain": "retail", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш лицевой счёт {}, укажите его при оплате связи.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код {} для подтверждения смены тарифа.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашей заявки на подключение интернета {}.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, пожалуйста, ПИН-код {} подходит к этой карте?", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Серийный номер роутера {} указан на наклейке снизу.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Код активации {} пришёл вам в сообщении.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Для переноса номера назовите код {} оператору.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш абонентский договор {} продлён автоматически.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Проверьте, правильно ли записан номер счёта {}?", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Мастер приедет по заявке {} завтра до обеда.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Пароль от вашего модема {}, его можно сменить в настройках.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваша жалоба зарегистрирована с номером {}.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Наберите код {} и следуйте подсказкам автоответчика.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Идентификатор вашей сим-карты заканчивается на {}.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Новый ПУК-код {} разблокирует вашу сим-карту.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Отправьте код {} в ответном сообщении для подтверждения.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Подскажите, к лицевому счёту {} подключена услуга роуминга?", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер обращения {} передан в техническую поддержку.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, введите {} в поле кода подтверждения.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш логин в личном кабинете {}, пароль придёт отдельно.", "domain": "telecom", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер вашего лицевого счёта за электричество {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Показания счётчика {} приняты, спасибо.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Укажите заводской номер счётчика {} в заявлении.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваша квитанция за воду выставлена под номером {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, это ваш лицевой счёт: {}?", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Аварийная заявка {} передана дежурному мастеру.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Код плательщика {} нужно ввести при оплате онлайн.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Передайте показания газового счётчика {} через приложение.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер пломбы {} записан в акте проверки.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, назовите код подъезда {} для доступа мастера.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш договор на вывоз мусора {} продлён.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Проверьте, совпадает ли номер счётчика {} с паспортом прибора?", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Мы зарегистрировали ваше обращение о протечке под номером {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Оплата по счёту {} поступила сегодня утром.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код {} в терминале, чтобы оплатить коммунальные услуги.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Квитанция с идентификатором {} пришла вам на почту.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Для перерасчёта укажите номер квартиры в системе: {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Подскажите, по лицевому счёту {} есть задолженность?", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваш новый счётчик тепла имеет номер {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Мастер закрыл заявку {} после замены крана.", "domain": "utilities", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Трек-номер вашей посылки {}, отслеживайте её на сайте.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Код получения {} нужно назвать курьеру.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваша посылка {} прибыла в пункт выдачи.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Введите код {} в постамате, чтобы открыть ячейку.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Подскажите, где сейчас находится отправление {}?", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Номер накладной {} указан на этикетке коробки.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Курьер доставит заказ {} сегодня вечером.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Пожалуйста, продиктуйте код подтверждения {} для вручения.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Отправление с номером {} задержано на таможне.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Сохраните код возврата {}, он понадобится в отделении.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Ваша ячейка в постамате открывается кодом {}.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Скажите, посылка {} уже передана курьеру?", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Мы оформили повторную доставку по номеру {}.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Идентификатор вашего отправления {} изменился после сортировки.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Назовите оператору трек-номер {}, и он проверит статус.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Заказ {} будет храниться в пункте выдачи до пятницы.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Код доступа к посылке {} пришёл вам в сообщении.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Проверьте, правильно ли указан номер отправления {}?", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Груз по накладной {} отправлен со склада.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "ru", "class": "digits", "carrier": "Курьер просит сообщить код {} при получении.", "domain": "parcel delivery", "author": "digits_2"}

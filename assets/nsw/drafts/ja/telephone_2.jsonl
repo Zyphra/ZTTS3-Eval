@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "telephone", "carrier": "ご登録の電話番号は{}でよろしいでしょうか？", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "口座開設の際にお届けいただいた連絡先は{}です。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "キャッシュカードの紛失は{}までご連絡ください。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "振込についてのお問い合わせは{}で承っております。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お客様の記録では携帯番号が{}となっております。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "本人確認のため、{}におかけ直しいたします。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ローン相談窓口の番号は{}ですので、お控えください。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "不審な取引に気づいたら、すぐに{}へお電話ください。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "支店の代表番号{}は平日の営業時間内につながります。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "届出の電話番号を{}に変更してもよろしいですか？", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ネットバンキングのサポートは{}で受け付けています。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "折り返しのご連絡は{}にいたします。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "確認コードの送信先は{}に設定されています。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "融資担当者の直通番号は{}になります。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お振込先の連絡先として{}が登録されています。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "夜間の緊急連絡先は{}とご案内しております。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "新しい番号{}への変更手続きが完了しました。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "資産運用のご相談は{}までお気軽にどうぞ。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "通帳を紛失された場合は{}にご連絡をお願いします。", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お客様の自宅の番号は{}で間違いありませんか？", "domain": "banking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ご予約時の連絡先は{}と承っております。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ホテルのフロントの番号は{}です。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "旅行当日の緊急連絡先は{}になります。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "フライトの変更については{}へお問い合わせください。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "現地ガイドの携帯は{}ですので、到着後にご連絡ください。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "予約確認のお電話を{}にさせていただきます。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "送迎バスの運行会社は{}で受付をしています。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "旅館への直通番号として{}をお伝えしておきます。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "キャンセルのご連絡は{}までお願いいたします。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "添乗員の連絡先は{}となっております。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ツアーデスクの番号{}は年中無休です。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "レンタカーのトラブルは{}にお電話ください。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "予約者様の電話番号を{}に更新いたしました。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "空港カウンターへのお問い合わせは{}で承ります。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お部屋の希望は{}のフロントまでお伝えください。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "宿泊先から{}に確認のお電話が入る予定です。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "代表者様の連絡先は{}でお間違いないですか？", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "乗り遅れた場合は、すぐに{}へご連絡ください。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "観光案内所の番号は{}と記載されています。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "手配担当の直通は{}ですので、何でもご相談ください。", "domain": "travel booking", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "事故受付センターの番号は{}です。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "契約者様の連絡先は{}と登録されています。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "保険金請求のご相談は{}までお電話ください。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "担当代理店の電話番号は{}となっております。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ロードサービスをご希望の方は{}におかけください。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ご契約内容の確認は{}で承っております。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "緊急時は{}へ連絡するよう証券に記載されています。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お客様の携帯番号を{}に変更いたしました。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "審査の結果は{}にお知らせいたします。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "住所変更の手続きについては{}までお問い合わせください。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "被保険者様の連絡先として{}をお伺いしています。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "担当者から{}に折り返しお電話いたします。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "解約に関するご相談は{}が窓口です。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お届けの番号{}は現在使われていないようです。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "海外旅行保険のサポートは{}で受け付けています。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "火災のご連絡は{}までお願いいたします。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ご家族の緊急連絡先は{}でよろしいですか？", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "保険料のお支払いについては{}へどうぞ。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "示談交渉の担当窓口は{}になります。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "医療保険のお問い合わせ先は{}と書かれています。", "domain": "insurance", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お取り寄せ商品の入荷は{}にご連絡いたします。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "会員登録の電話番号は{}となっております。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "修理受付センターの番号は{}です。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "返品についてのご相談は{}までお電話ください。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "店舗への直通番号{}をレシートに記載しております。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "配送日の調整は{}で承っております。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ポイントカードの登録先は{}でよろしいですか？", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "商品の在庫確認は{}にお問い合わせください。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お客様相談室の番号は{}になります。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ご注文者様の連絡先を{}に更新しました。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "取り置きのご連絡は{}へお願いいたします。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "家電の設置については{}で受付しております。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お直しが終わりましたら{}にお電話いたします。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ギフトの配送先の番号は{}と伺っております。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "オンラインストアのサポートは{}です。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "故障かなと思ったら、まず{}にご相談ください。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お届け先様の電話番号{}に誤りはありませんか？", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "セール情報は{}の自動音声でもご案内しています。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "本店の代表番号は{}と案内されています。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "保証書に記載の{}へお問い合わせください。", "domain": "retail", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ご予約のお電話番号は{}でよろしいですか？", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お席の準備ができましたら{}にご連絡いたします。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "テイクアウトのご注文は{}で承っております。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "当店の電話番号は{}です。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "貸切のご相談は{}までお気軽にどうぞ。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "予約者様の連絡先として{}を控えております。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "出前のご注文は{}へお電話ください。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "遅れる場合は{}にご一報をお願いします。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "本店の予約窓口は{}になります。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "アレルギーのご相談は事前に{}までお願いします。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お忘れ物の件で{}にお電話いたしました。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "キャンセル待ちのご連絡は{}にさせていただきます。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ケータリングのお問い合わせは{}で受け付けています。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お客様の番号{}にご予約確認のメッセージを送りました。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "系列店の番号は{}とメニューに書いてあります。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "宴会担当の直通は{}となっております。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "お店の地図と{}をカードに載せております。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "記念日のケーキのご相談は{}へどうぞ。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "混雑状況は{}でお問い合わせいただけます。", "domain": "restaurant", "author": "telephone_2"}
+{"lang": "ja", "class": "telephone", "carrier": "ご登録の番号は{}で間違いないでしょうか？", "domain": "restaurant", "author": "telephone_2"}

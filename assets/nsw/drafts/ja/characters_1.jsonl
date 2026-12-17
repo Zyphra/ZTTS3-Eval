@@ -1,0 +1,100 @@
+{"lang": "ja", "class": "characters", "carrier": "ご予約番号は{}でお取りしております。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お席の確認コードは{}となります。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "受付票に記載の{}をスタッフにお見せください。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "テイクアウトのご注文控えは{}です。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "クーポンコード{}を会計時にお伝えください。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "こちらのお会計伝票は{}で登録されています。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ウェイティングリストのお客様の番号は{}です。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "{}でご予約のお客様、お席の準備が整いました。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ご来店の際は予約コード{}をお知らせいただけますか？", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お持ち帰り用の受取番号は{}になります。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ギフト券の照会番号{}は現在ご利用いただけます。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "オンライン注文の確認コード{}を画面でご確認ください。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "貸切のお見積もりは管理番号{}でお送りしました。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "宴会プランのご予約は{}で承っております。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ポイントカードの会員コードは{}でよろしいですか？", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "本日のご予約は{}のお名前でお受けしております。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "アレルギー対応のご依頼は受付番号{}で記録しました。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お問い合わせの際は{}をお伝えいただくとスムーズです。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "レシートに印字された{}がお客様の注文番号です。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "配達注文の追跡コードは{}ですので、お控えください。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お薬手帳の登録番号は{}となっております。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "処方せんの受付番号{}でお呼びいたします。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "こちらのお薬の製品コードは{}です。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お取り置きの医薬品は{}で管理しております。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "会員登録番号{}でポイントが加算されました。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お薬の受け取りには引換コード{}が必要です。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ご注文の医薬品の照会番号は{}でございます。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "{}の番号札をお持ちの方、窓口までお越しください。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "在庫確認のため、ロット番号{}をお知らせいただけますか？", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "オンライン服薬指導の予約コードは{}です。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お客様のカルテ番号は{}で登録されています。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "保険証の記号として{}が入力されています。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お問い合わせ番号{}について、薬剤師から折り返しご連絡します。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "取り寄せ品は受付コード{}でご用意しております。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "このサプリメントの商品番号は{}になります。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お薬の配送状況は追跡番号{}で確認できます。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ご本人確認のため、患者番号{}をお伝えください。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "処方内容の控えには{}と記載されています。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "在宅配送のご依頼は{}で承りました。", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お預かりした処方せんの整理番号は{}ですね？", "domain": "pharmacy", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お荷物の追跡番号は{}です。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "不在票に記載された{}をお手元にご用意ください。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "再配達のご依頼には受付番号{}が必要です。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お届け予定のお荷物は伝票番号{}で管理されています。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "集荷のご予約は{}で確定いたしました。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "宅配ロッカーの暗証コードは{}となっております。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お問い合わせ番号{}のお荷物は配達中です。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "{}の伝票番号でお荷物をお探ししますね。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "営業所止めのお荷物は引換コード{}でお受け取りいただけます。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "海外発送の追跡コード{}を入力してください。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "返品の際は返送ラベルの番号{}を必ずご記入ください。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "配送状況の照会は{}でお願いいたします。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お客様コード{}で着払いのご依頼を承りました。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "こちらのお荷物の管理番号は{}でお間違いないですか？", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "コンビニ受け取りの認証番号は{}になります。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "破損のご申告は事故受付番号{}で記録しました。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お届け先変更の手続きには{}をご利用ください。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "配達員にお伝えする確認コードは{}です。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ご依頼主様の控えには{}と印字されています。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "送り状番号{}のお荷物がお近くの営業所に到着しました。", "domain": "parcel delivery", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ご注文番号は{}となっております。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "こちらの商品の品番は{}です。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お取り寄せは受付番号{}で承りました。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "返品の際はレシート番号{}をお知らせください。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ギフトカードの認証コードは{}でございます。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "会員番号{}でお買い物ポイントをお付けしました。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "オンラインストアのクーポンコードは{}です。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "{}の品番で在庫をお調べいたしましょうか？", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お取り置きの商品は{}のお名前で保管しております。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "修理のご依頼は受付伝票{}で管理しております。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "店頭受け取りの際は引換番号{}をご提示ください。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "この型番{}は現在入荷待ちとなっております。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "保証書のシリアル番号は{}と記載されています。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お問い合わせの際は注文コード{}をお伝えください。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ネット注文の確認メールに{}という番号が記載されています。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "サイズ交換は交換受付番号{}でお手続きいたします。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "このバーコードの商品コードは{}ですね？", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "予約商品の引換券には{}と印字されております。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お客様のアカウントは{}で登録されています。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ポイント移行には認証番号{}を入力してください。", "domain": "retail", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お客様の証券番号は{}となっております。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "事故受付番号{}で担当者が対応いたします。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ご契約の照会番号は{}です。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "保険金請求のお手続きには{}をご記入ください。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "こちらの契約者番号は{}でお間違いございませんか？", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お問い合わせ番号{}について、本日中にご連絡いたします。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "更新のご案内は契約コード{}でお送りしております。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "マイページのログイン名は{}で登録されています。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "{}の証券番号で補償内容をお調べいたします。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "代理店コード{}からのお申し込みを受け付けました。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "請求書類には受付コード{}を必ず記載してください。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ご加入の特約は管理番号{}で確認できます。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お車の登録情報は{}で照合いたしました。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "給付金のお支払いは請求番号{}で処理中です。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お見積もりの控えには{}と記載されております。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "住所変更のお手続きには顧客番号{}が必要です。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ロードサービスの受付番号は{}になります。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "解約のご相談は契約番号{}をお手元にご用意ください。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "ご契約内容の確認書は{}で発行いたしました。", "domain": "insurance", "author": "characters_1"}
+{"lang": "ja", "class": "characters", "carrier": "お客様の申込番号{}は現在審査中でございます。", "domain": "insurance", "author": "characters_1"}

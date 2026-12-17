@@ -1,0 +1,100 @@
+{"lang": "it", "class": "digits", "carrier": "Il codice cliente della sua fornitura elettrica è {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per l'autolettura del contatore inserisca il codice {} nel modulo online.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Può confermarmi che il numero del contatore del gas è {}?", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La bolletta della luce riporta il codice di pagamento {} in basso a destra.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice POD da comunicare al nuovo fornitore è {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Ha ricevuto via SMS il codice di verifica {} per attivare l'area riservata?", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La sua segnalazione di guasto è stata registrata con il codice {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per la voltura dell'utenza serve il numero di contratto {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Digiti {} sulla tastiera del telefono per confermare l'identità.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il tecnico dell'acquedotto chiederà il codice di intervento {} all'arrivo.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice PDR riportato sul suo contratto del gas è {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Mi conferma che il codice utenza dell'acqua è {}, signora?", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per sospendere l'addebito automatico indichi il codice mandato {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero della pratica di allaccio alla rete è {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Inserisca {} come codice di sblocco per accedere all'app dei consumi.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il contatore installato a casa sua ha matricola {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per contestare la fattura citi il codice reclamo {} nella mail.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La richiesta di rateizzazione è stata aperta con il riferimento {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di attivazione del servizio di teleriscaldamento è {}.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Ricordi di conservare il codice {} per ogni comunicazione futura con noi.", "domain": "utilities", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice della sua prenotazione alberghiera è {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per il check-in online le servirà il numero di biglietto {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Può verificare che il numero della tessera fedeltà sia {}?", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Abbiamo confermato il pacchetto vacanze con il codice pratica {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di sblocco della cassetta con le chiavi dell'appartamento è {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Al banco del noleggio auto indichi il numero di contratto {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il voucher del transfer dall'aeroporto riporta il codice {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per modificare la data del viaggio ci serve il codice {}, per favore.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La sua richiesta di rimborso per il treno cancellato ha numero {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di accesso al portone dell'ostello è {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Mi legge il codice {} che compare sulla conferma della crociera?", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero della polizza viaggio abbinata alla prenotazione è {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Inserisca {} nel campo del codice promozionale prima di pagare.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La sua pratica per il bagaglio smarrito è registrata con il codice {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice OTP {} scade tra poco, lo inserisca subito.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per ritirare i biglietti alla macchinetta digiti il codice {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La prenotazione del campeggio risulta con il riferimento {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero di conferma {} vale anche per la cena inclusa in hotel.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Ci comunichi il codice {} quando chiama per cambiare la camera.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice del suo itinerario combinato treno e autobus è {}.", "domain": "travel booking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice della sua prenotazione per la visita cardiologica è {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Al CUP le chiederanno il numero di impegnativa {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Può ritirare i referti online con il codice di accesso {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero della sua tessera sanitaria termina con le cifre {}?", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La ricetta elettronica ha codice NRE {}, lo mostri in farmacia.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per disdire l'appuntamento basta inviare un messaggio con il codice {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il suo numero di cartella clinica in ambulatorio è {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "All'accettazione del laboratorio indichi il codice {} per il prelievo.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di esenzione registrato nel suo profilo è {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Mi conferma il codice {} della richiesta di visita specialistica?", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero di pratica per il rimborso della fisioterapia è {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Inserisca il PIN {} per scaricare il fascicolo sanitario.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La sua chiamata in sala d'attesa avverrà con il numero {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il referto della risonanza è associato al codice {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Abbiamo spostato la sua visita, il nuovo codice di conferma è {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Conservi il codice {} per pagare il ticket dal sito della clinica.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il dottore ha registrato la sua richiesta con il riferimento {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per la teleconsulenza acceda alla stanza virtuale con il codice {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice identificativo del suo campione di sangue è {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Ci può dettare il numero {} scritto sul foglio di prenotazione?", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di conferma del bonifico appena disposto è {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Inserisca {} come codice dispositivo per autorizzare il pagamento.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero del suo conto corrente è {}, corretto?", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per bloccare la carta ci comunichi il codice cliente {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La sua richiesta di mutuo è stata registrata con il numero {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di sicurezza ricevuto via SMS è {}, non lo condivida con nessuno.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Al bancomat digiti il codice prelievo senza carta {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero di rapporto del suo deposito titoli è {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Mi può confermare che la carta prepagata termina con {}?", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il CRO della transazione da indicare al beneficiario è {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice ABI della nostra filiale è {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per accedere all'home banking usi il codice utente {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La contestazione dell'addebito ha codice pratica {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero della cassetta di sicurezza assegnata a lei è {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di attivazione della nuova carta di credito è {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Abbiamo emesso l'assegno circolare con numero di serie {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il CAB della filiale presso cui ha aperto il conto è {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Prima di procedere, mi legga il codice {} che vede sul display del token.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La sua pratica di finanziamento risulta aperta con il riferimento {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice di autorizzazione dell'operazione è {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice della sua prenotazione per stasera è {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per ritirare l'ordine d'asporto mostri il codice {} alla cassa.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La password del wifi del ristorante è {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il buono regalo che ha ricevuto riporta il codice {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Mi conferma il codice {} della consegna a domicilio?", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il suo ordine verrà chiamato al bancone con il numero {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero della sua carta fedeltà della trattoria è {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Inserisca il codice {} nell'app per ottenere lo sconto sul pranzo.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il rider le chiederà il codice di consegna {} alla porta.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La prenotazione per la cena aziendale è registrata con il riferimento {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice dello scontrino da conservare per il reso è {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Possiamo confermare il tavolo se ci comunica il codice {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice d'accesso all'area riservata del catering è {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il voucher per il menù degustazione ha codice {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Al citofono del locale digiti {} e le apriremo subito.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il numero della fattura per il pranzo di lavoro è {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "La sua lista d'attesa per la terrazza ha codice {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il codice promozionale {} vale solo dal lunedì al giovedì.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Per il ritiro della torta su ordinazione indichi il codice {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "it", "class": "digits", "carrier": "Il riferimento {} identifica il suo reclamo sul servizio.", "domain": "restaurant", "author": "digits_2"}

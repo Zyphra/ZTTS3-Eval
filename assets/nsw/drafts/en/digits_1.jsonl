@@ -1,0 +1,100 @@
+{"lang": "en", "class": "digits", "carrier": "Your booking reference is {} and it appears on every ticket.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Could you read back the confirmation code {} for me, please?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The airline sent {} as the record locator for your trip.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please quote {} when you call about the hotel reservation.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Is {} the reservation code printed on your itinerary?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We found your trip under the reference {} in our system.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The rail operator lists {} as your seat reservation code.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Enter {} at the kiosk to print your boarding pass.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your car rental agreement carries the code {} at the top.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "I have noted {} as the voucher code for the cruise.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The travel agency confirmed your package under {} this morning.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please type {} into the app to manage your booking.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Our records show {} as the ticket code for the return leg.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Did the hotel give you {} as your check-in code?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Show the driver code {} when the shuttle arrives at the terminal.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The refund request was filed under reference {} yesterday.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your loyalty account is listed as {} on the booking.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Kindly keep {} handy in case the flight is rebooked.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The ferry company issued {} for your vehicle reservation.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We will text {} to you as soon as the tour is confirmed.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your appointment confirmation code is {} for the visit.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please give reception the patient code {} when you arrive.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The clinic has you registered under {} in our records.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Could you confirm that {} is your patient identifier?", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The lab will label your samples with {} today.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Use code {} to reschedule through the patient portal.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your referral was logged as {} by the specialist's office.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We have filed the test results under {} for your doctor.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Is {} still the record code on your health card?", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The nurse asked me to pass along the check-in code {} to you.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your visit summary lists {} as the encounter code.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please enter {} at the self-service screen in the lobby.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The imaging department booked your scan under reference {} this week.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Mention {} if you need to cancel the appointment.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your telehealth session can be opened with the code {} later.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The front desk printed {} on your appointment card.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Our scheduler confirmed {} as the booking code for your checkup.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Remember that {} is the code for your vaccination slot.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The dental office emailed {} as your waitlist reference.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Kindly write {} on the intake form before your consultation.", "domain": "clinic appointments", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your parcel tracking code is {} and it updates every evening.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please enter {} on our website to follow the shipment.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The courier left a card with the pickup code {} on it.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Is {} the tracking reference printed on your receipt?", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We have your package under shipment code {} at the depot.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Show code {} at the locker to collect your parcel.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The return label for your order carries reference {} near the barcode.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Could you read me the delivery code {} from the notice?", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The driver will ask for code {} before handing over the box.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your redelivery request was saved under {} this afternoon.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We traced the missing parcel using reference {} from the sender.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please keep {} until the package has arrived safely.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The customs office is holding the item listed as {} for review.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Text {} to our service line for a delivery update.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your claim for the damaged box is filed under {} now.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The sender gave us {} as the consignment code.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Enter {} at the counter terminal to release your shipment.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Our warehouse scanned {} when the parcel left the hub.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Did the store send you {} as the collection code?", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The signature record for code {} shows delivery at the front door.", "domain": "parcel delivery", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your policy code is {} and it appears on every statement.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please quote claim reference {} in all correspondence with us.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We have registered your car under policy {} since last spring.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Is {} the member code shown on your insurance card?", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The adjuster filed your report under reference {} this morning.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Could you confirm {} as the claim code for the water damage?", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your renewal notice lists {} as the customer code.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Enter {} on the portal to download your certificate.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The broker sent {} as the quote reference for home cover.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Our records link the windshield repair to claim {} already.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please write {} on the back of each receipt you submit.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your travel cover was activated under code {} yesterday.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The hospital asked for member code {} to confirm your coverage.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Keep {} handy when you call the roadside assistance line.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We updated the beneficiary details on policy {} as requested.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The payment for reference {} has been received, thank you.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Does {} match the group code from your employer's plan?", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your dental benefits are listed under member code {} in the system.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The settlement letter for claim {} is on its way to you.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Kindly mention {} when you speak to the claims team.", "domain": "insurance", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your prescription code is {} and it is ready for pickup.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please give the pharmacist reference {} at the counter.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Is {} the code printed on your prescription label?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We have your refill request saved under {} for tomorrow.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The doctor sent the electronic prescription with code {} this morning.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Enter {} at the pickup machine to collect your medicine.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Could you read me the order code {} from the bag?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your loyalty card is registered as {} in our pharmacy system.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The insurer approved the medication under authorization code {} today.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Show code {} at the drive-through window when you arrive.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We have flagged {} for the pharmacist to review with you.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your home delivery of medication is tracked under {} now.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Please keep {} for any questions about the dosage.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The compounding order was logged as {} by our technician.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Does {} match the reference on your text reminder?", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Your vaccine appointment at the pharmacy is booked under {} this week.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Mention {} if you want to transfer the prescription elsewhere.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "The recall notice applies to the batch marked {} on the box.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "We reserved the inhaler under order {} until Friday.", "domain": "pharmacy", "author": "digits_1"}
+{"lang": "en", "class": "digits", "carrier": "Kindly confirm {} before we process your refill.", "domain": "pharmacy", "author": "digits_1"}

@@ -1,0 +1,100 @@
+{"lang": "es", "class": "characters", "carrier": "El código de su receta electrónica es {} y ya puede recogerla.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Me puede confirmar el código {} que aparece en la caja del medicamento?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Para retirar el pedido, muestre el localizador {} en el mostrador.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca {} en la máquina dispensadora para recoger su encargo.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El lote del jarabe retirado del mercado es {}, compruebe su envase.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su tarjeta sanitaria figura con la referencia {} en nuestra base de datos.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Por favor, dicte despacio el código {} al farmacéutico de guardia.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La crema que busca tiene la referencia {} en el catálogo.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Hemos reservado su vacuna con el identificador {} hasta el viernes.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿El código de autorización de su seguro es {}?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Guarde el resguardo con la clave {} hasta que llegue el medicamento.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La receta quedó registrada bajo el código {} en el sistema regional.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Escriba {} en la aplicación para ver el estado de su pedido.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El proveedor nos indica que el producto {} está agotado temporalmente.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su bono de descuento en parafarmacia tiene el código {} y caduca pronto.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Comunique la clave {} cuando llame para renovar el tratamiento.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El envase correcto lleva impreso el código {} en el lateral.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Anotamos {} como referencia de su devolución.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Podría leerme en voz alta el código {} del prospecto?", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su consulta de seguimiento farmacéutico se archivó con la clave {} esta mañana.", "domain": "pharmacy", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su cita queda confirmada con el localizador {}, consérvelo por favor.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Para cambiar la cita, indique el código {} a la recepcionista.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El volante de su médico lleva la referencia {} en la parte superior.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Su número de historia clínica es {}?", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca la clave {} en el portal del paciente para ver los resultados.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Recuerde traer el justificante con el código {} el día de la consulta.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La sala de espera le llamará por el identificador {} en la pantalla.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su petición de análisis se registró con el código {} ayer.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Si necesita cancelar, envíe {} por mensaje a la clínica.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El informe del especialista está disponible con la clave {} en la web.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Le hemos asignado el código de acceso {} para la videoconsulta.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Podría deletrear la referencia {} para que la busque en la agenda?", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La autorización del seguro médico tiene el código {} y ya está aprobada.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Muestre {} en el quiosco de entrada para registrar su llegada.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Por favor anote {} en su ficha antes de pasar a la consulta.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su derivación al dermatólogo figura como {} en el sistema.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El resultado de la prueba se consulta con el código {} y su fecha de nacimiento.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Confirmamos la cita de fisioterapia bajo la referencia {} sin cambios.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Tiene a mano el código {} que le enviamos por correo?", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Guarde la clave {} porque la necesitará para recoger las radiografías.", "domain": "clinic appointments", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su pedido tiene la referencia {} y saldrá del almacén mañana.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Nuestro sistema registra {} para este pedido.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El código promocional {} le da un descuento en la próxima compra.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Me confirma el código {} que aparece en su ticket de compra?", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La talla que busca corresponde al artículo {} en la tienda en línea.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "En la etiqueta del paquete de devolución, escriba {}.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca la tarjeta regalo {} en el campo de pago.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El modelo {} vuelve a estar disponible en nuestra web.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su reserva en tienda quedó guardada con el localizador {} hasta el sábado.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Presente {} en caja para recoger su compra.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El seguimiento del envío se hace con el código {} en nuestra página.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Es {} la referencia del producto que quiere cambiar?", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La garantía de su electrodoméstico está asociada al código {} en la factura.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Le enviamos el cupón {} por haberse suscrito al boletín.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El vendedor anotó {} como referencia de su encargo especial.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Busque el artículo {} en el pasillo de menaje.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su cuenta de cliente tiene el identificador {} desde el registro.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Hemos cancelado el pedido {} según su solicitud.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Por favor, compruebe que la caja lleva el código {} antes de abrirla.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El reembolso del pedido {} ya está en camino.", "domain": "retail", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su contrato de luz tiene la referencia {} en la parte superior de la factura.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Para comunicar una avería, indique el código {} al técnico.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El código de suministro {} identifica su vivienda en nuestra red.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Me puede leer el código {} que figura en el contador?", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca la clave {} en el área de clientes para ver su consumo.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La incidencia del corte de agua quedó registrada como {} esta tarde.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su solicitud de alta de gas tiene el localizador {} y está en trámite.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Anote {} para cualquier reclamación sobre la factura.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El técnico confirmará su visita citando la referencia {} por teléfono.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿El identificador de su punto de suministro es {}?", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La domiciliación bancaria se asoció al contrato {} sin problemas.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Escriba {} en el formulario de lectura del contador.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Hemos generado el código de pago {} para saldar la deuda pendiente.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El aviso de mantenimiento lleva la referencia {} en el asunto.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "En nuestras oficinas, su cambio de titular se tramita con el expediente {}.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Por favor conserve la clave {} hasta que se resuelva la reclamación.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El contador nuevo tiene el código {} grabado en la tapa.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Indique {} cuando llame a la línea de atención al cliente.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La tarifa social se aprobó para el expediente {} la semana pasada.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su bono de calefacción figura con el código {} en la carta.", "domain": "utilities", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El código de activación de su tarjeta es {} y ya puede usarla.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Para la portabilidad, facilite el código {} a su nuevo operador.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La contraseña temporal de su router es {}, cámbiela al entrar.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Me confirma la clave {} que le llegó por mensaje?", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su incidencia de fibra quedó abierta con la referencia {} esta mañana.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Introduzca {} en la aplicación para activar el roaming.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El identificador de su línea fija es {} según nuestro registro.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La red inalámbrica de su casa se llama {} por defecto.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Escriba el código {} en la pantalla del decodificador.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su pedido de móvil nuevo tiene el localizador {} y llega pronto.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El técnico de instalación preguntará por la referencia {} al llegar.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "¿Es {} el código que aparece en la etiqueta del módem?", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Hemos bloqueado la tarjeta asociada al código {} por seguridad.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Para desbloquear el terminal, marque la clave {} cuando se le pida.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su factura digital se encuentra bajo la referencia {} en el área privada.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Por favor, repita el código {} para verificar su identidad.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "La promoción de datos se activa enviando {} por mensaje.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Su reclamación de facturación figura como {} en el expediente.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "Guarde {} porque es la clave de acceso a su buzón de voz.", "domain": "telecom", "author": "characters_2"}
+{"lang": "es", "class": "characters", "carrier": "El cambio de tarifa quedó confirmado con el código {} ayer por la tarde.", "domain": "telecom", "author": "characters_2"}

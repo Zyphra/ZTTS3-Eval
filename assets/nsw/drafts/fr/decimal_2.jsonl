@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "decimal", "carrier": "Le coefficient de remplissage de la salle ce soir est de {} selon le logiciel.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous confirmer la valeur {} indiquée sur le relevé de caisse ?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre chef a noté {} comme ratio de coût matière pour ce plat.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La note moyenne laissée par nos clients atteint désormais {} sur la plateforme.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Indiquez {} dans la case du coefficient de marge, s'il vous plaît.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le thermomètre de la chambre froide affiche la valeur {} ce matin.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que le ratio {} correspond bien à votre commande de vin ?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le tableau de bord du service du midi indique {} comme indice de rotation.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pour le menu de groupe, nous appliquons le coefficient {} au tarif de base.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le fournisseur annonce {} comme poids net moyen par caisse de légumes.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre ticket mentionne la quantité {} pour le fromage à la coupe.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de reporter {} dans le registre d'hygiène de la cuisine.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le gérant souhaite savoir pourquoi l'indice de satisfaction est tombé à {} cette semaine.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Selon la balance, la portion de viande pèse {} dans notre système.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons relevé {} comme taux d'acidité du vin servi au verre.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le logiciel de réservation calcule {} comme durée moyenne par table.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pourriez-vous vérifier si la valeur {} est correcte sur la fiche technique ?", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La quantité de farine prévue pour la pâte est de {} dans la recette.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le compteur de la cave affiche {} depuis le dernier inventaire.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Notez bien {} comme coefficient pour le calcul du pourboire collectif.", "domain": "restaurant", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre dernière mesure de glycémie indique {} dans le dossier du cabinet.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le médecin a relevé {} lors de votre consultation de suivi.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous me rappeler la valeur {} notée sur votre carnet de santé ?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre indice de masse corporelle est actuellement de {} selon nos relevés.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le laboratoire nous a transmis le résultat {} pour votre bilan sanguin.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de signaler au secrétariat la valeur {} obtenue à la maison.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Lors du rendez-vous, l'infirmière a mesuré {} pour votre tension.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le cardiologue souhaite comparer {} avec vos résultats précédents.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre fiche patient affiche {} comme taux de cholestérol.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que la valeur {} figure bien sur votre ordonnance de contrôle ?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le dossier médical mentionne {} pour votre dernière prise de sang.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Veuillez apporter le document où figure la mesure {} à votre prochain rendez-vous.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La sage-femme a inscrit {} dans le carnet de suivi de grossesse.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre score au test d'audition est de {} d'après le compte rendu.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le praticien vous demande de surveiller toute valeur au-dessus de {} jusqu'au contrôle.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons enregistré {} comme température lors de votre passage.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le résultat {} de votre analyse a été envoyé à votre médecin traitant.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Selon l'échographie, la mesure relevée est de {} pour ce contrôle.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous confirmer que l'appareil indiquait {} ce matin ?", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le compte rendu de la consultation précise {} comme valeur de référence.", "domain": "clinic appointments", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le poids déclaré de votre colis est de {} selon notre système.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre envoi a été pesé à {} au centre de tri ce matin.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous confirmer le volume {} indiqué sur l'étiquette du colis ?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La balance du point relais affiche {} pour votre paquet.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons enregistré {} comme poids taxable pour cette expédition.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le livreur a noté la valeur {} sur le bordereau de remise.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de saisir {} dans le champ du poids lors de la réservation.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre suivi indique {} comme distance restante avant la livraison.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le transporteur facture selon le coefficient {} pour les envois volumineux.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que le poids {} correspond bien au contenu de votre carton ?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre entrepôt a mesuré {} pour la longueur de votre colis.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La déclaration en douane mentionne {} comme valeur du contenu.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Selon notre relevé, la palette pèse {} après emballage.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le service client a corrigé le poids de votre envoi à {} hier soir.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Veuillez indiquer {} comme poids sur votre formulaire de retour.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le scanner du dépôt a enregistré {} pour ce paquet fragile.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pourquoi le poids affiché est-il de {} alors que vous aviez déclaré moins ?", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre calculateur retient {} comme poids volumétrique de votre colis.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La livraison express est disponible jusqu'à {} pour ce format.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le relevé de tournée indique {} comme distance parcourue par le chauffeur.", "domain": "parcel delivery", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre coefficient de bonus est désormais de {} sur votre contrat auto.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "L'expert a retenu {} comme taux de vétusté pour votre véhicule.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous confirmer le coefficient {} indiqué sur votre avis d'échéance ?", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre simulateur calcule {} comme indice de risque pour votre logement.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le contrat prévoit un facteur de {} pour l'ajustement de la prime.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de reporter {} dans la case prévue sur la déclaration de sinistre.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre dossier mentionne {} comme surface habitable assurée.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le conseiller a appliqué le coefficient {} à votre cotisation annuelle.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que la valeur {} figure bien sur votre relevé d'information ?", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Selon le barème, le taux d'incapacité retenu est de {} pour ce dossier.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Nous avons enregistré {} comme indice de revalorisation cette année.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "L'attestation précise {} comme coefficient de réduction majoration.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre prime est calculée sur la base de {} selon les nouvelles conditions.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le rapport d'expertise indique {} pour l'évaluation des dommages.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Veuillez vérifier que le coefficient {} est correct avant de signer.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La garantie habitation retient {} comme indice de construction.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le gestionnaire vous demande pourquoi la surface déclarée est de {} aujourd'hui.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre système affiche {} comme taux de franchise pour ce sinistre.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le devis mentionne {} pour le calcul de votre assurance emprunteur.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Après révision, votre coefficient passe à {} dès la prochaine échéance.", "domain": "insurance", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La posologie indiquée par le médecin est de {} par prise.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le pharmacien a noté {} comme dose quotidienne sur votre ordonnance.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Pouvez-vous confirmer la concentration {} inscrite sur la boîte ?", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre préparation magistrale contient {} de principe actif selon la fiche.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de mesurer {} avec la seringue fournie avant chaque repas.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le flacon de sirop affiche {} comme volume par dose.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Selon la notice, la dose maximale est de {} pour un adulte.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre logiciel signale {} comme dosage habituel pour ce traitement.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Est-ce que la dose {} correspond bien à la prescription de votre pédiatre ?", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le préparateur a pesé {} pour votre pommade sur mesure.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Veuillez administrer {} à votre enfant matin et soir.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le tensiomètre de l'officine affiche {} pour votre mesure.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Votre carte de fidélité indique {} comme solde de points cumulés.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le dossier pharmaceutique mentionne {} pour votre dernier traitement.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La balance de l'officine indique {} pour votre bébé aujourd'hui.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Prenez exactement {} du médicament, comme indiqué sur l'étiquette.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Le médecin a ajusté la dose à {} après votre dernière consultation.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Notre stock affiche {} comme quantité restante pour ce produit.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "Merci de noter {} sur le carnet de suivi de votre traitement.", "domain": "pharmacy", "author": "decimal_2"}
+{"lang": "fr", "class": "decimal", "carrier": "La fiche de préparation précise {} comme quantité de solvant.", "domain": "pharmacy", "author": "decimal_2"}

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pronunciation scoring dashboard — GOP-SF-PC and EXC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f4f2;--card:#fafaf9;--fg:#111111;--muted:#63635f;--border:#d4d4d0;--grid:#e3e3df;--accent:#161616;--accent2:#e7620f;
+  --good:#1f9d55;--bad:#d64533;--warn:#b7791f;--base:#9a9a95;--abl:#dcdcd7;--na:#e3e3df;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 var(--sans)}
+header{padding:20px 28px 8px}
+h1{margin:0 0 4px;font-size:22px}
+header p{margin:0;color:var(--muted);max-width:980px}
+header p+p{margin-top:6px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--border);padding:8px 28px;display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:13px}nav a:hover{color:var(--fg)}
+main{padding:16px 28px 60px;max-width:1280px;margin:0 auto}
+section{margin:22px 0}
+h2{font-size:17px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 12px;max-width:980px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:4px;padding:14px 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.tile .k{color:var(--muted);font:11.5px var(--mono);text-transform:uppercase;letter-spacing:.04em}
+.tile .v{font:500 24px var(--mono);margin:2px 0}
+.tile .n{color:var(--muted);font-size:12.5px}
+.good{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(520px,1fr));gap:12px}
+.ctl{display:flex;gap:10px;align-items:center;margin:0 0 8px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+select{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:4px;padding:4px 8px;font:inherit}
+svg text{fill:var(--fg);font:12px var(--sans)}svg text.m,svg text.num{font:11.5px var(--mono)}svg .m{fill:var(--muted)}
+table{border-collapse:collapse;width:100%}
+th,td{padding:6px 10px;text-align:center;border-bottom:1px solid var(--border);font-size:13px}
+th:first-child,td:first-child{text-align:left}
+.tabs{display:flex;gap:6px;margin:0 0 10px}
+.tabs button{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:999px;padding:5px 14px;font:inherit;cursor:pointer}
+.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.ex{margin:0 0 12px}
+.ex h4{margin:0 0 2px;font-size:14px}
+.ex .cat{display:inline-block;font-size:11px;border:1px solid var(--border);border-radius:999px;padding:1px 8px;color:var(--muted);margin-left:6px}
+.ex .sent{margin:2px 0 8px;color:var(--muted)}
+.ex mark{background:color-mix(in srgb,var(--warn) 30%,transparent);color:var(--fg);border-radius:3px;padding:0 2px}
+.ex table td,.ex table th{font-size:12.5px;padding:4px 8px}
+.ex audio{height:30px;width:260px;vertical-align:middle}
+.ex .src{font-size:11px;color:var(--muted)}
+.grp{margin:16px 0 6px;font-weight:600}
+.grp small{font-weight:400;color:var(--muted)}
+.callout{border-left:3px solid var(--warn);padding:6px 12px;margin:0 0 12px;background:var(--card);border-radius:0 4px 4px 0;color:var(--fg)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin:6px 0 0}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px;box-shadow:inset 0 0 0 1px rgb(0 0 0/.12)}
+footer{color:var(--muted);font-size:12px;padding:0 28px 30px;max-width:1280px;margin:0 auto}
+code{background:var(--grid);padding:1px 5px;border-radius:3px;font:12px var(--mono)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Pronunciation scoring for <code>homograph</code></h1>
+  <p>Two instruments — <b>GOP-SF-PC</b> (phone-level CTC goodness of pronunciation on PhoneticXeus) and <b>EXC</b> (the word's vector against the centroids of in-the-wild human recordings of each reading; since 2026-12-11 on Whisper large-v3 layer 28 with a whitened-centroid decision, see <code>docs/pronunciation_gop.md</code> §10) —
+  validated against every published training-free GOP reimplemented on the same recognizer. Every interval is a 95% cluster bootstrap (2000 resamples) unless stated. A pronunciation grade for <code>names</code> was built and dropped as too noisy (see <code>docs/pronunciation_gop.md</code>).</p>
+  <p>Per-system results (every system and reference condition, item by item) are in the ZTTS3 explorer's pronunciation view.</p>
+</header>
+<nav>
+  <a href="#headline">Headline</a><a href="#phone">Phone level</a><a href="#word">Word level</a><a href="#het">Heteronyms</a>
+  <a href="#listen">Listen</a><a href="#select">Selection</a>
+</nav>
+<main>
+<section id="headline"><div class="tiles" id="tiles"></div></section>
+
+<section id="phone">
+  <h2>Phone level</h2>
+  <p class="sub">Mispronounced phone = positive class, score negated. Higher is better. Published training-free scores reimplemented on PhoneticXeus; ours highlighted.</p>
+  <div class="grid2">
+    <div class="card"><div class="ctl">speechocean762 (L2 human speech) · metric <select id="so-metric"><option value="auc">AUC</option><option value="kaldi_pcc">Kaldi PCC</option><option value="global_pcc">global PCC</option></select></div><div id="c-so"></div></div>
+    <div class="card"><div class="ctl">Kokoro single-phone edits (synthetic) · level <select id="inj-level"><option value="phone">phone AUC</option><option value="utterance">utterance AUC (vs WER)</option></select></div><div id="c-inj"></div></div>
+  </div>
+  <div class="legend"><span><i style="background:var(--accent)"></i>ours (GOP-SF-PC)</span><span><i style="background:var(--warn)"></i>best published baseline</span><span><i style="background:var(--base)"></i>published baselines</span><span><i style="background:var(--abl)"></i>ablations / WER</span></div>
+</section>
+
+<section id="word">
+  <h2>Word level</h2>
+  <p class="sub">Only words with a usable human exemplar class (≥ 8 exemplars from ≥ 4 speakers); every method is scored on the same words. CTC word scores: GOP-SF-PC = min phone percentile, others = mean over phones.</p>
+  <div class="card"><div class="ctl">metric <select id="w-metric"><option value="so_pcc">speechocean762 word PCC</option><option value="so_auc">speechocean762 word AUC (accuracy ≤ 5)</option><option value="inj_auc">Kokoro injection word AUC</option></select></div><div id="c-word"></div>
+  <div class="legend"><span><i style="background:var(--accent2)"></i>EXC (ours)</span><span><i style="background:var(--accent)"></i>GOP-SF-PC (ours)</span><span><i style="background:var(--warn)"></i>best published baseline</span><span><i style="background:var(--base)"></i>published baselines</span></div></div>
+</section>
+
+<section id="het">
+  <h2>Heteronym sense decision</h2>
+  <p class="sub">WHD probe (LibriTTS, test homographs, <code>labels: llm-authored</code>) and the Kokoro known-answer test. The instrument rule was fixed before the run: EXC leads iff the 2.5th percentile of (EXC − CTC) on the same utterances is above 0.</p>
+  <div class="grid2">
+    <div class="card"><div class="ctl">WHD probe accuracy, test homographs</div><div id="c-het"></div></div>
+    <div class="card"><div class="ctl">Kokoro known answer (agreement with Kokoro's own G2P sense · accuracy vs gold)</div><div id="c-kok"></div></div>
+  </div>
+  <div class="card" style="margin-top:12px"><div id="het-delta"></div></div>
+</section>
+
+<section id="listen">
+  <h2>Listening examples</h2>
+  <p class="sub" id="listen-sub"></p>
+  <div id="listen-notes"></div>
+  <div class="tabs" id="listen-tabs"></div>
+  <div id="listen-body"></div>
+</section>
+
+<section id="select">
+  <h2>Selection on dev splits</h2>
+  <p class="sub">Hyperparameters were chosen on dev data only and never re-tuned on test.</p>
+  <div class="grid2">
+    <div class="card"><div class="ctl">GOP-SF-PC: prior weight λ × Norm — dev phone AUC on Kokoro injection</div><div id="c-cfg"></div></div>
+    <div class="card"><div class="ctl">EXC: encoder layer — dev sense accuracy on the WHD probe (first pass: frozen LibriTTS exemplars; second: in-the-wild)</div><div id="c-exc"></div></div>
+  </div>
+</section>
+</main>
+<footer id="foot"></footer>
+
+<script>
+const D = /*__DATA__*/null;
+const B = D.bench;
+const $ = (s) => document.querySelector(s);
+const f3 = (v) => v == null ? "–" : v.toFixed(3);
+const pct = (v, d = 1) => v == null ? "–" : (100 * v).toFixed(d) + "%";
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs = {}, parent, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+const KIND_COLOR = { ours: "var(--accent)", exc: "var(--accent2)", best: "var(--warn)", base: "var(--base)", abl: "var(--abl)" };
+
+// rows: [{label, v, lo, hi, kind, tip}]
+function hbar(host, rows, o) {
+  host.replaceChildren();
+  const W = 720, L = o.left || 150, R = 150, rh = 25, top = 6, H = rows.length * rh + top + 30;
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img" }, host);
+  const x = (v) => L + (Math.min(Math.max(v, o.min), o.max) - o.min) / (o.max - o.min) * (W - L - R);
+  const ticks = o.ticks || 5;
+  for (let i = 0; i <= ticks; i++) {
+    const v = o.min + (o.max - o.min) * i / ticks;
+    el("line", { x1: x(v), x2: x(v), y1: top, y2: H - 24, stroke: "var(--grid)" }, svg);
+    el("text", { x: x(v), y: H - 8, "text-anchor": "middle", class: "m" }, svg, v.toFixed(o.dec ?? 2));
+  }
+  if (o.ref != null) el("line", { x1: x(o.ref), x2: x(o.ref), y1: top, y2: H - 24, stroke: "var(--muted)", "stroke-dasharray": "4 3" }, svg);
+  rows.forEach((r, i) => {
+    const y = top + i * rh;
+    el("text", { x: L - 8, y: y + 16, "text-anchor": "end" }, svg, r.label);
+    if (r.v == null) { el("text", { x: L + 4, y: y + 16, class: "m" }, svg, "–"); return; }
+    const g = el("g", {}, svg);
+    el("title", {}, g, r.tip || `${r.label}: ${r.v.toFixed(o.dec2 ?? 3)}` + (r.lo != null ? ` [${r.lo.toFixed(3)}, ${r.hi.toFixed(3)}]` : ""));
+    const x0 = x(Math.max(o.min, o.base ?? o.min)), x1 = x(r.v);
+    el("rect", { x: Math.min(x0, x1), y: y + 4, width: Math.abs(x1 - x0), height: rh - 9, rx: 2, fill: KIND_COLOR[r.kind] || KIND_COLOR.base, ...(r.kind === "abl" ? { stroke: "var(--base)", "stroke-width": 0.8 } : {}) }, g);
+    if (r.lo != null) {
+      // whiskers get a card-coloured halo so they stay visible over the ink bar of "ours"
+      const yc = y + rh / 2 - 0.5;
+      const segs = [[x(r.lo), x(r.hi), yc, yc], [x(r.lo), x(r.lo), yc - 4, yc + 4], [x(r.hi), x(r.hi), yc - 4, yc + 4]];
+      for (const [stroke, w] of [["var(--card)", 3.4], ["var(--fg)", 1.4]])
+        for (const [x1, x2, y1, y2] of segs) el("line", { x1, x2, y1, y2, stroke, "stroke-width": w }, g);
+    }
+    el("text", { x: W - R + 8, y: y + 16, class: "num" }, g, r.v.toFixed(o.dec2 ?? 3) + (r.lo != null ? `  [${r.lo.toFixed(2)}, ${r.hi.toFixed(2)}]` : ""));
+  });
+}
+
+const BASE = ["gop_sa", "gop_nn", "maxlogit", "pn_maxlogit", "gop_sf_sd", "gop_sf_sd_norm", "pp_af", "per_align"];
+const NAME = { gop_sa: "GOP-SA (Hu/Cao)", gop_nn: "GOP-NN (Hu)", maxlogit: "MaxLogit (Parikh)", pn_maxlogit: "PN-MaxLogit (Yeo)",
+  gop_sf_sd: "GOP-SF-SD (Cao)", gop_sf_sd_norm: "GOP-SF-SD-Norm (Cao)", pp_af: "PP-AF (Parikh)", per_align: "PER alignment",
+  gop_sf_pc: "GOP-SF-PC (ours)", gop_sf_pc_nocal: "  – no calibration", gop_sf_pc_noprior: "  – no prior", gop_sf_pc_fullv: "  – full vocabulary",
+  wer: "WER (ASR)", exc: "EXC (ours)" };
+
+function methodRows(get, withAbl, extra) {
+  const bestBase = BASE.filter((m) => get(m)).reduce((a, m) => (a == null || get(m).v > get(a).v ? m : a), null);
+  const order = [...BASE, "gop_sf_pc", ...(withAbl ? ["gop_sf_pc_nocal", "gop_sf_pc_noprior", "gop_sf_pc_fullv"] : []), ...(extra || [])];
+  return order.filter((m) => get(m)).map((m) => {
+    const g = get(m);
+    const kind = m === "exc" ? "exc" : m === "gop_sf_pc" ? "ours" : m === bestBase ? "best" : m.startsWith("gop_sf_pc_") || m === "wer" ? "abl" : "base";
+    return { label: NAME[m], v: g.v, lo: g.lo, hi: g.hi, kind };
+  });
+}
+
+// ---------- headline tiles
+function tiles() {
+  const t = $("#tiles");
+  const add = (k, v, n, cls = "") => { const d = document.createElement("div"); d.className = "card tile";
+    d.innerHTML = `<div class="k">${k}</div><div class="v ${cls}">${v}</div><div class="n">${n}</div>`; t.appendChild(d); };
+  const xw = B.bench_exc_whd, inst = B.instrument, fz = B.frozen_exc_whd;
+  if (xw) add("Heteronyms · EXC vs CTC", `${f3(xw.acc_exc)} vs ${f3(xw.acc_ctc)}`,
+    `Δ ${xw.delta >= 0 ? "+" : ""}${xw.delta.toFixed(3)} [${xw.delta_ci[0].toFixed(3)}, ${xw.delta_ci[1].toFixed(3)}] on ${xw.n_covered} test utterances (coverage ${pct(xw.coverage, 0)}). Rule → <b>${inst?.homograph_winner?.toUpperCase()}</b> leads.${xw.neither_gate === false && xw.with_gate ? ` EXC as shipped, without the <code>neither</code> gate (with it: ${f3(xw.with_gate.acc_exc)}).` : ""}`, xw.exc_beats_ctc ? "good" : "");
+  if (fz) add("First pass (frozen LibriTTS exemplars)", `${f3(fz.acc_exc)} vs ${f3(fz.acc_ctc)}`,
+    `Δ +${fz.delta.toFixed(3)} [${fz.delta_ci[0].toFixed(3)}, ${fz.delta_ci[1].toFixed(3)}] on ${fz.n_covered} utts (coverage ${pct(fz.coverage, 0)}): not significant, CTC would have led.`, "warn");
+  const inj = B.bench_inject, so = B.bench_so762;
+  if (inj) { const v = inj.phone_vs_best_baseline;
+    add("GOP-SF-PC · Kokoro injection phone AUC", f3(inj.phone.gop_sf_pc.auc), `vs ${NAME[v.vs]} ${f3(inj.phone[v.vs].auc)}: Δ ${v.delta.toFixed(3)} [${v.ci[0].toFixed(3)}, ${v.ci[1].toFixed(3)}] — does not beat.`, "bad"); }
+  if (so) { const v = so.vs_best_baseline.auc;
+    add("GOP-SF-PC · speechocean762 phone AUC", f3(so.methods.gop_sf_pc.auc), `vs ${NAME[v.vs]} ${f3(so.methods[v.vs].auc)}: Δ ${v.delta.toFixed(3)} [${v.ci[0].toFixed(3)}, ${v.ci[1].toFixed(3)}] — does not beat.`, "bad"); }
+  const xs = B.bench_exc_so762, xi = B.bench_exc_inject;
+  if (xs && xi) add("EXC at word level", `+${xs["exc_vs_gop_sf_pc_auc"].delta.toFixed(3)} AUC`,
+    `over GOP-SF-PC on speechocean762 words (CI > 0); vs best CTC baseline ${xs.exc_vs_best_ctc_baseline_auc.delta >= 0 ? "+" : ""}${xs.exc_vs_best_ctc_baseline_auc.delta.toFixed(3)} [${xs.exc_vs_best_ctc_baseline_auc.ci[0].toFixed(3)}, ${xs.exc_vs_best_ctc_baseline_auc.ci[1].toFixed(3)}], not a win.`, "good");
+  if (inst) add("Coverage", `${inst.evidence.n_sense_classes_usable}/${inst.evidence.n_sense_classes} sense classes`, `have a usable human exemplar class (≥ 8 exemplars from ≥ 4 speakers) and are decided by EXC; ${inst.evidence.n_sense_classes_nc} of them include CC-BY-NC exemplars (<code>nc</code>).`);
+}
+
+// ---------- phone
+function drawSo() {
+  const m = $("#so-metric").value, s = B.bench_so762.methods;
+  const get = (k) => s[k] && s[k][m] != null ? { v: s[k][m], lo: s[k][m === "auc" ? "auc_ci" : m === "kaldi_pcc" ? "kaldi_ci" : "global_ci"][0], hi: s[k][m === "auc" ? "auc_ci" : m === "kaldi_pcc" ? "kaldi_ci" : "global_ci"][1] } : null;
+  const o = m === "auc" ? { min: 0.6, max: 0.9 } : { min: 0, max: 0.4 };
+  hbar($("#c-so"), methodRows(get, true), { ...o, left: 150 });
+}
+function drawInj() {
+  const lv = $("#inj-level").value, s = B.bench_inject[lv];
+  const get = (k) => s[k] ? { v: s[k].auc, lo: s[k].ci[0], hi: s[k].ci[1] } : null;
+  const rows = methodRows(get, lv === "phone", lv === "utterance" ? ["wer"] : []);
+  hbar($("#c-inj"), rows, { min: lv === "phone" ? 0.6 : 0.4, max: lv === "phone" ? 0.95 : 0.65, ref: lv === "utterance" ? 0.5 : null });
+}
+// ---------- word
+function drawWord() {
+  const m = $("#w-metric").value;
+  const src = m === "inj_auc" ? B.bench_exc_inject.methods : B.bench_exc_so762.methods;
+  const get = (k) => {
+    const g = src[k]; if (!g) return null;
+    if (m === "so_pcc") return { v: g.pcc, lo: g.pcc_ci[0], hi: g.pcc_ci[1] };
+    if (m === "so_auc") return { v: g.auc, lo: g.auc_ci[0], hi: g.auc_ci[1] };
+    return { v: g.auc, lo: g.ci[0], hi: g.ci[1] };
+  };
+  const rows = methodRows(get, false, ["exc"]);
+  hbar($("#c-word"), rows, m === "so_pcc" ? { min: 0.1, max: 0.4 } : m === "so_auc" ? { min: 0.6, max: 0.85 } : { min: 0.45, max: 0.7 });
+}
+// ---------- heteronyms
+function drawHet() {
+  const w = B.whd, x = B.bench_exc_whd, fz = B.frozen_exc_whd;
+  const rows = [];
+  if (w.legacy) rows.push({ label: "legacy CTC NLL (2026-09)", v: w.legacy.acc, lo: w.legacy.ci[0], hi: w.legacy.ci[1], kind: "base", tip: `n=${w.legacy.n}` });
+  if (w.gop) rows.push({ label: "GOP-SF-PC + neither gate", v: w.gop.acc, lo: w.gop.ci[0], hi: w.gop.ci[1], kind: "ours", tip: `n=${w.gop.n}; neither ${(w.gop.neither * 100).toFixed(2)}%` });
+  if (fz) rows.push({ label: "EXC · frozen LibriTTS exemplars", v: fz.acc_exc, lo: fz.acc_exc_ci[0], hi: fz.acc_exc_ci[1], kind: "abl", tip: `coverage ${pct(fz.coverage, 0)}, n=${fz.n_covered}` });
+  const xg = B.bench_exc_whd_gated, xp = B.bench_exc_whd_prev;
+  const wccn = x && x.exc_decision === "wccn";
+  if (x) rows.push({ label: wccn ? `EXC · as shipped (${x.encoder} layer ${x.layer}, whitened)` : "EXC · in-the-wild exemplars", v: x.acc_exc, lo: x.acc_exc_ci[0], hi: x.acc_exc_ci[1], kind: "exc", tip: `coverage ${pct(x.coverage, 0)}, n=${x.n_covered}${x.neither_gate === false ? "; as shipped, no neither gate" : ""}${wccn ? "; human speech rewards a vector that leans on the sentence, so this bar is not the reason for the choice (docs §10)" : ""}` });
+  if (wccn && xp) rows.push({ label: `EXC · ${xp.encoder} layer ${xp.layer}, typicality (until 2026-12-11)`, v: xp.acc_exc, lo: xp.acc_exc_ci[0], hi: xp.acc_exc_ci[1], kind: "abl", tip: `coverage ${pct(xp.coverage, 0)}, n=${xp.n_covered}` });
+  const xt = wccn ? xp : x;                       // the typicality run the gated one is "the same run, gate back on" of
+  if (x && x.neither_gate === false && xg && xt && xt.with_gate) rows.push({ label: "EXC · with the neither gate (until 2026-12)", v: xg.acc_exc, lo: xg.acc_exc_ci[0], hi: xg.acc_exc_ci[1], kind: "abl", tip: `the gate called ${xt.with_gate.n_neither} of ${xg.n_covered} utterances neither, ${xt.with_gate.neither_gold_would_have_won} with the gold reading ahead` });
+  if (x) rows.push({ label: "EXC · stress-only items", v: x.stress_only.acc, lo: x.stress_only.ci[0], hi: x.stress_only.ci[1], kind: "exc", tip: `n=${x.stress_only.n} utterances (insult, overthrow, transport, upset)` });
+  hbar($("#c-het"), rows, { min: 0.7, max: 1, left: 215, ticks: 6 });
+  const k = (B.bench_kokoro_homograph || {}).runs || {};
+  const kr = [];
+  for (const [key, lab, kind] of [["config", "GOP-SF-PC", "ours"], ["exc", "EXC", "exc"]]) {
+    if (!k[key]) continue;
+    kr.push({ label: `${lab} · agreement`, v: k[key].agreement_misaki, lo: k[key].agreement_ci[0], hi: k[key].agreement_ci[1], kind, tip: `n=${k[key].n_agreement}` });
+    kr.push({ label: `${lab} · acc vs gold`, v: k[key].acc_gold, lo: k[key].acc_gold_ci[0], hi: k[key].acc_gold_ci[1], kind, tip: `n=${k[key].n_acc_gold}` });
+  }
+  hbar($("#c-kok"), kr, { min: 0.5, max: 1, left: 160 });
+  if (x) {
+    const d = x.delta, c = x.delta_ci;
+    const W = 720, el0 = $("#het-delta"); el0.replaceChildren();
+    const svg = el("svg", { viewBox: `0 0 ${W} 74`, width: "100%" }, el0);
+    const mn = -0.06, mx = 0.15, L = 330, xx = (v) => L + (v - mn) / (mx - mn) * (W - L - 30);
+    el("line", { x1: xx(0), x2: xx(0), y1: 6, y2: 50, stroke: "var(--muted)", "stroke-dasharray": "4 3" }, svg);
+    const row = (v, c2, y, lab, col) => {
+      el("line", { x1: xx(c2[0]), x2: xx(c2[1]), y1: y, y2: y, stroke: col, "stroke-width": 3 }, svg);
+      el("circle", { cx: xx(v), cy: y, r: 6, fill: col }, svg);
+      el("text", { x: 4, y: y + 4 }, svg, `${lab}: ${v >= 0 ? "+" : ""}${v.toFixed(3)} [${c2[0].toFixed(3)}, ${c2[1].toFixed(3)}]`);
+    };
+    row(d, c, 20, "in-the-wild EXC − CTC", "var(--accent2)");
+    if (fz) row(fz.delta, fz.delta_ci, 40, "frozen-label EXC − CTC", "var(--base)");
+    for (let v = mn; v <= mx + 1e-9; v += 0.03) { el("text", { x: xx(v), y: 68, "text-anchor": "middle", class: "m" }, svg, v.toFixed(2)); }
+  }
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+// ---------- selection
+function drawSel() {
+  const g = (B.config || {}).dev_grid || {}, rows = Object.keys(g).map((k) => {
+    const m = k.match(/lam([\d.]+)_norm(\d)/);
+    return { label: `λ=${m[1]} · Norm ${m[2] === "1" ? "on" : "off"}`, v: g[k], kind: k === `lam${(B.config.lambda).toFixed(2)}_norm${B.config.norm}` ? "ours" : "base" };
+  });
+  hbar($("#c-cfg"), rows, { min: 0.78, max: 0.84, left: 150, ticks: 6 });
+  const a = (B.exc_config || {}).dev_grid || {}, f = (B.frozen_exc_config || {}).dev_grid || {};
+  const rows2 = [];
+  Object.keys(a).forEach((k) => {
+    const sel = k === `${B.exc_config.encoder}:${B.exc_config.layer}`;
+    if (f[k]) rows2.push({ label: `${k.replace("_large", "").replace("whisper_v3", "whisper")} · frozen`, v: f[k].acc, kind: "abl", tip: `${k} frozen exemplars: ${f[k].acc} (n=${f[k].n}, undefined ${f[k].undefined})` });
+    rows2.push({ label: `${k.replace("_large", "").replace("whisper_v3", "whisper")} · in-the-wild`, v: a[k].acc, kind: sel ? "exc" : "base", tip: `${k} in-the-wild: ${a[k].acc} (n=${a[k].n})` });
+  });
+  hbar($("#c-exc"), rows2, { min: 0.7, max: 0.95, left: 190, ticks: 5 });
+}
+
+// ---------- listening
+const CATTXT = {
+  heteronym: {
+    exc_right_ctc_wrong: ["EXC hears the intended sense, CTC does not", "EXC agrees with the sense the text intends; the CTC forced choice picked the other one. Agreement with the text is not correctness: if the system really said the other sense, CTC is the one that is wrong."],
+    ctc_right_exc_wrong: ["CTC hears the intended sense, EXC does not", "The cases where the instruments disagree the other way. On TTS audio this is not automatically an EXC error: the system may have said the other sense, in which case EXC is right and CTC passes a bad generation. Listen, and see the listener badge where a verdict exists."],
+    both_wrong: ["Neither hears the intended sense", "Both instruments heard the other sense (or EXC answered neither, which it did before its gate was dropped in 2026-12). Either the system really said the other word, or both are wrong: listen."],
+    stress_only: ["Stress-only pairs", "The two senses differ only in stress, which the CTC recognizer cannot see; only EXC decides these."],
+  },
+  phone: {
+    flagged: ["Edit flagged", "GOP-SF-PC percentile of the edited phone is below 1% of native speech, and the faithful take is not flagged."],
+    missed: ["Edit missed", "Same edit, percentile at or above the 1% flag. Most injected edits land here: the flag is strict, the ranking (AUC) is what the benchmark measures."],
+    false_alarm: ["False alarm on the faithful take", "The unedited rendition's phone is itself below the 1% flag."],
+  },
+};
+const mark = (t) => `${esc(t[0])}<mark>${esc(t[1])}</mark>${esc(t[2])}`;
+const player = (audio) => `<audio controls preload="none" src="${esc(audio)}"></audio>`;
+const tf = (ok) => ok === true ? '<span class="good">✓</span>' : ok === false ? '<span class="bad">✗</span>' : "–";
+const VERDICT = { exc_correct: "EXC correct", ctc_correct: "CTC correct", both_correct: "both correct", both_wrong: "both wrong", unclear: "unclear" };
+function judgeBadge(c) {
+  if (!c.judgment) return '<span class="cat" title="nobody has listened to this card yet">not yet listened to</span>';
+  const j = c.judgment;
+  return `<span class="cat" style="border-color:var(--good);color:var(--good)" title="${esc(j.note || "")} (${esc(j.by)}, ${esc(j.date)})">listener: ${esc(VERDICT[j.verdict] || j.verdict)}</span>`;
+}
+function hetCard(c) {
+  const sense = (w) => c.senses.find((x) => x.wordid === w) || { wordid: w, label: w, ipa: "" };
+  let h = `<div class="card ex"><h4>${esc(c.homograph)} <span class="cat">${esc(c.id)}</span>${judgeBadge(c)}</h4><div class="sent">${mark(c.text)}</div>`;
+  h += `<table><thead><tr><th>human reference</th><th colspan="2">recordings</th></tr></thead><tbody>`;
+  for (const s of c.senses) {
+    const hs = c.human[s.wordid] || [];
+    h += `<tr><td>${s.wordid === c.gold ? "★ " : ""}${esc(s.wordid)} <span class="src">/${esc(s.ipa)}/</span></td>` +
+      (hs.length ? hs.map((x) => `<td>${player(x.audio)}<div class="src">${esc(x.corpus)}: …${esc(x.text[0].slice(-40))}<b>${esc(x.text[1])}</b>${esc(x.text[2].slice(0, 30))}…</div></td>`).join("") : `<td colspan="2" class="src">no open-licence recording</td>`) + `</tr>`;
+  }
+  h += `</tbody></table><table style="margin-top:8px"><thead><tr><th>system (clean reference)</th><th>generation</th><th>EXC heard <span class="src">(✓ = matches the text)</span></th><th>CTC heard <span class="src">(✓ = matches the text)</span></th></tr></thead><tbody>`;
+  for (const g of c.gens) {
+    const typ = g.typ ? Object.entries(g.typ).map(([k, v]) => `${k.replace(c.homograph + "_", "")} ${v.toFixed(2)}`).join(" · ") : "";
+    h += `<tr><td>${esc(g.system)}</td><td>${player(g.audio)}</td>` +
+      `<td>${g.exc ? `${tf(g.exc === c.gold)} ${esc(g.exc)}<div class="src">typicality ${esc(typ)}</div>` : "–"}</td>` +
+      `<td>${c.category === "stress_only" ? '<span class="src">cannot decide</span>' : `${tf(g.ctc === c.gold)} ${esc(g.ctc || "–")}`}</td></tr>`;
+  }
+  return h + `</tbody></table></div>`;
+}
+function phoneCard(c) {
+  const flag = (p) => p < 0.01 ? '<span class="bad">flagged</span>' : '<span class="good">not flagged</span>';
+  const edit = c.kind === "d" ? `/${esc(c.edit.from)}/ deleted` : `/${esc(c.edit.from)}/ → /${esc(c.edit.to)}/`;
+  return `<div class="card ex"><h4>“${esc(c.word)}” <span class="cat">${esc(c.voice)} · ${c.kind === "v" ? "vowel substitution" : c.kind === "k" ? "consonant substitution" : "consonant deletion"}</span></h4>
+    <div class="sent">${esc(c.text)}</div>
+    <table><thead><tr><th></th><th>audio</th><th>percentile of /${esc(c.phone)}/ vs native speech</th></tr></thead><tbody>
+    <tr><td>faithful</td><td>${player(c.faithful.audio)}</td><td>${c.faithful.pct.toFixed(3)} · ${flag(c.faithful.pct)}</td></tr>
+    <tr><td>edited: ${edit}</td><td>${player(c.edited.audio)}</td><td>${c.edited.pct.toFixed(3)} · ${flag(c.edited.pct)}</td></tr></tbody></table></div>`;
+}
+function drawListen(tab) {
+  const L = D.listen, body = $("#listen-body");
+  if (!L) { $("#listen-sub").textContent = "No listening examples were built (run scripts/results_doc/build_gop_listening.py)."; return; }
+  const sizes = L.category_sizes[tab], tot = Object.entries(sizes).filter(([k]) => !k.startsWith("_")).reduce((a, [, v]) => a + v, 0);
+  const both = sizes._both_right;
+  let h = "";
+  for (const cat of Object.keys(CATTXT[tab])) {
+    const cards = L[tab].filter((c) => c.category === cat);
+    if (!cards.length) continue;
+    const share = tab === "heteronym" ? ` — ${sizes[cat]} of ${tot + (both || 0)} items in this category` : ` — ${sizes[cat]} of ${tot} edited renditions`;
+    h += `<div class="grp">${esc(CATTXT[tab][cat][0])}<small>${share}</small></div><div class="sub">${esc(CATTXT[tab][cat][1])}</div>`;
+    h += cards.map((c) => tab === "heteronym" ? hetCard(c) : phoneCard(c)).join("");
+  }
+  body.innerHTML = h;
+}
+function initListen() {
+  const L = D.listen; if (!L) { drawListen("heteronym"); return; }
+  $("#listen-sub").textContent = `Selection inside each category is by a hash of the item id, never by the result; failures are shown next to successes. ${L.notes.human_sources}.`;
+  $("#listen-notes").innerHTML =
+    `<div class="callout"><b>Phone edits: the 1% flag is strict.</b> ${L.category_sizes.phone.flagged} of ${L.category_sizes.phone.flagged + L.category_sizes.phone.missed + L.category_sizes.phone.false_alarm} injected edits are flagged on the test sentences; the faithful take is flagged in ${L.category_sizes.phone.false_alarm}. AUC (ranking) is what the benchmark tables report.</div>`;
+  const names = { heteronym: "Heteronyms", phone: "Phone edits (Kokoro)" };
+  const tabs = $("#listen-tabs");
+  Object.keys(names).forEach((k, i) => {
+    const b = document.createElement("button"); b.textContent = names[k]; if (!i) b.className = "on";
+    b.onclick = () => { tabs.querySelectorAll("button").forEach((x) => x.classList.remove("on")); b.classList.add("on"); drawListen(k); };
+    tabs.appendChild(b);
+  });
+  drawListen("heteronym");
+}
+tiles(); initListen(); drawSo(); drawInj(); drawWord(); drawHet(); drawSel();
+["#so-metric"].forEach((s) => $(s).addEventListener("change", drawSo));
+$("#inj-level").addEventListener("change", drawInj);
+$("#w-metric").addEventListener("change", drawWord);
+$("#foot").textContent = `Recognizer ${"changelinglab/PhoneticXeus@8d83dee"} · calibration FLEURS-R en · EXC encoder ${(B.exc_config || {}).encoder} layer ${(B.exc_config || {}).layer} · generated by scripts/results_doc/build_gop_dashboard.py · method and limits: docs/pronunciation_gop.md`;
+</script>
+</body>
+</html>

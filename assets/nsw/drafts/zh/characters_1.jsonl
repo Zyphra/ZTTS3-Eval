@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "characters", "carrier": "您的宽带账号是{}，请妥善保管。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请在登录页面输入验证码{}完成身份确认。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "本次办理业务的受理编号为{}，请留存。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问您收到的短信校验码是不是{}？", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的套餐变更申请已提交，工单号{}。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "维修师傅上门时会核对工单编号{}，请提前准备。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "新的无线网络密码已设为{}，请重新连接。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请把设备背面的序列号{}告诉客服人员。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的携号转网授权码为{}，有效期内请勿泄露。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "麻烦您核对物联网卡识别码{}是否正确。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "本月账单的流水号是{}，如有疑问请来电咨询。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "光猫型号{}已停止维护，建议您尽快更换。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "投诉已登记，查询凭证为{}。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请用激活码{}在应用内开通会员权益。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您好，您的路由器管理账户名是{}吗？", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "如需补办电话卡，请出示预约码{}。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "系统显示您的故障单{}正在处理中。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请将推荐码{}分享给好友，好友办理后您可获得奖励。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的电子发票提取码为{}，请在官网下载。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "登录网上营业厅时，请输入图形验证码{}。", "domain": "telecom", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的保单号码为{}，请妥善保存纸质合同。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "理赔申请已受理，案件编号{}。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问报案时系统给您的报案号是不是{}？", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请在投保页面填写推荐人代码{}。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "本次续保的确认码是{}，请于到期前完成支付。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "核赔人员会通过编号{}联系您补充材料。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的车辆识别代码登记为{}，请核对是否有误。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请把体检报告编号{}发送给您的保险顾问。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "根据记录，您的保全申请编号为{}。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "退保手续已办结，回执编号是{}。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问您需要查询保单{}的缴费记录吗？", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "为确认身份，请复述短信中的验证码{}。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的电子保单下载密码为{}。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请在理赔材料封面注明受理号{}。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "健康告知书的审核编号{}已生成，请等待通知。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "代理人工号是{}，您可以随时查询其资质。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "我们已收到您的发票，对应批次号为{}。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请登录官网并输入激活码{}，即可查看保障详情。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问您的会员卡号是{}吗？", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的增值服务兑换码为{}，请在有效期内使用。", "domain": "insurance", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的机票预订编码是{}，请在值机时出示。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "酒店确认号为{}，入住时报给前台即可。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问您的航班行程单号是{}吗？", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "火车票取票号{}已发送到您的手机。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请在租车柜台出示订单号{}办理提车。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您好，您的签证申请受理码为{}。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "改签成功，新的订座记录编码是{}。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请核对登机牌上的座位号{}是否正确。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "景区门票核销码为{}，入园时请出示。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "导游会在集合点用团号{}点名。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问邮轮舱位预订号{}还有效吗？", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "退款申请已提交，处理单号为{}。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的常旅客会员号是{}，积分将自动累计。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "接机司机会举着写有{}的牌子等候您。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请把护照上的证件号码{}填写在入境卡上。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "民宿门锁的临时密码是{}，退房后自动失效。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "行李托运凭条上的标签号为{}，请妥善保管。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请在旅游保险页面输入优惠码{}享受折扣。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的套票兑换凭证{}可在官网查询。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "高铁候补订单{}已兑现成功，请留意通知。", "domain": "travel booking", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的订单编号是{}，可在个人中心查看物流。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请在结算时输入优惠码{}。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "这款商品的货号是{}，请问还需要别的尺码吗？", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "退货申请已通过，退货码为{}。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问您要查询的商品条码是{}吗？", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "会员卡号{}的积分已到账。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "收银员请扫描或手动输入券码{}。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的取货码是{}，请到服务台领取。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请把型号{}告诉店员，他会帮您调货。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "售后服务单号{}已生成，请耐心等待。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "礼品卡激活码为{}，请勿泄露给他人。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问您想换的是{}这款吗？", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "自提柜的开柜密码为{}，请尽快取件。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "店铺库存系统显示{}暂时缺货。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请核对小票上的交易凭证号{}。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的电子保修卡编号是{}，请注意保存。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "新品预售资格码{}已发放到您的账户。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请用兑换码{}领取您的赠品。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "发票抬头已更新，开票申请号为{}。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "导购员会根据款号{}为您查找其他颜色。", "domain": "retail", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的取餐码是{}，请留意叫号屏幕。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "本次预订已确认，预订编号为{}。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问您的外卖订单号是{}吗？", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请把桌牌上的编码{}告诉服务员。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的排队号为{}，叫到时请到门口就座。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "会员储值卡卡号{}的余额已更新。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "结账时出示优惠券码{}即可享受折扣。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "包间预订凭证{}已发送至您的邮箱。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "无线网络密码是{}，祝您用餐愉快！", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问您刚才说的团购券码是{}吗？", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "后厨已收到订单{}，请稍候。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "生日套餐兑换码为{}，请在用餐当天使用。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "发票开具后，请凭流水号{}领取。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请在点餐小程序输入邀请码{}领取新人福利。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "骑手到店后会报出取件码{}，请核对后再交餐。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "您的投诉已记录，处理编号为{}。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请问能帮我查看订座记录{}吗？", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "食材批次{}已检验合格，可以放心食用。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "请凭核销码{}到前台兑换甜品。", "domain": "restaurant", "author": "characters_1"}
+{"lang": "zh", "class": "characters", "carrier": "外卖柜格口密码为{}，请尽快取餐。", "domain": "restaurant", "author": "characters_1"}

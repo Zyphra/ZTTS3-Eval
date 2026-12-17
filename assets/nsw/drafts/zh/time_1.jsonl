@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "time", "carrier": "您预约的柜台业务办理时间为{}，请提前到达网点。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请问您能在{}之前来银行签字确认吗？", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "本行网点今天的营业截止时间是{}。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的转账申请已于{}提交成功，请耐心等待到账。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "系统将在{}进行维护，届时网上银行暂停服务。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请于{}前完成还款，以免产生逾期记录。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "客户经理会在{}给您回电，请保持手机畅通。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的信用卡消费提醒显示交易发生在{}。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "麻烦您确认一下，开户面签安排在{}可以吗？", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "自助取款机今晚{}以后将暂停取现服务。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "理财产品的认购窗口今天{}关闭，请抓紧操作。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "根据记录，您的账户最近登录时间为{}。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请您务必在{}到达支行办理挂失手续。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "贷款审批结果预计今天{}左右通知您。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "我们的电话客服在{}以后转为自助语音服务。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您今天的跨行汇款将在{}集中处理。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "保险箱业务只能在{}之前办理，请合理安排。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "如需修改预约，请在{}之前联系我们。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的验证码已于{}发送，请注意查收短信。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "外汇兑换业务每天从{}开始受理。", "domain": "banking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您预订的航班起飞时间为{}，请提前办理值机。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "酒店前台提醒您，退房时间是{}。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请问您希望把接机服务安排在{}吗？", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您乘坐的高铁列车将于{}发车，请勿迟到。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "登机口将在{}关闭，请尽快前往安检。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "旅游大巴明天早上{}在酒店门口集合。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您预约的出租车会在{}到达楼下。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请于{}之前完成在线值机手续。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "游船码头的末班船在{}出发。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的入住手续最早可以在{}办理。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "导游通知大家，景区入口{}以后停止检票。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "航空公司通知您，航班已改为{}起飞。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请问您能接受改签到{}出发的车次吗？", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "酒店的早餐供应截止到{}，欢迎用餐。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您租用的车辆需要在{}之前归还到门店。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "本次夜间旅游项目将在{}结束返程。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "根据行程单，您的转机航班于{}落地。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "机场快线的首班车是{}，请合理安排出行。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的签证面谈预约安排在{}，请携带材料。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "返程大巴在{}集合出发，请大家不要迟到。", "domain": "travel booking", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "本商场的营业时间截止到{}，欢迎选购。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的预约试衣服务安排在{}，请准时到店。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "店内限时折扣活动将于{}正式开始。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请问您方便在{}来门店取货吗？", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "超市生鲜区每天{}以后开始打折销售。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "会员专场将在今晚{}正式开启。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的订单在{}已经完成支付。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "新品发售活动明天{}开始排队入场。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "门店将在{}进行盘点，暂停收银服务。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请在{}之前到服务台领取您的赠品。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您预约的上门安装服务定在{}。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "直播间的秒杀活动会在{}开抢，请提前关注。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "根据小票记录，您的购物时间为{}。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "周末的亲子手工课从{}开始报名。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "线上客服的服务时间截止到{}。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您寄存的物品请在{}之前取回。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请问今天{}以后还能办理退换货吗？", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "本店的夜市专柜营业到{}才结束。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的维修设备预计{}可以取回。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "会员积分兑换通道将于{}关闭。", "domain": "retail", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的包裹预计在{}送达，请注意接听电话。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "快递员将于{}上门取件，请提前打包好物品。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请问您希望把派送时间改到{}吗？", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的快件已于{}签收，签收人为前台。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "驿站今天的取件截止时间是{}。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "根据物流记录，包裹于{}离开分拣中心。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "我们会在{}之前再次尝试派送。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "今天的寄件需要在{}之前下单才能当天发出。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的冷链包裹将在{}到达，请安排人员接收。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "智能快递柜提醒您，请于{}前取走包裹。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "配送站点今晚{}以后暂停接收寄件。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请您在{}左右留在家中等待签收。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "大件物品的送货上门安排在{}，请确认。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的退货包裹已于{}被快递员揽收。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "同城急送订单预计{}送到您的手中。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "系统显示派送员在{}尝试联系过您。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请问{}这个时间段家里有人收件吗？", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您预约的上门取件改到了{}，请留意。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "仓库的发货截止时间调整为{}。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的国际包裹于{}完成清关手续。", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您所在小区将于{}开始临时停水。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "供电公司通知，线路检修预计在{}结束。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "燃气公司的工作人员将在{}上门安检。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请问您方便在{}让维修人员入户吗？", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "本次计划停电从{}开始，请提前做好准备。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "缴费大厅今天的营业时间截止到{}。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您的抄表预约安排在{}，请家中留人。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "根据系统记录，您的缴费于{}到账。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "供暖管道抢修预计在{}恢复供热。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "网络运营商将在{}进行线路升级。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请在{}之前完成本月水费缴纳。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "物业通知，电梯维保将于{}进行。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "热线客服在{}以后转接值班人员。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "您报修的故障已安排工人{}到达现场。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "小区的垃圾清运车每天{}到达。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "由于设备故障，恢复供水的时间推迟到{}。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "智能电表将在{}自动上传本月数据。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "请您记下，检修人员会在{}上门。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "宽带安装师傅预计{}联系您确认地址。", "domain": "utilities", "author": "time_1"}
+{"lang": "zh", "class": "time", "carrier": "夜间用电优惠时段从{}开始计算。", "domain": "utilities", "author": "time_1"}

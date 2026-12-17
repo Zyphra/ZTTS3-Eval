@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "address", "carrier": "Полис оформлен на застрахованное имущество по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Подтвердите, пожалуйста, адрес объекта страхования: {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Эксперт приедет осматривать квартиру по адресу {} завтра утром.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "В договоре указан адрес {}, это верно?", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Страховой случай зарегистрирован по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Наш офис урегулирования убытков находится по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Скажите, вы по-прежнему проживаете по адресу {}?", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Адрес регистрации страхователя в нашей базе: {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Оригиналы документов отправьте почтой по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Мы обновили адрес в полисе на {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Заявление о выплате можно подать лично по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Автомобиль хранится в гараже по адресу {}, верно?", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Агент ждёт вас для подписания договора по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Уточните, пожалуйста, относится ли страховка к дому по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Согласно заявлению, протечка произошла по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Новый адрес для корреспонденции по полису: {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Ближайшее отделение страховой компании расположено по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "По адресу {} у нас уже есть действующий договор.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Проверьте, правильно ли записан адрес: {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Оценщик подтвердил ущерб имуществу по адресу {}.", "domain": "insurance", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Ваша посылка будет доставлена по адресу {} сегодня вечером.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Курьер уже выехал по адресу {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Адрес доставки в вашем заказе: {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, подтвердите адрес получателя: {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Заберите заказ в пункте выдачи по адресу {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Мы не смогли вручить отправление по адресу {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Изменить адрес доставки на {} можно до полудня.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Скажите, посылку нужно привезти по адресу {}?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Возврат принимается на складе по адресу {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Адрес отправителя в накладной: {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Курьер ждёт вас у подъезда по адресу {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Отправление прибыло в постамат по адресу {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Проверьте, пожалуйста, верно ли указан адрес {} в заказе.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Груз будет передан получателю по адресу {} после оплаты.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "По адресу {} никто не открыл дверь курьеру.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Наш сортировочный центр переехал, новый адрес: {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Уточните, куда доставить коробку: по адресу {}?", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Повторная доставка запланирована по адресу {} на завтра.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Отслеживание показывает, что заказ уже едет по адресу {}.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Оставьте посылку у соседей по адресу {}, пожалуйста.", "domain": "parcel delivery", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Ваш приём у терапевта пройдёт в поликлинике по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Клиника находится по адресу {}, вход со двора.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Анализы можно сдать в лаборатории по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Подскажите, вам удобно прийти в филиал по адресу {}?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Врач приедет на дом по адресу {} после обеда.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Адрес медицинского центра для записи: {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Запись подтверждена, ждём вас по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Стоматология переехала, теперь она расположена по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Пациент прикреплён к поликлинике по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, укажите в карте адрес проживания: {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Справку можно получить в регистратуре по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Скажите, вызов врача оформить по адресу {}?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Процедурный кабинет работает в корпусе по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Детское отделение принимает пациентов по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Обратите внимание, приём перенесён в филиал по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Медсестра придёт делать перевязку по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Для прохождения медосмотра приходите по адресу {} натощак.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Ближайший травмпункт находится по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Мы отправили направление в диагностический центр по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Вашу медицинскую карту передали в поликлинику по адресу {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Мастер подключит интернет по адресу {} в субботу.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Проверка показала, что по адресу {} доступна оптика.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Адрес установки оборудования в заявке: {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Подскажите, роутер нужно доставить по адресу {}?", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Салон связи, где можно заменить сим-карту, находится по адресу {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "На линии по адресу {} ведутся ремонтные работы.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Договор на домашний интернет оформлен по адресу {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, подтвердите адрес подключения: {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Мы зафиксировали обрыв кабеля по адресу {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Техник уже выехал на заявку по адресу {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Скажите, вы переезжаете по адресу {} и хотите перенести услугу?", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Счёт за связь будет приходить по адресу {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Покрытие сети по адресу {} сейчас улучшено.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Вернуть арендованную приставку можно в офисе по адресу {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Заявка на подключение телевидения по адресу {} принята.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Ваш тариф привязан к адресу {}, верно?", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Новый офис оператора открылся по адресу {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Скорость интернета по адресу {} ограничена техническими возможностями.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Укажите, пожалуйста, адрес, по которому нет сигнала, например {}.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Диагностику линии по адресу {} проведут сегодня.", "domain": "telecom", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Наш магазин находится по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Заказ можно забрать в торговом зале по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Товар есть в наличии в магазине по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Подскажите, вам удобно забрать покупку по адресу {}?", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Новый гипермаркет открывается по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Адрес самовывоза для вашей покупки: {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Обменять обувь можно в любом салоне, например по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Мебель привезут по адресу {} с подъёмом на этаж.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Распродажа проходит в нашем бутике по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Пожалуйста, сверьте адрес в чеке: {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Ближайший к вам магазин расположен по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Гарантийный ремонт выполняют в сервисе по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Скажите, крупную технику доставить по адресу {}?", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Аптечный киоск внутри торгового центра по адресу {} закрыт на ремонт.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Ваш онлайн-заказ передан в магазин по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Дисконтная карта выдаётся на кассе по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Сборку шкафа проведут по адресу {} в удобное время.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Магазин по адресу {} работает без выходных.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Оформите возврат через отдел обслуживания по адресу {}.", "domain": "retail", "author": "address_2"}
+{"lang": "ru", "class": "address", "carrier": "Флагманский салон бренда переехал по адресу {}.", "domain": "retail", "author": "address_2"}

@@ -1,0 +1,100 @@
+{"lang": "de", "class": "digits", "carrier": "Ihre Versicherungsnummer lautet {} und steht auf der Police.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte geben Sie bei jeder Schadensmeldung die Vorgangsnummer {} an.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Unter welcher Nummer läuft Ihr Vertrag, ist es {}?", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Schadennummer {} wurde Ihrem Fall heute zugeordnet.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie sich bitte die Policennummer {} für spätere Rückfragen.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Zugangscode für das Versichertenportal lautet {}.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie mir die Mitgliedsnummer {} noch bestätigen?", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Laut unseren Unterlagen gehört die Vertragsnummer {} zu Ihrer Hausratversicherung.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Rückrufbitte ist unter dem Aktenzeichen {} gespeichert.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Für die Kfz-Versicherung brauchen wir die Kennziffer {} aus dem Schreiben.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte tragen Sie die Referenz {} in das Formular ein.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Der Gutachter hat Ihren Fall unter {} angelegt.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ist die Nummer auf Ihrer Versichertenkarte wirklich {}?", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben die Kündigung mit der Kennung {} erfasst.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Bestätigung Ihrer Zahlung trägt die Belegnummer {}.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte halten Sie die Antragsnummer {} bereit, wenn Sie uns anrufen.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr vorläufiger Versicherungsschein hat die Kennnummer {}.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Melden Sie sich mit dem Bestätigungscode {} im Kundenbereich an.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Zahnzusatzversicherung läuft bei uns unter {}.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Wir senden Ihnen die Unterlagen zu Vorgang {} per Post zu.", "domain": "insurance", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Bestellnummer lautet {} und steht auch in der Bestätigungsmail.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Der Abholcode für Ihre Ware ist {}.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte nennen Sie an der Kasse die Kundennummer {}.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Haben Sie den Artikel mit der Artikelnummer {} noch auf Lager?", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Rücksendung wurde unter der Retourennummer {} registriert.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Gutscheincode lautet {} und gilt im ganzen Sortiment.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie bitte die Bonnummer {} auf dem Kassenzettel prüfen?", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Laut System hat Ihr Kundenkonto die Kennung {}.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte scannen Sie den Code {} an der Selbstbedienungskasse.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Garantie für Ihr Gerät ist unter {} hinterlegt.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie sich die Reservierungsnummer {} für die Abholung im Markt.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ist die Seriennummer auf dem Karton tatsächlich {}?", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Treuekarte trägt die Nummer {} auf der Rückseite.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben die Reklamation mit der Kennziffer {} aufgenommen.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Lieferung zu Bestellung {} verzögert sich leider etwas.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Geben Sie beim Umtausch bitte die Belegnummer {} an.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Der Sicherheitscode für die Abholstation lautet {}.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Unter {} finden Sie Ihren Einkauf in der App wieder.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte bestätigen Sie die Filialnummer {} für Ihre Abholung.", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Sollen wir die Rechnung zu Auftrag {} erneut zuschicken?", "domain": "retail", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre neue PIN für die SIM-Karte lautet {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Zur Entsperrung Ihrer Karte verwenden Sie bitte den PUK {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Kundennummer {} finden Sie oben rechts auf der Rechnung.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ist Ihr Kundenkennwort wirklich {}?", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Störungsmeldung wurde unter der Ticketnummer {} erfasst.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Unser Techniker hat den Auftrag {} für Ihren Anschluss übernommen.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Laut Vertrag hat Ihr Router die Kennung {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte nennen Sie dem Kundenservice den Code {} zur Verifizierung.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Portierung läuft unter der Vorgangsnummer {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Der Freischaltcode für Ihren Tarif ist {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie die Gerätenummer {} vom Typenschild ablesen?", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben die Tarifänderung mit der Referenz {} gespeichert.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Vertragsnummer {} brauchen Sie für die Kündigung.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Kartennummer Ihrer neuen SIM endet nicht auf {}, oder?", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Melden Sie sich im Kundencenter mit dem Einmalcode {} an.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte notieren Sie {} als Bearbeitungsnummer Ihrer Beschwerde.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Hardware zu Bestellung {} wird morgen verschickt.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr WLAN-Schlüssel lautet laut Aufkleber {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Für die Rufumleitung brauchen wir noch die Mailbox-PIN {}.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Rechnung zu Konto {} ist jetzt im Portal abrufbar.", "domain": "telecom", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Der Stand Ihres Stromzählers ist laut Ablesung {}.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte tragen Sie die Zählernummer {} in die Ablesekarte ein.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Vertragskonto bei den Stadtwerken lautet {}.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie mir den Zählerstand {} noch bestätigen?", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Abschlagszahlung ist unter der Kundennummer {} verbucht.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Laut System gehört die Marktlokation {} zu Ihrer Wohnung.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte geben Sie bei Überweisungen den Verwendungszweck {} an.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Gaszähler trägt auf dem Typenschild die Nummer {}.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben den Umzug unter der Vorgangsnummer {} erfasst.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Störung in Ihrer Straße läuft bei uns unter {}.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie sich bitte die Referenz {} für den Wasserzähler.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ist die Zählpunktbezeichnung auf Ihrer Rechnung tatsächlich {}?", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Der Ableser hat für Ihren Wasserzähler den Wert {} notiert.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Jahresabrechnung finden Sie im Portal unter Beleg {}.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte melden Sie sich mit dem Aktivierungscode {} online an.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Das Sperrprotokoll zu Konto {} wurde Ihnen zugeschickt.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Sollen wir die Lastschrift für Vertrag {} anpassen?", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Fernwärme in Ihrem Haus ist unter {} registriert.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Antrag auf Ratenzahlung hat das Aktenzeichen {}.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Laut Ablesekarte zeigt Ihr Heizkostenverteiler den Stand {}.", "domain": "utilities", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Buchungsnummer lautet {} und steht auf dem Reiseplan.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte halten Sie beim Check-in die Ticketnummer {} bereit.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ist Ihre Vielfliegernummer tatsächlich {}?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Hotelreservierung wurde unter der Bestätigungsnummer {} gespeichert.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Zimmercode für den Schlüsselautomaten lautet {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie die Auftragsnummer {} der Bahnbuchung nennen?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Laut Buchungssystem gehört der Mietwagen zur Reservierung {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie bitte die Stornonummer {} für Ihre Unterlagen.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Der Zugangscode für Ihre Ferienwohnung ist {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Reiseversicherung läuft unter der Policennummer {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Am Automaten benötigen Sie die Abholnummer {}.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Die Erstattung zu Buchung {} wird bearbeitet.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben Ihre Sitzplatzänderung unter {} vermerkt.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Gepäck ist mit der Anhängernummer {} gekennzeichnet.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Sollen wir die Rechnung zu Reise {} an Ihre Firma schicken?", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Melden Sie sich mit dem Kundencode {} in der Reise-App an.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Der Kundenservice hat Ihre Anfrage unter {} angelegt.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bitte bestätigen Sie die Kartennummer {} für die Bonuspunkte.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Fährverbindung ist mit der Referenz {} gebucht.", "domain": "travel booking", "author": "digits_1"}
+{"lang": "de", "class": "digits", "carrier": "Bei Rückfragen zum Transfer nennen Sie bitte den Code {}.", "domain": "travel booking", "author": "digits_1"}

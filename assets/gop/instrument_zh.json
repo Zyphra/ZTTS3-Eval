@@ -1,0 +1,448 @@
+{
+ "homograph_winner": "exc",
+ "stress_only_exc": false,
+ "ctc_fallback": false,
+ "exc_config": "assets/gop/exc_config_zh.json",
+ "exc_bank": "assets/gop/exc_bank_zh.npz",
+ "exc_bank_sha256": "333cd1ebd2e5df9918e352625c7747ba6a30cb56b3d6c73cc8eebce12bef9078",
+ "evidence": {
+  "encoder": "whisper_large_v3",
+  "layer": 28,
+  "exc_decision": "wccn",
+  "test_acc": 0.9516,
+  "test_ci": [
+   0.9356,
+   0.9654
+  ],
+  "bar": 0.85,
+  "test_n": 2789,
+  "test_words": 24,
+  "words_total": 60,
+  "words_scorable": 51,
+  "tone_only": {
+   "n": 1973,
+   "n_words": 17,
+   "acc": 0.9463
+  },
+  "segmental": {
+   "n": 816,
+   "n_words": 7,
+   "acc": 0.9645
+  },
+  "per_word": {
+   "假": {
+    "n": 146,
+    "acc": 0.9521
+   },
+   "冠": {
+    "n": 106,
+    "acc": 0.8962
+   },
+   "切": {
+    "n": 120,
+    "acc": 0.9417
+   },
+   "吧": {
+    "n": 104,
+    "acc": 1.0
+   },
+   "咽": {
+    "n": 72,
+    "acc": 0.9722
+   },
+   "处": {
+    "n": 182,
+    "acc": 0.989
+   },
+   "子": {
+    "n": 122,
+    "acc": 0.9262
+   },
+   "挑": {
+    "n": 155,
+    "acc": 0.9742
+   },
+   "挨": {
+    "n": 98,
+    "acc": 0.8878
+   },
+   "擂": {
+    "n": 88,
+    "acc": 0.9318
+   },
+   "散": {
+    "n": 93,
+    "acc": 0.871
+   },
+   "柏": {
+    "n": 94,
+    "acc": 0.9149
+   },
+   "泊": {
+    "n": 102,
+    "acc": 0.9706
+   },
+   "牟": {
+    "n": 100,
+    "acc": 0.97
+   },
+   "相": {
+    "n": 159,
+    "acc": 0.9748
+   },
+   "肖": {
+    "n": 89,
+    "acc": 0.9326
+   },
+   "藉": {
+    "n": 100,
+    "acc": 0.97
+   },
+   "角": {
+    "n": 167,
+    "acc": 0.9461
+   },
+   "都": {
+    "n": 114,
+    "acc": 0.9737
+   },
+   "钉": {
+    "n": 90,
+    "acc": 0.8889
+   },
+   "闷": {
+    "n": 102,
+    "acc": 0.8824
+   },
+   "降": {
+    "n": 139,
+    "acc": 1.0
+   },
+   "难": {
+    "n": 141,
+    "acc": 0.9787
+   },
+   "鲜": {
+    "n": 106,
+    "acc": 1.0
+   }
+  },
+  "labels": "Qwen3.8-27B reasoning ∧ g2pM 0.1.2.5 (exc_zh/label_summary.json)",
+  "neither_gate": false
+ },
+ "evidence_with_gate": {
+  "encoder": "whisper_large_v3",
+  "layer": 32,
+  "test_acc": 0.8785,
+  "test_ci": [
+   0.8528,
+   0.9003
+  ],
+  "bar": 0.85,
+  "test_n": 2789,
+  "test_words": 24,
+  "words_total": 60,
+  "words_scorable": 51,
+  "tone_only": {
+   "n": 1973,
+   "n_words": 17,
+   "acc": 0.8692
+  },
+  "segmental": {
+   "n": 816,
+   "n_words": 7,
+   "acc": 0.9007
+  },
+  "per_word": {
+   "假": {
+    "n": 146,
+    "acc": 0.863
+   },
+   "冠": {
+    "n": 106,
+    "acc": 0.7736
+   },
+   "切": {
+    "n": 120,
+    "acc": 0.9083
+   },
+   "吧": {
+    "n": 104,
+    "acc": 0.8942
+   },
+   "咽": {
+    "n": 72,
+    "acc": 0.9444
+   },
+   "处": {
+    "n": 182,
+    "acc": 0.9451
+   },
+   "子": {
+    "n": 122,
+    "acc": 0.9016
+   },
+   "挑": {
+    "n": 155,
+    "acc": 0.8645
+   },
+   "挨": {
+    "n": 98,
+    "acc": 0.7041
+   },
+   "擂": {
+    "n": 88,
+    "acc": 0.8636
+   },
+   "散": {
+    "n": 93,
+    "acc": 0.7957
+   },
+   "柏": {
+    "n": 94,
+    "acc": 0.9149
+   },
+   "泊": {
+    "n": 102,
+    "acc": 0.8922
+   },
+   "牟": {
+    "n": 100,
+    "acc": 0.78
+   },
+   "相": {
+    "n": 159,
+    "acc": 0.9182
+   },
+   "肖": {
+    "n": 89,
+    "acc": 0.764
+   },
+   "藉": {
+    "n": 100,
+    "acc": 0.9
+   },
+   "角": {
+    "n": 167,
+    "acc": 0.9102
+   },
+   "都": {
+    "n": 114,
+    "acc": 0.9474
+   },
+   "钉": {
+    "n": 90,
+    "acc": 0.8778
+   },
+   "闷": {
+    "n": 102,
+    "acc": 0.8333
+   },
+   "降": {
+    "n": 139,
+    "acc": 0.9353
+   },
+   "难": {
+    "n": 141,
+    "acc": 0.8865
+   },
+   "鲜": {
+    "n": 106,
+    "acc": 0.934
+   }
+  },
+  "labels": "Qwen3.8-27B reasoning ∧ g2pM 0.1.2.5 (exc_zh/label_summary.json)",
+  "kokoro_known_answer": {
+   "leaf": "results/kokoro/homograph_clean/zh",
+   "n": 101,
+   "agreement": 0.7525,
+   "neither": 8,
+   "no_alignment": 0,
+   "committed": 91,
+   "committed_acc": 0.8352
+  }
+ },
+ "rule": "fixed 2026-10-31, before any fr/zh EXC result: heteronyms split by sorted word (even index dev, odd test); every embedded clip is read against the centroids of its word's two readings with its own speaker left out (geometric median of the other speakers' clips; typicality table without that speaker's rows); prediction = decide_from_typ (tie / neither count wrong); a word counts only if both readings are usable (>= 8 clips, >= 4 speakers); encoder:layer = highest dev accuracy (grid order breaks ties); EXC grades the language iff the 2.5th percentile of the test accuracy under a word-cluster bootstrap (10,000 draws, seed 0) is >= 0.85, else its items are NA",
+ "date": "2026-10-31",
+ "neither_gate": false,
+ "neither_gate_change": {
+  "date": "2026-12-07",
+  "was": "EXC: best typicality < 0.05 -> neither (Chinese has no CTC fallback)",
+  "now": "the answer is the more typical reading; `neither` only when the word cannot be located in the audio",
+  "decided_by": "benchmark owner: the English decision of 2026-12-06 applied to every language",
+  "evidence": "the English measurements (docs/pronunciation_gop.md, section 8); Chinese has no injection benchmark, and its numbers here were computed after the decision",
+  "heldout_speaker_accuracy_without_gate": {
+   "file": "assets/gop/bench_exc_loso_zh.json",
+   "acc": 0.901,
+   "ci": [
+    0.8763,
+    0.9227
+   ],
+   "acc_with_gate": 0.8828,
+   "delta": 0.0182,
+   "delta_ci": [
+    0.0139,
+    0.0226
+   ],
+   "n_neither_with_gate": 81,
+   "neither_gold_would_have_won": 51,
+   "note": "test heteronyms, n=2789; computed after the decision, not used to make it"
+  }
+ },
+ "edge_span_change": {
+  "date": "2026-12-07",
+  "was": "the first / last word of a clip ran on to the clip edge (its outer span edge was the clip start or end), so the word embedding took in all leading or trailing silence",
+  "now": "its outer edge stops EDGE_PAD_FRAMES = 2 frames (40 ms) past the word's own CTC label frames, as utils/pron_span.py already did; medial words unchanged (midpoint of the gap to each neighbour). One rule for generated speech, the WHD probe and every bank exemplar: the edge exemplars were re-embedded and both banks rebuilt; `#CONFIG` carries `span=bounded`, so every leaf scored before is stale",
+  "decided_by": "benchmark owner after the zonos3-large qualitative review (qual-pron.md, failure class b1: 23 of 90 persistent failures were utterance-edge words with both typicalities near 0)",
+  "code": "utils/pron.py word_span_seconds, EDGE_PAD_FRAMES, SPAN_TAG; scripts/score/score_gop.py _config_line",
+  "edge_clips_recut": {
+   "zh_bank": 423,
+   "zh_bank_of": 5956
+  },
+  "bank_sha256": {
+   "before": "389e7576dd2f80404090b52f8649f0c24d7fc24e376678c267e852503c94f048",
+   "after": "3481984a7c56a215f2be3ff74b29f8ef42cb425024525b4b509682022bd99d31"
+  },
+  "rule_choice": "pad, chosen on the English WHD probe dev homographs (instrument_en.json edge_span_change)",
+  "heldout_test": {
+   "before": 0.901,
+   "after": 0.8964,
+   "delta": -0.0046,
+   "delta_ci": [
+    -0.0103,
+    0.0007
+   ],
+   "passes": false,
+   "n": 2789,
+   "ci_over": "words (24), 10,000 draws, seed 0",
+   "criterion": "paired delta's 95% lower bound > -0.01: not met by 0.0003; shipped anyway with English (one rule everywhere), see instrument_en.json edge_span_change",
+   "dev": {
+    "delta": 0.0054,
+    "delta_ci": [
+     0.0019,
+     0.0093
+    ]
+   },
+   "edge_clips": {
+    "n": 242,
+    "before": 0.9256,
+    "after": 0.9256
+   }
+  },
+  "bench_exc_loso_zh.json": {
+   "before": {
+    "test_acc": 0.901,
+    "test_ci": [
+     0.8763,
+     0.9227
+    ]
+   },
+   "after": {
+    "test_acc": 0.8964,
+    "test_ci": [
+     0.8695,
+     0.9197
+    ]
+   }
+  },
+  "evidence_before": {
+   "test_acc": 0.901,
+   "test_ci": [
+    0.8763,
+    0.9227
+   ],
+   "tone_only": {
+    "n": 1973,
+    "n_words": 17,
+    "acc": 0.8931
+   },
+   "segmental": {
+    "n": 816,
+    "n_words": 7,
+    "acc": 0.9203
+   }
+  },
+  "note": "human zh exemplars are VAD-cut clips with little edge silence: their edge words are graded the same either way; the change matters for generated speech with long leading / trailing silence",
+  "restore": "copy results/_gop_bench/exc_edge/backup/assets/{exc_bank_zh.npz,instrument_zh.json,bench_exc_loso_zh.json} to assets/gop/ and backup/exc_zh/* to results/_gop_bench/exc_zh/, then rescore the zh homograph leaves",
+  "evidence_with_gate_before": {
+   "test_acc": 0.8828,
+   "test_ci": [
+    0.8589,
+    0.9027
+   ],
+   "test_n": 2789,
+   "test_words": 24,
+   "tone_only": {
+    "n": 1973,
+    "n_words": 17,
+    "acc": 0.8743
+   },
+   "segmental": {
+    "n": 816,
+    "n_words": 7,
+    "acc": 0.9032
+   }
+  }
+ },
+ "exc_decision": "wccn",
+ "encoder_change": {
+  "date": "2026-12-11",
+  "was": "Whisper large-v3 layer 32, the more typical reading (typicality)",
+  "now": "Whisper large-v3 layer 28, the reading with the higher whitened-centroid score (exc_decision: wccn, alpha 0.5)",
+  "decided_by": "benchmark owner, 2026-12-11 (\"keep whisper 28 for everything\"; whitened rule for both languages)",
+  "why": "the encoder layer and rule were chosen on human speech, where the reading spoken is the one the sentence asks for, so a word vector that leans on the sentence is rewarded; on audio where the reading is forced independently of the sentence the shipped setup accepted a wrong reading far more often than it showed",
+  "control": {
+   "what": "results/_gop_bench/hom_control/zh: every homograph_clean/zh sentence spoken by Kokoro-82M with each reading forced at the pinyin level; answers the reading spoken; test characters (24 of 51), 1,390 clips",
+   "was": {
+    "acc": 0.655,
+    "when_spoken_is_gold": 0.83,
+    "when_spoken_is_not_gold": 0.48
+   },
+   "now": {
+    "acc": 0.745,
+    "when_spoken_is_gold": 0.879,
+    "when_spoken_is_not_gold": 0.611
+   },
+   "now_minus_was": {
+    "delta": 0.09,
+    "ci_words": [
+     0.0527,
+     0.1276
+    ]
+   },
+   "tone_only_wrong_reading_caught_all_words": {
+    "was": 0.422,
+    "now": 0.528
+   },
+   "files": "results/_gop_bench/exc_ctx/exc_layers_zh.json"
+  },
+  "open": "characters whose readings differ in tone only: a forced wrong tone is caught about half the time under every encoder and rule tested, so those items are still graded mostly by the sentence",
+  "not_changed": "exemplar clips, classes, word spans and the word-vector recipe (clip-normalised frames, 4 chunk means)"
+ },
+ "tone_only_instrument": "tone",
+ "tone_model": "assets/gop/tone_zh.npz",
+ "tone_model_sha256": "cb3ef958229bbf0038fa215f20995a5baab7c08a4d9c3d29f75584adb454dc2d",
+ "tone_context": "assets/gop/tone_context_zh.json",
+ "tone_pairs_graded": [
+  "1-2",
+  "1-3",
+  "1-4",
+  "1-5",
+  "2-4",
+  "3-4"
+ ],
+ "tone_change": {
+  "date": "2026-12-13",
+  "was": "EXC graded every item, tone-only pairs included (it catches 64% of forced wrong tones on the three standard control voices)",
+  "now": "items whose readings differ in tone only are graded by the pitch instrument (utils/tone_zh.py) on the six tone pairs whose own read-speech bound is >= 0.80; the other tone-only items are NA",
+  "decided_by": "benchmark owner, 2026-12-13 (\"adopt it\"), knowing that TONE_RULE as written on 2026-12-12 did not pass: the read-speech and in-the-wild bars passed, the structural-NA bar did not",
+  "rule_result": {
+   "file": "assets/gop/bench_tone_zh.json",
+   "passed": false,
+   "structural_na_read": 0.099,
+   "na_bar": 0.03
+  },
+  "control": "assets/gop/bench_tone_control_zh.json",
+  "revert": "results/_gop_bench/pronsets/tools/golive_tone.py --revert, or drop `tone_only_instrument` and run score_gop.py --regrade on the zh leaves (CPU)"
+ }
+}

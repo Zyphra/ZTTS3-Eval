@@ -1,0 +1,100 @@
+{"lang": "es", "class": "money", "carrier": "El copago de la consulta con el especialista es de {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La consulta inicial con el dermatólogo cuesta {} sin seguro.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Puede confirmarme si la revisión anual sale por {}?", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Por favor, abone {} en recepción antes de pasar a consulta.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La cancelación tardía de su cita conlleva el recargo de {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su aseguradora le reembolsará {} por esta prueba.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le recordamos que el análisis de sangre cuesta {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "{} es lo que queda pendiente de su última visita.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Me podría decir por qué me han cobrado {} por la ecografía?", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La sesión de fisioterapia de mañana le costará {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Hemos recibido su pago de {} para la cita del martes.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Si reserva el paquete completo, ahorrará {} en total.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El certificado médico para el carné de conducir vale {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su ficha de paciente muestra saldo a favor de {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Recuerde traer {} en efectivo para la vacuna del viaje.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La limpieza dental con el higienista sale por {} esta temporada.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Es correcto que la consulta de seguimiento cueste {}?", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le devolveremos {} porque la cita se anuló desde la clínica.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Para reservar la resonancia necesitamos que adelante {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La factura de su consulta pediátrica asciende a {}.", "domain": "clinic appointments", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su factura de la luz de este periodo es de {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El recibo del agua sube a {} por el consumo del verano.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Por qué me han cargado {} en la cuenta del gas?", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Usted debe todavía {} a la compañía eléctrica.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La cuota fija del contrato de gas es de {} al mes.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Con la nueva tarifa ahorrará {} en cada factura.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le hemos descontado {} por domiciliar el pago.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El técnico cobrará {} por la revisión obligatoria de la caldera.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Por favor, ingrese {} antes del viernes para evitar el corte de suministro.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La lectura estimada da como importe {} para este periodo.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "{} es la fianza que pedimos al dar de alta el suministro.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Podría fraccionar los {} de la factura atrasada?", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Hemos abonado {} en su cuenta por la avería de la semana pasada.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Cambiar el titular del contrato cuesta {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su recibo de basuras de este año asciende a {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La regularización del contador le devuelve {} a su favor.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Si paga hoy, el recargo por demora será solo de {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El presupuesto para instalar el contador inteligente es de {}.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Mi vecino pagó {} por el mismo consumo, ¿cómo es posible?", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le confirmamos el cargo de {} en su tarjeta para el alta del servicio.", "domain": "utilities", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El vuelo de ida y vuelta a Lisboa le sale por {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su reserva del hotel queda confirmada por {} con desayuno incluido.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Cuánto cuesta facturar la maleta? Nos indican {} por trayecto.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Cambiar la fecha del billete conlleva {} de penalización.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le devolveremos {} por la cancelación del tren.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La tasa turística de la estancia completa es de {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Por favor, abone {} como depósito para garantizar la habitación.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El seguro de viaje opcional cuesta {} por persona.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "{} es el suplemento por elegir asiento junto a la ventanilla.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Podría confirmar que el alquiler del coche sale por {}?", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El paquete con vuelo y hotel cuesta {} para toda la familia.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Si reserva hoy, se ahorra {} en el crucero de primavera.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El traslado desde el aeropuerto al centro le costará {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La agencia nos ha cobrado {} de gastos de gestión.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su bono de viaje conserva todavía {} de saldo.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El billete en clase preferente sale por {} con equipaje.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Para la excursión en barco le pedimos como señal {}.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Por qué la factura del hotel incluye {} de minibar?", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Hemos recibido su pago de {} para el viaje a Sevilla.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La mejora a habitación con vistas al mar cuesta {} por noche.", "domain": "travel booking", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su tarifa de fibra y móvil le cuesta {} al mes.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Este mes su factura del teléfono asciende a {}.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Por qué me han cobrado {} por llamadas internacionales?", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El nuevo terminal le sale por {} pagando al contado.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Romper la permanencia supone pagar {} de penalización.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le descontamos {} en cada recibo durante todo el año.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Por favor, recargue {} para seguir navegando con datos.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Instalar el router en su domicilio cuesta {}.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "{} es el importe de la cuota de alta de la línea.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Hemos devuelto {} a su cuenta por el error en la facturación.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El paquete de canales deportivos cuesta {} adicionales.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su saldo de prepago es ahora de {}.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Me confirma que el cambio de tarifa me ahorra {}?", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El roaming fuera de la zona europea le ha costado {}.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Si contrata hoy, el móvil le saldrá por {} en lugar del precio habitual.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La reparación de la pantalla del teléfono cuesta {}.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Tiene pendiente {} de la factura anterior.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le regalamos {} de saldo por recomendarnos a sus amigos.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La ampliación de datos ilimitados le costará {} más.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El técnico ha presupuestado {} por cambiar el cableado.", "domain": "telecom", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La cuenta de la mesa del fondo asciende a {}.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El menú del día cuesta {} con bebida y postre.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Me puede cobrar {} con tarjeta, por favor?", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Para reservar el salón privado pedimos como señal {}.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El vino recomendado de la casa sale por {} la botella.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le devuelvo {} de cambio, muchas gracias.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La propina que dejó la familia fue de {}.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El menú de degustación del chef cuesta {} por persona.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "{} es lo que pagamos ayer por la cena de cumpleaños.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El total de su pedido a domicilio es {}.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "¿Por qué en el tique aparece {} de pan y aperitivo?", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El suplemento por servir en la terraza es de {}.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Le hemos rebajado {} de la cuenta por la espera.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La paella para compartir le saldrá por {}.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El cubierto infantil se cobra a {}.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Con la tarjeta de cliente acumula {} para su próxima visita.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "El catering para la boda costará {} con camareros incluidos.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Disculpe, creo que nos han cobrado {} de más.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "Su vale regalo todavía tiene {} disponibles.", "domain": "restaurant", "author": "money_1"}
+{"lang": "es", "class": "money", "carrier": "La reserva para el grupo exige dejar {} como depósito.", "domain": "restaurant", "author": "money_1"}

@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "measure", "carrier": "您寄存的保管箱物品经过复核，登记数值为{}。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问这份抵押物评估报告里写的是{}吗？", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "网点工作人员已记录您的包裹规格为{}，请核对。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "根据系统登记，金库送检样品的读数是{}。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "麻烦您确认一下，贵重物品寄存单上填写的是{}。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "我们的自助服务点距离您所在位置约{}，步行可达。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "押运车辆本次行驶记录显示为{}，请经理签字确认。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请把{}填写在实物黄金提取单的规格一栏。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您申请托管的金条登记规格为{}，请妥善保存凭证。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "柜台已将回单箱的称量结果{}录入系统。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问您所说的{}，是指邮寄文件的总重量吗？", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "机房空调当前显示{}，请值班人员留意。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "按照记录，最近的取款机离这里有{}左右。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您的实物贵金属订单中，每件产品规格为{}。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请在登记表备注里写上{}，方便后续查验。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "我们核实过了，寄送的票据包裹称重为{}。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "系统提示保险柜内部读数为{}，属于正常范围。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "客户经理会把{}这项规格写进您的托管协议。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "如果测量结果超过{}，请联系网点重新办理。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "这次快递给您的银行卡套装，包装规格是{}。", "domain": "banking", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "维修师傅测得您家光纤入户线全长为{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问您需要的网线是{}，对吗？", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "基站与您住所之间的距离大约为{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "机柜内部读数目前显示为{}，设备运行正常。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您订购的路由器包裹称重结果为{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "装机人员建议预留{}的线缆，方便日后调整。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "根据工单记录，本次布线总长为{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请把{}填入宽带安装确认单的线长一栏。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "营业厅已为您登记退回终端的称重数据：{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "技术人员反馈，信号塔附近的覆盖半径约为{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您好，这台光猫外壳的检测读数是{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请确认，申请延长的室内布线为{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "数据中心巡检报告写明，冷通道读数是{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "如需额外加装{}的跳线，费用会另行告知。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您寄回的旧手机包裹，经过称量为{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "我们查到离您最近的营业厅大约在{}之外。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "安装完成后，系统记录的线缆用量为{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问工单上写的{}是天线杆的高度吗？", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "根据测量，您家到分线箱的距离是{}。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "设备散热片的检测结果为{}，请您放心使用。", "domain": "telecom", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "医生开具的这瓶糖浆规格为{}，请按说明服用。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您购买的药品冷藏柜读数应保持在{}。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问这盒营养粉的净含量是{}吗？", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "药剂师提醒您，每次用量为{}，饭后服用。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "这款外用喷雾的容量是{}，可以随身携带。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您预订的消毒液规格为{}，明天到店领取。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请将药品存放在{}以下的阴凉处。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "包装上标注的净含量为{}，请核对后签收。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您好，这支软膏的规格是{}，需要几支？", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "根据处方，本次配发的口服液总量为{}。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "药房配送范围为{}以内，超出需另付运费。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问您需要{}装的还是更大规格的？", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "这瓶生理盐水的标示容量为{}。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "店员已为您称好中药材，共计{}。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "体温计显示{}时，请及时就医。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "冷链包裹送达时的读数为{}，符合要求。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您要的维生素片规格是{}，现在有货。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "药品说明书写明，单次剂量不超过{}。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "麻烦您看一下，瓶身标签上写的是不是{}？", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "我们为您准备的冰袋可维持在{}左右。", "domain": "pharmacy", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "护士记录您今天的体重为{}，请核对。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "预约前请告知您的身高，例如{}。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您的体温测量结果是{}，可以正常就诊。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问您上次复诊时登记的体重是{}吗？", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "医生建议您每天饮水约{}，并按时复查。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "检查前请空腹，最多可饮用{}的温水。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "门诊系统显示，您上次测得的腰围为{}。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "从停车场到门诊楼大约有{}，请提前出发。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请把{}填写在初诊登记表的体征一栏。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "孩子今天测量的身长是{}，发育情况良好。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "如果夜间体温超过{}，请改约急诊。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "我们核对了您的记录，伤口测量结果为{}。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您好，康复科建议您每天步行{}左右。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "抽血后请补充{}的清水，再去候诊区。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "体检报告中您的体重一项写的是{}。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "诊所距离地铁站约{}，出站后右转即到。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问孩子出生时的体重是不是{}？", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "复诊时请带上记录，上次测量结果为{}。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "系统提醒您，本周目标运动距离为{}。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "护士站已登记，您带来的尿样容量为{}。", "domain": "clinic appointments", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您购买的这袋面粉净重为{}，请当面核对。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问这款行李箱的尺寸是{}吗？", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "本店免费配送范围为{}以内。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "这桶食用油的规格是{}，今天有优惠。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "收银台称重显示{}，请您确认。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您定制的窗帘宽度已记录为{}。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "这款冰箱冷冻室可以达到{}。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "顾客您好，这卷布料的总长是{}。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请在订单备注里写明需要{}，我们按此裁剪。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您选购的猫粮包装上标注为{}。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "仓库回复说这件包裹称重为{}，运费已更新。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "这瓶洗衣液的容量是{}，适合家庭使用。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "您想要的地毯尺寸是{}，对吗？", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "商品详情页写明，这台烤箱最高可达{}。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "我们帮您称了一下，水果总共{}。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "如果包裹超过{}，需要额外收取搬运费。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "店员已将{}登记为您定制书架的高度。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "这款保温杯标称容量为{}，颜色可以任选。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "离您最近的门店大约在{}之外，可以自提。", "domain": "retail", "author": "measure_2"}
+{"lang": "zh", "class": "measure", "carrier": "请问您要的水管长度是不是{}？", "domain": "retail", "author": "measure_2"}

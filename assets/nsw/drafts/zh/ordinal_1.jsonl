@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本月{}次来药房取药，请出示医保卡。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请到{}号窗口领取您的处方药品。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您排在取药队列的{}位，请耐心等候。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "说明书{}页写明了儿童用量，请仔细阅读。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的处方是今天药房收到的{}张电子处方。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问这是您{}次购买这种降压药吗？", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "药品清单上{}项需要冷藏保存，请尽快放入冰箱。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请您从货架{}层取下那盒维生素。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本年度{}次使用积分兑换药品。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "药剂师提醒您，从疗程的{}天起可以减少用量。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您预订的药品排在到货名单的{}位。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请注意用药指南{}条关于饮酒的警示。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您是今天{}位预约用药咨询的顾客。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这批疫苗将从{}周开始供应，请提前登记。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请到候药区{}排座位稍作休息。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "退换药品的规定见会员手册{}章。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "系统显示这是该处方的{}次续配。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的过敏史记录在病历本{}页上。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请把药盒放回柜台{}格，谢谢！", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "本店药师会在您用药的{}天进行电话回访。", "domain": "pharmacy", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您是今天{}位拨打客服热线的用户。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请查看账单{}页上的流量明细。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "根据合同{}条，提前解约需要支付违约金。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您当前在等候队列中排{}位，请不要挂机。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本月{}次申请更换套餐。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您是在{}期账单中发现异常扣费的吗？", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "宽带安装师傅会在预约后的{}天上门服务。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的投诉是本周受理的{}件同类问题。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请在设置菜单的{}项中开启漫游功能。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您在营业厅的取号顺序是{}位。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "新用户优惠从入网后的{}个月起停止。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请您按语音提示选择{}个选项。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "本次活动只奖励{}位成功办理的客户。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的手机已是本账户下绑定的{}台设备。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "资费说明在服务协议的{}节有详细介绍。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您今年{}次因信号问题报修，我们深表歉意。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问故障是从停电后的{}天出现的吗？", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的工单目前处于处理队列的{}位。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "积分兑换规则请参考会员章程{}款。", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "恭喜您成为本营业厅{}位开通新套餐的顾客！", "domain": "telecom", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "恭喜您成为今天{}位进店的顾客！", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请到收银台{}号通道结账。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您要的鞋子在货架{}排，请随我来。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本季度{}次在本店消费。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "退货政策写在小票背面的{}条。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您想看商品目录{}页上的那款外套吗？", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您在等候试衣间的顾客中排{}位。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "本周促销将在活动开始后的{}天结束。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "会员日当天，{}位下单的顾客可获得礼品。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您购买的沙发排在送货安排的{}位。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请为购物车里的{}件商品选择尺码。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这款手表是本店今年售出的{}只。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的预订单在系统中位列{}名。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您是本次抽奖的{}位参与者吗？", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "新品发布会将在开业后的{}周举行。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您所选的颜色在色卡上排{}位。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请把手推车停放在{}排车位。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "根据会员条款{}项，积分不能转让。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这件商品已是您收藏夹里的{}件。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "店庆期间，每天{}位到店的顾客可免费包装礼物。", "domain": "retail", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请您到{}号柜台办理业务。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您在贷款审批队列中排{}位。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本年度{}次跨行转账。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请在申请表{}页签名确认。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "根据存款协议{}条，提前支取按活期计息。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您是本月{}次修改密码吗？", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "理财产品将于募集期的{}天开始计息。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的信用卡账单从{}期开始享受分期优惠。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "大堂经理会按顺序接待，您是{}位。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请核对对账单上{}笔交易的金额。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "本行开户须知{}款规定了身份核验流程。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您是今天{}位预约大额取现的客户。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "还款计划表的{}行显示了本期应还金额。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您要咨询的是合同{}章的内容吗？", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "系统提示这是您{}次输错验证码。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的房贷已经进入还款的{}期。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请在自助机菜单的{}项选择挂失。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "本次理财讲座您坐在{}排。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的保险箱位于金库{}列。", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "恭喜您成为本支行{}位开通手机银行的客户！", "domain": "banking", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您预约的是王医生门诊的{}个号。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请到{}诊室候诊，护士会叫您的名字。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这是您本疗程{}次复诊。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您是{}次来我们诊所看病吗？", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "候诊屏幕上您排在{}位。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "体检项目单上{}项需要空腹完成。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请到门诊楼{}层抽血。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "康复训练从术后{}天开始。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的检查报告在病历本{}页。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "根据就诊须知{}条，迟到需重新取号。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "医生建议您在用药后的{}周回来复查。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您是本周{}位预约牙科洗牙的患者。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请问您是想把预约改到下周的{}个号吗？", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "这次理疗是您整个疗程的{}次。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请填写问卷{}题中的过敏信息。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的孩子这是接种计划的{}针。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请按顺序排队，您现在是{}位。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "产检预约已安排在孕期的{}周。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "请在候诊区{}排座位稍等，医生马上叫号。", "domain": "clinic appointments", "author": "ordinal_1"}
+{"lang": "zh", "class": "ordinal", "carrier": "您的转诊申请是今天收到的{}份。", "domain": "clinic appointments", "author": "ordinal_1"}

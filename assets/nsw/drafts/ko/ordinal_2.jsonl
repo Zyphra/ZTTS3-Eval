@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "ordinal", "carrier": "처방전을 접수하신 고객님은 {} 창구에서 약을 받아 가세요.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "조제가 끝난 약은 {} 선반에 보관되어 있습니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "대기 번호표를 확인하시고 {} 순서가 되면 앞으로 와 주세요.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "복약 안내문의 {} 항목에 부작용 내용이 적혀 있습니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "지금 약을 받으실 분은 {} 대기 고객님입니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "주문하신 영양제는 진열대 {} 칸에 놓여 있어요.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "약사님, 제 처방전은 {} 순서가 맞나요?", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "연고는 계산대 옆 {} 서랍에서 꺼내 드릴게요.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 달 정기 처방은 {} 회차 조제로 기록됩니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 순번 고객님, 조제실 앞으로 오시기 바랍니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "안내문 {} 단락을 꼭 읽어 보시고 복용해 주세요.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "처방 내역에서 {} 줄의 약은 식후에 드세요.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "택배로 보내 드릴 약은 {} 상자에 담았습니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "혹시 {} 창구가 비어 있으면 그쪽으로 가셔도 됩니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "오늘 접수 목록에서 고객님은 {} 순서로 올라가 있습니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "재고 확인 결과 그 약은 {} 보관함에 남아 있습니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "상담을 원하시면 {} 상담실로 들어가 주세요.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "복용법이 바뀐 약은 처방전 {} 칸에 표시했어요.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님의 처방은 오늘 {} 접수 건으로 처리되었습니다.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "제 약이 {} 바구니에 있는지 확인해 주시겠어요?", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "보험 약관 {} 항에 따라 보험금이 지급됩니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "청구하신 내용은 특약 {} 항목에 해당합니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "갱신 계약은 이번이 {} 회차 납입으로 처리됩니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "보상 기준은 약관 {} 장에 자세히 나와 있습니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님의 청구 건은 심사 대기열에서 {} 순서입니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "면책 사항은 계약서 {} 면을 참고해 주세요.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 조항이 적용되면 자기부담금이 없습니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "자동차 보험 보장 내용은 {} 항목부터 확인하시면 됩니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 사고는 계약 기간 중 {} 청구로 기록됩니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "해지 환급금 계산 방식은 안내서 {} 장을 보시면 됩니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "상담 예약은 오늘 {} 상담 순서로 잡혀 있습니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "가입하신 상품의 {} 특약이 이번 진료에 적용됩니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "서류 목록 {} 항목인 진단서를 추가로 보내 주세요.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "제 청구 건이 지금 {} 순서가 맞는지 알려 주시겠어요?", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "보험료 납입은 이번 달이 {} 회차입니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "약관 {} 항의 내용이 바뀌어 다시 안내드립니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "손해 사정 결과는 보고서 {} 장에 정리되어 있어요.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "가입하신 보험은 {} 갱신 이후부터 보험료가 조정됩니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 항목에 서명하시면 청구 접수가 끝납니다.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "보장 범위가 궁금하시면 약관 {} 절을 확인해 주세요.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님의 좌석은 {} 줄 창가 자리로 배정되었습니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "탑승 수속은 {} 카운터에서 진행해 주세요.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "예약하신 객실은 {} 층 끝 방입니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "대기자 명단에서 고객님은 현재 {} 순서입니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "여행 일정표 {} 일정에 박물관 관람이 들어 있어요.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "버스는 {} 승강장에서 출발하니 미리 가 계세요.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 탑승구로 변경되었으니 안내판을 확인해 주세요.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "제 좌석을 {} 줄로 옮길 수 있을까요?", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "패키지 상품의 {} 코스는 자유 시간으로 운영됩니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "수하물은 {} 벨트에서 찾으시면 됩니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 예약은 고객님의 {} 이용으로 마일리지가 더 쌓입니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "투어 버스는 {} 정류장에서 잠시 멈춥니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "객실 배정 순서에서 고객님은 {} 고객님으로 올라 있습니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "크루즈 선실은 {} 갑판 쪽으로 예약해 드렸어요.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "취소 규정은 예약 확인서 {} 항목에 적혀 있습니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "기차 좌석은 {} 객차에 있으니 앞쪽으로 가세요.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "환승 항공편은 {} 터미널에서 타시면 됩니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "렌터카는 주차장 {} 구역에서 받으실 수 있어요.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 대기 순번이 되면 문자로 알려 드릴게요.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "호텔 조식은 {} 레스토랑에서 준비됩니다.", "domain": "travel booking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "오늘 진료는 {} 진료실에서 받으시면 됩니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "접수하신 순서는 오늘 {} 대기입니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "검사 결과 상담은 {} 상담실에서 진행됩니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 순서 환자분, 진료실로 들어오세요.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "다음 예약은 치료 과정의 {} 회차로 잡아 드렸습니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "채혈은 복도 끝 {} 검사실에서 하시면 돼요.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "제 진료 순서가 지금 {} 맞나요?", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "물리 치료는 {} 치료실 침대에서 받으시게 됩니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "오늘은 예방 접종 {} 차 접종을 하시는 날입니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "대기 화면에 {} 번호가 뜨면 들어오세요.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "초음파 검사는 {} 검사실 앞에서 기다려 주세요.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "재활 프로그램은 이번 주가 {} 주차입니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "문진표 {} 문항에 복용 중인 약을 적어 주세요.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "예약 명단에서 선생님은 {} 환자를 먼저 보십니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "건강 검진은 {} 단계인 시력 검사부터 시작합니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "주사실은 {} 구역 안쪽에 있습니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 진료실 선생님께서 오늘 휴진하셨어요.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "치과 치료는 오늘 {} 내원으로 기록됩니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "영상 검사 결과는 {} 판독실에서 확인됩니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "수납은 {} 창구에서 도와드리겠습니다.", "domain": "clinic appointments", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "대기 번호를 확인하시고 {} 창구로 오세요.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "고객님은 지금 {} 대기 고객으로 등록되셨습니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "적금 납입은 이번 달이 {} 회차입니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "대출 약정서 {} 조항에 중도 상환 조건이 있습니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 창구 직원이 예금 상담을 도와드립니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "신청서 {} 항목에 연락처를 적어 주세요.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 이체는 오늘 {} 거래로 처리되었습니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "제 상담 순서가 {} 맞는지 확인해 주시겠어요?", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "대여 금고는 {} 구역에 있는 칸입니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "상품 설명서 {} 장에 금리 조건이 나와 있습니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "분할 상환은 이번이 {} 회차 납부입니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "자동화 기기는 {} 부스가 지금 비어 있어요.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "번호표에 적힌 {} 순번이 화면에 뜨면 오세요.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "계좌 개설 서류는 {} 항목까지 작성하시면 됩니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "기업 고객 상담은 {} 상담실에서 진행됩니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "수수료 면제 조건은 약관 {} 항에 나와 있습니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "{} 순서로 접수된 대출 신청이 승인되었습니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "외화 환전은 {} 창구에서만 가능합니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "이번 달 카드 결제는 할부 {} 회차로 청구됩니다.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "ko", "class": "ordinal", "carrier": "우수 고객 혜택은 {} 등급부터 적용됩니다.", "domain": "banking", "author": "ordinal_2"}

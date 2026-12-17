@@ -1,0 +1,100 @@
+{"lang": "it", "class": "decimal", "carrier": "Il coefficiente di rischio assegnato al suo profilo è {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Ci conferma che l'indice indicato nel contratto è {}?", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore di riferimento comunicato oggi dalla banca è {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Sul suo estratto conto il rapporto tra entrate e uscite risulta {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Può verificare se il fattore di correzione applicato è davvero {}?", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Dopo l'ultima revisione, il punteggio di affidabilità creditizia vale {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La preghiamo di annotare il coefficiente {} nella sua pratica di mutuo.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il parametro di calcolo degli interessi è stato aggiornato a {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il sistema riporta un indice di solvibilità pari a {} per questa richiesta.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Mi scusi, il moltiplicatore del fido è {} oppure è cambiato?", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il cambio applicato all'operazione di ieri era {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Per la valutazione del prestito usiamo un rapporto di copertura di {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il consulente ha indicato {} come valore del parametro di rischio.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Inserisca {} nel campo del coefficiente e confermi l'operazione.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "L'indicatore di liquidità del suo conto deposito è sceso a {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Ricordi che lo spread concordato con la filiale è fissato a {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il rendimento medio del fondo, espresso come indice, è {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Abbiamo ricalcolato il punteggio interno e ora risulta {}.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Quale coefficiente devo usare, {} come indicato nel modulo?", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore {} compare accanto alla voce del rischio di credito.", "domain": "banking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La valutazione media di questo albergo da parte degli ospiti è {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il fattore di conversione usato per i punti fedeltà è {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il nostro sito mostra un punteggio di {} per la struttura scelta.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La recensione complessiva del volo che ha scelto è {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Può confermarmi che il coefficiente per i bagagli extra è {}?", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il moltiplicatore delle miglia per questa tratta è {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Gli ospiti hanno dato a questo appartamento un voto medio di {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il tasso di cambio applicato alla sua prenotazione era {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Per questa crociera il fattore di occupazione previsto è {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La pulizia della camera ha ottenuto un giudizio di {} dagli ospiti.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il punteggio di puntualità della compagnia aerea è {}, ottimo direi.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Sul portale l'agriturismo risulta valutato {} dai viaggiatori.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il coefficiente stagionale applicato alla tariffa è {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Mi dice se il voto della posizione dell'hotel è ancora {}?", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il sistema di prenotazione indica {} come indice di disponibilità.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Abbiamo selezionato strutture con valutazione superiore a {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il resort sul lago ha ricevuto un punteggio di {} nelle ultime recensioni.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore di conversione delle sue miglia premio è attualmente {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Per l'assicurazione di viaggio usiamo un fattore di {} sulla tariffa base.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La soddisfazione dei clienti per questo tour è stimata a {}.", "domain": "travel booking", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il coefficiente di conversione del gas indicato in bolletta è {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La lettura del contatore che ci ha comunicato è {}, giusto?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il fattore di potenza rilevato presso la sua abitazione è {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Ci risulta un indice di consumo medio pari a {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore {} è quello registrato dall'ultima autolettura.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Può controllare se sul display del contatore compare {}?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il coefficiente correttivo applicato alla sua fornitura è {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il nuovo parametro tariffario per la sua zona è stato fissato a {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Stando al tecnico, la pressione dell'impianto segna {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il rapporto tra consumo stimato e consumo reale è {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Nella prossima fattura troverà il coefficiente {} accanto alla voce trasporto.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Per favore, ci legga il valore del misuratore: è {}?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "L'indice di efficienza energetica del suo impianto risulta {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il contatore dell'acqua riportava {} all'ultima verifica.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Abbiamo applicato il fattore {} per il ricalcolo dei consumi.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore di riferimento per il conguaglio di quest'anno è {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il tecnico ha annotato {} come lettura del contatore elettrico.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Le confermo che il coefficiente climatico della sua zona è {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il parametro di qualità dell'acqua misurato ieri è {}.", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Qual è la lettura attuale, {} come indicato nella foto inviata?", "domain": "utilities", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il coefficiente di bonus malus della sua polizza è {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La classe di merito corrisponde a un fattore di {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il moltiplicatore di rischio calcolato per il suo veicolo è {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Ci conferma che il fattore di franchigia indicato è {}?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il perito ha stimato un indice di danno pari a {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Per il rinnovo applichiamo un coefficiente di {} sul premio.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il parametro di rischio della sua abitazione risulta {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il sistema assegna alla sua pratica di sinistro un punteggio di {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La tabella attuariale indica {} per la sua fascia di età.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il fattore di rivalutazione del capitale assicurato è {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Può controllare se nel certificato compare il coefficiente {}?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore {} indica il livello di rischio della sua zona di residenza.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Abbiamo aggiornato l'indice di sinistrosità del contratto a {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La compagnia ha fissato il coefficiente territoriale a {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il punteggio di guida rilevato dalla scatola nera è {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Mi scusi, il fattore di sconto per la polizza familiare è {}?", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "L'indice di invalidità riconosciuto dal medico legale è {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Inserisca {} come coefficiente nel modulo di preventivo.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il calcolo del premio usa un parametro di {} per i nuovi assicurati.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Le ricordiamo che il coefficiente di indicizzazione vale {}.", "domain": "insurance", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il nostro ristorante ha una valutazione media di {} sulle guide.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Gli ospiti hanno dato alla cucina un voto di {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il punteggio del servizio nelle recensioni di questo mese è {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Sa che la trattoria in centro ha ottenuto {} sul portale?", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La pizzeria di via vicina ha ricevuto un giudizio di {} dai clienti.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La gradazione del vino della casa è {}, lo segnalo per chi guida.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il nostro sommelier consiglia una bottiglia con valutazione {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il punteggio di igiene assegnato dall'ispezione è stato {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il rapporto qualità prezzo del locale è stato valutato {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Mi conferma che il voto medio della nostra terrazza è {}?", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il giudizio complessivo della cena di gala è stato {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il valore {} è il punteggio che ci hanno dato gli ispettori.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il nuovo menù degustazione ha raccolto una media di {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Per la guida gastronomica, il nostro dolce vale {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il coefficiente di riempimento della sala ieri sera era {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "La valutazione dell'ambiente nelle ultime recensioni è salita a {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il nostro chef ha ottenuto {} nella classifica regionale.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Può dirmi se il punteggio della cucina è ancora {}?", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Il voto dato al nostro servizio di consegna a domicilio è {}.", "domain": "restaurant", "author": "decimal_1"}
+{"lang": "it", "class": "decimal", "carrier": "Grazie a voi, la media delle recensioni è arrivata a {}!", "domain": "restaurant", "author": "decimal_1"}

@@ -1,0 +1,24 @@
+{
+  "lang": "en",
+  "method": "gop_sf_pc",
+  "lambda": 0.0,
+  "norm": 1,
+  "inventory_min_prior": 0.0001,
+  "flag_percentile": 0.01,
+  "calibration": "assets/gop/calibration_en.json",
+  "calibration_sha256": "d088ba1f27496536e87e6e9c823d94dc4d702e8d16e227261926be518cc83a60",
+  "selected_on": "kokoro_inject_en dev phone AUC",
+  "dev_grid": {
+    "lam0.00_norm0": 0.8293,
+    "lam0.00_norm1": 0.8293,
+    "lam0.25_norm0": 0.8239,
+    "lam0.25_norm1": 0.8235,
+    "lam0.50_norm0": 0.8176,
+    "lam0.50_norm1": 0.8154,
+    "lam0.75_norm0": 0.8103,
+    "lam0.75_norm1": 0.8066,
+    "lam1.00_norm0": 0.8043,
+    "lam1.00_norm1": 0.797
+  },
+  "date": "2026-10-26"
+}

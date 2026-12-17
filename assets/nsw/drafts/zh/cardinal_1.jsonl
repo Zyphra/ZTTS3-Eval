@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "cardinal", "carrier": "本月药房共售出{}盒感冒药。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问这批退烧药的库存还有{}盒吗？", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "系统显示您累计购药积分为{}分。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这款维生素今年已经卖出{}瓶了。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "仓库里目前登记的口罩数量是{}只。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "麻烦帮我核对一下，订单里的药片总数是{}片吗？", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本季度药房接待的顾客人数达到{}人。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "据统计，今年发放的处方笺共有{}张。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请确认您要预订的胶囊数量为{}粒。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这家连锁药房的会员人数已经超过{}位。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "药剂师说库房里还剩{}支注射器。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本周线上药房收到的咨询共计{}条。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "今年配送出去的慢病药包总数为{}份。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的健康档案编号对应的累计就诊记录是{}条吗？", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请把这批消毒棉签的数量改成{}包。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们药房去年回收的过期药品有{}件。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "平台上这款止咳糖浆的销量显示为{}瓶。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问您说的是{}片，对吗？", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "药品监管系统里登记的批次数量为{}个。", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这家药店的好评数量已经达到{}条啦！", "domain": "pharmacy", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "今天分拣中心处理的包裹共有{}件。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问这个网点本月签收的快递是{}件吗？", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "截至目前，系统里滞留的包裹还有{}个。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本次大促期间，我们累计发出{}单。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的账户里共有{}条物流记录。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "司机说这趟车上装了{}件货物。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请帮我确认，退回仓库的包裹数量是{}件。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "今年我们的快递员人数增加到了{}人。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这条线路上周的投递量为{}票。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "客服中心昨天接到的查件电话有{}通。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "驿站货架上现在存放着{}个待取件。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请在表格里填写本次寄件的总件数：{}件。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "仓储系统提示，可用货位还剩{}个。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "您这批货的纸箱数量登记为{}箱，没错吧？", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们本季度的准时送达订单达到了{}单！", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "系统统计的取件码使用次数为{}次。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请转告对方，到货的托盘数量是{}个。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "新仓库启用后，每天能处理{}件包裹。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这个月因地址错误退回的包裹有{}件。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "麻烦把派送清单上的件数改成{}件。", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本月门诊预约的患者人数为{}人。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问下周的体检名额还剩{}个吗？", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "系统显示今年的线上挂号总量已达{}次。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这家诊所注册的病人档案共有{}份。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "医生说今天上午已经接诊了{}位患者。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们本季度完成的疫苗接种人次为{}。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请记下，您排在候诊队列的位置是{}号。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "眼科去年累计开展的复查共有{}例。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "系统提示，取消的预约记录有{}条。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "今年报名参加义诊的居民达到了{}人！", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请核对一下，您的就诊卡余量积分是{}分吗？", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这次健康讲座的报名人数是{}人。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "护士站登记的随访电话共有{}通。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本院今年发出的预约提醒短信为{}条。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请告诉我，您想预约的人数是不是{}位？", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "牙科诊室上个月处理的预约共{}单。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "统计结果显示，按时到诊的患者有{}人。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "线上问诊平台的累计咨询量为{}次。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请把候补名单的人数更新为{}人。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这家社区医院服务的家庭数量约为{}户。", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本行今年新开立的储蓄账户共有{}户。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问网点本月办理的业务笔数是{}笔吗？", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的信用卡累计积分目前为{}分。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "系统显示，这台自助机今天完成了{}笔交易。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们分行去年服务的企业客户有{}家。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请确认您本次要申领的支票数量为{}张。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "手机银行的注册用户已经突破{}人！", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "柜台今天受理的挂失申请有{}件。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本季度客户满意度问卷收回了{}份。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请帮我查一下，账户的登录次数是{}次吗？", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "理财讲座的报名人数达到了{}人。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "风控系统昨天拦截的可疑交易为{}笔。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的会员成长值现在是{}点。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这款理财产品的认购人数为{}人。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请记下，您的排队号码是{}号。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本行今年发放的助学贷款共计{}笔。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "客服热线上个月接听的来电有{}通。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "分行大厅今天接待的客户人数为{}人。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请把对账单上的交易笔数核对为{}笔。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们的自助设备总数已经增加到{}台。", "domain": "banking", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "今晚餐厅预订的座位共有{}个。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问这家店今年卖出的招牌面是{}碗吗？", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本周外卖平台上的订单量为{}单。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "厨师长说今天准备了{}份套餐。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的会员账户里还有{}积分可以使用。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "上个月我们餐厅接待的食客人数是{}人。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请确认您订购的饺子数量为{}个。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这家餐厅在点评网站上的评价数量达到{}条！", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "后厨库存显示鸡蛋还剩{}枚。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请帮我记下，今天的排号已经到了{}号。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们今年举办的宴会场次共有{}场。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "餐厅公众号的关注人数已突破{}人。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本月送出的生日蛋糕共计{}个。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "服务员统计的打包盒用量是{}个。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请把这桌的点单份数改为{}份。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "这道菜自上线以来已经卖出了{}盘。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问您刚才说的人数是{}位吗？", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "今年夏天我们卖出的冰饮有{}杯。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "仓库登记的餐具数量为{}套。", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "zh", "class": "cardinal", "carrier": "本店会员的总人数目前是{}位。", "domain": "restaurant", "author": "cardinal_1"}

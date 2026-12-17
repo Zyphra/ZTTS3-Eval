@@ -1,0 +1,44 @@
+{
+  "_comment": [
+    "Single source of truth for TTS eval sampling presets.",
+    "",
+    "A preset is MODEL-SPECIFIC and is not portable between checkpoints: the",
+    "released-model reference config scores 2.07 WER on the released model and",
+    "25.72 on the s1dac 50k checkpoint (results/s1dac_50k), because its",
+    "repetition penalty has no EOA exemption and suppresses termination on a",
+    "model whose eoa_id repeats across the penalized codebooks.",
+    "",
+    "Resolve a preset into CLI flags with utils/sampling_preset.py, which also",
+    "translates the two flag vocabularies (served client vs lingua generate.py).",
+    "Never hand-copy these numbers into a job script."
+  ],
+  "presets": {
+    "zonos2_released": {
+      "description": "Released Zonos2 model reference (UI-default) eval config.",
+      "applies_to": "the released zonos2 checkpoint served via minisgl",
+      "measured": "2.649 WER clean/en (results/zonos2_accurate)",
+      "temperature": 1.15,
+      "topk": 106,
+      "top_p": 0.0,
+      "min_p": 0.18,
+      "max_tokens": 4096,
+      "repetition_window": 50,
+      "repetition_penalty": 1.2,
+      "repetition_codebooks": 8
+    },
+    "s1dac": {
+      "description": "Measured-best sampling for the s1dac d256 checkpoints.",
+      "applies_to": "zonosv3_*_s1dac_* (10 codebooks, codec s1dac)",
+      "measured": "5.19 WER clean/en served (results/s1dac_50k_t1_topk); 5.976 via generate.py with the silence prefix (results/s1dac_50k_lingua_sil_zs)",
+      "rationale": "Sweep at fixed temperature 1.0: topk 106 -> 5.19, topk 128 -> 5.38, topk 0 (untruncated) -> 17.79, released preset -> 25.72. The repetition penalty is disabled because it suppresses EOA and made 23% of generations run to the token cap.",
+      "temperature": 1.0,
+      "topk": 106,
+      "top_p": 0.0,
+      "min_p": 0.0,
+      "max_tokens": 1024,
+      "repetition_window": 96,
+      "repetition_penalty": 1.0,
+      "repetition_codebooks": 6
+    }
+  }
+}

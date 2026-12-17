@@ -1,0 +1,286 @@
+{
+  "calibration_version": "longform51-calibration-v1",
+  "lang": "zh",
+  "frozen_on": "2026-09-29",
+  "curves_version": "longform51-curves-v2",
+  "observation_scorer_version": "longform51-s4-v1",
+  "control": {
+    "corpus": "LibriVox Chinese-language narrations (chapter sections, single reader)",
+    "license": "audio: LibriVox public domain; text: per-chapter license_note in meta.json (Project Gutenberg public domain / zh.wikisource CC BY-SA 4.0 site text over public-domain works)",
+    "n_chapters": 32,
+    "n_readers": 10,
+    "n_scored": 32,
+    "n_assessed": 32,
+    "chapter_ids": [
+      "lv13982_s03",
+      "lv13982_s04",
+      "lv13982_s07",
+      "lv13982_s08",
+      "lv14135_s01",
+      "lv14135_s03",
+      "lv14135_s05",
+      "lv14135_s06",
+      "lv15343_s04",
+      "lv15343_s05",
+      "lv15726_s01",
+      "lv15726_s02",
+      "lv15726_s03",
+      "lv15726_s04",
+      "lv1800_s01",
+      "lv1800_s02",
+      "lv1800_s03",
+      "lv1800_s04",
+      "lv2135_s02",
+      "lv2135_s05",
+      "lv2135_s06",
+      "lv2135_s07",
+      "lv2135_s08",
+      "lv2135_s10",
+      "lv5140_s14",
+      "lv6026_s01",
+      "lv6026_s02",
+      "lv6026_s03",
+      "lv6026_s05",
+      "lv6044_s01",
+      "lv6044_s04",
+      "lv6044_s05"
+    ],
+    "reader_ids": [
+      "12835",
+      "13339",
+      "14543",
+      "1585",
+      "2245",
+      "3503",
+      "3887",
+      "6029",
+      "6865",
+      "9559"
+    ],
+    "index_path": "data/longform51_controls/zh/index.json",
+    "index_sha256": "5f6943b48597504ae6cf875c64c538f857f24533f594a494c045c761f3cdf98c",
+    "curve_sha256": {
+      "lv13982_s03": "9f61e89016d917b04836645b3fe66c30dc81521cd330ccf00b592347ede49709",
+      "lv13982_s04": "470b005291ef0dab7bbe92b0ec699f04350a93413e2b1d68fea882bf0946ac75",
+      "lv13982_s07": "bfd788d88d8528fff81561996aed4d724b5f3a10c486358a39b15489e4b2d567",
+      "lv13982_s08": "b5c00f680529c4e6db0675beb216988b1414ecbf9cead764b2650186a2179408",
+      "lv14135_s01": "c8a0cec5156721d5d588dfe5ce203d1cc8f30116f688594b762b8256e058fbe2",
+      "lv14135_s03": "f74aecc38befd62705534eb437ac0ac54bb3934899f110ea17c9cbf6c2e1310e",
+      "lv14135_s05": "1d1272e0cbd57bf4a9b59abfd0f4cf45b3d8d9351df72f2eaca4c1e94c1e2366",
+      "lv14135_s06": "73840685e1a04979494981b084eb277fd75bd523c89c72fbfefde92f48f938c8",
+      "lv15343_s04": "534941bf750c08c443a013c49815f161d401bb831fb97439f97da61b9e819f98",
+      "lv15343_s05": "e732355ba8adb935c4884ba4d1c9ea9888a3df5355dc7447bc2ae24f49314d35",
+      "lv15726_s01": "f4d240b2172eae3b5b0d9af3af060792126cbf8f8e9a617582d3e0955c315128",
+      "lv15726_s02": "fbaad8dc66c11858af1a2f41b70c96d66a489fcbf6a1a6a94fb257de63fb78bc",
+      "lv15726_s03": "d8c0698a51f1321824c085922d1884f0af9670692868a9112ffccb5349ee963e",
+      "lv15726_s04": "5b03ab3f11d7b941175543a9a753e5643e1e7af990f21775d2065b77a6805587",
+      "lv1800_s01": "ad1ebd1b807f9641ecc23fda4e36f8e33db307e59dc082f402150f1b86687452",
+      "lv1800_s02": "ca7ea675ffe5574bb3d7f45bb8681ed3d4f8ab264e3a52c5f3db993b548f08a1",
+      "lv1800_s03": "8a63bb00b0a71e3f90eef3d8fd0480cc73ce2df34e9c83c29337d855a12bbf44",
+      "lv1800_s04": "55bdc1177ed27d3688ace78080ed983f9df28f2cdb45be434d9e87e357fd4729",
+      "lv2135_s02": "d48fccb83029c771bb4ab6c50314be47b80d33948a0466d005001d5c8d278dd2",
+      "lv2135_s05": "635ed9ced331909d4457b0d5951ab27e1bc8385fb9fe9fd7263fa80d24a505c6",
+      "lv2135_s06": "9f6b716d35fe9b3fa367a0e31a17158b3cc46d650bd3fbc6621cec5fe9f798ec",
+      "lv2135_s07": "8480f32d93cf5cd8666690b911a4447b1492a3c23b5bf7af762320cd066189ad",
+      "lv2135_s08": "cd7378ac4400aabeeac9faa460bc508ef3a1bcceacd174fc88df65ef36a73345",
+      "lv2135_s10": "705c0ea2408b7a96d083d4285a0487d27b7937f4fdde5d8d95c0e7f55e4ba063",
+      "lv5140_s14": "0e70cdd637dd8248b49d3bd18acd7267fd4159e031f1b8384daf0b9b708b56b5",
+      "lv6026_s01": "45520c337f80998441c80a54b6d10acd4e3a02d45f149068c36f59a9969aa9f1",
+      "lv6026_s02": "ef9a543dd76ed05159259131c9b29272893cb0593151965f892b1260d8293675",
+      "lv6026_s03": "d18645b3005a20b5e0498025e666e31155bed4961cff2cb4ca587d2782a5a4b3",
+      "lv6026_s05": "d5769ca9bf4fa082bb4575ea73acbc50f064ee560d60f8a19590ee9abc687770",
+      "lv6044_s01": "49c5c1429fc6995ce5ba51367a92b89e3ea06f1d633fa7eea038a95f77662a4b",
+      "lv6044_s04": "a69c4fcca316a9bc5742e1cea7d35db2da4e1cbffe2390f8074130f245ff8892",
+      "lv6044_s05": "e76aac9dbd202efcb90c47192208bcbaa68c292148527c75d50c9712ea814925"
+    }
+  },
+  "control_cps_median": 3.201113110796981,
+  "control_cps_unit": "reference_units_per_second",
+  "n_cps_chapters": 32,
+  "thresholds": {
+    "ins_rep_rate": {
+      "per_bin": 0.1712013121177345,
+      "sustained": 0.08348881535881672,
+      "direction": "above",
+      "abs": false,
+      "quantile": 99,
+      "n_values": 1920,
+      "n_sustained_values": 1920
+    },
+    "del_rate": {
+      "per_bin": 0.06026737967914429,
+      "sustained": 0.029411764705882353,
+      "direction": "above",
+      "abs": false,
+      "quantile": 99,
+      "n_values": 1920,
+      "n_sustained_values": 1920
+    },
+    "rate_drift_pct": {
+      "per_bin": 57.692307692307665,
+      "sustained": 46.15384615384614,
+      "direction": "above",
+      "abs": true,
+      "quantile": 99,
+      "n_values": 1920,
+      "n_sustained_values": 1920
+    },
+    "sim_self": {
+      "per_bin": 75.15085160732269,
+      "sustained": 76.56723141670227,
+      "direction": "below",
+      "abs": false,
+      "quantile": 1,
+      "n_values": 1920,
+      "n_sustained_values": 1920
+    },
+    "lufs_drift_db": {
+      "per_bin": 5.769951154992217,
+      "sustained": 5.3726318403792215,
+      "direction": "above",
+      "abs": true,
+      "quantile": 99,
+      "n_values": 1920,
+      "n_sustained_values": 1920
+    },
+    "f0_range_st": {
+      "per_bin": 7.634778628349304,
+      "sustained": 7.850701332092285,
+      "direction": "below",
+      "abs": false,
+      "quantile": 1,
+      "n_values": 1920,
+      "n_sustained_values": 1920
+    },
+    "boundary_df0_st": {
+      "per_bin": 17.292305171055297,
+      "sustained": 15.769153167292242,
+      "direction": "above",
+      "abs": false,
+      "quantile": 99,
+      "n_values": 1677,
+      "n_sustained_values": 1800
+    },
+    "boundary_dlufs_db": {
+      "per_bin": 31.772762657969594,
+      "sustained": 22.842868737120423,
+      "direction": "above",
+      "abs": false,
+      "quantile": 99,
+      "n_values": 1667,
+      "n_sustained_values": 1792
+    },
+    "alignment_confidence": {
+      "per_sentence": 0.927626,
+      "direction": "below",
+      "quantile": 1,
+      "n_sentences": 5143,
+      "definition": "S4 sentence confidence below this cut fails the confidence channel"
+    }
+  },
+  "control_rates": {
+    "ins_rep_rate": {
+      "per_bin_crossing": 1.0416666666666667,
+      "sustained_crossing": 1.0416666666666667,
+      "n_bins": 1920,
+      "n_sustained_bins": 1920
+    },
+    "del_rate": {
+      "per_bin_crossing": 1.0416666666666667,
+      "sustained_crossing": 0.9895833333333334,
+      "n_bins": 1920,
+      "n_sustained_bins": 1920
+    },
+    "rate_drift_pct": {
+      "per_bin_crossing": 0.9895833333333334,
+      "sustained_crossing": 0.9375,
+      "n_bins": 1920,
+      "n_sustained_bins": 1920
+    },
+    "sim_self": {
+      "per_bin_crossing": 1.0416666666666667,
+      "sustained_crossing": 1.0416666666666667,
+      "n_bins": 1920,
+      "n_sustained_bins": 1920
+    },
+    "lufs_drift_db": {
+      "per_bin_crossing": 1.0416666666666667,
+      "sustained_crossing": 1.0416666666666667,
+      "n_bins": 1920,
+      "n_sustained_bins": 1920
+    },
+    "f0_range_st": {
+      "per_bin_crossing": 1.0416666666666667,
+      "sustained_crossing": 0.9375,
+      "n_bins": 1920,
+      "n_sustained_bins": 1920
+    },
+    "boundary_df0_st": {
+      "per_bin_crossing": 1.0137149672033392,
+      "sustained_crossing": 1.0,
+      "n_bins": 1677,
+      "n_sustained_bins": 1800
+    },
+    "boundary_dlufs_db": {
+      "per_bin_crossing": 1.0197960407918416,
+      "sustained_crossing": 1.0044642857142858,
+      "n_bins": 1667,
+      "n_sustained_bins": 1792
+    },
+    "halt_rate": 0.0,
+    "runaway_rate": 0.0,
+    "alignment_failure_rate": 0.9545859981401704,
+    "aligner_placement_rate": 100.0,
+    "n_assessed": 32,
+    "n_chapters": 32,
+    "n_words": 105386,
+    "n_failed_words": 1006
+  },
+  "readable": true,
+  "readability_checks": {
+    "n_chapters": {
+      "value": 32,
+      "minimum": 20,
+      "ok": true,
+      "definition": "scored control chapters >= 600 s"
+    },
+    "n_readers": {
+      "value": 10,
+      "minimum": 5,
+      "ok": true
+    },
+    "aligner_placement": {
+      "value": 100.0,
+      "minimum": 99.0,
+      "ok": true,
+      "definition": "control recordings with terminal != unassessed"
+    },
+    "alignment_failure": {
+      "value": 0.9545859981401704,
+      "maximum": 1.0,
+      "ok": true,
+      "definition": "S4 words outside the confidence band or > 1 s off"
+    },
+    "calibrated_alignment_failure": {
+      "value": {
+        "conf_threshold": 0.927626,
+        "not_rescored": []
+      },
+      "ok": true,
+      "definition": "every control rescored at the p1 sentence-confidence cut"
+    },
+    "all_observations_scored": {
+      "value": [],
+      "ok": true
+    }
+  },
+  "curves_without_threshold": [],
+  "statistic": "per-bin quantile over all control chapters x denominator bins; sustained = same quantile of the centered 3-bin rolling median (§5.1 line 288)",
+  "unit": "char",
+  "limitations": [
+    "thresholds are the control's own quantiles; no default threshold exists",
+    "the control ran through the identical S4 + curves pipeline as the SUT",
+    "re-derivation is a §D.1 event and requires --force"
+  ],
+  "rederived_from_sha256": "758160f12fc111db473c472fb4e988c4b72529118d0e90c594ba96a5f367978f"
+}

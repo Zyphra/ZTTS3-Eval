@@ -1,0 +1,100 @@
+{"lang": "en", "class": "date", "carrier": "Your new phone plan will start on {} unless you cancel before then.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The promotional rate on your internet bill ends on {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Could you confirm whether the contract renewal is due on {}?", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Our records show your last payment arrived on {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your device upgrade becomes available on {}, so please check back then.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The technician can visit your home on {} in the morning.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Is your number transfer still scheduled for {}?", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We will disconnect the old landline on {} as requested.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please return the rented router by {} to avoid a fee.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "On {} your roaming package was activated for the trip.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The outage in your area began on {} and has since been resolved.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Would you like the paperless billing to begin on {}?", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your prepaid balance expires on {}, so remember to top it up.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "According to our notes, the SIM card was replaced on {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Starting {}, unlimited data will be included in your plan.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your fiber installation has been booked for {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We noticed a late charge from {} and removed it as a courtesy.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please tell us if {} works for the line transfer.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The family plan discount was applied to your account on {}.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your current billing cycle closes on {}, and the new statement follows shortly.", "domain": "telecom", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your order was placed on {} and is now being packed.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Returns for this jacket are accepted until {}.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Will this gift card still work after {}?", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The spring sale officially begins on {} in every store.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "According to the receipt, you bought the blender on {}.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your loyalty points will expire on {} unless you shop again.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please keep the warranty card, which is valid through {}.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The new sneakers go on sale {} at our downtown location.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We can hold the sofa for you until {}.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Was the price adjustment requested on {}?", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your store credit was issued on {} and can be used online.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Our clearance event ends on {}, so hurry in.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The manager approved your exchange on {}.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please bring the item back before {} for a full refund.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your custom bookshelf should be ready for pickup on {}.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Is it true that the coupon stops working after {}?", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We restocked the winter boots on {} and they sold out quickly.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your membership renewal is coming up on {}.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The layaway plan requires your final payment by {}.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "I bought this coat on {}, but the zipper already broke.", "domain": "retail", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your parcel is expected to arrive on {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The courier attempted delivery on {} but nobody was home.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Could you reschedule my package for {} instead?", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your shipment left our warehouse on {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please collect the parcel from the pickup point before {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We will return the package to the sender after {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The customs office cleared your box on {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Has my order really been out for delivery since {}?", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your signed delivery receipt is dated {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The driver confirmed that the envelope was dropped off on {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Due to the storm, deliveries will resume on {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your return label must be used no later than {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Tracking shows the item reached the sorting center on {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Would {} be convenient for the furniture delivery?", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The claim for your damaged package was opened on {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please be home on {} because the parcel needs a signature.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Our records show the shipment was lost after {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your subscription box ships every month, with the next on {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The replacement item was dispatched on {} by express post.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "I have been waiting for this delivery since {}.", "domain": "parcel delivery", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your prescription can be refilled again on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "This medicine expires on {}, so please check the label.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The doctor issued your prescription on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Could you tell me if my refill will be ready by {}?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your flu shot appointment is booked for {} at the counter.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We received the insurance approval on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please finish the antibiotics before {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The vitamins you ordered should arrive on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Our pharmacist reviewed your medication list on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your last pickup was recorded on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Is the allergy medication back in stock since {}?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The recall notice for this cough syrup was published on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please come in on {} for your blood pressure check.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your automatic refill program begins on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "This prescription is no longer valid after {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We noticed you started the new inhaler on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The compounded cream will be prepared and ready on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your vaccination record shows a booster given on {}.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Did you take the last dose on {}?", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Starting {}, our pharmacy will offer home delivery.", "domain": "pharmacy", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your flight to Lisbon departs on {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The hotel reservation begins on {} and includes breakfast.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Is it possible to move my return trip to {}?", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Free cancellation is available until {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your train tickets are booked for {} in coach class.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We confirmed the car rental pickup for {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The cruise sets sail on {} from the main harbor.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please check in online before {} to keep your seat.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your passport must remain valid beyond {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The tour group arrives in Rome on {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Would you prefer to travel on {} instead?", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your booking was made on {} through our website.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The resort is fully booked until {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "On {} the airline changed your connection time.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your travel insurance covers the trip starting {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "We can offer a cheaper fare if you leave on {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Is the museum pass valid on {} as well?", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Your visa appointment has been set for {}.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "The ferry schedule changes on {} for the winter season.", "domain": "travel booking", "author": "date_2"}
+{"lang": "en", "class": "date", "carrier": "Please let us know if you can arrive by {}.", "domain": "travel booking", "author": "date_2"}

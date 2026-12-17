@@ -1,0 +1,100 @@
+{"lang": "de", "class": "digits", "carrier": "Ihre Kontonummer lautet {} und ist ab sofort freigeschaltet.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Bitte geben Sie zur Bestätigung den Code {} in der App ein.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie mir die Kundennummer {} bitte noch kurz bestätigen?", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Überweisung wurde unter der Referenz {} verbucht.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre neue Geheimzahl lautet {}, bitte bewahren Sie diese sicher auf.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "{} ist die Vorgangsnummer Ihres Kreditantrags.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie sich bitte die Depotnummer {} für spätere Rückfragen.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ist die Kartennummer, die auf {} endet, noch gültig?", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Für die Freigabe benötigen wir die Transaktionsnummer {} von Ihnen.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Unter der Kennung {} finden Sie Ihren Dauerauftrag im Onlinebanking.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben Ihre Reklamation mit dem Aktenzeichen {} erfasst.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Würden Sie bitte die Prüfziffernfolge {} laut vorlesen?", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Bausparvertrag ist unter {} bei uns hinterlegt.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Der Sicherheitscode für Ihr Schließfach lautet {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Nennen Sie bei jedem Anruf bitte Ihre Legitimationsnummer {}.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Das Darlehenskonto {} wurde heute vollständig getilgt.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Haben Sie die Bestätigungsnummer {} schon erhalten?", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Bitte tragen Sie {} als Verwendungszweck ein.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Filiale hat Ihnen die Zugangsnummer {} per Post geschickt.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Laut Kontoauszug gehört die Buchung {} zu Ihrem Girokonto.", "domain": "banking", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Patientennummer lautet {}, bitte bringen Sie diese zum Termin mit.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Der Termin wurde unter der Buchungsnummer {} bestätigt.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie mir bitte Ihre Versichertennummer {} noch kurz bestätigen?", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Bitte halten Sie die Terminnummer {} am Empfang bereit.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "{} ist Ihre Aufrufnummer im Wartebereich.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Überweisung ist bei uns unter {} gespeichert.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Zur Absage nennen Sie bitte einfach den Code {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Laborergebnisse sind unter der Probennummer {} abrufbar.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Haben Sie die Fallnummer {} von Ihrer Hausärztin bekommen?", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Melden Sie sich mit dem Zugangscode {} im Patientenportal an.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Röntgenaufnahmen sind unter der Auftragsnummer {} archiviert.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben Sie mit der Vorgangsnummer {} auf die Warteliste gesetzt.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Bitte tippen Sie am Terminal die Ziffern {} und bestätigen Sie mit Enter.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ist die Kennung {} auf Ihrer Terminkarte richtig eingetragen?", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Praxis erreicht Ihren Befund unter der Nummer {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Impftermin ist mit der Registriernummer {} verknüpft.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Für die Videosprechstunde lautet der Raumcode {}.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie sich bitte {} als Referenz für Ihre Nachuntersuchung.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Krankenkasse hat den Antrag {} bereits genehmigt.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Sagen Sie mir bitte, ob die Nummer {} zu Ihrem Termin gehört.", "domain": "clinic appointments", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Rezept ist unter der Abholnummer {} für Sie reserviert.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Pharmazentralnummer {} bezeichnet genau dieses Präparat.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Bitte nennen Sie an der Kasse den Abholcode {}.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Haben Sie das E-Rezept mit dem Code {} schon eingelöst?", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Bestellung {} liegt ab morgen Mittag zur Abholung bereit.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "{} ist die Chargennummer, die auf der Packung steht.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben das Medikament unter der Bestellnummer {} nachbestellt.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie mir die Kundenkartennummer {} bitte vorlesen?", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Unter der Artikelnummer {} finden Sie auch das Generikum.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Rückfrage beim Hersteller läuft unter dem Vorgang {}.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Am Abholautomaten öffnet sich Ihr Fach mit den Ziffern {} sofort.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Apotheke hat Ihre Vorbestellung unter {} gespeichert.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Laut Rückrufliste ist die Charge {} betroffen.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie sich bitte {} für die nächste Nachlieferung.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Botendienst kommt mit der Auftragsnummer {} vorbei.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Steht auf Ihrer Packung wirklich die Nummer {}?", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Für die Zuzahlungsbefreiung brauchen wir die Bescheinigung {}.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Das Rezept wurde mit dem Token {} an uns übermittelt.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Sammelbestellung {} ist heute vollständig eingetroffen.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Geben Sie bitte {} an, wenn Sie wegen der Salbe anrufen.", "domain": "pharmacy", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Reservierung ist unter der Nummer {} bestätigt.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Bitte nennen Sie beim Abholen die Bestellnummer {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Der Gutscheincode {} gilt für Ihren nächsten Besuch.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie mir die Reservierungsnummer {} noch kurz bestätigen?", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "{} ist Ihre Bestellnummer, wir rufen Sie gleich auf.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Das WLAN-Passwort für unsere Gäste lautet {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Tischreservierung für Samstag läuft unter {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben Ihre Lieferung mit der Nummer {} an die Küche gegeben.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Haben Sie die Bestätigung {} per Mail bekommen?", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Zeigen Sie bitte den Code {} an der Theke vor.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Rechnung trägt die Belegnummer {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Abholung unter {} steht jetzt an der Ausgabe bereit.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Tippen Sie im Bestellterminal bitte {} und drücken Sie dann auf Weiter.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Für die Stornierung brauchen wir nur die Buchung {}.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ist die Bestellung {} für Sie oder für Ihre Kollegin?", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie sich bitte {} für die Feier im Nebenraum.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Unser Lieferdienst hat Ihren Auftrag {} gerade übernommen.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Treuepunkte werden auf das Kundenkonto {} gebucht.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Das Bankett ist unter der Vorgangsnummer {} hinterlegt.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Sagen Sie dem Service bitte einfach {} als Kennwort.", "domain": "restaurant", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Sendungsnummer lautet {}, damit können Sie das Paket verfolgen.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "An der Packstation öffnet der Abholcode {} Ihr Fach.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Können Sie mir die Sendungsnummer {} bitte noch kurz bestätigen?", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Das Paket mit der Nummer {} wurde beim Nachbarn abgegeben.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "{} ist die Postnummer, die Sie bei der Anmeldung angeben müssen.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Retoure ist unter der Referenz {} bei uns eingegangen.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihre Zustellung wurde unter dem Vorgang {} auf morgen verschoben.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Haben Sie die Abholbenachrichtigung {} im Briefkasten gefunden?", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Notieren Sie sich bitte {} für die Rückfrage beim Kundendienst.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Der Kurier meldet sich mit dem Auftrag {} bei Ihnen.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Paket liegt unter der Lagernummer {} in der Filiale bereit.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Zur Freigabe der Zustellung nennen Sie bitte den Code {}.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Laut Scan wurde die Sendung {} heute früh verladen.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Unter {} können Sie den Liefertermin online ändern.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Die Zollanmeldung läuft unter der Bezugsnummer {}.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ist das Etikett mit der Nummer {} gut lesbar?", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Wir haben Ihre Nachforschung unter {} eröffnet.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Der Fahrer braucht an der Tür nur noch die Ziffern {}.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Ihr Abstellort wurde für die Lieferung {} gespeichert.", "domain": "parcel delivery", "author": "digits_2"}
+{"lang": "de", "class": "digits", "carrier": "Bitte schreiben Sie {} gut sichtbar auf den Karton.", "domain": "parcel delivery", "author": "digits_2"}

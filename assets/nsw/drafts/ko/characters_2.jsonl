@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "characters", "carrier": "고객님의 항공권 예약 번호는 {} 입니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "호텔 예약 확인 코드는 {} 로 발급되었습니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "체크인하실 때 예약 코드 {} 를 말씀해 주세요.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "예약 번호 {} 로 일정을 조회해 드릴까요?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "렌터카 예약 확인 번호가 {} 맞으신가요?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "탑승 수속 시 필요한 예약 코드는 {} 입니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "변경된 여행 예약의 새 번호는 {} 입니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님, 예약 코드 {} 를 다시 확인해 주시겠어요?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "방금 문자로 보내 드린 예약 번호는 {} 입니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "패키지 여행 예약은 {} 라는 코드로 저장되어 있습니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "{} 는 고객님의 숙소 예약 확인 코드입니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "좌석 변경을 원하시면 예약 번호 {} 를 입력해 주세요.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "취소 요청하신 예약의 코드는 {} 가 맞습니까?", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "전자 항공권 확인 번호 {} 를 공항 카운터에 제시하세요.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "마일리지 회원 번호는 {} 로 등록되어 있습니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고속버스 승차권 예약 코드는 {} 입니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "여권 정보와 함께 예약 번호 {} 를 준비해 주세요.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "크루즈 예약 확인 코드가 {} 로 변경되었습니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "공항 픽업 서비스 예약 번호는 {} 입니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님께서 찾으시는 예약은 {} 번호로 조회됩니다.", "domain": "travel booking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님의 보험 증권 번호는 {} 입니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "보험금 청구 접수 번호는 {} 로 발급되었습니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "사고 접수 번호 {} 를 담당자에게 알려 주세요.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "계약자 확인을 위해 증권 번호 {} 를 다시 불러 드릴까요?", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "자동차 보험 계약 코드는 {} 가 맞으신가요?", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "갱신된 보험 계약 번호는 {} 입니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "청구 서류를 보내실 때 접수 코드 {} 를 꼭 적어 주세요.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "{} 는 고객님의 실손 보험 계약 번호입니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "여행자 보험 가입 확인 번호는 {} 로 안내되었습니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "보상 담당 부서에 접수 번호 {} 를 말씀해 주시겠어요?", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "해지 신청하신 계약의 번호는 {} 입니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "화재 보험 증권 코드 {} 로 조회가 완료되었습니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "보험료 납입 내역은 계약 번호 {} 로 확인하실 수 있습니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님, 청구 번호 {} 가 정상적으로 등록되었습니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "현장 출동 요청 번호는 {} 입니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "치아 보험 가입 코드를 {} 로 저장해 두었습니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "보장 내용을 확인하시려면 증권 번호 {} 를 입력하세요.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "상담원 연결 시 계약 코드 {} 를 준비해 주세요.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "변경 신청 접수 번호가 {} 로 생성되었습니다.", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "반려동물 보험 가입 번호가 {} 로 조회되는데 맞으신가요?", "domain": "insurance", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님의 인터넷 뱅킹 아이디는 {} 입니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "송금 거래 확인 코드는 {} 로 발급되었습니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "보안 인증 코드 {} 를 화면에 입력해 주세요.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "해외 송금 추적 번호는 {} 입니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "대출 신청 접수 번호가 {} 맞으신가요?", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "카드 재발급 신청 코드는 {} 로 등록되었습니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "{} 는 고객님의 거래 승인 코드입니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "지점 방문 예약 번호 {} 를 창구에 말씀해 주세요.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "계좌 개설 신청서의 접수 코드는 {} 입니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "분실 신고 접수 번호를 {} 로 안내해 드렸습니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "인증서 발급 확인 코드 {} 를 다시 불러 드릴까요?", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님, 이체 내역 조회 번호는 {} 입니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "외화 환전 예약 코드가 {} 로 생성되었습니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "은행 고객 관리 번호 {} 로 상담 이력이 확인됩니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "모바일 앱 등록 코드는 {} 가 맞습니까?", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "기업 고객 식별 코드는 {} 로 저장되어 있습니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "분쟁 거래 조사 접수 번호는 {} 입니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "대여 금고 이용 번호 {} 를 확인해 주시겠어요?", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "자동 이체 신청 코드는 {} 로 처리되었습니다.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "상담 예약을 변경하시려면 접수 번호 {} 를 알려 주세요.", "domain": "banking", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님의 택배 운송장 번호는 {} 입니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "반품 접수 번호는 {} 로 발급되었습니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "배송 조회 화면에 운송장 번호 {} 를 입력해 주세요.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "해외 직구 통관 번호가 {} 맞으신가요?", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "{} 는 오늘 출고된 소포의 추적 코드입니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "택배 기사님께 수령 확인 코드 {} 를 보여 주세요.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "무인 보관함 인증 코드는 {} 입니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "교환 요청하신 상품의 회수 번호는 {} 입니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "배송 지연 문의는 접수 번호 {} 로 등록되었습니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "편의점 택배 예약 코드 {} 를 다시 불러 드릴까요?", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "국제 특송 추적 번호는 {} 로 변경되었습니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님, 분실 신고 접수 코드는 {} 입니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "화물 집하 요청 번호 {} 를 확인해 주시겠어요?", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "보관 연장 신청 코드는 {} 가 맞습니까?", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "배송지 변경 접수 번호가 {} 로 생성되었습니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "착불 택배의 결제 확인 코드는 {} 입니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "수거 예약 번호 {} 를 문 앞에 붙여 두세요.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "파손 보상 신청 번호는 {} 로 처리되고 있습니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "물류 센터 입고 코드는 {} 로 조회됩니다.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "재배송 요청하실 때 운송장 번호 {} 를 알려 주세요.", "domain": "parcel delivery", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님의 주문 번호는 {} 입니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "상품 교환권 코드는 {} 로 발급되었습니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "결제하실 때 할인 쿠폰 코드 {} 를 입력해 주세요.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "멤버십 회원 번호가 {} 맞으신가요?", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "{} 는 이번 행사에서 받으신 사은품 교환 코드입니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "매장 픽업 주문 확인 번호는 {} 입니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "환불 요청 접수 번호는 {} 로 등록되었습니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "찾으시는 상품의 제품 코드는 {} 입니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "선물 카드 인증 코드 {} 를 다시 불러 드릴까요?", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "온라인 주문 번호 {} 로 배송 상태를 조회해 드리겠습니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "고객님, 예약 구매 확인 코드는 {} 입니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "재고 문의하신 모델 번호는 {} 가 맞습니까?", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "영수증에 적힌 거래 번호 {} 를 보여 주시겠어요?", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "수선 맡기신 의류의 접수 코드는 {} 입니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "포인트 적립 회원 코드를 {} 로 저장해 두었습니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "품절 상품 입고 알림 신청 번호는 {} 입니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "반품 라벨에 주문 코드 {} 를 적어서 보내 주세요.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "사전 예약 상품의 수령 번호가 {} 로 변경되었습니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "상품권 일련번호 {} 로 잔액을 확인하실 수 있습니다.", "domain": "retail", "author": "characters_2"}
+{"lang": "ko", "class": "characters", "carrier": "직원에게 주문 코드 {} 를 말씀해 주시면 바로 찾아 드립니다.", "domain": "retail", "author": "characters_2"}

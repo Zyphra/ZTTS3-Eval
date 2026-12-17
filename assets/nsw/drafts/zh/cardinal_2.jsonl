@@ -1,0 +1,100 @@
+{"lang": "zh", "class": "cardinal", "carrier": "本期您家的用水读数为{}，请核对后签字确认。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "系统显示，本小区本月共有{}户已完成燃气安全检查。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问您缴费时看到的户号末尾是不是{}？", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "截至目前，我们已为{}户居民更换了智能电表。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您本季度累计用电读数达到{}，比上季度略有增加。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请把表盘上的读数{}拍照上传到服务页面。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本次停水影响的用户总数约为{}，请大家提前储水。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的燃气表当前示数是{}，抄表员会再次核实。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "今年全市新增的供暖用户共有{}户。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "热线今天已经接到{}通关于停电的来电。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请确认，您登记的水表编号对应的读数是{}吗？", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们这周一共处理了{}张维修工单，感谢您的耐心。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您家电表的累计读数为{}，账单将据此计算。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "如果读数超过{}，系统会自动提醒您检查管道。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "目前排在您前面的维修预约还有{}个。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本片区登记的路灯数量共计{}盏。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请您在表格的读数一栏填写{}。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "为了节约用水，社区已经安装了{}个节水龙头。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的账户里还有{}积分可以抵扣下期费用。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "根据统计，今年冬季投诉总量为{}件，比去年减少了。", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您本月已使用的通话时长读数为{}，请留意套餐余量。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的账户目前累计积分为{}，可以兑换流量包。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本次活动报名的用户已经超过{}人。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问您要查询的是不是积分余额{}？", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们在本市建设的基站数量已达到{}座。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的宽带订单排队序号是{}，请耐心等待。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您这个月共收到了{}条营销短信，需要帮您拦截吗？", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本季度新开通的光纤用户共有{}户。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请记下您的投诉受理序号{}，方便后续查询。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "截至今天，该套餐的订购人数为{}。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您可以用{}积分兑换这款无线耳机。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您家附近的信号测试共采集到{}个样本。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "系统已为您拦截骚扰电话共计{}次。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的会员成长值目前是{}，再努力就能升级了。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "昨天客服中心总共接听了{}通电话。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请输入您看到的验证序号{}，然后点击确认。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们的网络本周累计服务了{}位用户。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您账户里可用的通话积分是{}，是否现在兑换？", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "这款新手机的预约人数已经突破{}了！", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "根据记录，您的流量使用读数为{}，请核对。", "domain": "telecom", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本保单项下登记的被保险人数共计{}人。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的理赔案件序号是{}，请妥善保存。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "今年我们公司处理的车险理赔共有{}件。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问您的保单积分是不是{}？", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "该团体保险覆盖的员工总数为{}名。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的健康积分已累计到{}，可以享受续保优惠。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "截至目前，本险种的投保人数已达{}。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请在申请表中注明事故车辆的行驶读数{}。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们这个季度共收到了{}份理赔申请。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的车辆里程表读数为{}，与报案信息一致吗？", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本次台风造成的报案数量约为{}件。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请记住您的客户经理工号{}，有问题可以直接联系。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "该项目已为{}户家庭提供了财产保障。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您目前累计的无赔款奖励积分是{}。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "去年参加这项意外险的学生共有{}名。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "根据核查，涉及本次赔付的保单共{}份。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的体检报告显示步数记录为{}，可以申请奖励。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "这份家庭保单已续保{}次，感谢您的信任。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请确认受益人名单上的人数为{}。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本月新增的线上投保客户约为{}位。", "domain": "insurance", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本店会员目前已经超过{}人了！", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的购物积分为{}，结账时可以直接抵扣。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "这款商品今年已经售出{}件。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问您要兑换的是不是{}积分的礼品？", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "仓库里这款洗衣液的库存还有{}瓶。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您前面还有{}位顾客在排队结账。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本次促销活动吸引了{}位顾客到店。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "这批货物的批次编号是{}，请在收货单上核对。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "线上商城昨天的访问人数达到{}。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的会员成长值已累计{}，即将升级为金卡。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请在小票背面写下您的取货序号{}。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "这家门店本季度共接待顾客{}人次。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您收藏的商品降价提醒已发送{}次。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "这款新品的预售订单已经突破{}份。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "系统显示，该商品的好评数为{}条。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "仓库本周一共发出了{}个包裹。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您可以使用{}积分换购这套餐具。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "截至今天，参与抽奖的顾客共有{}人。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问货架上的标签数量是{}吗？", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本店全年回收的旧衣物共计{}件。", "domain": "retail", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本次航班的预订人数已经达到{}人。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的常旅客积分目前为{}，可以兑换机票。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请记下您的订单序号{}，入住时出示即可。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "这家酒店今年接待的旅客超过{}位。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您可以用{}积分升级到更好的房型。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请问您的会员卡上显示的积分是不是{}？", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "该景区本周的预约游客已有{}人。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "我们平台目前收录的民宿数量为{}家。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的旅行团报名序号是{}，请在集合时报给导游。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "今年暑期通过本站预订的火车票共有{}张。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您这次出行累计获得的里程积分是{}。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "截至目前，这条邮轮线路的报名人数为{}。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "请在表格中填写您的护照末尾序号{}。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "该酒店官网的住客评价已经超过{}条。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您账户中可用的旅行积分还有{}，要现在使用吗？", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "这次音乐节的门票已经卖出{}张了！", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "去年通过我们预订租车服务的客户共有{}位。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "根据统计，本月机场接送订单达到{}单。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "您的候补排队序号是{}，有空位会立即通知您。", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "zh", "class": "cardinal", "carrier": "本条线路的累计好评数为{}条。", "domain": "travel booking", "author": "cardinal_2"}

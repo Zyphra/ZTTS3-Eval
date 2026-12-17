@@ -1,0 +1,100 @@
+{"lang": "en", "class": "cardinal", "carrier": "Our depot sorted {} parcels during the overnight shift.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The tracking system shows {} packages waiting for pickup at your local branch.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "How many of the {} boxes on this pallet are addressed to your store?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please confirm that the shipment contains {} items before you sign.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our couriers delivered {} parcels across the region last week.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The warehouse has {} unclaimed packages that will be returned to sender soon.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "According to our records, {} deliveries were rescheduled because of the storm.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your loyalty account now shows {} reward points from shipping with us.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you tell the driver that {} envelopes still need a signature?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We received {} complaints about late deliveries this quarter.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The new sorting machine can scan {} labels before it needs maintenance.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Is it true that {} customers chose evening delivery this season?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} parcels in the queue ahead of your request.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our drivers covered {} stops on the northern route this year.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please print {} return labels and attach them to the cartons.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The customs office flagged {} packages for additional inspection.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your business account has shipped {} orders with us so far.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We expect {} parcels to arrive at the hub by tomorrow morning.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Did you know that {} lockers are now available across the city?", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The app reports that {} deliveries were completed without any issues.", "domain": "parcel delivery", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our booking platform currently lists {} hotels in that destination.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "You have earned {} miles on your frequent flyer account.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please note that {} seats remain available on the evening flight.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "How many of the {} guests in your group need airport transfers?", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The cruise line reports {} passengers on board for this voyage.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We found {} rooms matching your search across nearby resorts.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your travel rewards balance stands at {} points after the latest trip.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The festival expects {} visitors, so book your accommodation early.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you check whether {} travelers are listed on the reservation?", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Last summer, {} customers booked this tour package through our website.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The airport handled {} passengers during the holiday weekend.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} reviews for this guesthouse on our site.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Is it correct that {} tickets were issued under this booking reference?", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our agency arranged trips for {} families this year.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The resort can accommodate {} guests during the peak season.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please be aware that {} bookings were affected by the schedule change.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We have reserved {} beds at the mountain lodge for your group.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The rail operator sold {} tickets for the scenic route this month.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your corporate account shows {} reservations made by your team.", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Would you like to redeem {} points toward your next booking?", "domain": "travel booking", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our records show {} households affected by the outage in your area.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The meter reading on your account is {} for this billing period.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please enter {} as the current reading when you submit the form.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "How many of the {} customers on this circuit have reported problems?", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The water company replaced {} old pipes across the district last year.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Crews have restored service to {} homes since this morning.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your meter number on file is {} according to our system.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We installed {} smart meters in the neighborhood this spring.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Can you confirm that your meter display shows {} right now?", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The utility received {} service requests during the heat wave.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} streetlights scheduled for repair in your borough.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Is it right that your account lists {} as the customer reference?", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our call center answered {} calls about billing questions last month.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The solar program has enrolled {} participants so far.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please quote reference {} when you contact our support team.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our engineers inspected {} transformers before the winter season.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We sent paperless bills to {} customers this cycle.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Approximately {} homes will be visited for safety inspections.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The gas network connected {} new properties in the past year.", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Did the technician record {} as the final reading?", "domain": "utilities", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our clinic handled {} appointments during the past month.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your patient number is {} for all future visits.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please confirm that {} is the patient identifier on your referral.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "How many of the {} patients on the waiting list have been contacted?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The vaccination campaign reached {} residents in the county.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We sent {} appointment reminders by text message this week.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you give me {} as the reference on your intake form?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The hospital network recorded {} outpatient visits last year.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} people registered with this practice at the moment.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Is it true that {} patients booked online instead of calling?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The screening program has tested {} volunteers so far.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our nurses answered {} questions through the patient portal.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please tell the receptionist that your file number is {} when you arrive.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The clinic has {} open slots for flu shots next week.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We have recorded {} missed appointments since the policy change.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your insurance claim was filed under number {} yesterday.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The health board funded {} additional consultations this winter.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Did you know that {} patients joined our wellness program?", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Lab staff processed {} samples during the last shift.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The new branch will be able to see {} patients each season.", "domain": "clinic appointments", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our store sold {} units of this jacket during the sale.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your rewards card shows {} points available to spend.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please confirm that we should order {} items for the next delivery.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "How many of the {} shirts in stock are in your size?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The warehouse reports {} products currently on backorder.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We welcomed {} shoppers on the opening weekend.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Could you check whether {} is the order number on your receipt?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "There are {} of these sneakers left in the stockroom.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The online shop processed {} orders over the holiday.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Is it correct that your membership number is {} on our list?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our chain now operates {} stores nationwide.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Please scan {} as the item code at the self checkout.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The promotion attracted {} new loyalty members.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "We restocked {} bottles of shampoo this morning.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Your order history includes {} purchases from our website.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The inventory count found {} items on the shelves.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Did the system really record {} returns this quarter?", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "The flagship store received {} visitors during the launch event.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Our customer service team resolved {} cases last month.", "domain": "retail", "author": "cardinal_2"}
+{"lang": "en", "class": "cardinal", "carrier": "Shoppers left {} reviews for this blender on our website.", "domain": "retail", "author": "cardinal_2"}

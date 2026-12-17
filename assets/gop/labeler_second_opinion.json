@@ -1,0 +1,808 @@
+{
+ "zh-cpp": {
+  "g2pM 0.1.2.5": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_zh-cpp_think.json)",
+   "all": {
+    "n": 4103,
+    "second_alone": 0.9466,
+    "second_alone_ci": [
+     0.9396,
+     0.9537
+    ],
+    "agree_coverage": 0.8589,
+    "agree_acc": 0.9844,
+    "agree_ci": [
+     0.9799,
+     0.9884
+    ],
+    "agree_passes_0.975": true
+   },
+   "dev": {
+    "n": 2045,
+    "second_alone": 0.9457,
+    "second_alone_ci": [
+     0.9359,
+     0.955
+    ],
+    "agree_coverage": 0.8572,
+    "agree_acc": 0.9817,
+    "agree_ci": [
+     0.9749,
+     0.9875
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 2058,
+    "second_alone": 0.9475,
+    "second_alone_ci": [
+     0.9378,
+     0.9577
+    ],
+    "agree_coverage": 0.8605,
+    "agree_acc": 0.987,
+    "agree_ci": [
+     0.9814,
+     0.9921
+    ],
+    "agree_passes_0.975": true
+   }
+  },
+  "MiMo-V2.5-Pro (Zyphra Cloud)": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_zh-cpp_think.json)",
+   "all": {
+    "n": 4103,
+    "second_alone": 0.9232,
+    "second_alone_ci": [
+     0.9152,
+     0.9313
+    ],
+    "agree_coverage": 0.8854,
+    "agree_acc": 0.9584,
+    "agree_ci": [
+     0.9518,
+     0.9648
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 2045,
+    "second_alone": 0.9227,
+    "second_alone_ci": [
+     0.911,
+     0.9345
+    ],
+    "agree_coverage": 0.8866,
+    "agree_acc": 0.9542,
+    "agree_ci": [
+     0.9432,
+     0.9636
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 2058,
+    "second_alone": 0.9237,
+    "second_alone_ci": [
+     0.9121,
+     0.9349
+    ],
+    "agree_coverage": 0.8844,
+    "agree_acc": 0.9626,
+    "agree_ci": [
+     0.9538,
+     0.9709
+    ],
+    "agree_passes_0.975": false
+   }
+  }
+ },
+ "ja-bench": {
+  "pyopenjtalk-plus 0.4.1.post10": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-bench_think.json)",
+   "all": {
+    "n": 218,
+    "second_alone": 0.633,
+    "second_alone_ci": [
+     0.5688,
+     0.6927
+    ],
+    "agree_coverage": 0.5917,
+    "agree_acc": 0.876,
+    "agree_ci": [
+     0.8215,
+     0.9302
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 106,
+    "second_alone": 0.5755,
+    "second_alone_ci": [
+     0.4811,
+     0.6698
+    ],
+    "agree_coverage": 0.6038,
+    "agree_acc": 0.8438,
+    "agree_ci": [
+     0.75,
+     0.9219
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 112,
+    "second_alone": 0.6875,
+    "second_alone_ci": [
+     0.5982,
+     0.7679
+    ],
+    "agree_coverage": 0.5804,
+    "agree_acc": 0.9077,
+    "agree_ci": [
+     0.8308,
+     0.9692
+    ],
+    "agree_passes_0.975": false
+   }
+  },
+  "MiMo-V2.5-Pro (Zyphra Cloud)": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-bench_think.json)",
+   "all": {
+    "n": 218,
+    "second_alone": 0.9083,
+    "second_alone_ci": [
+     0.867,
+     0.945
+    ],
+    "agree_coverage": 0.8486,
+    "agree_acc": 0.9189,
+    "agree_ci": [
+     0.8757,
+     0.9568
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 106,
+    "second_alone": 0.9434,
+    "second_alone_ci": [
+     0.8962,
+     0.9811
+    ],
+    "agree_coverage": 0.8868,
+    "agree_acc": 0.9362,
+    "agree_ci": [
+     0.883,
+     0.9787
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 112,
+    "second_alone": 0.875,
+    "second_alone_ci": [
+     0.8125,
+     0.9286
+    ],
+    "agree_coverage": 0.8125,
+    "agree_acc": 0.9011,
+    "agree_ci": [
+     0.8352,
+     0.956
+    ],
+    "agree_passes_0.975": false
+   }
+  },
+  "MiMo-V2.5-Pro (Zyphra Cloud), prompt ja-v2": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-bench_think_ja-v2.json)",
+   "all": {
+    "n": 218,
+    "second_alone": 0.8899,
+    "second_alone_ci": [
+     0.8486,
+     0.9312
+    ],
+    "agree_coverage": 0.8028,
+    "agree_acc": 0.9143,
+    "agree_ci": [
+     0.8686,
+     0.9543
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 106,
+    "second_alone": 0.9151,
+    "second_alone_ci": [
+     0.8585,
+     0.9623
+    ],
+    "agree_coverage": 0.8208,
+    "agree_acc": 0.931,
+    "agree_ci": [
+     0.8736,
+     0.977
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 112,
+    "second_alone": 0.8661,
+    "second_alone_ci": [
+     0.8036,
+     0.9286
+    ],
+    "agree_coverage": 0.7857,
+    "agree_acc": 0.8977,
+    "agree_ci": [
+     0.8295,
+     0.9545
+    ],
+    "agree_passes_0.975": false
+   }
+  },
+  "MiMo-V2.5-Pro (Zyphra Cloud), prompt ja-v3": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-bench_think_ja-v3.json)",
+   "all": {
+    "n": 218,
+    "second_alone": 0.9128,
+    "second_alone_ci": [
+     0.8761,
+     0.9495
+    ],
+    "agree_coverage": 0.8578,
+    "agree_acc": 0.9412,
+    "agree_ci": [
+     0.9091,
+     0.9733
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 106,
+    "second_alone": 0.934,
+    "second_alone_ci": [
+     0.8868,
+     0.9717
+    ],
+    "agree_coverage": 0.8491,
+    "agree_acc": 0.9667,
+    "agree_ci": [
+     0.9222,
+     1.0
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 112,
+    "second_alone": 0.8929,
+    "second_alone_ci": [
+     0.8304,
+     0.9464
+    ],
+    "agree_coverage": 0.8661,
+    "agree_acc": 0.9175,
+    "agree_ci": [
+     0.8557,
+     0.9691
+    ],
+    "agree_passes_0.975": false
+   }
+  }
+ },
+ "ru-stoliar": {
+  "MiMo-V2.5-Pro (Zyphra Cloud)": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ru-stoliar_think.json)",
+   "all": {
+    "n": 7724,
+    "second_alone": 0.9807,
+    "second_alone_ci": [
+     0.9776,
+     0.9837
+    ],
+    "agree_coverage": 0.9876,
+    "agree_acc": 0.9864,
+    "agree_ci": [
+     0.9837,
+     0.989
+    ],
+    "agree_passes_0.975": true
+   },
+   "dev": {
+    "n": 4599,
+    "second_alone": 0.9835,
+    "second_alone_ci": [
+     0.9798,
+     0.9872
+    ],
+    "agree_coverage": 0.9891,
+    "agree_acc": 0.9892,
+    "agree_ci": [
+     0.9862,
+     0.9921
+    ],
+    "agree_passes_0.975": true
+   },
+   "test": {
+    "n": 3125,
+    "second_alone": 0.9766,
+    "second_alone_ci": [
+     0.9715,
+     0.9821
+    ],
+    "agree_coverage": 0.9853,
+    "agree_acc": 0.9821,
+    "agree_ci": [
+     0.9776,
+     0.9867
+    ],
+    "agree_passes_0.975": true
+   }
+  }
+ },
+ "fr-wikt": {
+  "MiMo-V2.5-Pro (Zyphra Cloud)": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_fr-wikt_think.json)",
+   "all": {
+    "n": 763,
+    "second_alone": 0.9869,
+    "second_alone_ci": [
+     0.9777,
+     0.9948
+    ],
+    "agree_coverage": 0.983,
+    "agree_acc": 0.9933,
+    "agree_ci": [
+     0.9867,
+     0.9987
+    ],
+    "agree_passes_0.975": true
+   },
+   "dev": {
+    "n": 403,
+    "second_alone": 0.9851,
+    "second_alone_ci": [
+     0.9727,
+     0.995
+    ],
+    "agree_coverage": 0.9801,
+    "agree_acc": 0.9924,
+    "agree_ci": [
+     0.9823,
+     1.0
+    ],
+    "agree_passes_0.975": true
+   },
+   "test": {
+    "n": 360,
+    "second_alone": 0.9889,
+    "second_alone_ci": [
+     0.9778,
+     0.9972
+    ],
+    "agree_coverage": 0.9861,
+    "agree_acc": 0.9944,
+    "agree_ci": [
+     0.9859,
+     1.0
+    ],
+    "agree_passes_0.975": true
+   }
+  }
+ },
+ "de-wikt": {
+  "MiMo-V2.5-Pro (Zyphra Cloud)": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_de-wikt_think.json)",
+   "all": {
+    "n": 736,
+    "second_alone": 0.9565,
+    "second_alone_ci": [
+     0.9416,
+     0.9701
+    ],
+    "agree_coverage": 0.9633,
+    "agree_acc": 0.976,
+    "agree_ci": [
+     0.9647,
+     0.9859
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 385,
+    "second_alone": 0.9584,
+    "second_alone_ci": [
+     0.9377,
+     0.9766
+    ],
+    "agree_coverage": 0.9688,
+    "agree_acc": 0.9759,
+    "agree_ci": [
+     0.9598,
+     0.9893
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 351,
+    "second_alone": 0.9544,
+    "second_alone_ci": [
+     0.9288,
+     0.9744
+    ],
+    "agree_coverage": 0.9573,
+    "agree_acc": 0.9762,
+    "agree_ci": [
+     0.9583,
+     0.9911
+    ],
+    "agree_passes_0.975": false
+   }
+  }
+ },
+ "ja-kanji": {
+  "MiMo-V2.5-Pro (Zyphra Cloud)": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-kanji_think.json)",
+   "all": {
+    "n": 1522,
+    "second_alone": 0.9087,
+    "second_alone_ci": [
+     0.8936,
+     0.9231
+    ],
+    "agree_coverage": 0.8541,
+    "agree_acc": 0.9454,
+    "agree_ci": [
+     0.9331,
+     0.9577
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 758,
+    "second_alone": 0.9314,
+    "second_alone_ci": [
+     0.9116,
+     0.9485
+    ],
+    "agree_coverage": 0.8404,
+    "agree_acc": 0.956,
+    "agree_ci": [
+     0.9388,
+     0.9717
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 764,
+    "second_alone": 0.8861,
+    "second_alone_ci": [
+     0.8626,
+     0.9071
+    ],
+    "agree_coverage": 0.8678,
+    "agree_acc": 0.9351,
+    "agree_ci": [
+     0.9155,
+     0.9532
+    ],
+    "agree_passes_0.975": false
+   }
+  },
+  "MiMo-V2.5-Pro (Zyphra Cloud), prompt ja-v2": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-kanji_think_ja-v2.json)",
+   "all": {
+    "n": 1522,
+    "second_alone": 0.9218,
+    "second_alone_ci": [
+     0.908,
+     0.935
+    ],
+    "agree_coverage": 0.8311,
+    "agree_acc": 0.966,
+    "agree_ci": [
+     0.9557,
+     0.9763
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 758,
+    "second_alone": 0.9406,
+    "second_alone_ci": [
+     0.9235,
+     0.9565
+    ],
+    "agree_coverage": 0.8259,
+    "agree_acc": 0.9712,
+    "agree_ci": [
+     0.9569,
+     0.984
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 764,
+    "second_alone": 0.9031,
+    "second_alone_ci": [
+     0.8796,
+     0.9228
+    ],
+    "agree_coverage": 0.8364,
+    "agree_acc": 0.9609,
+    "agree_ci": [
+     0.9452,
+     0.975
+    ],
+    "agree_passes_0.975": false
+   }
+  },
+  "MiMo-V2.5-Pro (Zyphra Cloud), prompt ja-v3": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-kanji_think_ja-v3.json)",
+   "all": {
+    "n": 1522,
+    "second_alone": 0.9264,
+    "second_alone_ci": [
+     0.912,
+     0.9402
+    ],
+    "agree_coverage": 0.8331,
+    "agree_acc": 0.9716,
+    "agree_ci": [
+     0.9621,
+     0.9803
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 758,
+    "second_alone": 0.9433,
+    "second_alone_ci": [
+     0.9274,
+     0.9591
+    ],
+    "agree_coverage": 0.8338,
+    "agree_acc": 0.9731,
+    "agree_ci": [
+     0.9589,
+     0.9858
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 764,
+    "second_alone": 0.9097,
+    "second_alone_ci": [
+     0.8887,
+     0.928
+    ],
+    "agree_coverage": 0.8325,
+    "agree_acc": 0.9701,
+    "agree_ci": [
+     0.956,
+     0.9827
+    ],
+    "agree_passes_0.975": false
+   }
+  }
+ },
+ "ja-aozora": {
+  "MiMo-V2.5-Pro (Zyphra Cloud), prompt ja-v3": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-aozora_think_ja-v3.json)",
+   "all": {
+    "n": 1060,
+    "second_alone": 0.783,
+    "second_alone_ci": [
+     0.7575,
+     0.8075
+    ],
+    "agree_coverage": 0.7406,
+    "agree_acc": 0.865,
+    "agree_ci": [
+     0.8408,
+     0.8866
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 540,
+    "second_alone": 0.7907,
+    "second_alone_ci": [
+     0.7556,
+     0.8241
+    ],
+    "agree_coverage": 0.7463,
+    "agree_acc": 0.871,
+    "agree_ci": [
+     0.8387,
+     0.9032
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 520,
+    "second_alone": 0.775,
+    "second_alone_ci": [
+     0.7404,
+     0.8096
+    ],
+    "agree_coverage": 0.7346,
+    "agree_acc": 0.8586,
+    "agree_ci": [
+     0.822,
+     0.8927
+    ],
+    "agree_passes_0.975": false
+   }
+  }
+ },
+ "ja-modern": {
+  "MiMo-V2.5-Pro (Zyphra Cloud), prompt ja-v3": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-modern_think_ja-v3.json)",
+   "all": {
+    "n": 137,
+    "second_alone": 0.9197,
+    "second_alone_ci": [
+     0.8686,
+     0.9635
+    ],
+    "agree_coverage": 0.9051,
+    "agree_acc": 0.9194,
+    "agree_ci": [
+     0.871,
+     0.9677
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 78,
+    "second_alone": 0.9359,
+    "second_alone_ci": [
+     0.8846,
+     0.9872
+    ],
+    "agree_coverage": 0.9103,
+    "agree_acc": 0.9296,
+    "agree_ci": [
+     0.8732,
+     0.9859
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 59,
+    "second_alone": 0.8983,
+    "second_alone_ci": [
+     0.8136,
+     0.9661
+    ],
+    "agree_coverage": 0.8983,
+    "agree_acc": 0.9057,
+    "agree_ci": [
+     0.8302,
+     0.9811
+    ],
+    "agree_passes_0.975": false
+   }
+  }
+ },
+ "ja-joyo": {
+  "MiMo-V2.5-Pro (Zyphra Cloud), prompt ja-v3": {
+   "llm": "Qwen3.8-27B reasoning on (labeler_gold_ja-joyo_think_ja-v3.json)",
+   "all": {
+    "n": 3559,
+    "second_alone": 0.9511,
+    "second_alone_ci": [
+     0.9441,
+     0.9579
+    ],
+    "agree_coverage": 0.8828,
+    "agree_acc": 0.9717,
+    "agree_ci": [
+     0.9659,
+     0.9774
+    ],
+    "agree_passes_0.975": false
+   },
+   "dev": {
+    "n": 1746,
+    "second_alone": 0.9502,
+    "second_alone_ci": [
+     0.9399,
+     0.9605
+    ],
+    "agree_coverage": 0.882,
+    "agree_acc": 0.9714,
+    "agree_ci": [
+     0.963,
+     0.9792
+    ],
+    "agree_passes_0.975": false
+   },
+   "test": {
+    "n": 1813,
+    "second_alone": 0.952,
+    "second_alone_ci": [
+     0.9426,
+     0.9608
+    ],
+    "agree_coverage": 0.8836,
+    "agree_acc": 0.9719,
+    "agree_ci": [
+     0.9632,
+     0.9794
+    ],
+    "agree_passes_0.975": false
+   }
+  }
+ },
+ "ja_prompt_selection": {
+  "rule": "dev words of ja-bench + ja-kanji pooled; Qwen \u2227 MiMo agreement accuracy, ties by coverage",
+  "candidates": {
+   "wikt-sense-v1": {
+    "dev_agree_acc": 0.9535,
+    "dev_coverage": 0.8461,
+    "dev_n": 864
+   },
+   "ja-v2": {
+    "dev_agree_acc": 0.9663,
+    "dev_coverage": 0.8252,
+    "dev_n": 864
+   },
+   "ja-v3": {
+    "dev_agree_acc": 0.9723,
+    "dev_coverage": 0.8356,
+    "dev_n": 864
+   }
+  },
+  "chosen": "ja-v3"
+ },
+ "ja_three_way": {
+  "rule": "the Japanese exemplar labeler is Qwen3.8-27B (reasoning on, prompt ja-v3) \u2227 MiMo-V2.5-Pro (ja-v3) \u2227 OpenJTalk (pyopenjtalk-plus 0.4.1.post10, second_ja: the one option whose kana its sentence reading contains, else no answer); a label is kept only when all three pick the same option. It is held to the word-level modern gold, ja-bench and ja-modern pooled (the kind of target the staged ja set has and the kind of text the mined transcripts are), each split by word as for every labeler check (sorted, even dev, odd test). Dev first: test is read only if the pooled dev agreement accuracy's 2.5th item-bootstrap percentile is >= 0.975, and the labeler passes iff the pooled test one is too. ja-aozora (literary), ja-kanji and ja-joyo (kanji level) are reported on all items and decide nothing.",
+  "dev": {
+   "n": 184,
+   "coverage": 0.5978,
+   "acc": 0.9273,
+   "ci": [
+    0.8727,
+    0.9727
+   ],
+   "passes_0.975": false
+  },
+  "test": "unread: dev did not clear the bar",
+  "passes": false,
+  "reported": {
+   "ja-aozora": {
+    "n": 1060,
+    "coverage": 0.3708,
+    "acc": 0.8346,
+    "ci": [
+     0.7964,
+     0.8702
+    ],
+    "passes_0.975": false
+   },
+   "ja-kanji": {
+    "n": 1522,
+    "coverage": 0.6104,
+    "acc": 0.9892,
+    "ci": [
+     0.9817,
+     0.9957
+    ],
+    "passes_0.975": true
+   },
+   "ja-joyo": {
+    "n": 3559,
+    "coverage": 0.5617,
+    "acc": 0.9895,
+    "ci": [
+     0.985,
+     0.994
+    ],
+    "passes_0.975": true
+   }
+  }
+ }
+}

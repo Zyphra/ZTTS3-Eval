@@ -1,0 +1,100 @@
+{"lang": "de", "class": "date", "carrier": "Ihre Tischreservierung für den Abend ist für den {} bestätigt.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Können wir am {} mit einer größeren Gruppe bei Ihnen essen?", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Unser Küchenchef bietet das Sondermenü nur bis zum {} an.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte bestätigen Sie die Reservierung für den {} bis morgen Mittag.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Haben Sie am {} noch einen Tisch auf der Terrasse frei?", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Das Restaurant bleibt wegen Renovierung ab dem {} geschlossen.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Gutschein für das Abendessen gilt bis einschließlich {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wir haben Ihre Buchung für die Weihnachtsfeier am {} notiert.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die neue Speisekarte wird ab dem {} serviert.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Am {} findet bei uns ein besonderer Weinabend statt.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ist die Hochzeitsfeier am {} schon fest eingeplant?", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Lieferung frischer Spargel erwarten wir am {}.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Laut unserem Buchungssystem haben Sie am {} reserviert.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Leider sind wir am {} komplett ausgebucht.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Brunch für Ihre Familie ist für den {} vorgemerkt.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Könnten Sie die Stornierung für den {} schriftlich bestätigen?", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Rechnung für Ihre Firmenfeier vom {} liegt bereit.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte teilen Sie uns Allergien bis zum {} mit.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Das Kochseminar beginnt am {} in unserer Küche.", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wir freuen uns auf Ihren Besuch am {}!", "domain": "restaurant", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Überweisung wird am {} auf Ihrem Konto gutgeschrieben.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihre Kreditkarte ist nur noch bis zum {} gültig.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Kontoauszug vom {} zeigt eine offene Lastschrift.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wann genau war die Buchung, am {}?", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die nächste Kreditrate wird am {} abgebucht.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihr Festgeldkonto läuft zum {} aus.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte senden Sie uns die Unterlagen spätestens am {} zurück.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Dauerauftrag startet ab dem {}.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Laut unseren Daten wurde das Konto am {} eröffnet.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihr Beratungstermin in der Filiale ist am {}.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Zinsen werden zum {} neu festgelegt.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Können Sie die Abbuchung vom {} bitte prüfen?", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Sperrung Ihrer Karte erfolgte am {}.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Kredit wurde am {} vollständig getilgt.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte geben Sie als Geburtsdatum {} an, wie im Ausweis.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Gebührenänderung tritt am {} in Kraft.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihre Freistellungserklärung gilt seit dem {}.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wurde die Zahlung tatsächlich am {} ausgeführt?", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Das Depot wird zum {} auf die neue Plattform umgestellt.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Unsere Filiale schließt endgültig am {}.", "domain": "banking", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihr Termin bei der Hausärztin ist am {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Können Sie am {} zur Blutabnahme in die Praxis kommen?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Kontrolluntersuchung haben wir für den {} eingetragen.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte bringen Sie am {} Ihre Versichertenkarte mit.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Operation ist für den {} geplant.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Laut Akte war Ihre letzte Impfung am {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihre Krankmeldung gilt bis einschließlich {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wir müssen den Termin vom {} leider verschieben.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ist der {} für Sie als Nachsorgetermin passend?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Befunde vom {} liegen jetzt vor.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Praxis ist bis zum {} im Urlaub.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihr Rezept wurde am {} ausgestellt.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte erscheinen Sie am {} nüchtern zur Untersuchung.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Physiotherapie beginnt am {} im Erdgeschoss.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wir erinnern Sie an Ihren Zahnarzttermin am {}.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Überweisung zum Facharzt ist bis zum {} gültig.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wann wurden Sie entlassen, am {}?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihr Geburtsdatum ist bei uns als {} gespeichert.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Vorsorgeuntersuchung ist frühestens am {} wieder möglich.", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Haben Sie am {} schon etwas vor, oder dürfen wir Sie einplanen?", "domain": "clinic appointments", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihr Paket wird voraussichtlich am {} zugestellt.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Sendung wurde am {} beim Paketshop abgegeben.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte holen Sie das Paket bis zum {} in der Filiale ab.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Können Sie die Zustellung auf den {} verschieben?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Laut Sendungsverfolgung ist das Päckchen seit dem {} unterwegs.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Rücksendung muss bis zum {} bei uns eingehen.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Am {} war leider niemand zu Hause.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Zusteller kommt am {} erneut vorbei.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihre Bestellung vom {} wurde heute verschickt.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Abholstation bewahrt Ihre Sendung bis zum {} auf.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wurde das Paket wirklich am {} zugestellt?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wir liefern die Möbel am {} direkt bis in die Wohnung.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Zollabfertigung wurde am {} abgeschlossen.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte geben Sie als Wunschtermin {} an.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Nachsendeauftrag gilt ab dem {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihre Reklamation zur Lieferung vom {} wird bearbeitet.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Sendung hat das Verteilzentrum am {} verlassen.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Lagerfrist für Ihr Paket endet am {}.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ist die Zustellung am {} für Sie in Ordnung?", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wir haben Ihre Sendung am {} an den Absender zurückgeschickt.", "domain": "parcel delivery", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Zählerstand wird am {} abgelesen.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihre Jahresabrechnung für Strom kommt am {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Am {} wird das Wasser in Ihrer Straße abgestellt.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der neue Gastarif gilt ab dem {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte teilen Sie uns Ihren Zählerstand bis zum {} mit.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihr Vertrag endet zum {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Techniker kommt am {} zum Austausch des Zählers.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Laut unseren Unterlagen sind Sie am {} eingezogen.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Abschlagszahlung ändert sich ab dem {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Können Sie den Wechsel zum {} bestätigen?", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Kündigung wurde am {} bei uns registriert.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Stromsperre wurde am {} aufgehoben.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Am {} findet die Wartung der Heizungsanlage statt.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wann sind Sie ausgezogen, am {}?", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Wegen des Feiertags kommt die Müllabfuhr diesmal am {}.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Der Internetanschluss wird am {} freigeschaltet.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Ihre Rechnung vom {} ist noch offen.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Preisanpassung tritt zum {} in Kraft.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Bitte lassen Sie den Monteur am {} ins Haus.", "domain": "utilities", "author": "date_1"}
+{"lang": "de", "class": "date", "carrier": "Die Belieferung mit Fernwärme beginnt am {}.", "domain": "utilities", "author": "date_1"}

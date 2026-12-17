@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "money", "carrier": "Votre facture d'électricité de ce mois s'élève à {} toutes taxes comprises.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le prélèvement de {} sera effectué sur votre compte la semaine prochaine.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Pourriez-vous confirmer le règlement de {} pour la facture d'eau ?", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre solde restant dû est de {} à ce jour.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Nous avons bien reçu votre paiement de {} pour le gaz.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "L'acompte mensuel passe à {} à partir de la prochaine échéance.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Un avoir de {} a été appliqué sur votre dernière facture.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le raccordement au réseau vous sera facturé {} lors de la mise en service.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Pour éviter la coupure, merci de régler {} avant la fin de la semaine.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre régularisation annuelle fait apparaître un trop-perçu de {} en votre faveur.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le dépôt de garantie demandé pour l'ouverture du contrat est de {} cette année.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Est-ce que le montant de {} inclut les frais d'abonnement ?", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Les frais de déplacement du technicien s'élèvent à {} hors intervention.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre consommation estimée correspond à {} pour la période écoulée.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Nous vous remboursons {} suite à l'erreur de relevé du compteur.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Indiquez-moi si vous souhaitez étaler la somme de {} sur plusieurs mois.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La pénalité de retard appliquée à votre dossier est de {} seulement.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le chèque énergie de {} a bien été déduit de votre facture.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "D'après notre simulation, vous économiseriez {} avec l'offre heures creuses.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le total à payer pour la mise en conformité est de {} au maximum.", "domain": "utilities", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le virement de {} a bien été envoyé vers le compte de votre bénéficiaire.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre solde disponible est actuellement de {} sur le compte courant.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Une opération de {} a été refusée par sécurité ce matin.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Souhaitez-vous vraiment retirer {} au guichet aujourd'hui ?", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le plafond de paiement de votre carte est fixé à {} par semaine.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Les frais de tenue de compte s'élèvent à {} pour le trimestre.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Nous avons crédité {} sur votre livret d'épargne hier soir.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre mensualité de prêt immobilier sera de {} après la renégociation.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Confirmez-vous le paiement de {} chez ce commerçant en ligne ?", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le découvert autorisé sur votre compte reste limité à {} désormais.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Les intérêts versés cette année représentent {} au total.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Merci de déposer {} sur le compte avant la date de prélèvement.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre demande de crédit pour {} est en cours d'étude par notre conseiller.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Une commission de {} a été prélevée pour ce virement international.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le remboursement anticipé vous coûtera {} en indemnités.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Pourriez-vous vérifier si le chèque de {} a bien été encaissé ?", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Nous avons bloqué un paiement suspect de {} sur votre carte.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "L'épargne programmée prélèvera {} chaque mois sur votre compte.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Selon notre relevé, vous avez dépensé {} en carte bancaire cette semaine.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le capital restant dû sur votre prêt s'élève à {} aujourd'hui.", "domain": "banking", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le reste à charge pour cette ordonnance est de {} après remboursement.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Ce traitement vous coûtera {} si votre mutuelle ne le prend pas en charge.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La boîte de vitamines est vendue {} en ce moment.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre complémentaire santé vous remboursera {} sur ces lunettes.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Pouvez-vous me confirmer que le sirop coûte bien {} ?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La participation forfaitaire de {} sera déduite de votre remboursement.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Nous avons avancé {} pour votre commande de médicaments spéciaux.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le tensiomètre électronique est proposé à {} avec la garantie.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Merci de régler {} à la caisse pour les produits non remboursés.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre ticket indique {} pour les crèmes solaires et le gel.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La location du fauteuil roulant revient à {} par semaine.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le générique est moins cher, il ne coûte que {} la boîte.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Avec votre carte de fidélité, vous avez économisé {} aujourd'hui.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Est-ce que {} vous paraît correct pour ce lot de pansements ?", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le dépassement de {} n'est pas couvert par l'assurance maladie.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Nous vous rendons {} sur votre paiement en espèces.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le vaccin contre la grippe est facturé {} sans ordonnance.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre achat de {} donne droit à un échantillon offert.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le montant avancé de {} vous sera remboursé sous quelques jours.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Pour ce matériel médical, prévoyez {} de caution à la livraison.", "domain": "pharmacy", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre panier atteint {} avec les frais de livraison inclus.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Cette veste est soldée à {} jusqu'à dimanche.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le remboursement de {} apparaîtra sur votre carte sous peu.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Pouvez-vous me dire si l'article à {} est encore disponible ?", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Il vous reste {} sur votre carte cadeau.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre bon d'achat de {} est valable dans tous nos magasins.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le total de vos achats s'élève à {} aujourd'hui.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Merci de patienter, je vous rends {} tout de suite.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "L'extension de garantie est proposée à {} pour ce téléviseur.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Avec la remise, vous ne payez plus que {} pour le canapé.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La livraison gratuite s'applique dès {} d'achats.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre commande de {} a été validée et sera expédiée demain.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le prix affiché de {} ne correspond pas à celui du rayon.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Souhaitez-vous payer les {} en plusieurs fois sans frais ?", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Nous avons crédité {} sur votre compte fidélité.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le vélo électrique est disponible à {} en magasin.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre retour a été accepté, vous recevrez {} par virement.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Ce modèle coûtait {} avant la promotion de printemps.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Il manque {} pour bénéficier de la réduction supplémentaire.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La différence de {} sera remboursée sur votre moyen de paiement.", "domain": "retail", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre forfait mobile vous coûtera {} par mois après la promotion.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La facture internet de ce mois s'élève à {} comprenant les options.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Des frais de résiliation de {} s'appliquent avant la fin de l'engagement.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre nouveau téléphone revient à {} avec votre abonnement.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le hors-forfait de ce mois représente {} de communications internationales.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Pouvez-vous m'expliquer pourquoi j'ai été facturé {} ce mois-ci ?", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Nous vous accordons un geste commercial de {} sur la prochaine facture.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le rechargement de {} a bien été ajouté à votre ligne prépayée.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La box fibre est proposée à {} la première année.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Merci de régler {} pour réactiver votre ligne suspendue.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Les frais d'ouverture de service s'élèvent à {} payables une seule fois.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre option voyage est facturée {} par semaine à l'étranger.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le décodeur non restitué vous sera facturé {} par notre service.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Avec l'offre famille, vous économisez {} chaque mois.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "La pénalité pour retard de paiement s'élève à {} sur votre compte client.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Est-ce que les {} incluent la location de la box ?", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre crédit de communication restant est de {} sur cette carte.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Le remboursement de {} pour la panne réseau a été validé.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "L'assurance pour votre smartphone coûte {} par mois.", "domain": "telecom", "author": "money_1"}
+{"lang": "fr", "class": "money", "carrier": "Votre dernier prélèvement de {} a été rejeté par la banque.", "domain": "telecom", "author": "money_1"}

@@ -1,0 +1,100 @@
+{"lang": "de", "class": "percent", "carrier": "Ihr Abschlag für Strom steigt ab dem kommenden Quartal um {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Wie viel Ökostrom ist in Ihrem Tarif enthalten? Aktuell sind es {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Gaspreis wurde zum Jahreswechsel um {} gesenkt.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Laut Ablesung liegt Ihr Verbrauch {} über dem Vorjahreswert.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte beachten Sie, dass sich die Grundgebühr um {} erhöht.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Mit dem Sparpaket reduzieren Sie Ihre Wasserkosten um etwa {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Anteil erneuerbarer Energien in Ihrem Strommix beträgt {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Können Sie bestätigen, dass der Neukundenbonus {} des Jahrespreises ausmacht?", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Heizverbrauch ist gegenüber dem letzten Winter um {} gesunken.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Wir gewähren bei jährlicher Vorauszahlung einen Nachlass von {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "{} Ihrer Rechnung entfallen auf Steuern und Abgaben.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Netzentgelte in Ihrer Region steigen voraussichtlich um {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ist es richtig, dass mein Abschlag nur um {} angepasst wird?", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Durch den Wechsel in den Nachtstromtarif sparen Sie rund {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Fernwärmepreis erhöht sich laut Preisgleitklausel um {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte prüfen Sie, ob die Abweichung von {} bei Ihrer Zählerablesung stimmt.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Solarstrom deckt inzwischen {} Ihres Haushaltsbedarfs.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Unser Kundenservice bestätigt eine Preissenkung von {} ab nächstem Monat.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Warum ist mein Wasserverbrauch plötzlich um {} gestiegen?", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Rabatt für Bestandskunden liegt derzeit bei {}.", "domain": "utilities", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Auslastung unserer Sprechstunden liegt diese Woche bei {}.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihre Sauerstoffsättigung wurde heute mit {} gemessen.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bei Selbstzahlern gewähren wir auf die Behandlung einen Nachlass von {}.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Laut Befund liegt Ihr Körperfettanteil bei {}.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Langzeitzuckerwert beträgt aktuell {}, bitte besprechen Sie das mit der Ärztin.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Wussten Sie, dass {} unserer Termine online gebucht werden?", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Erfolgsquote dieser Therapie liegt nach unseren Daten bei {}.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte beachten Sie, dass bei kurzfristiger Absage {} der Kosten berechnet werden.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Hämatokritwert ist auf {} gestiegen.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Krankenkasse übernimmt {} der Kosten für die Zahnreinigung.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Können Sie mir sagen, warum der Eigenanteil {} beträgt?", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Lungenfunktion erreicht bei Ihnen {} des Sollwerts.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "{} der Patienten erhalten innerhalb einer Woche einen Termin.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihre Belastbarkeit hat sich seit der letzten Untersuchung um {} verbessert.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Ausfallquote bei Terminen ist im Vergleich zum Vorjahr um {} gesunken.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Für Privatpatienten berechnen wir einen Zuschlag von {} auf die Grundgebühr.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Stimmt es, dass die Impfung einen Schutz von {} bietet?", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihre Nierenfunktion liegt laut Labor bei {} des Normalwerts.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte notieren Sie, dass Ihr Gewicht seit dem letzten Termin um {} zurückgegangen ist.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Wartezeit hat sich durch die neue Terminvergabe um {} verkürzt.", "domain": "clinic appointments", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Beitrag zur Kfz-Versicherung steigt im neuen Jahr um {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Mit der schadenfreien Zeit sinkt Ihr Beitragssatz auf {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Selbstbeteiligung beträgt laut Vertrag {} des Schadens.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bei jährlicher Zahlweise erhalten Sie einen Rabatt von {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Wie hoch ist mein Schadenfreiheitsrabatt? Er liegt derzeit bei {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Versicherung erstattet {} der anerkannten Reparaturkosten.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte bestätigen Sie, dass der Zuschlag für Fahranfänger {} beträgt.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihre Rentenversicherung garantiert eine Verzinsung von {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "{} Ihres Beitrags fließen in die Risikoabsicherung.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Bündelrabatt für Hausrat und Haftpflicht beträgt {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Laut Gutachten liegt der Grad der Beeinträchtigung bei {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Können Sie mir erklären, warum die Prämie um {} gestiegen ist?", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bei Vertragsabschluss online sparen Sie zusätzlich {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Überschussbeteiligung wurde für dieses Jahr auf {} festgesetzt.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Tarif übernimmt {} der Kosten für Sehhilfen.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Nach dem Unfall wurde Ihre Invalidität mit {} eingestuft.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ist der Familienrabatt von {} schon in meinem Beitrag berücksichtigt?", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Leistung bei Teilinvalidität beträgt {} der Versicherungssumme.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Wir senken Ihren Beitrag wegen der Garage um {}.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bei Zahlungsverzug wird ein Säumniszuschlag von {} fällig.", "domain": "insurance", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Mit der Kundenkarte erhalten Sie heute {} auf alle Hauptgerichte.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "In Deutschland ist ein Trinkgeld von etwa {} üblich.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Unser Hauswein hat einen Alkoholgehalt von {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Für größere Gruppen berechnen wir einen Servicezuschlag von {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Wie viel Rabatt gibt es zur Happy Hour? Es sind {} auf alle Cocktails.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die dunkle Schokolade im Dessert hat einen Kakaoanteil von {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte beachten Sie, dass auf Speisen zum Mitnehmen {} Mehrwertsteuer anfallen.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Mittags bekommen Studierende einen Nachlass von {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Das Craft-Bier vom Fass hat {} Alkohol.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Unsere Auslastung am Wochenende liegt meistens bei {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Können Sie bestätigen, dass der Gutschein {} Rabatt auf die Rechnung gibt?", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "{} unserer Zutaten stammen von Höfen aus der Region.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Fettgehalt der Sahne in der Soße beträgt {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Auf Bestellungen über die App gewähren wir einen Rabatt von {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Preise auf der Speisekarte steigen ab nächster Woche um {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ist der Bioanteil von {} auf der Karte vermerkt?", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bei Reservierungen über unsere Webseite sparen Sie {}.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Rum in diesem Cocktail hat stolze {} Alkohol.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Laut Umfrage sind {} unserer Gäste mit dem Service zufrieden.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte tragen Sie für die Firmenfeier einen Rabatt von {} auf der Rechnung ein.", "domain": "restaurant", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Sollzins für Ihren Dispokredit beträgt derzeit {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Tagesgeldkonto wird ab sofort mit {} verzinst.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Wie hoch ist der effektive Jahreszins? Er liegt bei {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte beachten Sie den Ausgabeaufschlag von {} für diesen Fonds.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Depot hat seit Jahresbeginn {} an Wert gewonnen.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Für Ihre Baufinanzierung bieten wir einen Sollzins von {} an.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Tilgung Ihres Darlehens beträgt anfänglich {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Können Sie mir sagen, warum der Zinssatz auf {} gestiegen ist?", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Für Auslandszahlungen mit der Karte berechnen wir eine Gebühr von {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "{} des Kaufpreises sollten Sie als Eigenkapital einbringen.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Leitzins wurde von der Zentralbank auf {} angehoben.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihre Festgeldanlage bringt eine Rendite von {} pro Jahr.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Laut Kontoauszug wurde die Inflation mit {} angesetzt.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bitte bestätigen Sie, dass Ihre Sondertilgung jährlich {} betragen darf.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Bei Überziehung des Rahmens gilt ein Zinssatz von {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Der Aktienanteil in Ihrem Portfolio liegt aktuell bei {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ist es richtig, dass der Bausparvertrag mit {} verzinst wird?", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Ihr Kreditantrag wurde mit einer Beleihungsquote von {} genehmigt.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Die Verwaltungsgebühr des ETF beträgt jährlich {}.", "domain": "banking", "author": "percent_2"}
+{"lang": "de", "class": "percent", "carrier": "Unser Sparplan bietet im Startjahr einen Bonuszins von {}.", "domain": "banking", "author": "percent_2"}

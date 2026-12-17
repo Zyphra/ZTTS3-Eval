@@ -1,0 +1,200 @@
+{
+ "criterion": "text_key equal or SequenceMatcher ratio >= 0.8 (utils/text_norm.near_duplicate)",
+ "removed": {
+  "clean/ar": [
+   {
+    "prompt_wav": "data/clean/ar/waveform/prompt_audio_598.wav",
+    "ratio": 1.0,
+    "uid": "uttid_598"
+   }
+  ],
+  "clean/da": [
+   {
+    "prompt_wav": "data/clean/da/waveform/prompt_audio_950.wav",
+    "ratio": 1.0,
+    "uid": "uttid_950"
+   }
+  ],
+  "clean/de": [
+   {
+    "prompt_wav": "data/clean/de/waveform/prompt_audio_1843.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1843"
+   }
+  ],
+  "clean/es": [
+   {
+    "prompt_wav": "data/clean/es/waveform/prompt_audio_1198.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1198"
+   }
+  ],
+  "clean/fa": [
+   {
+    "prompt_wav": "data/clean/fa/waveform/prompt_audio_833.wav",
+    "ratio": 1.0,
+    "uid": "uttid_833"
+   },
+   {
+    "prompt_wav": "data/clean/fa/waveform/prompt_audio_1378.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1378"
+   }
+  ],
+  "clean/fi": [
+   {
+    "prompt_wav": "data/clean/fi/waveform/prompt_audio_407.wav",
+    "ratio": 1.0,
+    "uid": "uttid_407"
+   }
+  ],
+  "clean/fr": [
+   {
+    "prompt_wav": "data/clean/fr/waveform/prompt_audio_267.wav",
+    "ratio": 1.0,
+    "uid": "uttid_267"
+   }
+  ],
+  "clean/he": [
+   {
+    "prompt_wav": "data/clean/he/waveform/prompt_audio_1229.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1229"
+   }
+  ],
+  "clean/hr": [
+   {
+    "prompt_wav": "data/clean/hr/waveform/prompt_audio_161.wav",
+    "ratio": 1.0,
+    "uid": "uttid_161"
+   }
+  ],
+  "clean/id": [
+   {
+    "prompt_wav": "data/clean/id/waveform/prompt_audio_578.wav",
+    "ratio": 1.0,
+    "uid": "uttid_578"
+   }
+  ],
+  "clean/it": [
+   {
+    "prompt_wav": "data/clean/it/waveform/prompt_audio_1851.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1851"
+   }
+  ],
+  "clean/ja": [
+   {
+    "prompt_wav": "data/clean/ja/waveform/prompt_audio_883.wav",
+    "ratio": 1.0,
+    "uid": "uttid_883"
+   }
+  ],
+  "clean/mk": [
+   {
+    "prompt_wav": "data/clean/mk/waveform/prompt_audio_827.wav",
+    "ratio": 1.0,
+    "uid": "uttid_827"
+   },
+   {
+    "prompt_wav": "data/clean/mk/waveform/prompt_audio_1469.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1469"
+   }
+  ],
+  "clean/mr": [
+   {
+    "prompt_wav": "data/clean/mr/waveform/prompt_audio_367.wav",
+    "ratio": 1.0,
+    "uid": "uttid_367"
+   }
+  ],
+  "clean/pt": [
+   {
+    "prompt_wav": "data/clean/pt/waveform/prompt_audio_957.wav",
+    "ratio": 1.0,
+    "uid": "uttid_957"
+   }
+  ],
+  "clean/ro": [
+   {
+    "prompt_wav": "data/clean/ro/waveform/prompt_audio_1363.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1363"
+   }
+  ],
+  "clean/sk": [
+   {
+    "prompt_wav": "data/clean/sk/waveform/prompt_audio_536.wav",
+    "ratio": 1.0,
+    "uid": "uttid_536"
+   }
+  ],
+  "clean/sl": [
+   {
+    "prompt_wav": "data/clean/sl/waveform/prompt_audio_58.wav",
+    "ratio": 1.0,
+    "uid": "uttid_58"
+   }
+  ],
+  "clean/ta": [
+   {
+    "prompt_wav": "data/clean/ta/waveform/prompt_audio_268.wav",
+    "ratio": 1.0,
+    "uid": "uttid_268"
+   }
+  ],
+  "clean/te": [
+   {
+    "prompt_wav": "data/clean/te/waveform/prompt_audio_137.wav",
+    "ratio": 1.0,
+    "uid": "uttid_137"
+   }
+  ],
+  "clean/th": [
+   {
+    "prompt_wav": "data/clean/th/waveform/prompt_audio_1566.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1566"
+   }
+  ],
+  "clean/uk": [
+   {
+    "prompt_wav": "data/clean/uk/waveform/prompt_audio_1028.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1028"
+   }
+  ],
+  "clean/vi": [
+   {
+    "prompt_wav": "data/clean/vi/waveform/prompt_audio_1606.wav",
+    "ratio": 1.0,
+    "uid": "uttid_1606"
+   }
+  ],
+  "clean/yue": [
+   {
+    "prompt_wav": "data/clean/yue/waveform/prompt_audio_543.wav",
+    "ratio": 1.0,
+    "uid": "uttid_543"
+   }
+  ],
+  "clean/zh": [
+   {
+    "prompt_wav": "data/clean/zh/waveform/prompt_audio_209.wav",
+    "ratio": 1.0,
+    "uid": "uttid_209"
+   },
+   {
+    "prompt_wav": "data/clean/zh/waveform/prompt_audio_617.wav",
+    "ratio": 1.0,
+    "uid": "uttid_617"
+   },
+   {
+    "prompt_wav": "data/clean/zh/waveform/prompt_audio_2016.wav",
+    "ratio": 1.0,
+    "uid": "uttid_2016"
+   }
+  ]
+ }
+}

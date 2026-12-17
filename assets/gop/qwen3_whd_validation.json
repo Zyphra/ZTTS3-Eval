@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-32B@9216db5",
+  "prompt_version": "whd-sense-v1",
+  "date": "2026-10-26",
+  "temperature": 0,
+  "seed": 0,
+  "frozen_before_sut_audio": true,
+  "validation": {
+    "split": "eval",
+    "n": 1615,
+    "accuracy": 0.9375,
+    "ci": [
+      0.9257,
+      0.9492
+    ],
+    "bar": 0.98,
+    "passes": false,
+    "errors": 101,
+    "unparsed": 45
+  }
+}

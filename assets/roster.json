@@ -1,0 +1,16 @@
+{"version": 1,
+ "systems": [
+  {"name": "kokoro", "clone": false, "deterministic": true, "langs": ["en","zh","es","fr","it","ja"]},
+  {"name": "omni_qwen3-tts-0.6b", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "omni_qwen3-tts-1.7b", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "omni_voxcpm2", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "zonos2_accurate", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "zonos2_notn", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "zonos3-mini_reference", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "zonos3-mini_embedding", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "zonos3-mini-notn_reference", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "zonos3-mini-notn_embedding", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]}
+ ],
+ "normalizer_pairs": [["zonos2_accurate","zonos2_notn"],
+   ["zonos3-mini_reference","zonos3-mini-notn_reference"],
+   ["zonos3-mini_embedding","zonos3-mini-notn_embedding"]]}

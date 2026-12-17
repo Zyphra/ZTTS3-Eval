@@ -1,0 +1,100 @@
+{"lang": "en", "class": "measure", "carrier": "The parcel you dropped off at our counter was logged at {} this morning.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Could you confirm whether the package really measured {} before you shipped it?", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our scanner recorded {} for the box, so the shipping label will be updated.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please write {} on the customs form next to the item description.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The driver noted that the drop-off point is {} from the main depot.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your shipment was flagged because the declared figure of {} did not match our check.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Is {} the correct reading for the crate you want to send overseas?", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We measured the envelope again and it came to {} on our equipment.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The courier said the return parcel showed {} when it reached the warehouse.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please enter {} in the size field so the system can price your delivery.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "According to the tracking note, the van has travelled {} since leaving the hub.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The refrigerated container must stay at {} until the recipient signs for it.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Before booking the pickup, tell us whether {} includes the outer packaging.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The sorting centre listed your bundle as {} after repacking it.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our records show {} for the pallet that left the loading dock yesterday.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Could the recipient please check that the delivered box is close to {}?", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Remember that anything above {} needs a special handling sticker.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The label printer stamped {} on your parcel, and that figure is now final.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We will refund the extra fee if the parcel turns out to be under {} after all.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Kindly confirm {} as the measurement shown on the receipt from the post office.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The nurse recorded {} during your check-up this afternoon.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please let the doctor know if your reading rises above {} again.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your chart from the last visit lists {} as the measured value.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Did the pharmacist tell you to take {} of the syrup before meals?", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "At the front desk we noted {} on your intake form.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The clinic is {} from the bus stop, so please plan some extra travel time.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your child's reading was {} when the receptionist checked it at arrival.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "For the blood test, the lab will collect {} from your arm.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please bring the bottle back once you have used about {} of it.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The specialist would like to compare today's result with the {} recorded earlier.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Was it {} that you measured at home before calling us?", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The care plan says to drink {} of water before the scan.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We have entered {} in your file, and the doctor will review it tomorrow.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "If the bandage roll is shorter than {}, ask the nurse for a new pack.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your height was measured as {} at the start of the appointment.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The doctor noticed that you gained {} since your previous visit.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Kindly report {} to the triage desk if the fever does not go down.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The prescription label recommends {} for each dose, taken with food.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our walk-in centre sits {} past the hospital entrance on the left.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Next week the nurse will check whether you are still close to {} on the scale.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The technician measured {} of cable between the street box and your router.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your home is {} from the nearest mast, which explains the weak signal.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please confirm that the antenna mounting pole is at least {} long.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The installer said the equipment cabinet must stay below {} to avoid faults.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We shipped you a replacement modem that weighs {} including the power adapter.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Is {} enough cable to reach the bedroom where you want the router?", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our survey shows the fibre line runs {} from the exchange to your building.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The engineer recorded {} as the distance to the junction box.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your new satellite dish needs {} of clearance in front of it.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please measure the wall socket position and tell us if it is about {} from the desk.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The outdoor unit overheats when the temperature goes above {} for long periods.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "According to the work order, {} of ducting was installed at your address.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The service van will cover {} to reach your village on Thursday.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We can only lay new cable if the trench is shorter than {} in total.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The returned handset was logged at {} when it arrived at our repair centre.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Could you check whether the extension lead is really {} before the visit?", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The coverage map estimates {} between your street and the closest tower.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our crew reported {} of damaged line after the storm last night.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The router box you received should be close to {} with all accessories.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your technician noted {} on the installation sheet, so no extra charge applies.", "domain": "telecom", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your household gauge shows {} used since the last reading.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please set the boiler to {} so the heating works efficiently.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our engineer replaced {} of pipe under your kitchen floor.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Was {} the figure you saw on the tank gauge this morning?", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The gas line connecting your house to the main is {} long.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We recommend keeping the hot water cylinder at {} to prevent bacteria.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The leak detector found the fault {} from the outside valve.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your rain barrel collected {} during the storm, according to the sensor.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The field inspector recorded {} for your property last Tuesday.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Kindly tell us if the radiator reaches {} after you bleed it.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The new water softener unit weighs {}, so please arrange help to lift it.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our crew will dig a trench of {} along the side of your garden.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The thermostat in your hallway reported {} during the inspection.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Is it true that your home is {} from the nearest substation?", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The bin collection service allows up to {} of garden waste each week.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please let us know when the pressure tank holds about {} again.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The technician noted {} on the fuel delivery slip for your heating oil.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our records show the cable route is {} from the transformer to your door.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "If the freezer climbs above {}, please call our emergency line.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We delivered {} of road salt to your building for the winter.", "domain": "utilities", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The gold bar stored in your safe deposit box is recorded as {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our nearest branch is {} from the address on your account.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please confirm that the coin bag you deposited weighed {} at the counter.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The vault room is kept at {} to protect the stored documents.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your safe deposit box measures {} on its longest side.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Is the cash machine really {} from the shopping centre entrance?", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The armoured van travels {} each day between our branches.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We weighed the coins you brought in and the scale showed {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "According to our insurance file, the silver holding is listed as {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The mobile banking bus will park {} from the town square next week.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Please note that the parcel of cheque books weighs {} when posted.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Our records list {} for the bullion you asked us to store.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The archive room must stay below {} so paper files do not curl.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Could you tell us whether the precious metal you sold weighed {} in total?", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The branch you visited is {} away from our new service centre.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Your locker at the main office is {} deep, which fits most folders.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "We logged {} for the coin deposit you made on Friday afternoon.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "The security courier noted {} on the transfer form for your valuables.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Customers living more than {} from a branch can ask for home visits.", "domain": "banking", "author": "measure_1"}
+{"lang": "en", "class": "measure", "carrier": "Kindly check that the jewellery you placed in storage is listed at {}.", "domain": "banking", "author": "measure_1"}

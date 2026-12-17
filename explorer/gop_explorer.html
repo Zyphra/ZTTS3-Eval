@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pronunciation results explorer</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f4f2;--card:#fafaf9;--fg:#111111;--muted:#63635f;--border:#d4d4d0;--grid:#e3e3df;--accent:#161616;--accent2:#e7620f;
+  --good:#1f9d55;--bad:#d64533;--warn:#b7791f;--base:#9a9a95;--abl:#dcdcd7;--na:#e3e3df;--sel:#ededeb;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 var(--sans);display:flex;flex-direction:column}
+header{display:flex;gap:14px;align-items:center;padding:8px 16px;border-bottom:1px solid var(--border);background:var(--card);flex-wrap:wrap}
+header h1{font-size:15px;margin:0 6px 0 0}
+.tabs{display:flex;gap:4px}
+button,select,input{font:inherit;color:var(--fg)}
+.tabs button{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:4px 14px;cursor:pointer}
+.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+select,input[type=search],input[type=password]{background:var(--card);border:1px solid var(--border);border-radius:4px;padding:4px 8px}
+.sp{flex:1}
+.muted{color:var(--muted)}.good{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+#main{flex:1;display:flex;min-height:0}
+#list{width:360px;border-right:1px solid var(--border);display:flex;flex-direction:column;background:var(--card)}
+#filters{padding:8px;border-bottom:1px solid var(--border);display:flex;flex-direction:column;gap:6px}
+#filters div{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#rows{overflow:auto;flex:1}
+.row{padding:6px 10px;border-bottom:1px solid var(--grid);cursor:pointer;display:flex;gap:8px;align-items:center}
+.row:hover{background:var(--grid)}.row.sel{background:var(--sel)}
+.row .t{flex:1;min-width:0}.row .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .t small{color:var(--muted);font-family:var(--mono);font-size:11.5px}
+.dots{display:flex;gap:3px}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block;background:var(--na)}
+.dot.ring{background:transparent!important;border:2.5px solid}
+.dot.g{background:var(--good);color:var(--good)}.dot.r{background:var(--bad);color:var(--bad)}
+.dot.g.ring{border-color:var(--good)}.dot.r.ring{border-color:var(--bad)}
+.tag{font:10.5px var(--mono);border:1px solid var(--border);border-radius:999px;padding:0 6px;color:var(--muted);white-space:nowrap}
+.tag.lab{border-color:var(--accent2);color:var(--accent2)}
+#detail{flex:1;overflow:auto;padding:14px 18px 60px}
+h2{margin:0 0 2px;font-size:19px}
+.sent{margin:2px 0 10px;font-size:15px}
+mark{background:color-mix(in srgb,var(--warn) 30%,transparent);color:var(--fg);border-radius:3px;padding:0 2px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:4px;padding:10px 12px;margin:0 0 12px}
+.card h3{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+table{border-collapse:collapse;width:100%}
+th,td{padding:5px 8px;border-bottom:1px solid var(--grid);text-align:left;vertical-align:top;font-size:13px}
+th{color:var(--muted);font-weight:600;font-size:12px}
+audio{height:30px;width:240px;vertical-align:middle}
+.src{font-size:11.5px;color:var(--muted)}
+.bar{position:relative;height:9px;background:var(--grid);border-radius:2px;margin:3px 0;min-width:120px}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:var(--accent)}
+.bar u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--accent2)}
+.strip{display:flex;flex-wrap:wrap;gap:2px;align-items:flex-end}
+.strip .w{display:flex;gap:2px;margin-right:6px;padding-right:6px;border-right:1px dashed var(--grid)}
+.chip{min-width:20px;padding:1px 3px;text-align:center;border-radius:3px;font:12px var(--mono);background:var(--grid);border:2px solid transparent}
+.chip.f{background:color-mix(in srgb,var(--bad) 35%,transparent)}
+.chip.m{background:color-mix(in srgb,var(--warn) 30%,transparent)}
+.chip.o{background:color-mix(in srgb,var(--good) 22%,transparent)}
+.chip.edit{border-color:var(--accent);font-weight:700}
+.lbs{display:flex;gap:4px;flex-wrap:wrap}
+.lb{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:2px 10px;cursor:pointer;font-size:12.5px}
+.lb:hover{border-color:var(--accent)}.lb.on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+.lb[disabled]{cursor:default;opacity:.75}
+.callout{border-left:3px solid var(--warn);padding:6px 12px;background:var(--card);border-radius:0 4px 4px 0;margin:0 0 12px}
+#agree{display:none;padding:10px 16px;border-bottom:1px solid var(--border);background:var(--card);font-size:13px}
+#agree table{width:auto}#agree td,#agree th{padding:2px 10px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Pronunciation results explorer</h1>
+  <div class="tabs" id="tabs"></div>
+  <span class="muted" id="counts"></span>
+  <span class="sp"></span>
+  <button id="agreeBtn" class="lb">listener labels vs instruments</button>
+  <span id="tokbox"></span>
+</header>
+<div id="agree"></div>
+<div id="main">
+  <div id="list">
+    <div id="filters">
+      <div><input type="search" id="q" placeholder="search" style="flex:1;min-width:120px"><select id="ref"></select></div>
+      <div><select id="filt"></select><select id="sort"></select><span class="muted" id="n"></span></div>
+    </div>
+    <div id="rows"></div>
+  </div>
+  <div id="detail"><p class="muted">Loading…</p></div>
+</div>
+
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const mark = (t) => `${esc(t[0])}<mark>${esc(t[1])}</mark>${esc(t[2])}`;
+let D, L = {}, S = { tab: "homograph", ref: "clean", q: "", filt: "all", sort: "id", sel: {}, allRefs: false, voice: null };
+const GK = {};            // label key -> {gen, item}
+const PK = {};            // phone uttid -> {rend, sent}
+
+const key = (fam, sys, ref, id) => `${fam}|${sys}|${ref}|${id}`;
+const player = (u) => u ? `<audio controls preload="none" src="${esc(u)}"></audio>` : `<span class="src">no audio</span>`;
+const pctCls = (p) => p == null ? "" : p < 0.01 ? "f" : p < 0.1 ? "m" : "o";
+const fmt = (v, d = 2) => v == null ? "–" : Number(v).toFixed(d);
+
+// ------------------------------------------------------------------ labels
+function token() { return localStorage.getItem("gopToken") || ""; }
+async function setLabel(k, said) {
+  if (!D.judge) return;
+  let t = token();
+  if (!t) { t = prompt("Label token (printed by the server at startup):") || ""; if (!t) return; localStorage.setItem("gopToken", t); }
+  const cur = L[k] && L[k].said;
+  const body = { key: k, said: cur === said ? null : said };       // clicking the active label clears it
+  const r = await fetch("/api/label", { method: "POST", headers: { "Content-Type": "application/json", "X-Label-Token": t }, body: JSON.stringify(body) });
+  if (r.status === 403) { localStorage.removeItem("gopToken"); alert("Wrong token."); return; }
+  if (!r.ok) { alert("Label rejected: " + r.status); return; }
+  L = await (await fetch("/api/labels")).json();
+  renderList(); renderDetail(); renderAgree(); counts();
+}
+function lbtns(k, values, nice) {
+  const cur = L[k] && L[k].said;
+  return `<div class="lbs">` + values.map((v) => `<button class="lb ${cur === v ? "on" : ""}" ${D.judge ? "" : "disabled"} data-k="${esc(k)}" data-v="${esc(v)}">${esc(nice ? nice(v) : v)}</button>`).join("") + `</div>` +
+    (cur ? "" : `<div class="src">${D.judge ? "not labeled" : "read-only"}</div>`);
+}
+document.addEventListener("click", (e) => { const b = e.target.closest(".lb[data-k]"); if (b && !b.disabled) setLabel(b.dataset.k, b.dataset.v); });
+
+// ------------------------------------------------------------------ helpers over the data
+const gen = (it, sys, ref) => it.gens[`${sys}|${ref}`];
+function verdict(fam, g) {          // true = grade says good, false = bad, null = n/a
+  if (!g) return undefined;
+  return g.ok;
+}
+function itemLabeled(fam, it) { return Object.keys(it.gens).some((k) => L[key(fam, ...k.split("|"), it.id)]); }
+function dotsFor(fam, it) {
+  return D.systems.map((s) => {
+    const g = gen(it, s, S.ref); if (!g) return `<i class="dot" style="opacity:.25"></i>`;
+    const v = g.ok;
+    return `<i class="dot ${v === null ? "" : v ? "g" : "r"} ${g.inst === "ctc" ? "ring" : ""}" title="${esc(s)}: ${v === null ? "not scoreable" : v ? "pass" : "fail"} (${g.inst})"></i>`;
+  }).join("");
+}
+
+// ------------------------------------------------------------------ list
+const FILTS = {
+  homograph: [["all", "all homographs"], ["fail", "a system misses the intended sense"], ["dis", "EXC and CTC disagree"], ["stress", "stress-only"], ["lab", "labeled"], ["unlab", "not labeled"]],
+  phone: [["all", "all sentences"], ["test", "has test-split edits"], ["dev", "has dev-split edits"], ["lab", "labeled"], ["unlab", "not labeled"]],
+};
+const SORTS = { homograph: [["id", "item order"], ["fails", "most misses first"], ["dis", "most disagreements first"], ["name", "word"]], phone: [["id", "sentence order"]] };
+function nFail(it) { return D.systems.filter((s) => gen(it, s, S.ref) && gen(it, s, S.ref).ok === false).length; }
+function nDis(it) { return D.systems.filter((s) => { const g = gen(it, s, S.ref); return g && g.ev && g.ev.ctc_winner && g.ev.pred && g.ev.ctc_winner !== g.ev.pred; }).length; }
+function items() {
+  const q = S.q.toLowerCase().trim();
+  let a = S.tab === "phone" ? D.phone.items : D[S.tab];
+  const lab = (it) => S.tab === "phone" ? Object.values(it.voices).flat().some((r) => L[`phone|${r.uttid}`]) : itemLabeled(S.tab, it);
+  a = a.filter((it) => {
+    if (q && !JSON.stringify(S.tab === "phone" ? [it.text] : [it.homograph, it.pos, it.id, it.gold]).toLowerCase().includes(q)) return false;
+    switch (S.filt) {
+      case "fail": return nFail(it) > 0;
+      case "dis": return nDis(it) > 0;
+      case "stress": return it.stress_only;
+      case "test": return Object.values(it.voices).flat().some((r) => r.split === "test" && r.kind !== "c");
+      case "dev": return Object.values(it.voices).flat().some((r) => r.split === "dev" && r.kind !== "c");
+      case "lab": return lab(it);
+      case "unlab": return !lab(it);
+    }
+    return true;
+  });
+  if (S.sort === "fails") a = [...a].sort((x, y) => nFail(y) - nFail(x));
+  if (S.sort === "dis") a = [...a].sort((x, y) => nDis(y) - nDis(x));
+  if (S.sort === "name") a = [...a].sort((x, y) => String(x.homograph).localeCompare(String(y.homograph)));
+  return a;
+}
+function renderList() {
+  const a = items(); $("#n").textContent = `${a.length} shown`;
+  $("#rows").innerHTML = a.map((it) => {
+    const sel = S.sel[S.tab] === it.id ? "sel" : "";
+    if (S.tab === "phone") return `<div class="row ${sel}" data-id="${it.id}"><div class="t"><b>${esc(it.text)}</b><small>${esc(it.id)}</small></div></div>`;
+    const sub = `${it.pos || ""} · gold ${it.gold}${it.stress_only ? " · stress-only" : ""}`;
+    return `<div class="row ${sel}" data-id="${it.id}"><div class="t"><b>${esc(it.homograph)}</b><small>${esc(sub)}</small></div>${itemLabeled(S.tab, it) ? '<span class="tag lab">labeled</span>' : ""}<div class="dots">${dotsFor(S.tab, it)}</div></div>`;
+  }).join("");
+}
+$("#rows").addEventListener("click", (e) => { const r = e.target.closest(".row"); if (!r) return; S.sel[S.tab] = r.dataset.id; renderList(); renderDetail(); });
+
+// ------------------------------------------------------------------ evidence drawings
+function typBar(v, flag) {
+  return `<div class="bar" title="typicality ${fmt(v)}"><i style="width:${Math.max(1, v * 100)}%"></i>${flag != null ? `<u style="left:${flag * 100}%"></u>` : ""}</div>`;
+}
+function evHom(it, g) {
+  if (g.inst === "na") return `<span class="muted">not scoreable (stress-only, no usable exemplar class)</span>`;
+  const sn = (w) => w.replace(it.homograph + "_", "").replace(it.homograph, "base");
+  let exc = "–", ctc = "–";
+  if (g.inst === "exc") {
+    const t = Object.entries((g.ev && g.ev.typ) || {});
+    exc = `${mk(g.pred, it.gold)} <b>${esc(sn(g.pred))}</b>` + t.map(([w, v]) => `<div class="src">${esc(sn(w))} ${fmt(v)}</div>${typBar(v, D.neither_flag)}`).join("");
+    const cw = g.ev && g.ev.ctc_winner;
+    ctc = it.stress_only ? `<span class="src">cannot decide (stress only)</span>` : cw ? `${mk(cw, it.gold)} <b>${esc(sn(cw))}</b>` : "–";
+  } else {
+    ctc = `${mk(g.pred, it.gold)} <b>${esc(sn(g.pred))}</b><div class="src">${esc(g.detail)}</div>`;
+  }
+  return [exc, ctc];
+}
+const mk = (a, gold) => a === gold ? '<span class="good">✓</span>' : '<span class="bad">✗</span>';
+
+// ------------------------------------------------------------------ detail: homograph
+function humanBlock(it) {
+  return `<div class="card"><h3>Human recordings of each sense</h3><table><tbody>` + it.senses.map((s) => {
+    const hs = it.human[s.wordid] || [];
+    return `<tr><td style="width:230px">${s.wordid === it.gold ? "★ " : ""}<b>${esc(s.wordid)}</b><div class="src">/${esc(s.ipa)}/ · ${esc(s.label)}</div></td>` +
+      (hs.length ? hs.map((h) => `<td>${player(h.url)}<div class="src">${esc(h.corpus)}: …${esc(h.text[0].slice(-30))}<b>${esc(h.text[1])}</b>${esc(h.text[2].slice(0, 22))}…</div></td>`).join("") : `<td class="muted">no open-licence recording</td>`) + `</tr>`;
+  }).join("") + `</tbody></table></div>`;
+}
+function genRows(it) {
+  const refs = S.allRefs ? D.refs : [S.ref];
+  const out = [];
+  for (const s of D.systems) for (const r of refs) { const g = gen(it, s, r); if (g) out.push([s, r, g]); }
+  return out;
+}
+function renderDetail() {
+  const el = $("#detail");
+  if (S.tab === "phone") return renderPhone(el);
+  const it = D.homograph.find((x) => x.id === S.sel.homograph);
+  if (!it) { el.innerHTML = `<p class="muted">Pick an item on the left.</p>`; return; }
+  let h = `<h2>${esc(it.homograph)} <span class="tag">${esc(it.id)}</span> <span class="tag">${esc(it.pos || "")}</span>${it.stress_only ? ' <span class="tag">stress-only</span>' : ""}</h2>`;
+  h += `<div class="sent">${mark(it.text)}</div>`;
+  h += `<div class="callout">Intended sense (from the text): <b>★ ${esc(it.gold)}</b>. A ✗ means the instrument heard another sense; the system may really have said it. Listen and label what you hear.</div>`;
+  h += humanBlock(it);
+  h += `<div class="card"><h3>Generations <label style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="allrefs" ${S.allRefs ? "checked" : ""}> all reference conditions</label></h3><table><thead><tr><th>system · reference</th><th>audio</th><th>EXC heard</th><th>CTC heard</th><th>ASR heard</th><th>what you hear</th></tr></thead><tbody>`;
+  for (const [s, r, g] of genRows(it)) {
+    const k = key("homograph", s, r, it.id);
+    const e = evHom(it, g);
+    const gradeCell = Array.isArray(e) ? `<td>${e[0]}</td><td>${e[1]}</td>` : `<td colspan="2">${e}</td>`;
+    const lab = lbtns(k, [...it.senses.map((x) => x.wordid), "unclear"], (v) => v === "unclear" ? "unclear" : (v === it.gold ? "★ " : "") + v.replace(it.homograph + "_", "").replace(it.homograph, "base"));
+    h += `<tr><td>${esc(s)}<div class="src">${esc(r)}</div></td><td>${player(g.url)}</td>${gradeCell}<td class="src">${g.hyp != null ? esc(g.hyp) + `<br>WER ${fmt(g.wer, 2)}` : "–"}</td><td>${lab}</td></tr>`;
+  }
+  h += `</tbody></table><div class="legend"><span><i class="dot g"></i> matches the text</span><span><i class="dot r"></i> another sense</span><span><i class="dot g ring"></i> ring = CTC forced choice, filled = EXC</span></div></div>`;
+  el.innerHTML = h;
+  $("#allrefs").onchange = (e) => { S.allRefs = e.target.checked; renderDetail(); };
+}
+
+// ------------------------------------------------------------------ detail: phone edits
+function renderPhone(el) {
+  const it = D.phone.items.find((x) => x.id === S.sel.phone);
+  if (!it) { el.innerHTML = `<p class="muted">Pick a sentence on the left.</p>`; return; }
+  const voices = Object.keys(it.voices); if (!voices.includes(S.voice)) S.voice = voices[0];
+  const order = { c: 0, v: 1, k: 2, d: 3 }, KN = { c: "faithful", v: "vowel substituted", k: "consonant substituted", d: "consonant deleted" };
+  let h = `<h2>${esc(it.text)}</h2><div class="src">${esc(it.id)} · Kokoro, single-phone edit inside one word. Phone colors: percentile of that phone against native speech (red &lt; 1% = flagged, amber &lt; 10%); the dark outline is the edited phone.</div>
+    <div class="tabs" style="margin:10px 0">` + voices.map((v) => `<button class="${v === S.voice ? "on" : ""}" data-v="${v}">${esc(v)}</button>`).join("") + `</div>`;
+  h += `<div class="card"><table><thead><tr><th>rendition</th><th>audio</th><th>GOP-SF-PC percentile per phone</th><th>what you hear</th></tr></thead><tbody>`;
+  for (const r of [...it.voices[S.voice]].sort((a, b) => order[a.kind] - order[b.kind])) {
+    const words = [];
+    it.units.forEach((u, i) => { const w = it.unit_word[i]; (words[w] ||= []).push([u, i]); });
+    const strip = `<div class="strip">` + words.map((ws) => ws ? `<div class="w">` + ws.map(([u, i]) => {
+      const p = r.pct ? r.pct[i] : null;
+      return `<span class="chip ${pctCls(p)} ${r.target_unit === i ? "edit" : ""}" title="${esc(u)}: percentile ${fmt(p, 3)}">${esc(u)}</span>`;
+    }).join("") + `</div>` : "").join("") + `</div>`;
+    const ed = r.edit ? `<div class="src">edited word “${esc(it.words[it.unit_word[r.target_unit]])}”: /${esc(r.edit.from)}/ ${r.edit.to ? "→ /" + esc(r.edit.to) + "/" : "deleted"}${r.pct && r.pct[r.target_unit] != null ? ` · target phone percentile ${fmt(r.pct[r.target_unit], 3)} ${r.pct[r.target_unit] < D.phone.flag_percentile ? '<span class="bad">flagged</span>' : '<span class="muted">not flagged</span>'}` : ""}</div>` : "";
+    h += `<tr><td><b>${KN[r.kind]}</b><div class="src">${esc(r.split)}</div></td><td>${player(r.url)}${ed}</td><td>${strip}</td><td>${lbtns("phone|" + r.uttid, PHONEV, (v) => ({ natural: "sounds natural", mispronounced: "mispronounced", unclear: "unclear" }[v]))}</td></tr>`;
+  }
+  el.innerHTML = h + `</tbody></table></div>`;
+  el.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => { S.voice = b.dataset.v; renderDetail(); }));
+}
+const PHONEV = ["natural", "mispronounced", "unclear"];
+
+// ------------------------------------------------------------------ agreement panel
+function renderAgree() {
+  const pan = $("#agree");
+  let hom = { n: 0, exc: 0, ctc: 0, text_exc: 0 }, ph = { edMis: 0, edNat: 0, edFlagMis: 0, edFlagNat: 0, faMis: 0, faNat: 0 };
+  for (const [k, v] of Object.entries(L)) {
+    const said = v.said; if (said === "unclear") continue;
+    if (k.startsWith("homograph|")) {
+      const x = GK[k]; if (!x || x.gen.inst !== "exc" || !x.gen.ev) continue;
+      hom.n++; if (x.gen.ev.pred === said) hom.exc++; if (x.gen.ev.ctc_winner === said) hom.ctc++;
+    } else if (k.startsWith("phone|")) {
+      const x = PK[k.slice(6)]; if (!x) continue;
+      const mis = said === "mispronounced";
+      if (x.rend.kind === "c") { mis ? ph.faMis++ : ph.faNat++; }
+      else { const p = x.rend.pct && x.rend.pct[x.rend.target_unit]; const fl = p != null && p < D.phone.flag_percentile; mis ? (ph.edMis++, fl && ph.edFlagMis++) : (ph.edNat++, fl && ph.edFlagNat++); }
+    }
+  }
+  const nP = ph.edMis + ph.edNat + ph.faMis + ph.faNat;
+  let h = `<b>Your labels vs the instruments</b> <span class="muted">(only generations you labeled and did not mark unclear; small samples, not a benchmark)</span><table style="margin-top:6px"><tbody>`;
+  h += `<tr><td>Heteronyms (EXC-graded generations)</td><td>${hom.n} labeled</td><td>EXC matches what you heard: <b>${hom.n ? hom.exc + "/" + hom.n : "–"}</b></td><td>CTC forced choice matches: <b>${hom.n ? hom.ctc + "/" + hom.n : "–"}</b></td></tr>`;
+  h += `<tr><td>Phone edits</td><td>${nP} labeled</td><td>edits you heard as mispronounced: <b>${ph.edMis}</b>, flagged by GOP-SF-PC: <b>${ph.edFlagMis}</b></td><td>edits you heard as natural: <b>${ph.edNat}</b> · faithful takes heard as mispronounced: <b>${ph.faMis}</b></td></tr>`;
+  pan.innerHTML = h + `</tbody></table>`;
+}
+$("#agreeBtn").onclick = () => { const p = $("#agree"); p.style.display = p.style.display === "block" ? "none" : "block"; renderAgree(); };
+
+// ------------------------------------------------------------------ chrome
+function counts() { $("#counts").textContent = `${Object.keys(L).length} listener labels`; }
+function setupControls() {
+  const tabs = $("#tabs"); tabs.innerHTML = "";
+  [["homograph", "Heteronyms"], ["phone", "Phone edits"]].forEach(([k, n]) => {
+    const b = document.createElement("button"); b.textContent = n; b.className = k === S.tab ? "on" : "";
+    b.onclick = () => { S.tab = k; S.filt = "all"; S.sort = "id"; S.q = ""; $("#q").value = ""; setupControls(); renderList(); renderDetail(); };
+    tabs.appendChild(b);
+  });
+  $("#filt").innerHTML = FILTS[S.tab].map(([v, n]) => `<option value="${v}" ${v === S.filt ? "selected" : ""}>${n}</option>`).join("");
+  $("#sort").innerHTML = SORTS[S.tab].map(([v, n]) => `<option value="${v}" ${v === S.sort ? "selected" : ""}>${n}</option>`).join("");
+  $("#ref").style.display = S.tab === "phone" ? "none" : "";
+  $("#tokbox").innerHTML = D.judge ? `<span class="muted">label recording on</span> <button class="lb" id="tokbtn">token</button>` : `<span class="muted">read-only</span>`;
+  const tb = $("#tokbtn"); if (tb) tb.onclick = () => { const t = prompt("Label token:", token()); if (t != null) localStorage.setItem("gopToken", t); };
+}
+async function init() {
+  D = await (await fetch("/api/data")).json();
+  L = await (await fetch("/api/labels")).json();
+  const h = new URLSearchParams(location.hash.slice(1)).get("token"); if (h) { localStorage.setItem("gopToken", h); history.replaceState(null, "", location.pathname); }
+  for (const it of D.homograph) for (const [sr, g] of Object.entries(it.gens)) { const [s, r] = sr.split("|"); GK[key("homograph", s, r, it.id)] = { gen: g, item: it }; }
+  for (const sn of D.phone.items) for (const rs of Object.values(sn.voices)) for (const r of rs) PK[r.uttid] = { rend: r, sent: sn };
+  $("#ref").innerHTML = D.refs.map((r) => `<option value="${r}">${r}</option>`).join("");
+  $("#ref").onchange = (e) => { S.ref = e.target.value; renderList(); renderDetail(); };
+  $("#q").oninput = (e) => { S.q = e.target.value; renderList(); };
+  $("#filt").onchange = (e) => { S.filt = e.target.value; renderList(); };
+  $("#sort").onchange = (e) => { S.sort = e.target.value; renderList(); };
+  setupControls(); counts(); renderList(); renderDetail(); renderAgree();
+}
+init();
+</script>
+</body>
+</html>

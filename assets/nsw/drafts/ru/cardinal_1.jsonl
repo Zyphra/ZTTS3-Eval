@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "cardinal", "carrier": "Номер вашей медицинской карты — {}, сообщите его в регистратуре.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш номер в электронной очереди: {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Скажите, пожалуйста, это верный номер полиса: {}?", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Код записи к терапевту — {}, сохраните его до визита.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "По данным регистратуры, номер вашего направления — {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Назовите врачу номер талона: {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш идентификатор пациента в системе клиники: {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер договора на платные услуги: {}, проверьте его в квитанции.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Запишите, пожалуйста, номер обращения: {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Итоговая стоимость обследования по прайсу клиники составляет {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер вашего анализа в лаборатории — {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Для отмены записи продиктуйте оператору код {} и вашу фамилию.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Уточните, пожалуйста, номер амбулаторной карты — {}?", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "На вашем бланке указан номер {}, проверьте его перед приёмом.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш код доступа к результатам анализов: {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер заявки на вызов врача на дом — {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "В нашей базе ваш пациентский номер значится как {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, сверьте номер медицинского полиса: {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер больничного листа: {}, он уже передан работодателю.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Регистратура подтвердила запись, номер подтверждения — {}.", "domain": "clinic appointments", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер вашего лицевого счёта — {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Текущее показание счётчика воды: {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, передайте показание электросчётчика: {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер договора на газоснабжение — {}, укажите его при оплате.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Задолженность по вашему адресу составляет {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сверьте, пожалуйста, номер прибора учёта: {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваша заявка на ремонт зарегистрирована под номером {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Показание счётчика на конец периода — {}, верно?", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер квитанции за отопление: {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Абонентский номер в управляющей компании — {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Начислено к оплате за период {}, проверьте сумму в личном кабинете.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Код плательщика для оплаты коммунальных услуг: {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "По нашим данным, расход электроэнергии составил {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Укажите в платёжном поручении номер {} без пробелов.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер обращения в аварийную службу — {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Счётчик тепла показывает {}, сфотографируйте его для отчёта.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш лицевой счёт за водоснабжение: {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Назовите оператору номер договора — {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сумма перерасчёта по вашему счёту составила {}.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Новое показание счётчика газа: {}, отправьте его до конца месяца.", "domain": "utilities", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер вашего бронирования в системе — {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Код подтверждения поездки: {}, сохраните его.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, назовите номер заказа: {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш номер участника программы лояльности — {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Стоимость тура по текущему курсу составляет {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер брони в гостинице: {}, предъявите его на стойке.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Это правильный номер вашего билета: {}?", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер страхового полиса для поездки — {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Количество накопленных бонусных баллов: {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваша заявка на визу зарегистрирована под номером {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Укажите при заселении код бронирования {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Итоговая сумма за проживание составляет {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер ваучера на трансфер — {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Проверьте, пожалуйста, номер заказа на экскурсию: {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Агентство присвоило вашей заявке номер {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "На вашем счёте сейчас {} миль, их можно потратить на перелёт.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер возврата за отменённый рейс — {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш код для онлайн-регистрации: {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Запишите номер подтверждения аренды автомобиля — {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "В системе бронирования ваш заказ числится под номером {}.", "domain": "travel booking", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер вашего отправления в накладной — {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Трек-номер посылки: {}, по нему можно отследить доставку.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, продиктуйте курьеру код получения: {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваша посылка зарегистрирована под номером {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Объявленная ценность отправления составляет {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер накладной — {}, он указан на коробке.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Это верный номер заказа: {}?", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Код ячейки в постамате — {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Назовите в пункте выдачи номер {} и покажите паспорт.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер претензии по повреждённой посылке: {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш заказ передан в доставку, номер отправления {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сумма наложенного платежа при получении — {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер возвратной накладной для склада: {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Проверьте, пожалуйста, номер договора с курьерской службой — {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Отправление прибыло в сортировочный центр под номером {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Код подтверждения доставки: {}, никому его не сообщайте.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Укажите на бланке номер получателя {} разборчиво.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер клиента в службе доставки — {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Посылка ожидает вас, номер заказа {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Стоимость доставки по тарифу составила {}.", "domain": "parcel delivery", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер вашего заказа на кассе — {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш заказ на доставку принят под номером {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Код бронирования столика на вечер: {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Пожалуйста, назовите номер заказа у стойки выдачи: {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Итого по вашему счёту — {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер бонусной карты гостя: {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Это ваш номер заказа: {}?", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сумма банкета по предварительному расчёту составляет {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер чека — {}, сохраните его для возврата.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "У вас на карте накоплено {} баллов.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Код скидки для следующего визита: {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш заказ готов, номер {} на экране у кассы.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер подтверждения брони на вечер: {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Сообщите официанту код {}, и он применит скидку.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер договора на кейтеринг — {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Ваш промокод для доставки: {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Общая сумма за банкет по договору — {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Проверьте, пожалуйста, номер вашего заказа: {}.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер жалобы зарегистрирован как {}, менеджер свяжется с вами.", "domain": "restaurant", "author": "cardinal_1"}
+{"lang": "ru", "class": "cardinal", "carrier": "Номер вашей карты постоянного гостя — {}.", "domain": "restaurant", "author": "cardinal_1"}

@@ -1,0 +1,1184 @@
+{
+ "heteronym": [
+  {
+   "id": "homograph_en_0023",
+   "category": "exc_right_ctc_wrong",
+   "homograph": "construct",
+   "gold": "construct_nou",
+   "text": [
+    "Named variables can be created by using the /a exch def ",
+    "construct",
+    "."
+   ],
+   "senses": [
+    {
+     "wordid": "construct_nou",
+     "label": "noun",
+     "ipa": "'kɑːnˌstɹʌkt"
+    },
+    {
+     "wordid": "construct_vrb",
+     "label": "verb",
+     "ipa": "kən'stɹʌkt"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/e533ab7d9c1405.mp3",
+     "instrument": "exc",
+     "exc": "construct_nou",
+     "ctc": "construct_vrb",
+     "typ": {
+      "construct_nou": 0.2558139534883721,
+      "construct_vrb": 0.072992700729927
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/7f1a3bfdb2ac79.mp3",
+     "instrument": "exc",
+     "exc": "construct_nou",
+     "ctc": "construct_vrb",
+     "typ": {
+      "construct_nou": 0.03488372093023256,
+      "construct_vrb": 0.014598540145985401
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/1ba3b101f83a49.mp3",
+     "instrument": "exc",
+     "exc": "construct_nou",
+     "ctc": "construct_vrb",
+     "typ": {
+      "construct_nou": 0.7906976744186046,
+      "construct_vrb": 0.15328467153284672
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/e25bdf1df05120.mp3",
+     "instrument": "exc",
+     "exc": "construct_nou",
+     "ctc": "construct_vrb",
+     "typ": {
+      "construct_nou": 0.046511627906976744,
+      "construct_vrb": 0.014598540145985401
+     }
+    }
+   ],
+   "human": {
+    "construct_nou": [
+     {
+      "audio": "gop_listen/67ccf826f14e16.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "so they're not overturned every time you get a shift in political balance. and i'd like to think that with the industry on board, we can work our way to a clean energy standard that's ambitious but technically workable and bipartisan and set the ",
+       "construct",
+       " for us to take carbon out of the electric sector and do that in a fundamental way."
+      ]
+     },
+     {
+      "audio": "gop_listen/5403673394006b.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "do with being a buddha. so it seems much more like it's a social sort of ",
+       "construct",
+       ", like in the buddha's time for a woman to become king is just laughable."
+      ]
+     }
+    ],
+    "construct_vrb": [
+     {
+      "audio": "gop_listen/910ac26c3a4d74.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "if we had less compromise and resulting confusion, if we analyzed more carefully the respective meanings of culture and utility, we might find it easier to ",
+       "construct",
+       " a course of study which should be useful and liberal at the same time."
+      ]
+     },
+     {
+      "audio": "gop_listen/ad6be616232a5b.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "should it capsize, no great harm is done; and if it breaks down, or is found to have been badly made, an hour's labour will suffice to ",
+       "construct",
+       " another."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "homograph_en_0027",
+   "category": "exc_right_ctc_wrong",
+   "homograph": "converse",
+   "gold": "converse_adj-nou",
+   "text": [
+    "As well, ",
+    "converse",
+    " observations, as well as some historical events, have proven that this viewpoint is outdated and, overall, unsupported."
+   ],
+   "senses": [
+    {
+     "wordid": "converse_adj-nou",
+     "label": "adjective-noun",
+     "ipa": "'kɑːnvɚs"
+    },
+    {
+     "wordid": "converse_vrb",
+     "label": "verb",
+     "ipa": "kən'vɚs"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/16354c7e4d66d6.mp3",
+     "instrument": "exc",
+     "exc": "converse_adj-nou",
+     "ctc": "converse_vrb",
+     "typ": {
+      "converse_adj-nou": 0.17475728155339806,
+      "converse_vrb": 0.10344827586206896
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/1f0a4dc875ecf1.mp3",
+     "instrument": "exc",
+     "exc": "converse_adj-nou",
+     "ctc": "converse_vrb",
+     "typ": {
+      "converse_adj-nou": 0.18446601941747573,
+      "converse_vrb": 0.06896551724137931
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/6aa90ba6caf107.mp3",
+     "instrument": "exc",
+     "exc": "converse_adj-nou",
+     "ctc": "converse_vrb",
+     "typ": {
+      "converse_adj-nou": 0.5048543689320388,
+      "converse_vrb": 0.1206896551724138
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/16f1a566f22949.mp3",
+     "instrument": "exc",
+     "exc": "converse_adj-nou",
+     "ctc": "converse_vrb",
+     "typ": {
+      "converse_adj-nou": 0.18446601941747573,
+      "converse_vrb": 0.05172413793103448
+     }
+    }
+   ],
+   "human": {
+    "converse_adj-nou": [
+     {
+      "audio": "gop_listen/e6c65d4cd9d011.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "nay, further, have you never endeavored to recall the time, place, and circumstances of your former intercourse, and failing in this attempt, have almost believed that your spirits must have held ",
+       "converse",
+       " with each other in some state of being anterior to the present, and that you are only now occupied in a reminiscence of the past?\""
+      ]
+     },
+     {
+      "audio": "gop_listen/b9b325815b3064.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "processes are always quasi-static processes, but the ",
+       "converse",
+       " is not always true."
+      ]
+     }
+    ],
+    "converse_vrb": [
+     {
+      "audio": "gop_listen/54c0a841ca047b.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "the dominant race of pellucidar, david, have not yet learned that men ",
+       "converse",
+       " among themselves, or reason."
+      ]
+     },
+     {
+      "audio": "gop_listen/015dc5d22172a4.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "'in tears, emily! i would speak with you,' said he, 'i have much to say; conduct me to where we may ",
+       "converse",
+       "."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "homograph_en_0082",
+   "category": "exc_right_ctc_wrong",
+   "homograph": "isolate",
+   "gold": "isolate_nou",
+   "text": [
+    "11,11'-Dideoxyverticillin A, an ",
+    "isolate",
+    " of marine Penicillium, was used to create dozens of semi-synthetic anticancer compounds."
+   ],
+   "senses": [
+    {
+     "wordid": "isolate_nou",
+     "label": "noun",
+     "ipa": "'aɪsələt"
+    },
+    {
+     "wordid": "isolate",
+     "label": "verb",
+     "ipa": "'aɪsəˌleɪt"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/c956e836d7dc6b.mp3",
+     "instrument": "exc",
+     "exc": "isolate_nou",
+     "ctc": "isolate",
+     "typ": {
+      "isolate_nou": 0.8648648648648649,
+      "isolate": 0.45871559633027525
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/bfe92c076591b6.mp3",
+     "instrument": "exc",
+     "exc": "isolate_nou",
+     "ctc": "isolate",
+     "typ": {
+      "isolate_nou": 0.5945945945945946,
+      "isolate": 0.2018348623853211
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/99306d566fc3a4.mp3",
+     "instrument": "exc",
+     "exc": "isolate_nou",
+     "ctc": "isolate",
+     "typ": {
+      "isolate_nou": 0.8378378378378378,
+      "isolate": 0.5871559633027523
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/c7f42c16e5c9b4.mp3",
+     "instrument": "exc",
+     "exc": "isolate_nou",
+     "ctc": "isolate",
+     "typ": {
+      "isolate_nou": 0.7297297297297297,
+      "isolate": 0.24770642201834864
+     }
+    }
+   ],
+   "human": {
+    "isolate_nou": [
+     {
+      "audio": "gop_listen/21450853c119d8.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "we did also, we had this, the one case that's been linked to the environment came from a bird. it came from a cockatoo. someone had a pet cockatoo and they got cryptococcus from their cockatoo. but there wasn't a series of isolates, unfortunately, from the cockatoo. it was just a single ",
+       "isolate",
+       ". great. we've got our last question."
+      ]
+     },
+     {
+      "audio": "gop_listen/82ce2ec58ee307.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "within an ",
+       "isolate",
+       ", there are then one or more v8 contexts."
+      ]
+     }
+    ],
+    "isolate": [
+     {
+      "audio": "gop_listen/cc7e733afa789d.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "the bourgeoisie tried to ",
+       "isolate",
+       " the revolutionary army."
+      ]
+     },
+     {
+      "audio": "gop_listen/a55360faeaa2ee.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "it accounts for the tendency to ",
+       "isolate",
+       " intellectual matters till knowledge is scholastic, academic, and professionally technical, and for the widespread conviction that liberal education is opposed to the requirements of an education which shall count in the vocations of life."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "homograph_en_0094",
+   "category": "ctc_right_exc_wrong",
+   "homograph": "precipitate",
+   "gold": "precipitate_vrb",
+   "text": [
+    "Upon addition of ammonium sulfate to the solution and damping in of the solution, ferric ammonium sulfate crystals will ",
+    "precipitate",
+    "."
+   ],
+   "senses": [
+    {
+     "wordid": "precipitate_adj-nou",
+     "label": "adjective-noun",
+     "ipa": "pɹə'sɪpətət"
+    },
+    {
+     "wordid": "precipitate_vrb",
+     "label": "verb",
+     "ipa": "pɹə'sɪpəˌteɪt"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/a2325ba445d8c1.mp3",
+     "instrument": "exc",
+     "exc": "precipitate_adj-nou",
+     "ctc": "precipitate_vrb",
+     "typ": {
+      "precipitate_adj-nou": 0.3188405797101449,
+      "precipitate_vrb": 0.22033898305084745
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/0f5d34849984cc.mp3",
+     "instrument": "exc",
+     "exc": "precipitate_adj-nou",
+     "ctc": "precipitate_vrb",
+     "typ": {
+      "precipitate_adj-nou": 0.2318840579710145,
+      "precipitate_vrb": 0.13559322033898305
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/af73a6def98790.mp3",
+     "instrument": "exc",
+     "exc": "precipitate_adj-nou",
+     "ctc": "precipitate_vrb",
+     "typ": {
+      "precipitate_adj-nou": 0.10144927536231885,
+      "precipitate_vrb": 0.06779661016949153
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/d56a7eb1a1f959.mp3",
+     "instrument": "exc",
+     "exc": "precipitate_adj-nou",
+     "ctc": "precipitate_vrb",
+     "typ": {
+      "precipitate_adj-nou": 0.028985507246376812,
+      "precipitate_vrb": 0.01694915254237288
+     }
+    }
+   ],
+   "human": {
+    "precipitate_adj-nou": [
+     {
+      "audio": "gop_listen/3ebb7c70578d53.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "thus downward from a bank ",
+       "precipitate",
+       ", we found resounding that dark tinted water, so that it soon the ear would have offended."
+      ]
+     },
+     {
+      "audio": "gop_listen/4caf22a4069cf1.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "but its elevation was enough to secure it good drainage and a growth of more varied herb and bush than that of the moss covered tundra, with here and there a little open space of turf and real grass which afforded its tenants room to bask deliciously in the glow of the ",
+       "precipitate",
+       " summer."
+      ]
+     }
+    ],
+    "precipitate_vrb": [
+     {
+      "audio": "gop_listen/317ba49023b6f1.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "by a rapid movement, which the gendarme's practiced eye had perceived, dantes sprang forward to ",
+       "precipitate",
+       " himself into the sea; but four vigorous arms seized him as his feet quitted the bottom of the boat."
+      ]
+     },
+     {
+      "audio": "gop_listen/7e42aeb940deab.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "tea, coffee, or tannin, to ",
+       "precipitate",
+       " the alkaloid."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "homograph_en_0083",
+   "category": "ctc_right_exc_wrong",
+   "homograph": "lead",
+   "gold": "lead_nou",
+   "text": [
+    "When freshly cut, ",
+    "lead",
+    " is bluish-white"
+   ],
+   "senses": [
+    {
+     "wordid": "lead_nou",
+     "label": "material",
+     "ipa": "'lɛd"
+    },
+    {
+     "wordid": "lead_nou-vrb",
+     "label": "noun-verb",
+     "ipa": "'liːd"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/80e2acec67684f.mp3",
+     "instrument": "exc",
+     "exc": "lead_nou-vrb",
+     "ctc": "lead_nou",
+     "typ": {
+      "lead_nou": 0.0673076923076923,
+      "lead_nou-vrb": 0.15789473684210525
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/e8b5712a45a7b2.mp3",
+     "instrument": "exc",
+     "exc": "lead_nou",
+     "ctc": "lead_nou",
+     "typ": {
+      "lead_nou": 0.10576923076923077,
+      "lead_nou-vrb": 0.06578947368421052
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/e171a76a2524a7.mp3",
+     "instrument": "exc",
+     "exc": "lead_nou-vrb",
+     "ctc": "lead_nou",
+     "typ": {
+      "lead_nou": 0.009615384615384616,
+      "lead_nou-vrb": 0.013157894736842105
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/f172e020027eb8.mp3",
+     "instrument": "exc",
+     "exc": "lead_nou-vrb",
+     "ctc": "lead_nou",
+     "typ": {
+      "lead_nou": 0.019230769230769232,
+      "lead_nou-vrb": 0.07894736842105263
+     }
+    }
+   ],
+   "human": {
+    "lead_nou": [
+     {
+      "audio": "gop_listen/a8ff2b97f00f43.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "after decorating the actor with a bit of blue ribbon on which miriam painstakingly printed \"first premium\" with a ",
+       "lead",
+       " pencil, he was escorted to the head of the table and congratulated roundly upon being able not only to act but to cook."
+      ]
+     },
+     {
+      "audio": "gop_listen/e1b8205cbb287b.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "broad ",
+       "lead",
+       " opened along land to castle rock, three hundred to four hundred yds."
+      ]
+     }
+    ],
+    "lead_nou-vrb": [
+     {
+      "audio": "gop_listen/12156c404329ff.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "the whole thing had been carefully planned, and the trusty servant, who had been instructed how to act, extracted everything from the dead man's pockets that would ",
+       "lead",
+       " to identification."
+      ]
+     },
+     {
+      "audio": "gop_listen/d341407a84cfaf.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "the young fellow, who was both clever and handsome, started off whithersoever fate might ",
+       "lead",
+       " him."
+      ]
+     }
+    ]
+   },
+   "judgment": {
+    "by": "benchmark owner",
+    "date": "2026-10-28",
+    "verdict": "exc_correct",
+    "note": "\"exc is correct for lead\" (text intends lead_nou /lɛd/; zonos2 and kokoro EXC heard lead_nou-vrb /liːd/ while the CTC forced choice said lead_nou)"
+   }
+  },
+  {
+   "id": "homograph_en_0011",
+   "category": "both_wrong",
+   "homograph": "celtic",
+   "gold": "celtic",
+   "text": [
+    "The first known inhabitants were the Vettones, a pre-Roman ",
+    "Celtic",
+    " people."
+   ],
+   "senses": [
+    {
+     "wordid": "celtic_adj-nou-sports",
+     "label": "sports team",
+     "ipa": "'sɛltək"
+    },
+    {
+     "wordid": "celtic",
+     "label": "ethnicity / language",
+     "ipa": "'kɛltək"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/a8696d70e9a878.mp3",
+     "instrument": "exc",
+     "exc": "celtic_adj-nou-sports",
+     "ctc": "celtic_adj-nou-sports",
+     "typ": {
+      "celtic_adj-nou-sports": 0.967741935483871,
+      "celtic": 0.25217391304347825
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/7161cf62d5e443.mp3",
+     "instrument": "exc",
+     "exc": "celtic",
+     "ctc": "celtic",
+     "typ": {
+      "celtic_adj-nou-sports": 0.5806451612903226,
+      "celtic": 0.8956521739130435
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/62c023e141fdaa.mp3",
+     "instrument": "exc",
+     "exc": "celtic",
+     "ctc": "celtic",
+     "typ": {
+      "celtic_adj-nou-sports": 0.5806451612903226,
+      "celtic": 0.9043478260869565
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/21a479b552ae6a.mp3",
+     "instrument": "exc",
+     "exc": "celtic",
+     "ctc": "celtic",
+     "typ": {
+      "celtic_adj-nou-sports": 0.5806451612903226,
+      "celtic": 0.9565217391304348
+     }
+    }
+   ],
+   "human": {
+    "celtic_adj-nou-sports": [
+     {
+      "audio": "gop_listen/6fab55b1c1b786.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "i'm a ",
+       "celtic",
+       " fan."
+      ]
+     },
+     {
+      "audio": "gop_listen/adc325a3726099.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "the two brands are also former sponsors of rangers and ",
+       "celtic",
+       ". the clubs have worn strips with coors light logos for exhibitions in north america, while elsewhere the strips promoted carling, which is not offered in the united states. coors is also the official beer sponsor of nascar and formerly the nfl until bud light replaced it in 2011."
+      ]
+     }
+    ],
+    "celtic": [
+     {
+      "audio": "gop_listen/26bcb49b3ba1be.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "he was never again to see the familiar faces round the turf fire, or to hear the familiar notes of the old ",
+       "celtic",
+       " songs. the ocean was to roll between him and the dwelling of his greyheaded parents and his blooming sweetheart."
+      ]
+     },
+     {
+      "audio": "gop_listen/843f9c2b4680b3.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "== history == === origins === the parisi, a sub-tribe of the ",
+       "celtic",
+       " senuans, inhabited the paris area from around the middle of the 3rd century bc."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "homograph_en_0089",
+   "category": "stress_only",
+   "homograph": "perfume",
+   "gold": "perfume_nou",
+   "text": [
+    "Kit has managed to keep a handkerchief from Olga, and Christina and her friends start tracing the ",
+    "perfume",
+    " on it."
+   ],
+   "senses": [
+    {
+     "wordid": "perfume_nou",
+     "label": "noun",
+     "ipa": "'pɚˌfjuːm"
+    },
+    {
+     "wordid": "perfume_vrb",
+     "label": "verb",
+     "ipa": "pɚ'fjuːm"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/ce0d1b4da958d2.mp3",
+     "instrument": "exc",
+     "exc": "perfume_vrb",
+     "ctc": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.948051948051948,
+      "perfume_vrb": 1.0
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/395bddca63a45e.mp3",
+     "instrument": "exc",
+     "exc": "perfume_vrb",
+     "ctc": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.948051948051948,
+      "perfume_vrb": 1.0
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/81903de1b9cbe0.mp3",
+     "instrument": "exc",
+     "exc": "perfume_vrb",
+     "ctc": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.9935064935064936,
+      "perfume_vrb": 1.0
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/e534ae360ad8f3.mp3",
+     "instrument": "exc",
+     "exc": "perfume_nou",
+     "ctc": "perfume_nou",
+     "typ": {
+      "perfume_nou": 0.9415584415584416,
+      "perfume_vrb": 0.9090909090909091
+     }
+    }
+   ],
+   "human": {
+    "perfume_nou": [
+     {
+      "audio": "gop_listen/55a25561a99c79.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "but scarcely had he done so when the centaurs caught the ",
+       "perfume",
+       " of the rare old wine, and, armed with stones and pine clubs, surrounded the cave of pholus."
+      ]
+     },
+     {
+      "audio": "gop_listen/938919b95c208f.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "there is none like him for strength, with all his gentle ",
+       "perfume",
+       " folded close to his heart."
+      ]
+     }
+    ],
+    "perfume_vrb": [
+     {
+      "audio": "gop_listen/76a6cba0b44c0d.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "shave the soap and put it in a small tin basin or cup; place it on the fire in a dish of boiling water; when melted, add the alcohol, and remove from the fire; stir in oil of bergamot sufficient to ",
+       "perfume",
+       " it."
+      ]
+     },
+     {
+      "audio": "gop_listen/d5202ed02c2de1.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "then the eunuchs went forth that they might ",
+       "perfume",
+       " the hammam for the brides; so they scented it with rosewater and willow flower water and pods of musk, and fumigated it with kakili eaglewood and ambergris."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "homograph_en_0114",
+   "category": "stress_only",
+   "homograph": "transplant",
+   "gold": "transplant_vrb",
+   "text": [
+    "He decides to take out his heart and ",
+    "transplant",
+    " it into him after he was diagnosed with a weak one."
+   ],
+   "senses": [
+    {
+     "wordid": "transplant_nou",
+     "label": "noun",
+     "ipa": "'tɹænsˌplænt"
+    },
+    {
+     "wordid": "transplant_vrb",
+     "label": "verb",
+     "ipa": "ˌtɹæns'plænt"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/9e852e3e42f9ac.mp3",
+     "instrument": "exc",
+     "exc": "transplant_vrb",
+     "ctc": "transplant_nou",
+     "typ": {
+      "transplant_nou": 0.7619047619047619,
+      "transplant_vrb": 0.8412698412698413
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/d3dfc788274270.mp3",
+     "instrument": "exc",
+     "exc": "transplant_vrb",
+     "ctc": "transplant_nou",
+     "typ": {
+      "transplant_nou": 0.7047619047619048,
+      "transplant_vrb": 0.9682539682539683
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/d8d829a30cbb1b.mp3",
+     "instrument": "exc",
+     "exc": "transplant_vrb",
+     "ctc": "transplant_nou",
+     "typ": {
+      "transplant_nou": 0.580952380952381,
+      "transplant_vrb": 0.8571428571428571
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/5ce02b24a54322.mp3",
+     "instrument": "exc",
+     "exc": "transplant_vrb",
+     "ctc": "transplant_nou",
+     "typ": {
+      "transplant_nou": 0.6190476190476191,
+      "transplant_vrb": 0.8412698412698413
+     }
+    }
+   ],
+   "human": {
+    "transplant_nou": [
+     {
+      "audio": "gop_listen/ce07742dbc353d.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "we're keenly aware that the investment in this facility is really an investment in hope for ",
+       "transplant",
+       " patients."
+      ]
+     },
+     {
+      "audio": "gop_listen/6d56f8155fb0f4.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "ib tauris. isbn 1-84511-012-9. delmonico, n. . the history of indic monotheism and modern chaitanya vaishnavism. the hare krishna movement – the pocharismatic fate of a religious ",
+       "transplant",
+       ". columbia university press. isbn 9-0-1-1-1-1."
+      ]
+     }
+    ],
+    "transplant_vrb": [
+     {
+      "audio": "gop_listen/05e4ca15f69b4e.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "meanwhile, a key nazi doctrine was, living space, for aryans only, or, lebensraum, which was a vast undertaking to ",
+       "transplant",
+       " aryans throughout poland, much of eastern europe and the baltic nations, and all of western russia and the ukraine."
+      ]
+     },
+     {
+      "audio": "gop_listen/458d2f16500506.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "",
+       "transplant",
+       " we have to give chemotherapy chemotherapy"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "homograph_en_0091",
+   "category": "stress_only",
+   "homograph": "pervert",
+   "gold": "pervert_nou",
+   "text": [
+    "After the war, a \"",
+    "Pervert",
+    " Elimination Campaign\" was initiated in Washington D.C. by the U.S. Park Police."
+   ],
+   "senses": [
+    {
+     "wordid": "pervert_nou",
+     "label": "noun",
+     "ipa": "'pɚvɚt"
+    },
+    {
+     "wordid": "pervert_vrb",
+     "label": "verb",
+     "ipa": "pɚ'vɚt"
+    }
+   ],
+   "gens": [
+    {
+     "system": "zonos2",
+     "audio": "gop_listen/b077b9302e4bf2.mp3",
+     "instrument": "exc",
+     "exc": "pervert_nou",
+     "ctc": "pervert_nou",
+     "typ": {
+      "pervert_nou": 0.6875,
+      "pervert_vrb": 0.25
+     }
+    },
+    {
+     "system": "voxcpm2",
+     "audio": "gop_listen/400e4c0a3aba88.mp3",
+     "instrument": "exc",
+     "exc": "pervert_nou",
+     "ctc": "pervert_nou",
+     "typ": {
+      "pervert_nou": 0.59375,
+      "pervert_vrb": 0.19642857142857142
+     }
+    },
+    {
+     "system": "qwen3-1.7b",
+     "audio": "gop_listen/bbe549e89004c6.mp3",
+     "instrument": "exc",
+     "exc": "pervert_vrb",
+     "ctc": "pervert_nou",
+     "typ": {
+      "pervert_nou": 0.328125,
+      "pervert_vrb": 0.35714285714285715
+     }
+    },
+    {
+     "system": "kokoro",
+     "audio": "gop_listen/b7c2c9111dd017.mp3",
+     "instrument": "exc",
+     "exc": "pervert_nou",
+     "ctc": "pervert_nou",
+     "typ": {
+      "pervert_nou": 0.34375,
+      "pervert_vrb": 0.10714285714285714
+     }
+    }
+   ],
+   "human": {
+    "pervert_nou": [
+     {
+      "audio": "gop_listen/fb132553be2477.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "i'm not a ",
+       "pervert",
+       "."
+      ]
+     },
+     {
+      "audio": "gop_listen/76628a143590d3.mp3",
+      "corpus": "LibriTTS",
+      "text": [
+       "at first he refused to listen to that better voice; or listened only to ",
+       "pervert",
+       "."
+      ]
+     }
+    ],
+    "pervert_vrb": [
+     {
+      "audio": "gop_listen/8acefdf8a396eb.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "may fanaticism no longer ",
+       "pervert",
+       " it."
+      ]
+     },
+     {
+      "audio": "gop_listen/3d4975329ee1b9.mp3",
+      "corpus": "Granary/YODAS",
+      "text": [
+       "not many direct human documents. this is one of these few books. not only has this book the interest of the human document, but it is also a striking proof of the power of the human soul. alexander berkman spent 14 years in prison, under perhaps more than commonly harsh and severe conditions. prison life tends to destroy the body, weaken the mind, and ",
+       "pervert",
+       " the character."
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "phone": [
+  {
+   "id": "inj_0044_am_michael_d",
+   "category": "flagged",
+   "voice": "am_michael",
+   "kind": "d",
+   "word": "grass",
+   "edit": {
+    "from": "ɹ",
+    "to": ""
+   },
+   "phone": "ɹ",
+   "text": "The game is played on grass, and the grass around the hole is mown shorter and called the green.",
+   "faithful": {
+    "audio": "gop_listen/c1692e582bf640.mp3",
+    "pct": 0.9425417664169492
+   },
+   "edited": {
+    "audio": "gop_listen/311d8a45ccb9f0.mp3",
+    "pct": 0.002022040827251155
+   }
+  },
+  {
+   "id": "inj_0098_af_heart_k",
+   "category": "flagged",
+   "voice": "af_heart",
+   "kind": "k",
+   "word": "bring",
+   "edit": {
+    "from": "b",
+    "to": "t͡ʃ"
+   },
+   "phone": "b",
+   "text": "This can be easily done by using a relatively quiet alarm clock to bring you to consciousness without fully waking you.",
+   "faithful": {
+    "audio": "gop_listen/9633a11c2ff527.mp3",
+    "pct": 0.024930418337668334
+   },
+   "edited": {
+    "audio": "gop_listen/2f201f44efb07d.mp3",
+    "pct": 0.005006238764176133
+   }
+  },
+  {
+   "id": "inj_0040_af_heart_k",
+   "category": "flagged",
+   "voice": "af_heart",
+   "kind": "k",
+   "word": "Parts",
+   "edit": {
+    "from": "ɹ",
+    "to": "b"
+   },
+   "phone": "ɹ",
+   "text": "Vikings used the Russian waterways to get to the Black Sea and Caspian Sea. Parts of these routes can still be used. Check possible need for special permits, which may be difficult to get.",
+   "faithful": {
+    "audio": "gop_listen/ac6f6cc9766b2d.mp3",
+    "pct": 0.7554673595599977
+   },
+   "edited": {
+    "audio": "gop_listen/eb9add5d7a6be7.mp3",
+    "pct": 7.582282430481454e-05
+   }
+  },
+  {
+   "id": "inj_0068_af_heart_k",
+   "category": "missed",
+   "voice": "af_heart",
+   "kind": "k",
+   "word": "proxies",
+   "edit": {
+    "from": "ɹ",
+    "to": "w"
+   },
+   "phone": "ɹ",
+   "text": "They are superior to web proxies for several reasons: They re-route all Internet traffic, not only http.",
+   "faithful": {
+    "audio": "gop_listen/05532526ada210.mp3",
+    "pct": 0.5612402821002613
+   },
+   "edited": {
+    "audio": "gop_listen/93737715608574.mp3",
+    "pct": 0.0257038090236599
+   }
+  },
+  {
+   "id": "inj_0074_af_heart_k",
+   "category": "missed",
+   "voice": "af_heart",
+   "kind": "k",
+   "word": "and",
+   "edit": {
+    "from": "d",
+    "to": "d͡ʒ"
+   },
+   "phone": "d",
+   "text": "With the change from the quarter to the half mile run, speed becomes of much less importance and endurance becomes an absolute necessity.",
+   "faithful": {
+    "audio": "gop_listen/16354b5589f31d.mp3",
+    "pct": 0.8162640263745669
+   },
+   "edited": {
+    "audio": "gop_listen/494f2f3f0cdc75.mp3",
+    "pct": 0.7259006746433343
+   }
+  },
+  {
+   "id": "inj_0050_am_michael_v",
+   "category": "missed",
+   "voice": "am_michael",
+   "kind": "v",
+   "word": "electrons",
+   "edit": {
+    "from": "ə",
+    "to": "oʊ"
+   },
+   "phone": "ə",
+   "text": "Its a very complex entity which consists, according to a simplified Bohr model, of a central nucleus orbited by electrons, somewhat similar to planets orbiting the sun - see Figure 1.1.",
+   "faithful": {
+    "audio": "gop_listen/8fdb34bf63a49c.mp3",
+    "pct": 0.2005250203878916
+   },
+   "edited": {
+    "audio": "gop_listen/f5d99ca53d453d.mp3",
+    "pct": 0.2526320276234011
+   }
+  },
+  {
+   "id": "inj_0064_am_michael_d",
+   "category": "false_alarm",
+   "voice": "am_michael",
+   "kind": "d",
+   "word": "circumstances",
+   "edit": {
+    "from": "ɹ",
+    "to": ""
+   },
+   "phone": "ɹ",
+   "text": "Taxis are not generally used by families in Charlotte, though they can be of some use in certain circumstances.",
+   "faithful": {
+    "audio": "gop_listen/e4d0393e584857.mp3",
+    "pct": 0.00308664403400015
+   },
+   "edited": {
+    "audio": "gop_listen/19719585322a96.mp3",
+    "pct": 0.011330699522284552
+   }
+  }
+ ],
+ "category_sizes": {
+  "heteronym": {
+   "exc_right_ctc_wrong": 28,
+   "ctc_right_exc_wrong": 5,
+   "both_wrong": 8,
+   "stress_only": 12,
+   "_both_right": 63
+  },
+  "phone": {
+   "flagged": 33,
+   "missed": 314,
+   "false_alarm": 11
+  }
+ },
+ "notes": {
+  "systems": [
+   "zonos2",
+   "voxcpm2",
+   "qwen3-1.7b",
+   "kokoro"
+  ],
+  "reference": "clean",
+  "human_sources": "LibriTTS (CC BY 4.0) and Granary/YODAS (CC BY); VoxBlink2/Emilia are never exported",
+  "selection": "sha256 of the item id within each category, independent of the result",
+  "neither_gate": "EXC answers are shown without the `neither` gate (dropped 2026-12; decided again from the stored typicalities). The examples and the category counts are those of the selection run, made with the gate on."
+ }
+}

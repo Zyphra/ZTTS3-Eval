@@ -1,0 +1,100 @@
+{"lang": "en", "class": "money", "carrier": "Your total today comes to {} after the member discount.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The jacket you asked about is on sale for {} this week.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Would you like to pay the remaining {} by card or in cash?", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We have refunded {} to the card you used for this purchase.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your store credit balance is now {}.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Is it true that these boots were marked down to {}?", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The gift card you are holding still carries {} in credit.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Please confirm that you want to put {} toward your layaway plan.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "With the coupon applied, the blender now costs {} at checkout.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your return was processed and {} will appear on your statement soon.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Can you tell me why the shelf tag says {} for this lamp?", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Members save {} on this purchase when they scan their loyalty card.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The price match request was approved, so you get {} back.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Customers who spend {} or more qualify for free gift wrapping.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Please hand the cashier {} and keep the receipt for your records.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The exchange left a difference of {} in your favor.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Our layaway deposit for that sofa is {}, payable today.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Did the clerk really charge you {} for the extended warranty?", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "I can offer you {} in store credit for the damaged item.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "After tax, the grocery order totals {}.", "domain": "retail", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your copay for tomorrow's visit with the dermatologist is {}.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The clinic charges {} for appointments missed without notice.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Please bring {} to cover the remaining balance at check in.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your insurance covered most of the visit, leaving {} for you to pay.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The lab work ordered by your doctor will cost {} without coverage.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Could you confirm whether the physical therapy session is still {}?", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We received your payment of {} for last week's consultation.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "A deposit of {} holds your slot for the dental cleaning.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your outstanding balance with our office is {} as of today.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The flu shot is free for members, but walk ins pay {}.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Please note that the late cancellation fee is {}.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your account shows a credit of {} from the overpaid visit.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The specialist referral comes with an estimated charge of {}.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Did you know your annual checkup only costs {} with this plan?", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We will send a bill for {} after your insurer reviews the claim.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The new patient registration requires a payment of {} today.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your payment plan sets the monthly installment at {}.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Remember that {} is due before we can book your follow up.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The eye exam and lens fitting together come to {}.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Our billing team has waived {} from your last invoice.", "domain": "clinic appointments", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your bill tonight comes to {} before the tip.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The chef's tasting menu is priced at {} per guest.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Would you like to leave {} as a tip for your server?", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We require a deposit of {} for large party reservations.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The catering order for Friday will cost {} in total.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Is the brunch buffet still {} on weekends?", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your gift voucher covers {} of tonight's meal.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The corkage fee for bringing your own wine is {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Please note that {} has been added for the private room.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Each person's share of the dinner bill is {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Our delivery minimum is {}, so please add something else.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The happy hour platter is only {} until closing.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "I'm sorry, but the lobster special is {} tonight.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We charged {} to the card ending in the digits you provided.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Could you split the remaining {} between these cards?", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your loyalty reward takes {} off your next visit.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The wedding rehearsal dinner package starts at {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Today's lunch combo with soup and salad costs {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "A cancellation within a day of the event forfeits {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your takeout order is ready, and the total is {}.", "domain": "restaurant", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your next phone bill will be {} after the promotional credit.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The unlimited data plan costs {} each month with autopay.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We noticed a roaming charge of {} on your latest statement.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your account is past due by {}, so please make a payment.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Upgrading to the new handset requires a down payment of {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Can you explain why my internet bill went up to {}?", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The early termination fee for your contract is {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We have applied a courtesy credit of {} to your account.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your prepaid balance has dropped to {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Adding another line to your family plan costs {} monthly.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Please pay {} to restore service on your mobile line.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The installation fee for fiber at your address is {}.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your device protection plan renews at {} next cycle.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Did you mean to top up your prepaid account with {}?", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "International calls this period added {} to your bill.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We can waive the activation fee of {} if you sign today.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The router rental appears as {} on your invoice.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your remaining device balance is {}, payable over the contract term.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Switching plans now would save you {} on the next bill.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "A payment of {} was received from your bank this morning.", "domain": "telecom", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Shipping this package overnight will cost {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your parcel is held at customs until a duty of {} is paid.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The declared value of the shipment is {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Please pay {} on delivery to receive your package.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Insurance for this parcel covers losses up to {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Why was I charged {} for redelivery of my order?", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We have credited {} for the late arrival of your shipment.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Express handling adds {} to the cost of your label.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The courier collected {} in cash for the delivered item.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your claim for the damaged parcel was approved for {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Storage at the depot is charged at {} per day after the grace period.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Could you confirm the oversized package surcharge of {}?", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Standard ground shipping to that address comes to {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The sender has prepaid {} for return postage.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "An import tax of {} must be settled before release.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Your monthly shipping account shows charges of {}.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "We refunded {} because the guaranteed delivery window was missed.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Packing materials for your box cost {} at the counter.", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "Is {} the right amount for weekend delivery to a rural area?", "domain": "parcel delivery", "author": "money_2"}
+{"lang": "en", "class": "money", "carrier": "The fuel surcharge on this shipment amounts to {}.", "domain": "parcel delivery", "author": "money_2"}

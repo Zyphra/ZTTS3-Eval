@@ -1,0 +1,100 @@
+{"lang": "ru", "class": "measure", "carrier": "На этикетке товара указано {}, проверьте перед покупкой.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пожалуйста, здесь действительно {}?", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "По данным склада, остаток этой позиции составляет {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Продавец отмерил {} и упаковал покупку.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "В карточке товара значится {}, но покупатель сомневается.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Отпустите мне, пожалуйста, {} вот этого сыра.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Новая упаковка рассчитана на {}, как и прежняя.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Уточните у кассира, верно ли указано {} на ценнике.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Мы получили партию, где на коробке написано {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Покупатель попросил отрезать {} ткани для штор.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "На витрине теперь показано {} для каждой модели.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Согласно инструкции производителя, предел составляет {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, вы можете взвесить ещё {} яблок?", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "В описании на сайте стоит {}, обновите данные в магазине.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Проверьте, пожалуйста, показывают ли весы {} без тары.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Продавец сообщил, что в наличии осталось {} этого товара.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Для этой модели заявлено {}, уточните в отделе.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Мне нужно {} краски для ремонта кухни.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Покупатель хочет вернуть товар, на котором написано {}.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Запишите в накладную {} и передайте старшему продавцу.", "domain": "retail", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Врач назначил {} этого препарата утром и вечером.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Пожалуйста, не превышайте {} в течение суток.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Провизор уточнил, что во флаконе содержится {} раствора.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "На упаковке сиропа указано {}, сверьтесь с рецептом.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Вчера вечером градусник у ребёнка показал {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, на флаконе этого средства действительно написано {}?", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Для хранения этого лекарства производитель указывает предел {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Фармацевт рекомендовал принимать {} после еды.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "В рецепте записано {}, проверьте дозировку ещё раз.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Для разведения препарата вода должна показывать {} на термометре.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Уточните, пожалуйста, есть ли у вас тюбик на {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Масса таблетки, согласно инструкции, составляет {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Ваш заказ из аптеки весит {}, его доставят завтра.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Педиатр разрешил давать {} в день, не больше.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Мы можем предложить упаковку на {} по акции.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Шприц для этого лекарства рассчитан на {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Отметьте в карте пациента {} и время приёма.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Пожалуйста, налейте в мерный стакан ровно {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Аптека получила новую партию, где флакон содержит {}.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Если показатель превысит {}, обратитесь к врачу.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Порция стейка в нашем меню весит {}.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Шеф просит выставить {} на духовке перед выпечкой.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пожалуйста, сколько это блюдо весит, правда {}?", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "В рецепте соуса указано {} сливок.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Повар добавил {} муки в тесто для пиццы.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Гостю принесли графин на {} домашнего лимонада.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Для этого супа нам нужно {} говяжьего бульона.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Пожалуйста, закажите у поставщика {} свежей рыбы.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "От центральной площади до нашего ресторана примерно {}.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Термометр в кофемашине должен показывать {}, проверьте настройки.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Официант уточнил, что бокал вмещает {} вина.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "В меню указано {} для салата с креветками.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Мясо готово, когда термометр внутри показывает {}.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Запишите в технологическую карту {} сахара на порцию.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, можно заказать {} пельменей навынос?", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Холодильник для десертов должен держать {}, проверьте датчик.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Кондитер отмерил {} сливочного масла для крема.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "От парковки до банкетного зала нужно пройти {}.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Бармен наливает {} сиропа в каждый коктейль.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "На печи для хлеба выставлено {}, не меняйте настройки.", "domain": "restaurant", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "До ближайшего банкомата от вашего адреса примерно {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "От станции метро до нашего отделения всего {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Слиток, хранящийся в ячейке, весит {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пожалуйста, ячейка вмещает {} документов?", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Датчик в хранилище сейчас показывает {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Клиент указал в анкете, что расстояние до работы {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Монеты в мешке весят {}, сверьте с описью.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Инкассаторская сумка не должна весить больше {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Запишите в договор залога, что масса изделия {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Минимальная партия металла для хранения составляет {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Отсюда до ближайшего офиса банка примерно {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Пожалуйста, укажите в заявке {} для слитка.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Курьер банка проедет {} до вашего дома.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Кондиционер в серверной комнате поддерживает {} круглосуточно.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "По описи в сейфе лежит {} серебра.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Уточните у оператора, верно ли записано {} в договоре.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, можно сдать на хранение {} золота?", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Минимальная рабочая температура терминала составляет {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Сотрудник отметил в акте {} и подписал документ.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Между старым зданием и новым филиалом будет {}.", "domain": "banking", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Ваша посылка весит {}, доплата не требуется.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "До пункта выдачи курьеру осталось проехать {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пожалуйста, можно отправить коробку весом {}?", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Длина вашего свёртка составляет {}, это допустимо.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Максимальный вес для этого тарифа составляет {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Водитель сообщил, что до вас осталось {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "В накладной указано {}, проверьте упаковку ещё раз.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Пожалуйста, укажите в заявке {} для вашего груза.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Ширина коробки не должна превышать {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Для отправления с лекарствами на складе выставлено {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Расстояние от склада до вашего пункта выдачи составляет {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Мы взвесили посылку, на весах получилось {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Скажите, пройдёт ли посылка высотой {} в ячейку постамата?", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Сегодня наш курьер проехал {} по городу.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "По данным сканера, высота груза составляет {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Объём канистры в посылке составляет {}, это разрешено.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Запишите в акт {} и сфотографируйте коробку.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Мы нашли постамат, до которого от вашего дома {}.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Отправитель указал {}, но фактический вес больше.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ru", "class": "measure", "carrier": "Рефрижератор держит {} для скоропортящихся грузов.", "domain": "parcel delivery", "author": "measure_1"}

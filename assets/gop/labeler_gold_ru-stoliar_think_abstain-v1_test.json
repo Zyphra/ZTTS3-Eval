@@ -1,0 +1,274 @@
+{
+ "set": "ru-stoliar",
+ "model": "Qwen/Qwen3.8-27B@1d4bf0f",
+ "prompt_version": "abstain-v1",
+ "temperature": 0,
+ "split": "test",
+ "n": 3125,
+ "n_homographs": 28,
+ "acc": 0.976,
+ "ci": [
+  0.9702,
+  0.9811
+ ],
+ "unparsed_first_pass": 81,
+ "unparsed": 6,
+ "bar": 0.975,
+ "passes_bar": false,
+ "provider": "local",
+ "thinking": true,
+ "reasoning_effort": "xhigh (chat-template default)",
+ "by_type": {
+  "Intraparadigmatic I, masc anim": {
+   "n": 300,
+   "acc": 0.9833,
+   "coverage": 1.0
+  },
+  "Intraparadigmatic II, fem|common anim": {
+   "n": 500,
+   "acc": 0.974,
+   "coverage": 1.0
+  },
+  "Intraparadigmatic III, masc inanim": {
+   "n": 200,
+   "acc": 0.99,
+   "coverage": 1.0
+  },
+  "Intraparadigmatic IV, fem inanim": {
+   "n": 500,
+   "acc": 0.942,
+   "coverage": 1.0
+  },
+  "Intraparadigmatic V, neut inanim": {
+   "n": 400,
+   "acc": 0.9925,
+   "coverage": 1.0
+  },
+  "Lexical": {
+   "n": 375,
+   "acc": 0.976,
+   "coverage": 1.0
+  },
+  "Mixed (different POS)": {
+   "n": 350,
+   "acc": 0.9914,
+   "coverage": 1.0
+  },
+  "Mixed (nouns)": {
+   "n": 500,
+   "acc": 0.9779,
+   "coverage": 0.996
+  }
+ },
+ "by_homograph": {
+  "белка": {
+   "n": 100,
+   "acc": 1.0,
+   "coverage": 1.0
+  },
+  "вдовы": {
+   "n": 100,
+   "acc": 1.0,
+   "coverage": 1.0
+  },
+  "вечера": {
+   "n": 100,
+   "acc": 1.0,
+   "coverage": 1.0
+  },
+  "волны": {
+   "n": 100,
+   "acc": 0.98,
+   "coverage": 1.0
+  },
+  "горе": {
+   "n": 100,
+   "acc": 0.98,
+   "coverage": 1.0
+  },
+  "горы": {
+   "n": 100,
+   "acc": 0.96,
+   "coverage": 1.0
+  },
+  "доктора": {
+   "n": 100,
+   "acc": 0.98,
+   "coverage": 1.0
+  },
+  "дорогой": {
+   "n": 100,
+   "acc": 0.99,
+   "coverage": 1.0
+  },
+  "жены": {
+   "n": 100,
+   "acc": 0.94,
+   "coverage": 1.0
+  },
+  "звезды": {
+   "n": 100,
+   "acc": 0.95,
+   "coverage": 1.0
+  },
+  "козы": {
+   "n": 100,
+   "acc": 0.94,
+   "coverage": 1.0
+  },
+  "мастера": {
+   "n": 100,
+   "acc": 1.0,
+   "coverage": 1.0
+  },
+  "моря": {
+   "n": 100,
+   "acc": 0.98,
+   "coverage": 1.0
+  },
+  "ноги": {
+   "n": 100,
+   "acc": 0.9,
+   "coverage": 1.0
+  },
+  "облака": {
+   "n": 100,
+   "acc": 1.0,
+   "coverage": 1.0
+  },
+  "окна": {
+   "n": 100,
+   "acc": 1.0,
+   "coverage": 1.0
+  },
+  "паром": {
+   "n": 100,
+   "acc": 0.98,
+   "coverage": 1.0
+  },
+  "повара": {
+   "n": 100,
+   "acc": 0.97,
+   "coverage": 1.0
+  },
+  "поезда": {
+   "n": 100,
+   "acc": 0.98,
+   "coverage": 1.0
+  },
+  "поля": {
+   "n": 100,
+   "acc": 0.99,
+   "coverage": 1.0
+  },
+  "пропасть": {
+   "n": 100,
+   "acc": 0.99,
+   "coverage": 1.0
+  },
+  "руки": {
+   "n": 100,
+   "acc": 0.92,
+   "coverage": 1.0
+  },
+  "села": {
+   "n": 150,
+   "acc": 0.9933,
+   "coverage": 1.0
+  },
+  "сироты": {
+   "n": 100,
+   "acc": 1.0,
+   "coverage": 1.0
+  },
+  "слуги": {
+   "n": 100,
+   "acc": 0.99,
+   "coverage": 1.0
+  },
+  "уха": {
+   "n": 100,
+   "acc": 0.9898,
+   "coverage": 0.98
+  },
+  "хлопок": {
+   "n": 375,
+   "acc": 0.976,
+   "coverage": 1.0
+  },
+  "чайку": {
+   "n": 100,
+   "acc": 0.94,
+   "coverage": 1.0
+  }
+ },
+ "labels": "human (dataset annotation)",
+ "rule": "abstain-v1 is wikt-sense-v1 plus an `unsure` answer; an abstained item gets no label, so the clip would not be used. It is scored by precision on answered items (an item still unparsed after the single re-ask counts as answered and wrong) and coverage = answered / n, both under the same item bootstrap as wikt-sense-v1. Dev homographs are run first. Test is run only if dev precision is above the reasoning-on wikt-sense-v1 dev accuracy on the same items and dev coverage is >= 0.80. Test is read once: the labeler passes iff the 2.5th percentile of test precision is >= 0.975 and test coverage is >= 0.80. Coverage per (homograph, reading) is reported; a reading answered on < 50% of its items is flagged, because abstaining on one reading would bias the exemplars it labels.",
+ "coverage": 0.9994,
+ "answered": 3123,
+ "coverage_by_reading": {
+  "белка:r1": 1.0,
+  "белка:r2": 1.0,
+  "вдовы:r1": 1.0,
+  "вдовы:r2": 1.0,
+  "вечера:r1": 1.0,
+  "вечера:r2": 1.0,
+  "волны:r1": 1.0,
+  "волны:r2": 1.0,
+  "горе:r1": 1.0,
+  "горе:r2": 1.0,
+  "горы:r1": 1.0,
+  "горы:r2": 1.0,
+  "доктора:r1": 1.0,
+  "доктора:r2": 1.0,
+  "дорогой:r1": 1.0,
+  "дорогой:r2": 1.0,
+  "жены:r1": 1.0,
+  "жены:r2": 1.0,
+  "звезды:r1": 1.0,
+  "звезды:r2": 1.0,
+  "козы:r1": 1.0,
+  "козы:r2": 1.0,
+  "мастера:r1": 1.0,
+  "мастера:r2": 1.0,
+  "моря:r1": 1.0,
+  "моря:r2": 1.0,
+  "ноги:r1": 1.0,
+  "ноги:r2": 1.0,
+  "облака:r1": 1.0,
+  "облака:r2": 1.0,
+  "окна:r1": 1.0,
+  "окна:r2": 1.0,
+  "паром:r1": 1.0,
+  "паром:r2": 1.0,
+  "повара:r1": 1.0,
+  "повара:r2": 1.0,
+  "поезда:r1": 1.0,
+  "поезда:r2": 1.0,
+  "поля:r1": 1.0,
+  "поля:r2": 1.0,
+  "пропасть:r1": 1.0,
+  "пропасть:r2": 1.0,
+  "руки:r1": 1.0,
+  "руки:r2": 1.0,
+  "села:r1": 1.0,
+  "села:r2": 1.0,
+  "села:r3": 1.0,
+  "сироты:r1": 1.0,
+  "сироты:r2": 1.0,
+  "слуги:r1": 1.0,
+  "слуги:r2": 1.0,
+  "уха:r1": 1.0,
+  "уха:r2": 0.96,
+  "хлопок:r1": 1.0,
+  "хлопок:r2": 1.0,
+  "чайку:r1": 1.0,
+  "чайку:r2": 1.0
+ },
+ "readings_flagged": [],
+ "reference": {
+  "prompt_version": "wikt-sense-v1",
+  "preds": "preds_ru-stoliar_think.jsonl",
+  "dev_acc": 0.9841
+ }
+}

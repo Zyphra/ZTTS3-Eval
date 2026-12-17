@@ -1,0 +1,36 @@
+{
+ "zh": {
+  "candidates": 93,
+  "words": 60,
+  "items": 1800,
+  "pairs": 900,
+  "sources": {
+   "CPP train (g2pM)": 1800
+  }
+ },
+ "ja": {
+  "human_words": 32,
+  "wiktionary_fill_candidates": 40,
+  "core_sentences": 179,
+  "aozora_sentences": 478,
+  "paired_items_from_aozora": 124,
+  "words": 68,
+  "items": 264,
+  "pairs": 132,
+  "sources": {
+   "ja-tts-g2p-bench": 23,
+   "English Wiktionary usage example": 61,
+   "Beam-JA-Yomi": 56,
+   "Aozora (NDL furigana) ∧ Qwen ∧ GLM ∧ OpenJTalk": 124
+  }
+ },
+ "de": {
+  "candidates": 15,
+  "words": 15,
+  "items": 30,
+  "pairs": 15,
+  "sources": {
+   "de.wiktionary usage example": 30
+  }
+ }
+}

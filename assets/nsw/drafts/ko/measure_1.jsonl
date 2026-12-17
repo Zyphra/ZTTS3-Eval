@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "measure", "carrier": "고객님의 택배 상자 무게는 {} 으로 측정되었습니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "보내실 소포는 {} 로 확인되어 추가 요금이 붙습니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "접수하신 물품의 규격은 {} 입니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "배송 기사님 말씀으로는 짐이 {} 정도라고 합니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "화물 무게가 {} 를 넘으면 별도 운임이 적용됩니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "냉장 보관 기준 온도는 {} 이하입니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "상자 가로 길이가 {} 로 기록되어 있네요.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "배송지까지 남은 거리는 대략 {} 입니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "포장재 포함 무게가 {} 맞으신가요?", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "제한 무게인 {} 를 초과하지 않도록 나눠서 보내 주세요.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "{} 이상 되는 물건은 방문 수거로만 접수됩니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "계량대에 올려 보니 {} 가 나왔습니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "신선식품은 {} 를 유지하는 차량으로 배송됩니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "반품하실 제품의 무게를 {} 로 적어 주셨네요.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "집하장에서 확인한 실제 무게는 {} 입니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "고객님 주소지는 지점에서 {} 떨어져 있어 내일 도착합니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "송장에 적힌 무게가 {} 인데 실제와 다르면 알려 주세요.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "액체류는 용량이 {} 를 넘으면 특수 포장이 필요합니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "택배함에 들어가는 최대 높이는 {} 입니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "오늘 수거된 박스 중 가장 무거운 것은 {} 였습니다.", "domain": "parcel delivery", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "시럽은 식후에 {} 씩 드시면 됩니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "아이에게는 {} 만큼만 먹여 주세요.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "해당 연고는 {} 짜리 튜브로 나옵니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "약은 {} 이하의 서늘한 곳에 보관하세요.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "처방전에 적힌 용량은 {} 입니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "체온이 {} 를 넘으면 해열제를 드세요.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "물약 전체 양은 {} 로 조제해 드렸습니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "체중이 {} 이하인 어린이는 복용하면 안 됩니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "혹시 지금 체온이 {} 정도 되시나요?", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "소독용 알코올은 {} 병으로 준비해 두었습니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "가루약은 봉지당 {} 로 나눠 담았습니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "인슐린 주사는 냉장고 {} 에서 보관해 주세요.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "아침 공복에 {} 를 물과 함께 드세요.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "영양제 통 안에는 {} 가 들어 있습니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "찜질팩은 {} 까지 데워서 사용하시면 됩니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "아이 몸무게가 {} 라고 하셨죠?", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "안약은 개봉 후 {} 이하에서 보관해야 합니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "오늘 드린 수액 양은 {} 입니다.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "복용량을 {} 로 줄이라고 의사 선생님이 말씀하셨어요.", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "보습 크림은 {} 용량으로 드릴까요?", "domain": "pharmacy", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "금고에 보관 가능한 물품은 {} 이하로 제한됩니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "대여금고 내부 깊이는 {} 입니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "골드뱅킹 계좌에 적립된 금은 {} 입니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "고객님이 매입하신 금괴는 {} 로 확인됩니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "지점에서 가장 가까운 현금지급기는 {} 거리에 있습니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "보관 서류 상자는 {} 까지만 받을 수 있습니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "실버바 무게가 {} 로 감정되었습니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "전산실은 항상 {} 를 유지하도록 관리됩니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "은행 주차장까지는 걸어서 {} 정도입니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "오늘 실물로 인출하실 금은 {} 맞으십니까?", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "동전 자루는 대략 {} 나갑니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "고객님 금 통장의 누적 적립량은 {} 입니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "금고 출입문 폭은 {} 라서 큰 상자는 들어가지 않습니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "{} 를 넘는 귀금속은 별도 감정 절차가 필요합니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "신규 지점은 현재 지점에서 {} 떨어진 곳에 있습니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "보관하실 물건의 크기가 {} 정도 되나요?", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "이번 달 적립된 순금은 {} 입니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "서고 보관 온도는 {} 로 설정되어 있습니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "택배로 보내실 통장 묶음은 {} 정도 됩니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "감정 결과 고객님의 귀금속은 {} 로 측정되었습니다.", "domain": "banking", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "지난번 진료 때 체중은 {} 였습니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "접수 시 측정한 체온은 {} 입니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "환자분의 키는 {} 로 기록되어 있습니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "검사 전날에는 물을 {} 정도 드셔 주세요.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "아기 몸무게가 {} 로 늘었네요.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "채혈량은 {} 이니 걱정하지 않으셔도 됩니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "오늘 재신 허리둘레는 {} 입니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "체온이 {} 이상이면 예약 전에 먼저 연락 주세요.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "병원 주차장은 정문에서 {} 거리에 있습니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "다음 방문까지 체중을 {} 줄이는 것이 목표입니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "혹시 집에서 재신 체온이 {} 였나요?", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "신생아 키가 {} 로 정상 범위입니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "물리치료실 찜질 온도는 {} 로 맞춰 드릴게요.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "상처 길이가 {} 라서 봉합이 필요합니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "소변 검사는 {} 정도만 받아 오시면 됩니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "다음 예약 때 체중이 {} 이하인지 확인하겠습니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "검사실 기준 체온은 {} 입니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "재활 운동으로 하루 {} 걷기를 권해 드립니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "환자분 아이의 출생 체중은 {} 로 적혀 있네요.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "주사액은 {} 를 천천히 넣어 드립니다.", "domain": "clinic appointments", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "저희 매장 쌀은 {} 포장으로 판매됩니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "원단은 {} 단위로 잘라 드립니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "찾으시는 세제는 {} 용량만 남아 있습니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "매장 냉동고는 {} 를 유지하고 있습니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "고객님이 보신 소파의 폭은 {} 입니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "삼겹살은 {} 정도면 충분하실까요?", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "해당 생수는 {} 짜리 묶음 상품입니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "커튼 길이를 {} 로 맞춰 드릴까요?", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "고객님이 고르신 사과는 {} 나왔습니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "배송 가능한 가구 높이는 {} 까지입니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "우유는 {} 팩이 할인 중입니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "주차장에서 매장 입구까지는 {} 입니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "커피 원두는 {} 단위로 소분해 드려요.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "신형 냉장고 김치칸은 {} 까지 내려갑니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "고르신 러그 크기가 {} 맞으세요?", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "샴푸 리필은 {} 용량으로 새로 나왔습니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "택배 무게가 {} 를 넘으면 매장 픽업을 권해 드립니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "전선은 {} 단위로 끊어서 판매합니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "고객님 주문하신 원목 판재 길이는 {} 입니다.", "domain": "retail", "author": "measure_1"}
+{"lang": "ko", "class": "measure", "carrier": "정육 코너에서 소고기를 {} 담아 드렸어요.", "domain": "retail", "author": "measure_1"}

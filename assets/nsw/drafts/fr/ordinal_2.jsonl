@@ -1,0 +1,100 @@
+{"lang": "fr", "class": "ordinal", "carrier": "Votre table se trouve au {} rang de la terrasse.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Vous êtes le {} client inscrit sur la liste d'attente ce soir.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le chef a remporté le {} prix du concours régional de cuisine.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre salle privée est située au {} étage de l'immeuble.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pouvez-vous confirmer que votre groupe arrive au {} service ?", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre commande est le {} plat envoyé en cuisine.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Félicitations, vous êtes notre {} client fidèle à recevoir le dessert offert !", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "La réservation du {} couvert a bien été ajoutée à votre table.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le serveur vous appellera lorsque votre {} tour arrivera.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pour ce menu dégustation, le fromage arrive au {} temps du repas.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre ticket indique le {} passage à la caisse du comptoir.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le restaurant fête aujourd'hui son {} anniversaire avec un menu spécial.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci de patienter, vous êtes désormais le {} groupe à être placé.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre établissement occupe le {} rang du classement des bistrots du quartier.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Est-ce bien vous qui avez réservé pour le {} anniversaire de mariage ?", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le vin choisi provient du {} cru de la propriété.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre commande à emporter sera le {} retrait de la soirée.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le livreur partira avec votre repas lors du {} départ.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Indiquez au personnel que vous êtes le {} invité de la soirée.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre brasserie se situe dans le {} arrondissement, près du marché.", "domain": "restaurant", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre colis est le {} envoi de la tournée du livreur.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le destinataire habite au {} étage sans ascenseur.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce paquet a fait l'objet d'un {} essai de livraison sans succès.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre adresse se trouve dans le {} arrondissement, selon notre système.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le transporteur tentera un {} passage demain matin.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pouvez-vous laisser le colis au gardien du {} étage ?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre envoi est classé au {} rang de la file de tri.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre agent effectue aujourd'hui son {} arrêt dans votre rue.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce colis est le {} carton de votre commande groupée.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le point relais vous signale un {} rappel pour récupérer votre paquet.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre livraison arrivera lors du {} créneau de la journée.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci de confirmer que le bureau se trouve bien au {} étage.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le suivi indique un {} scan au centre de distribution.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce retour est le {} dossier ouvert pour votre compte ce mois-ci.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre paquet sera chargé dans le {} camion du dépôt.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Nous avons enregistré le {} avis de passage pour cet envoi.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le livreur vous contactera avant son {} arrêt de la matinée.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre commande occupe le {} emplacement de la consigne automatique.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "S'agit-il de votre {} réclamation pour ce même colis ?", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le chauffeur a noté un {} refus de livraison à cette adresse.", "domain": "parcel delivery", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Il s'agit du {} sinistre déclaré sur ce contrat.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre dossier passera au {} rang de traitement après expertise.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce courrier constitue le {} rappel avant suspension de votre garantie.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "L'expert interviendra lors du {} rendez-vous prévu chez vous.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre véhicule est assuré pour le {} conducteur déclaré.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Nous avons reçu votre {} avenant pour la garantie habitation.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pouvez-vous confirmer que l'appartement se situe au {} étage ?", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre contrat entre dans son {} anniversaire avec une remise de fidélité.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce justificatif correspond au {} versement de l'indemnisation.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le conseiller étudie votre {} recours contre la décision.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre bonus s'améliore à partir du {} anniversaire sans accident.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce formulaire concerne le {} bénéficiaire désigné au contrat.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci de joindre la facture au {} envoi de pièces justificatives.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre réclamation est enregistrée comme le {} incident de l'année.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le logement assuré se trouve dans le {} arrondissement de la ville.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Est-ce votre {} contrat souscrit auprès de notre mutuelle ?", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "La franchise augmente à partir du {} sinistre responsable.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre service ouvrira le {} dossier de votre famille cette semaine.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre devis arrive au {} rang des offres les moins chères.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le rapport mentionne un {} dégât des eaux dans la même pièce.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre compteur est installé au {} étage, dans le local technique.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce courrier est le {} rappel concernant votre facture impayée.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le technicien prévoit un {} passage pour relever le compteur.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre logement fait partie du {} arrondissement desservi par ce réseau.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Il s'agit du {} prélèvement automatique de votre nouveau contrat.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci d'indiquer si le compteur se trouve bien au {} sous-sol.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre demande de raccordement occupe le {} rang de la liste.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Nous avons noté un {} relevé estimé sur votre compte.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Cette coupure est le {} incident signalé dans votre rue.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pouvez-vous confirmer votre présence lors du {} rendez-vous d'intervention ?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre facture correspond au {} échéancier mis en place.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le réseau sera rénové lors du {} chantier de la commune.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce message concerne le {} avis de coupure envoyé à votre adresse.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre immeuble est le {} bâtiment raccordé à la fibre dans le quartier.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le fournisseur applique une remise dès le {} mois d'engagement.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre agent effectuera son {} contrôle de la chaudière collective.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre réclamation est le {} dossier ouvert sur ce point de livraison.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le relevé du {} compteur divisionnaire est attendu avant la fin du mois.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Est-ce votre {} déménagement déclaré auprès de notre service ?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "La régularisation aura lieu au {} relevé réel de l'année.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce virement est le {} paiement effectué depuis votre nouveau compte.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre agence se trouve au {} étage du centre commercial.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Il s'agit de votre {} retrait au distributeur cette semaine.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le conseiller vous recevra lors du {} rendez-vous de la journée.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre prêt entre dans son {} anniversaire de remboursement.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce relevé correspond au {} prélèvement rejeté sur votre compte.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Vous êtes le {} client à ouvrir un livret dans notre agence ce matin.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre carte a été bloquée après le {} code erroné saisi.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Pouvez-vous confirmer qu'il s'agit de votre {} chéquier commandé ?", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre banque occupe le {} rang du classement des services en ligne.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre dossier de crédit est le {} examiné par le comité.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le remboursement anticipé est possible dès le {} mois du contrat.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce courrier constitue le {} avertissement avant clôture du compte.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre épargne bénéficie d'un bonus au {} anniversaire du plan.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Merci de patienter, vous êtes le {} appel dans la file d'attente.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Le titulaire ajouté devient le {} cotitulaire de ce compte joint.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Votre demande est enregistrée comme le {} incident sur cette carte.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Notre agence du {} arrondissement ouvre aussi le samedi matin.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Ce versement représente le {} dépôt sur votre plan d'épargne logement.", "domain": "banking", "author": "ordinal_2"}
+{"lang": "fr", "class": "ordinal", "carrier": "Est-ce bien le {} découvert autorisé que vous sollicitez cette année ?", "domain": "banking", "author": "ordinal_2"}

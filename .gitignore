@@ -1,0 +1,148 @@
+.vscode/
+.env
+.venv/
+__pycache__/
+*.pyc
+# Ignore everything under results/ ...
+results/*
+# ... except the committed ground-truth metric baselines (scores only). These
+# are the per-utterance WER (.wer carries the aggregate WER: footer too), SOTA-MOS,
+# and speaker-similarity ceilings for the three GT sets.
+!results/gt_clean/
+!results/gt_in-the-wild/
+!results/gt_clean_heldout/
+# but NOT the audio (multi-GB / symlinks), the absolute-path scp, or intermediates
+# regenerable/redundant with .wer (.wer.raw is .wer minus header+footer).
+results/gt_clean/*/wavs/
+results/gt_in-the-wild/*/wavs/
+results/gt_clean/*/wav.scp
+results/gt_in-the-wild/*/wav.scp
+results/gt_clean/*/wav_res_ref_text.wer.raw
+results/gt_in-the-wild/*/wav_res_ref_text.wer.raw
+results/gt_clean/*/wav_res_ref_text
+results/gt_in-the-wild/*/wav_res_ref_text
+results/gt_clean_heldout/*/wavs/
+results/gt_clean_heldout/*/wav.scp
+results/gt_clean_heldout/*/wav_res_ref_text.wer.raw
+results/gt_clean_heldout/*/wav_res_ref_text
+results/gt_clean_heldout/*/wav_res_ref_text.wer.raw.meta
+results/gt_clean/*/stutter.jsonl
+results/gt_clean/*/stutter.jsonl.meta
+results/gt_in-the-wild/*/stutter.jsonl
+results/gt_in-the-wild/*/stutter.jsonl.meta
+# held-out clean human baseline audio (16 GB; rebuilt by scripts/prep/prepare_fleurs_r_heldout.py)
+data/clean_heldout/*/waveform/
+# NOTE: 'third_party/*' not 'third_party/' -- git cannot re-include anything whose
+# parent DIRECTORY is excluded, so the negation below would silently never apply.
+third_party/*
+# EXCEPTION: the VibeVoice-1.5B/7B inference code is VENDORED, not cloned. Microsoft
+# withdrew it and rewrote the repo history, so unlike every other third_party/ tree it
+# cannot be re-fetched -- setup_vibevoice15_env.sh deliberately does not clone. Keep it
+# in-repo or the vibevoice15 recipes are unrunnable anywhere but the machine that has
+# it. 35 KB, MIT. See third_party/VibeVoice-1.5B/PROVENANCE.md.
+!third_party/VibeVoice-1.5B/
+!third_party/VibeVoice-1.5B/**
+# ...but the broad '**' negation above also re-includes byte-caches that the
+# global rules would otherwise drop, so exclude them again.
+third_party/VibeVoice-1.5B/**/__pycache__/
+scripts/results_doc/_cache/
+# explorer/build_static.py output (the GitHub Pages site)
+/_site/
+
+# Internal: reads in-house data stores; produces vendor/nonverbal/. Never committed.
+/scripts/prep/acquire_nonverbal.py
+# Internal: reads the in-house corpus_10pct training LMDB; produces assets/freq/ and _cache/. Never committed.
+/scripts/prep/extract_corpus_freq.py
+# Internal: reads the zonos3-large run's training indexes and text mix; produces _cache/quanta_freq_en.json. Never committed.
+/scripts/prep/extract_quanta_freq.py
+/assets/freq/
+logs/
+*.log
+results/.wer_norm_cache.json
+
+# YODAS3 clips (prompt + held-out target, ~58k each): rebuilt deterministically by
+# scripts/prep/prepare_yodas3.py, too large to commit.
+data/in-the-wild/*/waveform/
+data/in-the-wild/*/target_wav/
+# Control-probe artifacts under the tracked GT dirs (2026-08 methodology
+# controls): alternate-scorer WER and held-out-embedder speaker sim. These are
+# evidence for docs/controls_2026-08.md, not published baselines, and the
+# published files beside them are the numbers of record.
+results/gt_clean/*/wav_res_ref_text.whisperctl.*
+results/gt_in-the-wild/*/wav_res_ref_text.whisperctl.*
+results/gt_clean/*/spk_simi_scores.vox2.txt
+results/gt_in-the-wild/*/spk_simi_scores.vox2.txt
+results/gt_clean/*/spk_simi_scores.vc2.txt
+results/gt_clean/*/wav_res_ref_text.wer.raw.meta
+results/gt_in-the-wild/*/wav_res_ref_text.wer.raw.meta
+
+# Clean prompt audio (~23 GB) is not in the published repository:
+# scripts/prep/prepare_fleurs_r.py --overwrite rebuilds it byte for byte from the pinned
+# google/fleurs-r revision. The coreset panels' tracked symlinks point here.
+data/clean/*/waveform/
+data/.cache/
+
+# Retired protocol v2 and the ZONOS2 conditioning probes: kept on disk where they
+# were run, not part of the repository.
+/archive/
+
+# Local environment, vendor cache, and long-form source stores (built locally).
+/.venv
+/vendor
+/data/longform51_controls
+/data/longform51_mls
+
+# Condition-cross sets, built by `scripts/prep/build_eval_sets.py --all`
+# (deterministic, ~1.5 GB; `--all --verify-only` checks them).
+/data/vbsent_*/
+/data/nsw_*/
+/data/entity_*/
+/data/entityx_*/
+/data/ceiling_entity/
+/data/ceiling_snuc/
+/data/norm_*/
+/data/normcase_*/
+/data/duet_*/
+/data/instruct_*/
+/data/pauses_*/
+/data/stream_*/
+/data/cv3check/
+/data/longform_*/
+/data/oration_*/
+/data/names_*/
+/data/homograph_*/
+/data/emotion_*/
+# ESD prompts (emotionx): non-commercial, research use only, never committed.
+/data/emotionx_*/
+# MELD audio (Friends excerpts): research use only, never committed.
+/data/dialogue_*/
+/data/dialogueroll_*/
+/data/multidialog_*/
+/data/multidialogroll_*/
+# CoT-TTS evaluation split: non-commercial research use, no redistribution.
+/data/cottts_*/
+# NV sets (Emilia/VoxBlink2/seamless: non-commercial); built locally, never committed.
+/data/nonverbal_*/
+/data/joyo_*/
+/data/irregular_*/
+/data/pseudoword_*/
+/data/phoneseq_*/
+/data/repetition_*/
+/data/lengthsweep_*/
+/data/punctprosody_*/
+# EARS prompts (stylechan): CC-BY-NC-4.0, non-commercial, never committed.
+/data/stylechan_*/
+# Kokoro minimal audio pairs (scripts/prep/build_lik_probes.py is the record).
+/data/lik_probes/
+# Quanta probes (scripts/prep/build_quanta_probes.py is the record).
+/data/quanta_probes/
+
+# generated listening clips for docs/gop_dashboard.html (scripts/results_doc/build_gop_listening.py)
+docs/gop_listen/*.mp3
+
+# Per-leaf pitch-range caches (utils/pitch_range.ranges_cached) are regenerable.
+results/gt_clean/*/pitch_range.tsv
+results/gt_in-the-wild/*/pitch_range.tsv
+# Per-leaf char/s duration caches (scripts/prosody/speaking_rate_dist.durations) are regenerable.
+results/gt_clean/*/speaking_rate_durations.tsv
+results/gt_in-the-wild/*/speaking_rate_durations.tsv

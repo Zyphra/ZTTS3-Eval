@@ -1,0 +1,100 @@
+{"lang": "en", "class": "telephone", "carrier": "Your prescription is ready, and the pharmacy can be reached at {} if you have questions.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} to request a refill before your medication runs out.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} still the best number for refill reminders?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The pharmacist asked that you call back at {} before noon tomorrow.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For questions about side effects, our pharmacy line is {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We will text your pickup notice to {} as soon as the order is filled.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Could you confirm that {} is the contact number for your doctor's office?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "If the insurance claim is denied, we will call you at {} right away.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The poison control helpline listed on your label is {}.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please dial {} to transfer your prescription from another pharmacy.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Our overnight pharmacy can be reached at {} during holidays.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Should we leave a voicemail at {} when your vaccine appointment opens up?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The manufacturer's patient support line is {} for coupon questions.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your prescriber can phone in the new dosage by calling {} directly.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please update your profile, since {} no longer seems to be in service.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Delivery of your medication will be confirmed by a call to {} this afternoon.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Can we reach your caregiver at {} if we need approval?", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For compounding requests, kindly call {} and ask for the lab.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We tried to reach you at {} about a possible drug interaction.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The pharmacy drive-through will call {} when your bag is ready.", "domain": "pharmacy", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Thank you for shopping with us; our customer care line is {}.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} to check whether the jacket is back in stock.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} the number you would like linked to your rewards account?", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The store manager will return your call at {} later today.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For returns without a receipt, contact our service desk at {}.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We will send a text to {} once your special order arrives.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Could you spell out the phone number again, was it {}?", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Our gift card balance hotline is {} and it is open every day.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "If the item is damaged, please ring {} and keep the packaging.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your loyalty account is registered under {} in our system.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "To schedule furniture assembly, dial {} and choose the service option.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The outlet store across town can be reached at {} for price checks.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Would you prefer that we contact you at {} or by email?", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please write {} on the hold slip so the clerk can call you.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Holiday shopping hours are available by calling {} anytime.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The warranty department asked that you phone {} with your receipt handy.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your curbside pickup driver will call {} upon arrival.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Did you mean to enter {} as your mobile number at checkout?", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For bulk orders, our sales team answers at {} on weekdays.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We could not reach you at {}, so your hold was released.", "domain": "retail", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your booking is confirmed, and the hotel front desk number is {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} if your flight is delayed or cancelled.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} the right mobile number for gate change alerts?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The rental car counter at the airport can be reached at {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For changes to your itinerary, our travel desk answers at {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The tour operator will text pickup details to {} the night before.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Could you confirm that {} is your emergency contact while abroad?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "If you miss your connection, dial {} to rebook without a fee.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The cruise line's guest services number is {} for cabin requests.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We have saved {} as the contact number on your reservation.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please ring {} to request an early check-in at the resort.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Our travel insurance partner handles claims at {} around the clock.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Should the shuttle driver call {} when the van reaches the terminal?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The concierge recommends calling {} to reserve a table near the beach.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your boarding pass was sent by text to {} a moment ago.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For lost luggage, the airline's baggage office is at {}.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Would you like us to add {} as a backup number for this trip?", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The bed and breakfast host asked guests to phone {} after dark.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Seat upgrades can be requested by calling {} before departure.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We could not deliver your travel documents, so please call {} today.", "domain": "travel booking", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your appointment is confirmed, and the clinic can be reached at {}.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} at least a day ahead if you need to reschedule.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} still the best number to send appointment reminders to?", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The nurse will return your call at {} after the morning clinic.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For lab results, patients may dial {} and leave a message.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We will text a check-in link to {} shortly before your visit.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Could you confirm whether {} belongs to you or a family member?", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "If you feel worse overnight, the after-hours line is {}.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The referral office for the specialist answers calls at {}.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Our records list {} as your home phone, is that correct?", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please phone {} to arrange transportation to your procedure.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The billing department can be reached at {} for payment plans.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Should we call {} if a cancellation opens an earlier slot?", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The physical therapy wing asks patients to call {} before arriving.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your telehealth visit host will call you from {} this afternoon.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For imaging appointments, please dial {} and choose radiology.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Would it be alright to leave a detailed voicemail at {}?", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The dental clinic down the hall uses {} for scheduling.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Prescription questions after your visit can go to {} on weekdays.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We tried calling {} to confirm tomorrow's checkup but got no answer.", "domain": "clinic appointments", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your parcel is out for delivery, and the courier can be reached at {}.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please call {} to arrange a new delivery date.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Is {} the number the driver should call at the door?", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The depot asked that you phone {} to collect your package.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For missing parcels, our support team answers at {}.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We will send tracking updates by text to {} throughout the day.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Could you confirm that {} is correct for the recipient?", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "If nobody is home, the driver will ring {} before leaving a note.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The customs office handling your shipment can be reached at {}.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Your return label lists {} as the sender's contact number.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Please dial {} to authorize a neighbor to sign for the box.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Our freight desk handles oversized deliveries at {} on weekdays.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Should the courier text {} when the van is nearby?", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The pickup point in the mall asks customers to call {} beforehand.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "A delivery attempt failed, so please contact us at {} today.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "For damaged items, please phone {} and keep the photos.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Would you like {} added as an alternate number for this shipment?", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "The warehouse can be reached at {} to change the drop-off address.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "Signature requests for valuable parcels go through {} only.", "domain": "parcel delivery", "author": "telephone_1"}
+{"lang": "en", "class": "telephone", "carrier": "We left a message at {} about the parcel waiting at the locker.", "domain": "parcel delivery", "author": "telephone_1"}

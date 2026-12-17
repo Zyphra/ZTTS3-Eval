@@ -1,0 +1,100 @@
+{"lang": "es", "class": "ordinal", "carrier": "Este es el {} aviso de corte que enviamos a su domicilio.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su factura corresponde al {} periodo de facturación del contrato.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Por qué figura el {} recibo como pendiente de pago?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El técnico de la compañía eléctrica llegará en el {} turno de la mañana.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Usted ocupa el {} lugar en la lista de espera para la conexión de gas.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Le recordamos que el {} cobro se cargará en su cuenta bancaria.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El {} intento de lectura del contador no tuvo éxito.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Hemos registrado su {} reclamo por la interrupción del suministro de agua.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor, revise el {} apartado de la factura antes de llamarnos.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La avería afecta al {} piso del edificio y estamos trabajando en ella.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es su {} aviso de lectura estimada en lo que va del año.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El corte programado empieza en el {} sector de la ciudad.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Indíquenos si el contador está en el {} piso o en el sótano.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su solicitud de alta quedó en el {} puesto de la cola de instalaciones.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Celebramos con usted el {} aniversario de su contrato de luz.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Puede confirmar el {} dígito de verificación de su contrato?", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El {} pago fraccionado de su deuda vence la próxima semana.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Nuestros registros muestran el {} incidente reportado en su calle.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Consulte el {} párrafo de las condiciones generales del suministro.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El operario debe acceder al {} trastero de contadores del edificio.", "domain": "utilities", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Esta es la receta del {} ciclo de su tratamiento.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Tome el comprimido en el {} día del ciclo, tal como indicó su médico.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su pedido de medicamentos está en el {} lugar de la cola de preparación.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Es este su {} envase de insulina en lo que va del mes?", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El farmacéutico revisará el {} lote antes de entregarle el jarabe.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La vacuna se encuentra en el {} estante de la nevera.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Le dispensamos el {} envase de su receta electrónica.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Recuerde recoger el {} tratamiento antes de que caduque la receta.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su turno es el {} en la ventanilla de recetas.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Pase al {} mostrador para recoger su encargo, por favor.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Según el prospecto, la dosis se ajusta a partir del {} día.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Hoy le entregamos el {} paquete de tiras reactivas del año.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La crema que busca está en el {} pasillo junto a la entrada.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Desea reservar el {} envase de su medicación habitual?", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es su {} encargo de fórmula magistral con nosotros.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El control de tensión gratuito se hace en el {} gabinete de la farmacia.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Anotamos en su ficha el {} pedido de pañales de este trimestre.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su médico autorizó la renovación hasta el {} ciclo.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor espere, es usted el {} cliente en la fila.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La consulta con la nutricionista es en el {} despacho de la izquierda.", "domain": "pharmacy", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es su {} mes con la tarifa de fibra contratada.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su llamada ocupa el {} lugar en la cola de atención al cliente.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El {} intento de conexión del router ha fallado.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Por qué aparece el {} cargo de roaming en mi factura?", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La antena nueva se instalará en el {} piso del edificio.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Le avisamos de que es su {} reclamo abierto sobre la línea.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El descuento promocional se aplica hasta el {} mes de permanencia.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Pulse la tecla indicada en el {} menú para hablar con un agente.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su pedido de teléfono móvil está en el {} puesto de la lista de envíos.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Revise el {} apartado de su contrato para conocer la permanencia.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Nuestro sistema registra el {} cambio de tarifa en su cuenta.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El técnico tiene asignada su visita en el {} turno de la tarde.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Celebre con nosotros su {} aniversario como cliente de la compañía.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Puede reiniciar el módem en el {} intento antes de continuar?", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es el {} trámite de portabilidad que solicita para su número.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La incidencia figura como el {} aviso de caída en su zona.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su factura corresponde al {} ciclo de facturación del año.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor, conecte el cable al {} puerto del router.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El regalo de fidelidad llega con su {} renovación del contrato.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Le atiende el {} operador disponible del departamento técnico.", "domain": "telecom", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es el {} parte que presenta con su póliza de hogar.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su siniestro figura en el {} lugar de la lista de peritajes.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El {} recibo de la prima se cargará en su cuenta.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Es este su {} año como asegurado con nosotros?", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La bonificación aumenta a partir del {} año sin accidentes.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Consulte el {} artículo de las condiciones particulares de la póliza.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El perito visitará la vivienda en el {} turno disponible.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Hemos registrado su {} reclamo sobre la indemnización.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La cobertura dental empieza a partir del {} mes de contrato.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor, firme el {} anexo de la póliza antes de enviarlo.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Celebramos el {} aniversario de su seguro de vida con un descuento.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su expediente está en el {} puesto de la cola de revisión.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El daño se produjo en el {} piso, según la declaración del vecino.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Le enviamos el {} aviso de renovación de su seguro de coche.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Desea pagar el {} plazo de la prima por adelantado?", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La cláusula de exclusión aparece en el {} párrafo del contrato.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Este es el {} vehículo que añade a su póliza de flota.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su consulta ha sido atendida como el {} caso del día.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La póliza cubre al tomador hasta el {} siniestro anual.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El tasador revisará el {} informe antes de cerrar el expediente.", "domain": "insurance", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su pedido es el {} que recibimos hoy en la tienda online.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Las ofertas de temporada están en el {} piso del centro comercial.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Es esta su {} compra con la tarjeta de fidelidad?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Por favor, pase a la caja cuando llegue el {} turno.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Con su {} pedido recibirá envío gratuito a domicilio.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El artículo que busca está en el {} pasillo a la derecha.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Usted es el {} cliente en la lista de espera del producto agotado.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Hemos registrado su {} cambio de talla en este pedido.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Los probadores se encuentran en el {} piso junto a los ascensores.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Celebramos el {} aniversario de la tienda con descuentos especiales.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su devolución ocupa el {} lugar en la cola de reembolsos.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El {} intento de pago con su tarjeta fue rechazado.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Recoja su paquete en el {} mostrador de atención al cliente.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El cupón se activa a partir del {} pedido realizado en la aplicación.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Nuestro sistema registra el {} reclamo sobre este producto.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "¿Puede confirmar si el sofá va al {} piso sin ascensor?", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "La garantía extendida se renueva en el {} aniversario de la compra.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "El sorteo premia al {} comprador de la jornada.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Revise el {} apartado del ticket para ver el descuento aplicado.", "domain": "retail", "author": "ordinal_2"}
+{"lang": "es", "class": "ordinal", "carrier": "Su encargo de muebles salió en el {} camión de reparto.", "domain": "retail", "author": "ordinal_2"}

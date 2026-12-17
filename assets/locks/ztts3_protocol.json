@@ -1,0 +1,313 @@
+{
+ "locked_on": "2026-12-15",
+ "code_sha256": "3482762c9d1d0a3fe6bdbf93a91f1740caf54b7d645c60e8444f37d8b41a078e",
+ "files": [
+  "scripts/results_doc/build_conditions.py",
+  "utils/paired_stats.py",
+  "utils/failures.py",
+  "utils/nsw_value.py"
+ ],
+ "spec": {
+  "mde_points": 3.0,
+  "alpha": 0.05,
+  "multiplicity": "Holm over the five non-clean conditions per system, family and metric",
+  "n_boot": 10000,
+  "seed": 20260717,
+  "draws": {
+   "entityx": 3,
+   "nsw": 3,
+   "norm": 3,
+   "normcase": 3,
+   "homograph": 3,
+   "joyo": 3
+  },
+  "n": {
+   "vbsent_clean/en": 500,
+   "vbsent_clean/zh": 500,
+   "vbsent_clean/de": 500,
+   "vbsent_clean/es": 500,
+   "vbsent_clean/fr": 500,
+   "vbsent_clean/it": 500,
+   "vbsent_clean/ja": 500,
+   "vbsent_clean/ko": 403,
+   "vbsent_clean/ru": 500,
+   "vbsent_tel/en": 500,
+   "vbsent_tel/zh": 500,
+   "vbsent_tel/de": 500,
+   "vbsent_tel/es": 500,
+   "vbsent_tel/fr": 500,
+   "vbsent_tel/it": 500,
+   "vbsent_tel/ja": 500,
+   "vbsent_tel/ko": 403,
+   "vbsent_tel/ru": 500,
+   "vbsent_gsm/en": 500,
+   "vbsent_gsm/zh": 500,
+   "vbsent_gsm/de": 500,
+   "vbsent_gsm/es": 500,
+   "vbsent_gsm/fr": 500,
+   "vbsent_gsm/it": 500,
+   "vbsent_gsm/ja": 500,
+   "vbsent_gsm/ko": 403,
+   "vbsent_gsm/ru": 500,
+   "vbsent_short/en": 500,
+   "vbsent_short/zh": 500,
+   "vbsent_short/de": 500,
+   "vbsent_short/es": 500,
+   "vbsent_short/fr": 500,
+   "vbsent_short/it": 500,
+   "vbsent_short/ja": 500,
+   "vbsent_short/ko": 403,
+   "vbsent_short/ru": 500,
+   "vbsent_room/en": 500,
+   "vbsent_room/zh": 500,
+   "vbsent_room/de": 500,
+   "vbsent_room/es": 500,
+   "vbsent_room/fr": 500,
+   "vbsent_room/it": 500,
+   "vbsent_room/ja": 500,
+   "vbsent_room/ko": 403,
+   "vbsent_room/ru": 500,
+   "vbsent_xling/en": 500,
+   "vbsent_xling/zh": 500,
+   "vbsent_xling/de": 500,
+   "vbsent_xling/es": 500,
+   "vbsent_xling/fr": 500,
+   "vbsent_xling/it": 500,
+   "vbsent_xling/ja": 500,
+   "vbsent_xling/ko": 403,
+   "vbsent_xling/ru": 500,
+   "emotionx_clean/en": 1500,
+   "emotionx_clean/zh": 1500,
+   "emotionx_tel/en": 1500,
+   "emotionx_tel/zh": 1500,
+   "emotionx_gsm/en": 1500,
+   "emotionx_gsm/zh": 1500,
+   "emotionx_short/en": 1500,
+   "emotionx_short/zh": 1500,
+   "emotionx_room/en": 1500,
+   "emotionx_room/zh": 1500,
+   "emotionx_xling/en": 1500,
+   "emotionx_xling/zh": 1500,
+   "nsw_clean/en": 1500,
+   "nsw_clean/zh": 1500,
+   "nsw_clean/de": 1500,
+   "nsw_clean/es": 1500,
+   "nsw_clean/fr": 1500,
+   "nsw_clean/it": 1500,
+   "nsw_clean/ja": 1500,
+   "nsw_clean/ko": 1500,
+   "nsw_clean/ru": 1500,
+   "entityx_clean/en": 9000,
+   "norm_clean/en": 120,
+   "normcase_clean/en": 4,
+   "homograph_clean/en": 1500,
+   "homograph_clean/zh": 1500,
+   "homograph_clean/ja": 264,
+   "names_clean/en": 1500,
+   "longform_clean/en": 120,
+   "longform_clean/zh": 120,
+   "longform_clean/de": 120,
+   "longform_clean/es": 120,
+   "longform_clean/fr": 120,
+   "longform_clean/it": 120,
+   "longform_clean/ja": 120,
+   "longform_clean/ko": 120,
+   "longform_clean/ru": 120,
+   "oration_clean/en": 40,
+   "oration_clean/zh": 40,
+   "oration_clean/de": 40,
+   "oration_clean/es": 40,
+   "oration_clean/fr": 40,
+   "oration_clean/it": 40,
+   "oration_clean/ja": 40,
+   "oration_clean/ru": 40,
+   "joyo_clean/ja": 13095,
+   "emotion_clean/en": 150,
+   "emotion_clean/zh": 150
+  },
+  "roster": [
+   {
+    "name": "kokoro",
+    "clone": false,
+    "deterministic": true,
+    "langs": [
+     "en",
+     "zh",
+     "es",
+     "fr",
+     "it",
+     "ja"
+    ]
+   },
+   {
+    "name": "omni_qwen3-tts-0.6b",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   },
+   {
+    "name": "omni_qwen3-tts-1.7b",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   },
+   {
+    "name": "omni_voxcpm2",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   },
+   {
+    "name": "zonos2",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   },
+   {
+    "name": "zonos2_notn",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   },
+   {
+    "name": "zonos3",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh"
+    ]
+   },
+   {
+    "name": "zonos3_notn",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh"
+    ]
+   },
+   {
+    "name": "zonos3-mini_reference",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   },
+   {
+    "name": "zonos3-mini_embedding",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   },
+   {
+    "name": "zonos3-mini-notn_reference",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   },
+   {
+    "name": "zonos3-mini-notn_embedding",
+    "clone": true,
+    "deterministic": false,
+    "langs": [
+     "en",
+     "zh",
+     "de",
+     "es",
+     "fr",
+     "it",
+     "ja",
+     "ko",
+     "ru"
+    ]
+   }
+  ]
+ },
+ "relocated": [
+  {
+   "on": "2026-11-10",
+   "from_sha256": "75085e7e8b72e1a8d0e04f574cae04e4a58c840019cde67293db30e4bf111e24",
+   "note": "ztts3-restructure phase 1: moves, bootstrap and import rewrites only"
+  }
+ ]
+}

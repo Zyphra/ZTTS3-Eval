@@ -1,0 +1,304 @@
+{
+ "homograph_winner": "kana",
+ "instrument": "kana-whisper span Kana-CER == 0 (score_joyo.py, vLLM backend), gold context kana from pyopenjtalk-plus 0.4.1.post10",
+ "gold_pron": "assets/gop/hetero_sets/ja_pron.json",
+ "evidence": {
+  "bar": 0.85,
+  "human_jsut_read_right": {
+   "n": 326,
+   "n_words": 71,
+   "rate": 0.9693,
+   "ci": [
+    0.9507,
+    0.9869
+   ]
+  },
+  "probe_wrong_flagged": {
+   "n": 1308,
+   "n_words": 86,
+   "rate": 0.9755,
+   "ci": [
+    0.9344,
+    0.9986
+   ]
+  },
+  "probe_control_read_right": {
+   "n": 1208,
+   "n_words": 86,
+   "rate": 0.9644,
+   "ci": [
+    0.9387,
+    0.9822
+   ]
+  },
+  "probe_tts": "Qwen3-TTS 1.7B (cross clone policy)",
+  "human_misses": [
+   {
+    "key": "BASIC5000_0750",
+    "heteronym": "表",
+    "reading": "ひょう",
+    "heard": "アラワ",
+    "text": "御尊父の死に、謹んで哀悼の意を表します。"
+   },
+   {
+    "key": "BASIC5000_0812",
+    "heteronym": "表",
+    "reading": "ひょう",
+    "heard": "アラワ",
+    "text": "ご尊父のご逝去に対し、謹んで哀悼の意を表します。"
+   },
+   {
+    "key": "BASIC5000_1867",
+    "heteronym": "今日",
+    "reading": "きょう",
+    "heard": "コンニチ",
+    "text": "本来は、貧困層の女性や、子供に医療保護を提供するために創設された制度である、アメリカ低所得者、医療扶助制度が、今日では、その予算の、約３分の１を、老人に費やしている。"
+   },
+   {
+    "key": "BASIC5000_1899",
+    "heteronym": "市場",
+    "reading": "しじょう",
+    "heard": "イチバ",
+    "text": "金利が低下したことが、自動車の市場を刺激した。"
+   },
+   {
+    "key": "BASIC5000_3070",
+    "heteronym": "遺言",
+    "reading": "ゆいごん",
+    "heard": "ユリゴン",
+    "text": "夫人に頼まれ、遺言状を作成する。"
+   },
+   {
+    "key": "BASIC5000_3135",
+    "heteronym": "足跡",
+    "reading": "あしあと",
+    "heard": "アシアウト",
+    "text": "そこは小道と花壇の間で、どちらに足を踏み外してもくっきりと足跡が残ってしまう場所だった。"
+   },
+   {
+    "key": "BASIC5000_3142",
+    "heteronym": "一行",
+    "reading": "いっこう",
+    "heard": "イチコー",
+    "text": "銀一行と遭遇して捕らわれるが、銀の温情で助命される。"
+   },
+   {
+    "key": "BASIC5000_4360",
+    "heteronym": "角",
+    "reading": "かく",
+    "heard": "ユーカクジン",
+    "text": "花を咲かせなければ大地が枯れ果ててしまうため、主人公の記憶を消して、人と友角人の架け橋になるように仕向けた。"
+   },
+   {
+    "key": "BASIC5000_4437",
+    "heteronym": "骨",
+    "reading": "こつ",
+    "heard": "コト",
+    "text": "骨髄抑制、間質性肺炎、皮膚潰瘍など。"
+   },
+   {
+    "key": "BASIC5000_4661",
+    "heteronym": "角",
+    "reading": "つの",
+    "heard": "ツナ",
+    "text": "角を矯めて、牛を殺す。"
+   }
+  ],
+  "probe_wrong_missed": [
+   {
+    "uttid": "homograph_probe_ja_0010_wrong_r1",
+    "word": "一分",
+    "text": "起承転結にいちぶんのすきもなくまとめる苦心。",
+    "heard": "イチブ"
+   },
+   {
+    "uttid": "homograph_probe_ja_0008_wrong_r1",
+    "word": "一分",
+    "text": "蝶子は毎朝花をかえたりして、いちぶんの隙もなく振舞った。",
+    "heard": "イチブ"
+   },
+   {
+    "uttid": "homograph_probe_ja_0012_wrong_r1",
+    "word": "一分",
+    "text": "がたがたしながら一人の紳士はうしろの戸を押そうとしましたが、どうです、戸はもういちぶんも動きませんでした。",
+    "heard": "イチブ"
+   },
+   {
+    "uttid": "homograph_probe_ja_0006_wrong_r1",
+    "word": "一分",
+    "text": "相変らず武蔵の姿は、背中から見ても身体じゅうを鉄の鎧で固めているように、いちぶんの隙も見えなかった。",
+    "heard": "イチブ"
+   },
+   {
+    "uttid": "homograph_probe_ja_0004_wrong_r1",
+    "word": "一分",
+    "text": "聞いていたお絹は、相変らずいちぶんの隙もない慾得一点張りの註文だが、これはこの若造として壺を行っている註文であって、自分としても、叶えてやっても損にならない性質のものだと思いました。",
+    "heard": "イチブ"
+   },
+   {
+    "uttid": "homograph_probe_ja_0592_wrong_r1",
+    "word": "守り人",
+    "text": "精霊のまもりびと",
+    "heard": "モリビト"
+   },
+   {
+    "uttid": "homograph_probe_ja_0780_wrong_r1",
+    "word": "未だ",
+    "text": "いまだやりたいことがある。",
+    "heard": "マダ"
+   },
+   {
+    "uttid": "homograph_probe_ja_0778_wrong_r1",
+    "word": "未だ",
+    "text": "「もう食べましたか。」「いいえ、いまだ食べていません。」",
+    "heard": "マダ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1015_wrong_r2",
+    "word": "背",
+    "text": "田中さんはせいが高い。",
+    "heard": "セ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1119_wrong_r2",
+    "word": "造作",
+    "text": "そんなことはぞうさくもない",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1129_wrong_r2",
+    "word": "造作",
+    "text": "何のぞうさくもない」",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1137_wrong_r2",
+    "word": "造作",
+    "text": "なんのぞうさくもありますまい」",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1147_wrong_r2",
+    "word": "造作",
+    "text": "これもぞうさくはありません。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1145_wrong_r2",
+    "word": "造作",
+    "text": "引越などぞうさくもないと思っていられます。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1143_wrong_r2",
+    "word": "造作",
+    "text": "――その留守に事をなせば何のぞうさくもない」",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1127_wrong_r2",
+    "word": "造作",
+    "text": "お庄は断わるのにぞうさくはなかったが、それぎりにするのも飽き足らなかった。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1135_wrong_r2",
+    "word": "造作",
+    "text": "弁ノ殿さえ、御異存でなくば、八荒坊を打果すなど何のぞうさくでもありません。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1121_wrong_r2",
+    "word": "造作",
+    "text": "「だが、考えて見れば、これ程ぞうさくのない、その上少しの危険も伴わぬ計画というものは、滅多にあるものではない。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1133_wrong_r2",
+    "word": "造作",
+    "text": "金五郎 それ程ぞうさくもねえことを、三両仕事で引受けるとは、お前もなかなか悧巧だよ。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1139_wrong_r2",
+    "word": "造作",
+    "text": "――が、機鋒を交わして、柔軟にあしらいおき、十重二十重のうちに撃つは何のぞうさくでもない。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1141_wrong_r2",
+    "word": "造作",
+    "text": "まるで蜜柑の皮でもむくように、なんのぞうさくもなく……これはまあ一体何事がはじまったのだ。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1151_wrong_r2",
+    "word": "造作",
+    "text": "草ばくち打ちの一人や二人、何のぞうさくもないことだ。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1131_wrong_r2",
+    "word": "造作",
+    "text": "だが、当人達が考えている程、芯からくっついているのではないから、切離そうと思えば、ぞうさくもないのだよ」",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1125_wrong_r2",
+    "word": "造作",
+    "text": "「気を廻すにゃおよばねえ、そんなにぞうさくのない物なら、あのばてれん口書を持っていた徳川万太郎が、とうの昔にどうかしていら」",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1149_wrong_r2",
+    "word": "造作",
+    "text": "「いろいろ、おぞうさくにあずかったが、事のついでに、これより御亭主の又左どのを雇うて参りたいが、どうあろう、女房どのには」",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1153_wrong_r2",
+    "word": "造作",
+    "text": "といって手にした肩掛を持ち直すと、背広の男はぞうさくもなく、",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1123_wrong_r2",
+    "word": "造作",
+    "text": "そこで、「源内は俳句よりも金儲けのほうがうまい」と、のちには人がいったものだが、まだ、そうならない時代のかれは、運座へ来ても器用な句を作って、俳諧なんて、ぞうさくもないもんだ……というような顔をしていた。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1155_wrong_r2",
+    "word": "造作",
+    "text": "何のぞうさくもなく、万吉は塀の朽ちた穴を探して犬のように這い込んだ。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1163_wrong_r2",
+    "word": "造作",
+    "text": "「じゃ方丈様、ぞうさくはありません。",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1157_wrong_r2",
+    "word": "造作",
+    "text": "もしお高くとまって、来るの来ないのといったら、張飛がひっさげて参るとも、なんのぞうさくはあるまいに」",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1159_wrong_r2",
+    "word": "造作",
+    "text": "が、いくらぞうさくなく使えると言っても、習うのには暇もかかりますから、今夜は私の所へ御泊りなさい。」",
+    "heard": "ゾーサ"
+   },
+   {
+    "uttid": "homograph_probe_ja_1161_wrong_r2",
+    "word": "造作",
+    "text": "そうして遊びに来ている間に、機会を見て大宅君の着古しの浴衣を盗み出すのはぞうさくもないことだ。",
+    "heard": "ゾーサ"
+   }
+  ]
+ },
+ "rule": "the Japanese homograph instrument is kana-whisper through the Joyo toolkit's span Kana-CER (score_joyo.py, vLLM backend), with the gold katakana built by OpenJTalk (pyopenjtalk-plus 0.4.1.post10 pronunciation kana) for the sentence outside the target and the target's gold reading tagged; an item is read in its gold reading iff the span's Kana-CER is 0. It grades homograph/ja iff (1) on human speech -- the JSUT basic5000 heteronym spans whose reading the uttered kana pins (as joyo_instrument_check.py selects them), with the gold built the same way rather than from the hand-annotated kana -- the share read right has a 2.5th percentile >= 0.85, and (2) on a wrong-reading probe -- Qwen3-TTS 1.7B reading every staged sentence with the target written in hiragana as each of its other readings -- the share not read as the gold has a 2.5th percentile >= 0.85. Percentiles come from a word-cluster bootstrap (10,000 draws, seed 0). The probe's control arm (the gold reading in hiragana) is reported, not decided on.",
+ "date": "2026-12-12"
+}

@@ -1,0 +1,100 @@
+{"lang": "ko", "class": "time", "carrier": "예약하신 저녁 식사는 {} 에 준비됩니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "오늘 점심 영업은 {} 부터 시작합니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "주문하신 음식은 {} 까지 포장해 드리겠습니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "라스트 오더는 {} 이니 서둘러 주세요.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 창가 자리로 예약해 드릴까요?", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "단체 손님 예약을 {} 으로 변경하고 싶습니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "주방 브레이크 타임은 {} 에 끝납니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "배달 주문은 {} 이후에는 받지 않습니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "고객님, 생일 케이크는 {} 에 테이블로 가져다 드릴게요.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "내일 아침 조식 뷔페는 {} 에 문을 엽니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "혹시 {} 쯤 빈자리가 있을까요?", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "포장 픽업 예정 시각은 {} 으로 안내해 드렸습니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "저희 매장은 주말에도 {} 까지 운영합니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "코스 요리는 {} 에 전채부터 차례로 나옵니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "예약 확인 문자를 {} 에 보내 드리겠습니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "와인 시음 행사는 {} 에 시작되니 참고해 주세요.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 이전에 도착하시면 바로 자리로 안내해 드립니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "연회장 테이블 정리는 {} 에 마무리될 예정입니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "저녁 예약을 {} 으로 당겨 주실 수 있나요?", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "마감 직전인 {} 에는 주문이 몰립니다.", "domain": "restaurant", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "매장 할인 행사는 내일 {} 에 시작됩니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "주문하신 상품은 {} 이후 매장에서 찾아가실 수 있습니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "피팅룸 이용은 {} 까지만 가능합니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 신상품 입고 알림을 받으시겠어요?", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "교환 접수는 오늘 {} 에 마감됩니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "아울렛 셔틀버스는 {} 에 정문 앞에서 출발합니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "고객센터 상담은 평일 {} 까지 운영됩니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "혹시 {} 에 방문하면 수선된 바지를 받을 수 있나요?", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "특가 판매는 {} 에 종료되니 서둘러 주세요.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "계산대 점검으로 {} 부터 카드 결제가 어렵습니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "예약하신 퍼스널 쇼핑 상담은 {} 으로 잡혀 있습니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "온라인 주문 마감은 {} 이니 참고해 주세요.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 이전 결제 건은 당일 출고됩니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "쇼핑몰 주차장은 {} 에 문을 닫습니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "사은품 증정 행사는 {} 부터 진행됩니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "회수 기사님이 {} 쯤 매장에 방문하실 예정입니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "개점 직후인 {} 에는 대기 줄이 깁니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "안경 맞춤은 {} 까지 완료해 드리겠습니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "매장 픽업 가능 시각을 {} 으로 변경해 주세요.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "오늘 영업은 {} 에 마칩니다.", "domain": "retail", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "보험 상담 예약이 {} 으로 확정되었습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "사고 접수는 {} 에 완료되었습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "담당 설계사가 {} 에 연락드릴 예정입니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "보장 내용 변경 신청은 오늘 {} 까지 가능합니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "현장 출동 직원이 {} 쯤 도착합니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 통화 가능하신지 알려 주시겠어요?", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "보험금 청구 서류는 {} 이전에 제출해 주세요.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "고객님의 계약은 오늘 {} 부터 효력이 발생합니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "건강검진 방문 일정은 {} 으로 잡혀 있습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "긴급 출동 서비스 요청이 {} 에 접수되었습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "보상 담당자 면담을 {} 으로 옮길 수 있을까요?", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "자동차 보험 갱신 안내 전화는 {} 에 드리겠습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "해지 신청 접수 마감은 {} 입니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "사고 차량 견인은 {} 에 시작되었습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "손해사정사 방문은 {} 에 예정되어 있습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "보험 상담 창구는 평일 {} 까지 운영합니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "화상 상담 링크는 {} 에 보내 드립니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "계약서 서명은 {} 이후에 진행해 주십시오.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 다시 전화 주시면 처리 결과를 알려 드리겠습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "사고 발생 시각을 {} 으로 기록해 두었습니다.", "domain": "insurance", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "단수 작업은 내일 {} 에 시작됩니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "정전 복구는 {} 쯤 완료될 예정입니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "가스 점검원이 {} 에 댁으로 방문합니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "전기 요금 상담은 {} 까지 받습니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "계량기 검침은 {} 이후에 진행됩니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 기사님 방문이 가능하신가요?", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "수도관 교체 작업으로 {} 부터 물이 나오지 않습니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "난방 공급은 {} 에 재개됩니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "인터넷 설치 기사님 방문은 {} 으로 배정되었습니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "보일러 수리 예약을 {} 으로 바꾸고 싶어요.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "긴급 고장 신고가 {} 에 접수되었습니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "전력 사용량이 가장 많은 때는 {} 무렵입니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "도시가스 개통은 {} 에 마무리되었습니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "정기 점검으로 {} 까지 온수가 공급되지 않습니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "고객님 댁 방문 예정 시각은 {} 입니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "상하수도 민원 창구는 {} 에 문을 엽니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "전기 안전 점검 안내 문자는 {} 에 발송됩니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 이전에 계량기 주변을 비워 주세요.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "단전 예고 방송은 {} 에 나갑니다.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "수리 기사님께 {} 쯤 오시라고 전해 주세요.", "domain": "utilities", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "고객님의 택배는 {} 에 배송될 예정입니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "오늘 집하 마감은 {} 입니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "기사님이 {} 쯤 도착한다고 연락하셨습니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "택배를 {} 이후에 받을 수 있도록 조정해 주세요.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "편의점 픽업은 {} 부터 가능합니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "회수 요청은 {} 까지 접수해 주세요.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "물품이 {} 에 물류센터를 출발했습니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "배송 완료 시각은 {} 으로 기록되어 있습니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 에 문 앞에 두고 가셔도 괜찮습니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "새벽 배송 주문은 {} 이전에 완료해 주세요.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "경비실 보관은 {} 에 처리되었습니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "내일 {} 에 재배송해 드리겠습니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "무인 보관함 이용은 {} 까지 가능합니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "방문 수거 기사님이 {} 에 들르실 예정입니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "택배 수령 희망 시각을 {} 으로 남겨 주세요.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "지역 터미널 도착은 {} 으로 조회됩니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "배송 출발 알림은 {} 에 보내 드렸습니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "{} 전에 받으려면 추가 요금이 붙나요?", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "퀵 서비스 기사님은 {} 에 픽업하러 갑니다.", "domain": "parcel delivery", "author": "time_1"}
+{"lang": "ko", "class": "time", "carrier": "우체국 창구는 {} 에 업무를 마칩니다.", "domain": "parcel delivery", "author": "time_1"}

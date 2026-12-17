@@ -1,0 +1,100 @@
+{"lang": "en", "class": "address", "carrier": "Your appointment tomorrow is at our new office, {}, on the ground floor.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please come to {} for your blood test next week.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Could you confirm that you still live at {}?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The pediatric clinic has moved to {}, just across from the library.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We will mail your lab results to {} within a few days.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Is {} still the correct home address for your medical records?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your physical therapy sessions will be held at {} from now on.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Park in the lot behind {} and check in at the front desk.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The dermatology office at {} opens early on weekdays.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please bring your insurance card when you visit us at {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Our walk-in clinic at {} is open late on Thursdays.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Dr. Patel now sees patients at {} instead of the downtown office.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Should we send the referral letter to {} or to your work?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The imaging center is located at {}, next to the pharmacy.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your vaccination appointment is booked at {} this Friday morning.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Patients for the eye exam should enter through the side door at {}.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We have updated your patient file with {} as your new address.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The dental clinic at {} has free parking for patients.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Can you get a ride to {} for your follow-up visit?", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Remember that the hearing clinic is now at {}, not the old building.", "domain": "clinic appointments", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "A technician will visit {} tomorrow to read the gas meter.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Service at {} is scheduled to be connected on Monday.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We noticed a water leak reported near {} this morning.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Is the electricity account at {} in your name?", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your final bill for {} will be sent after you move out.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Crews are repairing a power line outside {} this afternoon.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please confirm the service address as {} before we proceed.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The internet installation at {} has been rescheduled to Thursday.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your new trash pickup schedule applies to {} starting next week.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We have transferred the water service to {} as you requested.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Has anyone at {} reported a gas smell recently?", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The outage affecting {} should be resolved by this evening.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Our records show {} as the billing address for this account.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "A smart meter will be installed at {} during your appointment window.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please make sure someone is home at {} when the technician arrives.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Recycling bins for {} will be delivered later this week.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Would you like to start electric service at {} on your move-in date?", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The disconnection notice for {} was canceled after your payment.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We sent a crew to inspect the sewer line behind {}.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your solar panel inspection at {} has been approved.", "domain": "utilities", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your prescription is ready for pickup at our store on {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We can deliver your medication to {} tomorrow afternoon.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please confirm that {} is where we should ship your refill.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The pharmacy at {} carries the flu vaccine this season.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your inhaler has been transferred to our location at {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Is {} the right delivery address for your monthly supply?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The pharmacist at {} can answer questions about your dosage.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Our branch at {} stays open until midnight on weekends.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your insulin order will be shipped to {} in a cooler box.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Would you rather pick up your refill at {} or have it delivered?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The compounding pharmacy at {} prepares your custom cream.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We mailed your pharmacy receipt to {} yesterday.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your allergy medication is waiting at the counter at {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Our pickup window at {} is the quickest option for refills.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The prescription label lists {} as your home address.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please update your profile if you no longer live at {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Blood pressure checks are free at our pharmacy on {}.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your courier will leave the package at {} with a signature.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The vitamins you ordered can be collected at {} after noon.", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Did you want your medicine delivered to {} again this month?", "domain": "pharmacy", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your order will be delivered to {} by the end of the week.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Our flagship store is now open at {}.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please confirm the shipping address as {} before checkout.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The furniture you bought will arrive at {} on Saturday.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Can we use {} as the billing address for this purchase?", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Returns can be dropped off at our outlet on {}.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The new shoe store at {} is having a grand opening sale.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We shipped your replacement blender to {} this morning.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your gift card was mailed to {} last Tuesday.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The electronics department at {} has the laptop in stock.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Should the sofa be delivered to {} or to your office?", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Our warehouse clearance event is happening at {} this weekend.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The tailor at {} will have your suit ready soon.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your loyalty card statement goes to {} every quarter.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We could not deliver your parcel to {} because nobody answered.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The garden center at {} sells potting soil and seeds.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Customers can collect online orders from our shop at {}.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please check that {} is spelled correctly on your invoice.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The bookstore at {} hosts reading events for children.", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Is {} the address where the mattress should be delivered?", "domain": "retail", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your hotel is located at {}, near the central station.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The shuttle will pick you up at {} early tomorrow.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please confirm that your rental car should be returned to {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The vacation home you booked is at {}, close to the beach.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your travel documents will be mailed to {} this week.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Is {} the pickup address for your airport transfer?", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Check-in for your apartment rental happens at {} after lunch.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Our travel agency has moved to {}, across from the bank.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The tour group will meet in front of {} at sunrise.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your guesthouse at {} offers breakfast every morning.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We booked your taxi to collect you from {} tonight.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The visa office at {} accepts applications without an appointment.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Please leave the keys in the mailbox at {} when you check out.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your bed and breakfast is at {}, a short walk from the harbor.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Can the driver drop your luggage off at {} before the tour?", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The car rental counter is at {}, beside the bus terminal.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "We have reserved a room for you at the inn on {}.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Your cruise tickets were delivered to {} yesterday.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "The ski lodge at {} has a heated pool for guests.", "domain": "travel booking", "author": "address_2"}
+{"lang": "en", "class": "address", "carrier": "Would you like the boarding passes sent to {} as well?", "domain": "travel booking", "author": "address_2"}

@@ -1,0 +1,82 @@
+{
+ "set": "ja-modern",
+ "model": "zai-org/GLM-5.3-Flash@unpinned",
+ "prompt_version": "ja-v3",
+ "temperature": 0,
+ "split": "all",
+ "n": 137,
+ "n_homographs": 7,
+ "acc": 0.8978,
+ "ci": [
+  0.8467,
+  0.9489
+ ],
+ "unparsed_first_pass": 0,
+ "unparsed": 0,
+ "bar": 0.975,
+ "passes_bar": false,
+ "provider": "zyphra",
+ "thinking": true,
+ "reasoning_effort": "provider default",
+ "by_type": {
+  "JSUT uttered kana": {
+   "n": 34,
+   "acc": 0.9412
+  },
+  "KWDLC hand-corrected": {
+   "n": 29,
+   "acc": 0.931
+  },
+  "tatoeba editor reading": {
+   "n": 74,
+   "acc": 0.8649
+  }
+ },
+ "by_homograph": {
+  "何時": {
+   "n": 20,
+   "acc": 0.7
+  },
+  "博士": {
+   "n": 14,
+   "acc": 0.7143
+  },
+  "市場": {
+   "n": 20,
+   "acc": 0.9
+  },
+  "米": {
+   "n": 20,
+   "acc": 0.95
+  },
+  "表": {
+   "n": 20,
+   "acc": 1.0
+  },
+  "角": {
+   "n": 25,
+   "acc": 0.96
+  },
+  "骨": {
+   "n": 18,
+   "acc": 1.0
+  }
+ },
+ "labels": "human (dataset annotation)",
+ "dev": {
+  "n": 78,
+  "acc": 0.8974,
+  "ci": [
+   0.8205,
+   0.9615
+  ]
+ },
+ "test": {
+  "n": 59,
+  "acc": 0.8983,
+  "ci": [
+   0.8136,
+   0.9661
+  ]
+ }
+}
