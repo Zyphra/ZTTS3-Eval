@@ -265,7 +265,7 @@ def _realdir(d):
 
 @functools.lru_cache(maxsize=None)
 def _panel_alias(system, task):
-    return is_panel_alias(os.path.join(serve.ROOT, "results", system), task)
+    return is_panel_alias(serve._abs(os.path.join("results", system)), task)
 
 
 def _resolve(path):
@@ -289,21 +289,28 @@ def audio_key(rel):
     canonical repo path (in-tree symlinks resolved, panel aliases collapsed onto the
     full task) plus a size/mtime fingerprint, so a regenerated wav gets a new key."""
     root = os.path.realpath(serve.ROOT)
+    mroot = os.path.realpath(serve.MEDIA_ROOT) if serve.MEDIA_ROOT else None
     p = os.path.normpath(rel)
     if os.path.isabs(p):
         if _under(p, serve.ROOT):
             p = os.path.relpath(p, serve.ROOT)
         elif _under(os.path.realpath(p), root):
             p = os.path.relpath(os.path.realpath(p), root)
+        elif serve.MEDIA_ROOT and _under(p, serve.MEDIA_ROOT):
+            p = os.path.relpath(p, serve.MEDIA_ROOT)
+        elif mroot and _under(os.path.realpath(p), mroot):
+            p = os.path.relpath(os.path.realpath(p), mroot)
         else:
             return None, None
     if p == os.pardir or p.startswith(os.pardir + os.sep):
         return None, None
-    src, st = _resolve(os.path.join(serve.ROOT, p))
+    src, st = _resolve(serve._abs(p))
     if not src or not serve._confined(src):
         return None, None
     if _under(src, root):
         canon = os.path.relpath(src, root)
+    elif mroot and _under(src, mroot):
+        canon = os.path.relpath(src, mroot)
     else:
         parts = p.split(os.sep)
         if len(parts) > 3 and parts[0] == "results" and _panel_alias(parts[1], parts[2]):
@@ -406,6 +413,9 @@ def cmd_export(args):
         sys.exit("[r2_media] --prune needs a full upload run "
                  "(not with --model/--lang/--local/--dry-run)")
     serve.ROOT = os.path.abspath(args.root)
+    if args.media_root:
+        serve.MEDIA_ROOT = os.path.abspath(args.media_root)
+        serve.ALLOWED_ROOTS.append(os.path.realpath(serve.MEDIA_ROOT))
     serve.ALLOWED_ROOTS.extend(os.path.realpath(d) for d in args.allow_root)
     stage = os.path.abspath(args.stage or os.path.join(serve.ROOT, "logs", "r2-stage"))
     upload = not args.local and not args.dry_run
@@ -666,6 +676,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     ex = sub.add_parser("export", help="transcode + upload the drill-down to the bucket")
     ex.add_argument("--root", default=serve.ROOT, help="repo root holding results/ and data/")
+    ex.add_argument("--media-root", default=None, help="fallback root for results/ and data/ when not under --root")
     ex.add_argument("--allow-root", action="append", default=[], metavar="DIR",
                     help="also read wavs resolving under DIR (repeatable), as serve.py")
     ex.add_argument("--stage", help="scratch dir for the upload (default <root>/logs/r2-stage)")

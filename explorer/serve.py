@@ -636,7 +636,10 @@ def _leaf_join(model, task, lang, panel, rabs, rdir):
 def pron_items(lang, url_for):
     """pron_items.items_payload for one of its LANGS, or None for any other language."""
     from scripts.results_doc import pron_items as P
-    return P.items_payload(lang, url_for) if lang in P.LANGS else None
+    if lang not in P.LANGS:
+        return None
+    base = MEDIA_ROOT if (MEDIA_ROOT and not os.path.isfile(os.path.join(ROOT, "data", P.SET, lang, "provenance.json"))) else ROOT
+    return P.items_payload(lang, url_for, results=os.path.join(base, "results"), data=os.path.join(base, "data"))
 
 
 def _local_audio_url(path):
