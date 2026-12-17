@@ -11,7 +11,7 @@ no digit, symbol, acronym, foreign or rare-word run, name list). No passage over
   * `word`: one word per chunk (the training's `word` mode);
   * `few`: 2-4 words per chunk, seeded per passage (`few`);
   * `sentence`: one sentence per chunk, a sentence past 25 words cut at its first clause mark from the sixth word on
-    (`sentence`, chunk_words in gabriel's chat_format.py, whose rule `chunk_words` here reproduces; the training's
+    (`sentence`, `chunk_words` in `chat_format.py`, whose rule `chunk_words` here reproduces; the training's
     short first chunk is not drawn).
 
 A stream item carries `gen = {"mode": "stream", "chunks": [...]}`, its chunks joining back to `text` with single

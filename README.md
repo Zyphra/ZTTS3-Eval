@@ -1331,7 +1331,7 @@ checkpoint is ZONOS3 Mini and is on the roster as four systems,
 `ZONOS3 Mini release checkpoint{,-notn}_<mode>` until 2026-12-07); `scripts/gen/run_system.sh`
 drives them like any other system (a packed generation worker starts one server
 per GPU in `slurm/slot_hooks/generate.sh`, a lone unit starts its own). The
-checkpoint (`ZONOS3 Mini release checkpoint`) runs on gabriel's minisgl tree pinned at `2c78070`
+checkpoint (`ZONOS3 Mini release checkpoint`) runs on the Zonos3 minisgl tree pinned at `2c78070`
 in `third_party/` (`$ZONOS3_ENV` points the site env's code path
 at it) with the environment of its release rows. Those rows record runtime
 `65ccd72`, but that tree carried the uncommitted rate-bucket change `2c78070`

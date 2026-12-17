@@ -1,6 +1,6 @@
 """Item-bank family `pauses`: explicit pause control ("[pause:<s>]" under the ⟨pauses⟩ control token).
 
-Zonos3's chat format (gabriel's `chat_format.py`, 2026-12-03) marks pauses on 5% of TTS draws: the system turn carries
+Zonos3's chat format (`chat_format.py`) marks pauses on 5% of TTS draws: the system turn carries
 ⟨pauses⟩ and the text carries a length-bucketed ⟨pause:k⟩ at EVERY word gap of at least 0.35 s (typed "[pause:<s>]",
 glued to the word before it: "Well,[pause:0.5] I think"), so within such a draw an unmarked gap means a gap under
 0.35 s. ⟨pause:k⟩ is a gap in [PAUSE_EDGES[k-1], PAUSE_EDGES[k]) (the last bucket uncapped); the surface of bucket k is
@@ -22,7 +22,7 @@ import os
 import random
 import re
 
-#: chat_format.PAUSE_EDGES (gabriel, 2026-12-03): ⟨pause:k⟩ = a gap in [PAUSE_EDGES[k-1], PAUSE_EDGES[k]).
+#: chat_format.PAUSE_EDGES: ⟨pause:k⟩ = a gap in [PAUSE_EDGES[k-1], PAUSE_EDGES[k]).
 PAUSE_EDGES = (0.35, 0.5, 0.65, 0.85, 1.15, 1.5, 2.0, 2.8, 3.7, 5.0)
 #: The buckets marked: 2..9 (0.5 - 3.7 s). Bucket 1 (0.35-0.5 s) is ordinary phrasing and bucket 10 (5 s+) uncapped.
 BUCKETS = tuple(range(2, 10))
