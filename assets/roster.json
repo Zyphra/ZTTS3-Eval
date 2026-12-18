@@ -9,7 +9,8 @@
   {"name": "zonos3-mini_reference", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
   {"name": "zonos3-mini_embedding", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
   {"name": "zonos3-mini-notn_reference", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
-  {"name": "zonos3-mini-notn_embedding", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]}
+  {"name": "zonos3-mini-notn_embedding", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]},
+  {"name": "zonos3-small_reference", "clone": true, "deterministic": false, "langs": ["en","zh","de","es","fr","it","ja","ko","ru"]}
  ],
  "normalizer_pairs": [["zonos2_accurate","zonos2_notn"],
    ["zonos3-mini_reference","zonos3-mini-notn_reference"],

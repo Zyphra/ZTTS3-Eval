@@ -137,6 +137,11 @@ CONDITIONS = {
                                    "as zonos3-mini_reference with the server's text normalizer off (text sent raw)"),
     "zonos3-mini-notn_embedding": ("x-vector",
                                    "as zonos3-mini_embedding with the server's text normalizer off (text sent raw)"),
+    "zonos3-small_reference": ("no-transcript",
+                               "ZONOS3-Small (step 280.5k, 61.4B MoE / 4.1B active) via zonos3.Engine q8 "
+                               "(commit 1b2dd06): chat_format v1 TTS turn, refcomp reference prefix "
+                               "(prompt <=30 s), no transcript; seed 0, T 0.75 top-k 80 top-p 0.69, "
+                               "rep 96x2.4 on 6 cb, CFG 1, no TN"),
     # NOT the ZONOS3 Mini weights: the 60k-step checkpoint of the fine-tune run (lm/mect_60k of the
     # 2026-10-22 release package), the last point of the zonos3-mini-step<N>k series. Its leaves were
     # filed under zonos3-mini_<mode> until 2026-12-07.
@@ -381,6 +386,7 @@ RELEASES = {
     "zonos3-mini_reference": ("2026-11-06", "Zyphra release"),
     "zonos3-mini_embedding": ("2026-11-06", "Zyphra release"),
     "zonos3-mini-reftext_embedding": ("2026-11-06", "Zyphra release"),
+    "zonos3-small_reference": ("2026-12-18", "Zyphra (step 280.5k)"),
     "fish_s3-pro_clone": ("2026-12-02", "Fish Audio blog, 'Fish Audio S3 Pro'"),
 }
 
@@ -431,6 +437,7 @@ PARAMS = {
     "zonos3-mini_reference": _Z3M,
     "zonos3-mini_embedding": _Z3M,
     "zonos3-mini-reftext_embedding": _Z3M,
+    "zonos3-small_reference": (61.4, 4.1, "ZONOS3-Small (61.4B MoE, 4.1B active)"),
 }
 
 # --- system discovery -------------------------------------------------------
